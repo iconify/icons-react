@@ -1,0 +1,8 @@
+.vyv4lbdew {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 12L21 12M17 8L21 12L17 16M7 16L3 12L7 8");
+}

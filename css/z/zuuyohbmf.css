@@ -1,0 +1,7 @@
+.zuuyohbmf {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.225 12L4 9.6M16.775 12L20 9.6M4 14L8 14M7.929 18.1L4 19.5");
+}

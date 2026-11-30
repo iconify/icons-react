@@ -1,0 +1,6 @@
+.d1bhxlbic {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--3-75px, 3.75px);
+  d: path("M20.881 1.881L1.881 20.881");
+}

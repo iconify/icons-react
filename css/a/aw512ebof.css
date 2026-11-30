@@ -1,0 +1,7 @@
+.aw512ebof {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.002 21A12.11 12.11 0 0 1 19 14.001");
+}

@@ -1,0 +1,7 @@
+.uiy1381ty {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.585 8.453A2.5 2.5 0 1 1 12 11.6V12.8");
+}

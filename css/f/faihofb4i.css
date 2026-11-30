@@ -1,0 +1,7 @@
+.faihofb4i {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13.875 16.957L13 21M16.125 16.957L17 21");
+}

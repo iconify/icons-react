@@ -1,0 +1,7 @@
+.ps21-wgtl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.287 19A11.6 11.6 0 0 1 12.255 14.154");
+}

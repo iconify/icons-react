@@ -1,0 +1,7 @@
+.aikxovb-n {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.25 14.5A4.25 4.25 0 1 1 18.75 14.5A4.25 4.25 0 1 1 10.25 14.5Z");
+}

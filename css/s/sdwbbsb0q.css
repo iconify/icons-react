@@ -1,0 +1,7 @@
+.sdwbbsb0q {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M3.5 17L6.231 17A1.6 1.6 0 0 0 7.48 16.4L14.52 7.6A1.6 1.6 0 0 1 15.769 7L19.5 7M16.5 4L19.5 7L16.5 10");
+}

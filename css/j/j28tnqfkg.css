@@ -1,0 +1,7 @@
+.j28tnqfkg {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 4L9 20M15 4L15 20M4 9L20 9M4 15L20 15");
+}

@@ -1,0 +1,7 @@
+.ltk_a13st {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.5 16L7.404 14.096A6.5 6.5 0 1 1 16.596 14.096L14.5 16Z");
+}

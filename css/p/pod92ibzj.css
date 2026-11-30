@@ -1,0 +1,8 @@
+.pod92ibzj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.3 12L19.3 12M14.3 7L19.3 12L14.3 17");
+}

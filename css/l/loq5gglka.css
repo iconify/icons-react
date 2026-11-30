@@ -1,0 +1,8 @@
+.loq5gglka {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 20L20 14A5 5 0 0 0 15 9L4 9M9 14L4 9L9 4");
+}

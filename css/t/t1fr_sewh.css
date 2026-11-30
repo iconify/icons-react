@@ -1,0 +1,7 @@
+.t1fr_sewh {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.697 17.303C5.33 15.936 5.33 13.72 6.697 12.354L12.354 6.697C13.72 5.33 15.936 5.33 17.303 6.697L17.303 6.697C18.67 8.064 18.67 10.28 17.303 11.646L11.646 17.303C10.28 18.67 8.064 18.67 6.697 17.303Z");
+}

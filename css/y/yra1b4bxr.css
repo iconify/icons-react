@@ -1,0 +1,7 @@
+.yra1b4bxr {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 8L16 3");
+}

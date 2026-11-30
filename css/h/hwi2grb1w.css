@@ -1,0 +1,7 @@
+.hwi2grb1w {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 11L13.508 5.684A2 2 0 1 1 17.122 6.67Z");
+}

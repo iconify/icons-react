@@ -1,0 +1,32 @@
+{
+	"prefix": "kubai-line",
+	"info": {
+		"name": "Kubai Line",
+		"total": 1438,
+		"author": {
+			"name": "Kubai087",
+			"url": "https://github.com/kubai087/kubai-icons"
+		},
+		"license": {
+			"title": "MIT",
+			"spdx": "MIT",
+			"url": "https://github.com/kubai087/kubai-icons/blob/master/LICENSE-ICONS"
+		},
+		"samples": [
+			"activity",
+			"arrow-up",
+			"droplet",
+			"italic",
+			"chevron-down",
+			"check"
+		],
+		"height": 24,
+		"category": "UI 24px",
+		"tags": [
+			"Has Padding",
+			"Uses Stroke"
+		],
+		"palette": false
+	},
+	"lastModified": 1796022365
+}

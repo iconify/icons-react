@@ -1,0 +1,7 @@
+.pg2d8dbii {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17 13A2 2 0 1 1 21 13A2 2 0 1 1 17 13Z");
+}

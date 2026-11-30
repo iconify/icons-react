@@ -1,0 +1,7 @@
+.ses6t_kux {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 20V7A3 3 0 0 1 8 4H13A3 3 0 0 1 16 7V8");
+}

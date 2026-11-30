@@ -1,0 +1,7 @@
+.nhks1fbyb {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18 13L18 19M15 16L21 16");
+}

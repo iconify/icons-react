@@ -1,0 +1,7 @@
+.orb-embiu {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 3.1A16 16 0 0 1 20 19.1");
+}

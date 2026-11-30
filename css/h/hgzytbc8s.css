@@ -1,0 +1,7 @@
+.hgzytbc8s {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 8.6C3 7.114 3 6.172 3.586 5.586C4.172 5 5.114 5 6.6 5L13 5L13 17L3.9 17C3.529 17 3.293 17 3.146 16.854C3 16.707 3 16.471 3 16.1Z");
+}

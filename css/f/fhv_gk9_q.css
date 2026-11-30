@@ -1,0 +1,7 @@
+.fhv_gk9_q {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 13L6 13M11 13L13 13M18 13L20 13");
+}

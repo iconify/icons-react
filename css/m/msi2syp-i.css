@@ -1,0 +1,4 @@
+.msi2syp-i {
+  stroke-width: var(--svg-stroke-width--4px, 4px);
+  d: path("M12 4.3L12 18.3M17 13.3L12 18.3L7 13.3");
+}

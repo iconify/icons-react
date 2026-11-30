@@ -1,0 +1,7 @@
+.embhyebpb {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18 15L6 15L6 10C6 6.756 8.574 4.114 11.79 4.004");
+}

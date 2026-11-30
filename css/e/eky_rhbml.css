@@ -1,0 +1,7 @@
+.eky_rhbml {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 8C7 5.239 9.239 3 12 3L12 3C14.761 3 17 5.239 17 8L17 16C17 18.761 14.761 21 12 21L12 21C9.239 21 7 18.761 7 16Z");
+}

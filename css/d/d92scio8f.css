@@ -1,0 +1,7 @@
+.d92scio8f {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 10.8C9 10.057 9 9.586 9.293 9.293C9.586 9 10.057 9 10.8 9L13.2 9C13.943 9 14.414 9 14.707 9.293C15 9.586 15 10.057 15 10.8L15 13.2C15 13.943 15 14.414 14.707 14.707C14.414 15 13.943 15 13.2 15L10.8 15C10.057 15 9.586 15 9.293 14.707C9 14.414 9 13.943 9 13.2Z");
+}

@@ -1,0 +1,7 @@
+.a259lpoyk {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 14L16 14L16 19.1C16 19.471 16 19.707 15.854 19.854C15.707 20 15.472 20 15.1 20L8.9 20C8.528 20 8.293 20 8.146 19.854C8 19.707 8 19.471 8 19.1Z");
+}

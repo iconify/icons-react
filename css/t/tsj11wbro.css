@@ -1,0 +1,7 @@
+.tsj11wbro {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 5H16A3 3 0 0 1 19 8V18A3 3 0 0 1 16 21H8A3 3 0 0 1 5 18V8A3 3 0 0 1 8 5H9");
+}

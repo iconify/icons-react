@@ -1,0 +1,7 @@
+.a-mwrrb_i {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 7L15 7M9 11L15 11");
+}

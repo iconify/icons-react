@@ -1,0 +1,7 @@
+.job00ccqh {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 12Q12 14 21 12Q12 26 3 12Z");
+}

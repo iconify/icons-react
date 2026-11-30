@@ -1,0 +1,7 @@
+.y5e4cfb2n {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 17V17.5A2.5 2.5 0 0 1 17.5 20H17");
+}

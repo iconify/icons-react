@@ -1,0 +1,8 @@
+.qvvay70oa {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 12L6 12L9.5 20L14 4L20 4");
+}

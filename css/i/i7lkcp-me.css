@@ -1,0 +1,7 @@
+.i7lkcp-me {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 16A3.5 3.5 0 1 1 21 16A3.5 3.5 0 1 1 14 16Z");
+}

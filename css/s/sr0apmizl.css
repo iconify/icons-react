@@ -1,0 +1,7 @@
+.sr0apmizl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11 5L21 5M11 12L18 12M11 19L21 19");
+}

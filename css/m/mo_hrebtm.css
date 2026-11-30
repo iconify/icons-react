@@ -1,0 +1,7 @@
+.mo_hrebtm {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 2L13 2M5 2L5 5M8 2L8 5M11 2L11 5");
+}

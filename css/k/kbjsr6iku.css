@@ -1,0 +1,7 @@
+.kbjsr6iku {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 10.5C5 8.643 5 7.464 5.732 6.732C6.464 6 7.643 6 9.5 6L14.5 6C16.357 6 17.536 6 18.268 6.732C19 7.464 19 8.643 19 10.5L19 13.5C19 15.357 19 16.536 18.268 17.268C17.536 18 16.357 18 14.5 18L9.5 18C7.643 18 6.464 18 5.732 17.268C5 16.536 5 15.357 5 13.5Z");
+}

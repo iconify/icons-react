@@ -1,0 +1,8 @@
+.vy6cpbcbr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 4L10 4A5 5 0 0 1 15 9L15 20M10 15L15 20L20 15");
+}

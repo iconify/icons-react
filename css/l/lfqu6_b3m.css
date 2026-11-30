@@ -1,0 +1,7 @@
+.lfqu6_b3m {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 13L12 19A2 2 0 0 1 8 19");
+}

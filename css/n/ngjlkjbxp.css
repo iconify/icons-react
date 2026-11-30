@@ -1,0 +1,7 @@
+.ngjlkjbxp {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5.227 15.773L5.05 15.95M3.25 11L3 11M5.227 6.227L5.05 6.05M10 4.25L10 4");
+}

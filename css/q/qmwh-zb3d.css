@@ -1,0 +1,7 @@
+.qmwh-zb3d {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 8L13.1 8");
+}

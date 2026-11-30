@@ -1,0 +1,7 @@
+.j2lpmtb_w {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 19V7A3 3 0 0 1 8 4H16A3 3 0 0 1 19 7V19");
+}

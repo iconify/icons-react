@@ -1,0 +1,8 @@
+.l9jjzmepi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 4L6 20M18 4L18 20M6 12L18 12");
+}

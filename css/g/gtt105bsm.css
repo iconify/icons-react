@@ -1,0 +1,7 @@
+.gtt105bsm {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 14L9 20M6 20L12 20");
+}

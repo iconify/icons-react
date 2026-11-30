@@ -1,0 +1,7 @@
+.c3csv_bmt {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.596 7.404L16.01 5.99");
+}

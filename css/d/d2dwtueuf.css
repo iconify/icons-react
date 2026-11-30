@@ -1,0 +1,7 @@
+.d2dwtueuf {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M3 13.625A2 2 0 1 1 7 13.625A2 2 0 1 1 3 13.625Z");
+}

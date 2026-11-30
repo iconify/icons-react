@@ -1,0 +1,7 @@
+.ewfdmco-a {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 5L15 14M11.103 7.25L18.897 11.75M11.103 11.75L18.897 7.25");
+}

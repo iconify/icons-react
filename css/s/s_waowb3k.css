@@ -1,0 +1,7 @@
+.s_waowb3k {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 6C9 4.343 10.343 3 12 3L12 3C13.657 3 15 4.343 15 6L15 11C15 12.657 13.657 14 12 14L12 14C10.343 14 9 12.657 9 11Z");
+}

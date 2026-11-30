@@ -1,0 +1,7 @@
+.f1pfuv-_i {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5.154 14.346L4.977 14.523M3.25 9.75L3 9.75M5.154 5.154L4.977 4.977M9.75 3.25L9.75 3");
+}

@@ -1,0 +1,7 @@
+.aspm-o-ep {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 8.7C3 7.585 3 6.879 3.439 6.439C3.879 6 4.585 6 5.7 6L18.3 6C19.415 6 20.121 6 20.561 6.439C21 6.879 21 7.585 21 8.7L21 12.3C21 13.415 21 14.121 20.561 14.561C20.121 15 19.415 15 18.3 15L5.7 15C4.585 15 3.879 15 3.439 14.561C3 14.121 3 13.415 3 12.3Z");
+}

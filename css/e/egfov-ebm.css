@@ -1,0 +1,8 @@
+.egfov-ebm {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18.637 11.65C18.637 16.6 14.587 20.65 9.637 20.65A5.063 5.063 0 0 1 4.575 15.588C4.575 8.838 13.575 11.088 13.575 6.025A3.375 3.375 0 1 0 6.825 6.025C6.825 9.4 9.637 15.588 20.325 20.65");
+}

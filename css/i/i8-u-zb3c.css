@@ -1,0 +1,7 @@
+.i8-u-zb3c {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.998 14.85A6 6 0 0 1 15 15A6 6 0 0 1 3 15A6 6 0 0 1 4.076 11.571");
+}

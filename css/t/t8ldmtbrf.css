@@ -1,0 +1,7 @@
+.t8ldmtbrf {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M12 21L12 12M8 16L12 12L16 16");
+}

@@ -1,0 +1,7 @@
+.pnf23yekf {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 17.5A8 2.5 0 1 0 20 17.5A8 2.5 0 1 0 4 17.5Z");
+}

@@ -1,0 +1,8 @@
+.kbo51o26x {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 20L14 20A5 5 0 0 1 9 15L9 4M14 9L9 4L4 9");
+}

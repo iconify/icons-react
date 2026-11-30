@@ -1,0 +1,8 @@
+.mu3ai534r {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 4L20 10A5 5 0 0 1 15 15L4 15M9 10L4 15L9 20");
+}

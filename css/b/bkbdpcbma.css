@@ -1,0 +1,7 @@
+.bkbdpcbma {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.159 8.044C17.745 7.068 18.566 6.563 19.283 6.963C20 7.364 20 8.328 20 10.19L20 13.81C20 15.672 20 16.636 19.283 17.037C18.566 17.437 17.745 16.932 16.159 15.956");
+}

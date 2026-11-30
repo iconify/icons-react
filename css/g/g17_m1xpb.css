@@ -1,0 +1,8 @@
+.g17_m1xpb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18.314 18.314L7 7M7 14.071L7 7L14.071 7");
+}

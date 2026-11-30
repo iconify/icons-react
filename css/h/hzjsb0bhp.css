@@ -1,0 +1,7 @@
+.hzjsb0bhp {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.5 10L9.5 10M8 8.5L8 11.5");
+}

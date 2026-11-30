@@ -1,0 +1,7 @@
+.xrdve4bnt {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.5 14Q8 7 13 3.5M17.5 12.5Q15.5 7 13 3.5");
+}

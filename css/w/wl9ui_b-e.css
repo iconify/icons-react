@@ -1,0 +1,7 @@
+.wl9ui_b-e {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 4L14 4A2 2 0 0 1 16 6L16 10");
+}

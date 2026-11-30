@@ -1,0 +1,7 @@
+.mkbciztxg {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 17.5L8 6L19 4L19 15.5");
+}

@@ -1,0 +1,7 @@
+.wo3yh-bsz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 5.636L5.636 12M18.364 12L12 18.364");
+}

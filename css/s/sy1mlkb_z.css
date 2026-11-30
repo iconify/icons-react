@@ -1,0 +1,7 @@
+.sy1mlkb_z {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.305 9.46A4.095 4.095 0 0 1 16.288 9.507A2.249 2.249 0 0 1 16.135 14M8.382 14A2.766 2.766 0 0 1 8.365 8.468A4.095 4.095 0 1 1 16.288 9.507A2.249 2.249 0 0 1 16.919 9.642");
+}

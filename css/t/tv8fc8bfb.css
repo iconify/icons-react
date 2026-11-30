@@ -1,0 +1,7 @@
+.tv8fc8bfb {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 17V17.5A2.5 2.5 0 0 0 6.5 20H7");
+}

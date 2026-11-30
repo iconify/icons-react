@@ -1,0 +1,7 @@
+.bgtzokmwo {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 11L9 18L15 18L10.5 22");
+}

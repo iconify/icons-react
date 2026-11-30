@@ -1,0 +1,7 @@
+.hig4cz66t {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 13.4C4 11.171 4 9.757 4.879 8.879C5.757 8 7.171 8 9.4 8L14.6 8C16.829 8 18.243 8 19.121 8.879C20 9.757 20 11.171 20 13.4L20 14.6C20 16.829 20 18.243 19.121 19.121C18.243 20 16.829 20 14.6 20L9.4 20C7.171 20 5.757 20 4.879 19.121C4 18.243 4 16.829 4 14.6Z");
+}

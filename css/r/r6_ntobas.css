@@ -1,0 +1,8 @@
+.r6_ntobas {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 9L14.5 9A5.5 5.5 0 0 1 14.5 20L10 20M9 14L4 9L9 4");
+}

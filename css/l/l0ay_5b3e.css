@@ -1,0 +1,7 @@
+.l0ay_5b3e {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 18L6 20M18 18L18 20");
+}

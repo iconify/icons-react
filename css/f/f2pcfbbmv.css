@@ -1,0 +1,7 @@
+.f2pcfbbmv {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 3L16 3A3 3 0 0 1 19 6L19 11.5A9.946 9.946 0 0 1 17.221 17.177M18.087 15.662A9.946 9.946 0 0 1 12 21A9.946 9.946 0 0 1 5 11.5L5 6A3 3 0 0 1 6.118 3.663");
+}

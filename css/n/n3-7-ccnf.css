@@ -1,0 +1,7 @@
+.n3-7-ccnf {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 18C9 16.343 10.343 15 12 15L12 15C13.657 15 15 16.343 15 18L15 18C15 18.552 14.552 19 14 19L10 19C9.448 19 9 18.552 9 18Z");
+}

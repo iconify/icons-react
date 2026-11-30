@@ -1,0 +1,7 @@
+.kqurig_3s {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M21.035 9.064A9.5 3 -18 0 1 12.927 14.853A9.5 3 -18 0 1 2.965 14.936");
+}

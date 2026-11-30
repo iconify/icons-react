@@ -1,0 +1,7 @@
+.ibnn78fey {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 6.15L16.95 8.1L21 4.1");
+}

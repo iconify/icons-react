@@ -1,0 +1,7 @@
+.jp880vppy {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.697 17.32A8.25 8.25 0 1 1 17.303 17.32");
+}

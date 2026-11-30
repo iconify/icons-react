@@ -1,0 +1,7 @@
+.ogc-unaxe {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.462 15A2.162 2.162 0 1 1 12.629 10.682A3.278 3.278 0 1 1 18.862 11.548A1.728 1.728 0 1 1 18.972 15Z");
+}

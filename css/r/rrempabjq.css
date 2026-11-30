@@ -1,0 +1,7 @@
+.rrempabjq {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.382 13A2.766 2.766 0 0 1 8.365 7.468A4.095 4.095 0 1 1 16.288 8.507A2.249 2.249 0 0 1 16.135 13Z");
+}

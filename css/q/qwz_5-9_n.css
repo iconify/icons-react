@@ -1,0 +1,7 @@
+.qwz_5-9_n {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M3 12L21 12");
+}

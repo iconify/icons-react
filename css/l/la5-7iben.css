@@ -1,0 +1,6 @@
+.la5-7iben {
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 17L12 3");
+}

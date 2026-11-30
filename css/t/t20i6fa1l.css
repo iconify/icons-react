@@ -1,0 +1,8 @@
+.t20i6fa1l {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 9L9.5 9A5.5 5.5 0 0 0 9.5 20L14 20M15 4L20 9L15 14");
+}

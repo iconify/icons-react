@@ -1,0 +1,5767 @@
+{
+  "name": "@iconify-react/kubai-line",
+  "type": "module",
+  "version": "1.0.0",
+  "homepage": "https://icon-sets.iconify.design/kubai-line/",
+  "bugs": "https://github.com/iconify/icons-react/issues",
+  "license": "MIT",
+  "exports": {
+    "./a-arrow-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/a-arrow-down.jsx"
+    },
+    "./a-arrow-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/a-arrow-up.jsx"
+    },
+    "./accessibility": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/accessibility.jsx"
+    },
+    "./activity": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/activity.jsx"
+    },
+    "./ad": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ad.jsx"
+    },
+    "./air-conditioner": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/air-conditioner.jsx"
+    },
+    "./airplay": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/airplay.jsx"
+    },
+    "./airplay-audio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/airplay-audio.jsx"
+    },
+    "./alarm-clock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alarm-clock.jsx"
+    },
+    "./alarm-clock-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alarm-clock-check.jsx"
+    },
+    "./alarm-clock-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alarm-clock-minus.jsx"
+    },
+    "./alarm-clock-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alarm-clock-off.jsx"
+    },
+    "./alarm-clock-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alarm-clock-plus.jsx"
+    },
+    "./album": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/album.jsx"
+    },
+    "./align-center": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-center.jsx"
+    },
+    "./align-center-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-center-horizontal.jsx"
+    },
+    "./align-center-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-center-vertical.jsx"
+    },
+    "./align-end-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-end-horizontal.jsx"
+    },
+    "./align-end-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-end-vertical.jsx"
+    },
+    "./align-horizontal-distribute-center": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-horizontal-distribute-center.jsx"
+    },
+    "./align-horizontal-justify-center": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-horizontal-justify-center.jsx"
+    },
+    "./align-horizontal-space-between": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-horizontal-space-between.jsx"
+    },
+    "./align-justify": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-justify.jsx"
+    },
+    "./align-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-left.jsx"
+    },
+    "./align-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-right.jsx"
+    },
+    "./align-start-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-start-horizontal.jsx"
+    },
+    "./align-start-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-start-vertical.jsx"
+    },
+    "./align-vertical-distribute-center": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-vertical-distribute-center.jsx"
+    },
+    "./align-vertical-justify-center": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-vertical-justify-center.jsx"
+    },
+    "./align-vertical-space-between": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/align-vertical-space-between.jsx"
+    },
+    "./ambulance": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ambulance.jsx"
+    },
+    "./american-football": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/american-football.jsx"
+    },
+    "./ampersand": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ampersand.jsx"
+    },
+    "./anchor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/anchor.jsx"
+    },
+    "./angry": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/angry.jsx"
+    },
+    "./annoyed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/annoyed.jsx"
+    },
+    "./antenna": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/antenna.jsx"
+    },
+    "./anvil": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/anvil.jsx"
+    },
+    "./aperture": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aperture.jsx"
+    },
+    "./app-window": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/app-window.jsx"
+    },
+    "./app-window-mac": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/app-window-mac.jsx"
+    },
+    "./app-windows": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/app-windows.jsx"
+    },
+    "./appearance": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/appearance.jsx"
+    },
+    "./apple": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apple.jsx"
+    },
+    "./archive": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/archive.jsx"
+    },
+    "./archive-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/archive-x.jsx"
+    },
+    "./armchair": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/armchair.jsx"
+    },
+    "./arrow-big-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-big-down.jsx"
+    },
+    "./arrow-big-down-dash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-big-down-dash.jsx"
+    },
+    "./arrow-big-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-big-left.jsx"
+    },
+    "./arrow-big-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-big-right.jsx"
+    },
+    "./arrow-big-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-big-up.jsx"
+    },
+    "./arrow-big-up-dash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-big-up-dash.jsx"
+    },
+    "./arrow-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-down.jsx"
+    },
+    "./arrow-down-a-z": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-down-a-z.jsx"
+    },
+    "./arrow-down-from-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-down-from-line.jsx"
+    },
+    "./arrow-down-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-down-left.jsx"
+    },
+    "./arrow-down-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-down-right.jsx"
+    },
+    "./arrow-down-to-dot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-down-to-dot.jsx"
+    },
+    "./arrow-down-to-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-down-to-line.jsx"
+    },
+    "./arrow-down-z-a": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-down-z-a.jsx"
+    },
+    "./arrow-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-left.jsx"
+    },
+    "./arrow-left-from-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-left-from-line.jsx"
+    },
+    "./arrow-left-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-left-right.jsx"
+    },
+    "./arrow-left-to-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-left-to-line.jsx"
+    },
+    "./arrow-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-right.jsx"
+    },
+    "./arrow-right-from-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-right-from-line.jsx"
+    },
+    "./arrow-right-to-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-right-to-line.jsx"
+    },
+    "./arrow-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-up.jsx"
+    },
+    "./arrow-up-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-up-down.jsx"
+    },
+    "./arrow-up-from-dot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-up-from-dot.jsx"
+    },
+    "./arrow-up-from-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-up-from-line.jsx"
+    },
+    "./arrow-up-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-up-left.jsx"
+    },
+    "./arrow-up-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-up-right.jsx"
+    },
+    "./arrow-up-to-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-up-to-line.jsx"
+    },
+    "./arrows-from-axis-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-from-axis-horizontal.jsx"
+    },
+    "./arrows-to-axis-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-to-axis-horizontal.jsx"
+    },
+    "./arrows-up-from-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-up-from-line.jsx"
+    },
+    "./asterisk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/asterisk.jsx"
+    },
+    "./at-sign": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/at-sign.jsx"
+    },
+    "./atm": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/atm.jsx"
+    },
+    "./atom": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/atom.jsx"
+    },
+    "./audio-lines": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/audio-lines.jsx"
+    },
+    "./audio-waveform": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/audio-waveform.jsx"
+    },
+    "./award": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/award.jsx"
+    },
+    "./axe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/axe.jsx"
+    },
+    "./axis-3d": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/axis-3d.jsx"
+    },
+    "./baby": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/baby.jsx"
+    },
+    "./backpack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/backpack.jsx"
+    },
+    "./bacteria": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bacteria.jsx"
+    },
+    "./badge": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/badge.jsx"
+    },
+    "./badge-alert": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/badge-alert.jsx"
+    },
+    "./badge-info": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/badge-info.jsx"
+    },
+    "./badge-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/badge-minus.jsx"
+    },
+    "./badge-percent": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/badge-percent.jsx"
+    },
+    "./badge-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/badge-plus.jsx"
+    },
+    "./badge-verified": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/badge-verified.jsx"
+    },
+    "./badge-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/badge-x.jsx"
+    },
+    "./badminton": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/badminton.jsx"
+    },
+    "./balloon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/balloon.jsx"
+    },
+    "./ban": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/ban.jsx"
+    },
+    "./bandage": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bandage.jsx"
+    },
+    "./banknote": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/banknote.jsx"
+    },
+    "./banknotes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/banknotes.jsx"
+    },
+    "./barcode": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/barcode.jsx"
+    },
+    "./baseball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/baseball.jsx"
+    },
+    "./baseline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/baseline.jsx"
+    },
+    "./basket": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/basket.jsx"
+    },
+    "./basketball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/basketball.jsx"
+    },
+    "./bath": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bath.jsx"
+    },
+    "./battery": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/battery.jsx"
+    },
+    "./battery-charging": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/battery-charging.jsx"
+    },
+    "./battery-empty": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/battery-empty.jsx"
+    },
+    "./battery-low": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/battery-low.jsx"
+    },
+    "./battery-medium": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/battery-medium.jsx"
+    },
+    "./battery-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/battery-plus.jsx"
+    },
+    "./beach-umbrella": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beach-umbrella.jsx"
+    },
+    "./beaker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beaker.jsx"
+    },
+    "./bed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bed.jsx"
+    },
+    "./bed-double": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bed-double.jsx"
+    },
+    "./bed-single": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bed-single.jsx"
+    },
+    "./bee": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bee.jsx"
+    },
+    "./beer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beer.jsx"
+    },
+    "./bell": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bell.jsx"
+    },
+    "./bell-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bell-check.jsx"
+    },
+    "./bell-circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bell-circle.jsx"
+    },
+    "./bell-dot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bell-dot.jsx"
+    },
+    "./bell-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bell-minus.jsx"
+    },
+    "./bell-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bell-off.jsx"
+    },
+    "./bell-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bell-plus.jsx"
+    },
+    "./bell-ring": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bell-ring.jsx"
+    },
+    "./bicycle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bicycle.jsx"
+    },
+    "./binary": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/binary.jsx"
+    },
+    "./binoculars": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/binoculars.jsx"
+    },
+    "./bird": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bird.jsx"
+    },
+    "./blend": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/blend.jsx"
+    },
+    "./blocks": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/blocks.jsx"
+    },
+    "./blood-bag": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/blood-bag.jsx"
+    },
+    "./blood-pressure": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/blood-pressure.jsx"
+    },
+    "./bluetooth": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bluetooth.jsx"
+    },
+    "./bluetooth-connected": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bluetooth-connected.jsx"
+    },
+    "./bluetooth-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bluetooth-off.jsx"
+    },
+    "./bluetooth-searching": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bluetooth-searching.jsx"
+    },
+    "./boarding-pass": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/boarding-pass.jsx"
+    },
+    "./bold": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bold.jsx"
+    },
+    "./bone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bone.jsx"
+    },
+    "./book": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book.jsx"
+    },
+    "./book-a": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-a.jsx"
+    },
+    "./book-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-check.jsx"
+    },
+    "./book-marked": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-marked.jsx"
+    },
+    "./book-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-minus.jsx"
+    },
+    "./book-open": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-open.jsx"
+    },
+    "./book-open-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-open-text.jsx"
+    },
+    "./book-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-plus.jsx"
+    },
+    "./book-stack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-stack.jsx"
+    },
+    "./book-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-text.jsx"
+    },
+    "./book-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-x.jsx"
+    },
+    "./bookmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bookmark.jsx"
+    },
+    "./bookmark-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bookmark-check.jsx"
+    },
+    "./bookmark-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bookmark-minus.jsx"
+    },
+    "./bookmark-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bookmark-off.jsx"
+    },
+    "./bookmark-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bookmark-plus.jsx"
+    },
+    "./bookmark-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bookmark-x.jsx"
+    },
+    "./bookshelf": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bookshelf.jsx"
+    },
+    "./bot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bot.jsx"
+    },
+    "./bot-message-square": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bot-message-square.jsx"
+    },
+    "./bot-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bot-off.jsx"
+    },
+    "./bowling": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bowling.jsx"
+    },
+    "./boxing-glove": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/boxing-glove.jsx"
+    },
+    "./braces": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/braces.jsx"
+    },
+    "./brackets": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/brackets.jsx"
+    },
+    "./brain": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/brain.jsx"
+    },
+    "./brick-wall": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/brick-wall.jsx"
+    },
+    "./brick-wall-fire": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/brick-wall-fire.jsx"
+    },
+    "./brick-wall-shield": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/brick-wall-shield.jsx"
+    },
+    "./bridge": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bridge.jsx"
+    },
+    "./briefcase": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/briefcase.jsx"
+    },
+    "./briefcase-business": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/briefcase-business.jsx"
+    },
+    "./bring-to-front": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bring-to-front.jsx"
+    },
+    "./broom-sparkles": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/broom-sparkles.jsx"
+    },
+    "./brush-cleaning": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/brush-cleaning.jsx"
+    },
+    "./bug": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bug.jsx"
+    },
+    "./bug-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bug-off.jsx"
+    },
+    "./bug-play": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bug-play.jsx"
+    },
+    "./building": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/building.jsx"
+    },
+    "./building-office": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/building-office.jsx"
+    },
+    "./bunsen-burner": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bunsen-burner.jsx"
+    },
+    "./burger": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/burger.jsx"
+    },
+    "./bus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bus.jsx"
+    },
+    "./bus-front": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bus-front.jsx"
+    },
+    "./butterfly": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/butterfly.jsx"
+    },
+    "./cable": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cable.jsx"
+    },
+    "./cable-car": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cable-car.jsx"
+    },
+    "./cactus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cactus.jsx"
+    },
+    "./cake": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cake.jsx"
+    },
+    "./cake-slice": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cake-slice.jsx"
+    },
+    "./calculator": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calculator.jsx"
+    },
+    "./calendar": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar.jsx"
+    },
+    "./calendar-1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-1.jsx"
+    },
+    "./calendar-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-check.jsx"
+    },
+    "./calendar-clock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-clock.jsx"
+    },
+    "./calendar-days": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-days.jsx"
+    },
+    "./calendar-fold": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-fold.jsx"
+    },
+    "./calendar-heart": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-heart.jsx"
+    },
+    "./calendar-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-minus.jsx"
+    },
+    "./calendar-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-off.jsx"
+    },
+    "./calendar-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-plus.jsx"
+    },
+    "./calendar-range": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-range.jsx"
+    },
+    "./calendar-search": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-search.jsx"
+    },
+    "./calendar-week": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-week.jsx"
+    },
+    "./calendar-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-x.jsx"
+    },
+    "./calendars": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendars.jsx"
+    },
+    "./camera": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/camera.jsx"
+    },
+    "./camera-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/camera-off.jsx"
+    },
+    "./camper-van": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/camper-van.jsx"
+    },
+    "./campfire": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/campfire.jsx"
+    },
+    "./candle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/candle.jsx"
+    },
+    "./canoe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/canoe.jsx"
+    },
+    "./captions-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/captions-off.jsx"
+    },
+    "./car": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/car.jsx"
+    },
+    "./car-battery": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/car-battery.jsx"
+    },
+    "./car-front": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/car-front.jsx"
+    },
+    "./car-key": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/car-key.jsx"
+    },
+    "./car-taxi-front": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/car-taxi-front.jsx"
+    },
+    "./carrot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/carrot.jsx"
+    },
+    "./case-lower": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/case-lower.jsx"
+    },
+    "./case-sensitive": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/case-sensitive.jsx"
+    },
+    "./case-upper": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/case-upper.jsx"
+    },
+    "./cast": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cast.jsx"
+    },
+    "./castle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/castle.jsx"
+    },
+    "./cat": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cat.jsx"
+    },
+    "./cctv": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cctv.jsx"
+    },
+    "./cctv-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cctv-off.jsx"
+    },
+    "./certificate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/certificate.jsx"
+    },
+    "./chair": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chair.jsx"
+    },
+    "./charger": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/charger.jsx"
+    },
+    "./chart-area": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-area.jsx"
+    },
+    "./chart-average": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-average.jsx"
+    },
+    "./chart-bar": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-bar.jsx"
+    },
+    "./chart-bar-decreasing": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-bar-decreasing.jsx"
+    },
+    "./chart-bar-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-bar-horizontal.jsx"
+    },
+    "./chart-bar-increasing": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-bar-increasing.jsx"
+    },
+    "./chart-bar-stacked": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-bar-stacked.jsx"
+    },
+    "./chart-bell-curve": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-bell-curve.jsx"
+    },
+    "./chart-boxplot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-boxplot.jsx"
+    },
+    "./chart-bubble": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-bubble.jsx"
+    },
+    "./chart-candlestick": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-candlestick.jsx"
+    },
+    "./chart-column-decreasing": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-column-decreasing.jsx"
+    },
+    "./chart-column-increasing": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-column-increasing.jsx"
+    },
+    "./chart-column-stacked": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-column-stacked.jsx"
+    },
+    "./chart-combined": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-combined.jsx"
+    },
+    "./chart-donut": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-donut.jsx"
+    },
+    "./chart-funnel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-funnel.jsx"
+    },
+    "./chart-gantt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-gantt.jsx"
+    },
+    "./chart-histogram": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-histogram.jsx"
+    },
+    "./chart-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-line.jsx"
+    },
+    "./chart-line-dots": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-line-dots.jsx"
+    },
+    "./chart-line-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-line-down.jsx"
+    },
+    "./chart-line-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-line-up.jsx"
+    },
+    "./chart-network": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-network.jsx"
+    },
+    "./chart-pie": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-pie.jsx"
+    },
+    "./chart-pyramid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-pyramid.jsx"
+    },
+    "./chart-quadrant": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-quadrant.jsx"
+    },
+    "./chart-radar": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-radar.jsx"
+    },
+    "./chart-scatter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-scatter.jsx"
+    },
+    "./chart-spline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-spline.jsx"
+    },
+    "./chart-step": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-step.jsx"
+    },
+    "./chart-waterfall": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-waterfall.jsx"
+    },
+    "./check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/check.jsx"
+    },
+    "./check-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/check-check.jsx"
+    },
+    "./checkbox": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/checkbox.jsx"
+    },
+    "./chef-hat": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chef-hat.jsx"
+    },
+    "./cherry": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cherry.jsx"
+    },
+    "./chevron-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevron-down.jsx"
+    },
+    "./chevron-first": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevron-first.jsx"
+    },
+    "./chevron-last": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevron-last.jsx"
+    },
+    "./chevron-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevron-left.jsx"
+    },
+    "./chevron-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevron-right.jsx"
+    },
+    "./chevron-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevron-up.jsx"
+    },
+    "./chevrons-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-down.jsx"
+    },
+    "./chevrons-down-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-down-up.jsx"
+    },
+    "./chevrons-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-left.jsx"
+    },
+    "./chevrons-left-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-left-right.jsx"
+    },
+    "./chevrons-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-right.jsx"
+    },
+    "./chevrons-right-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-right-left.jsx"
+    },
+    "./chevrons-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-up.jsx"
+    },
+    "./chevrons-up-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-up-down.jsx"
+    },
+    "./circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle.jsx"
+    },
+    "./circle-alert": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-alert.jsx"
+    },
+    "./circle-arrow-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-arrow-down.jsx"
+    },
+    "./circle-arrow-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-arrow-left.jsx"
+    },
+    "./circle-arrow-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-arrow-right.jsx"
+    },
+    "./circle-arrow-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-arrow-up.jsx"
+    },
+    "./circle-arrow-up-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-arrow-up-right.jsx"
+    },
+    "./circle-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-check.jsx"
+    },
+    "./circle-chevron-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-chevron-down.jsx"
+    },
+    "./circle-chevron-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-chevron-left.jsx"
+    },
+    "./circle-chevron-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-chevron-right.jsx"
+    },
+    "./circle-chevron-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-chevron-up.jsx"
+    },
+    "./circle-dashed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-dashed.jsx"
+    },
+    "./circle-dot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-dot.jsx"
+    },
+    "./circle-dot-dashed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-dot-dashed.jsx"
+    },
+    "./circle-ellipsis": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-ellipsis.jsx"
+    },
+    "./circle-fast-forward": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-fast-forward.jsx"
+    },
+    "./circle-gauge": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-gauge.jsx"
+    },
+    "./circle-help": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-help.jsx"
+    },
+    "./circle-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-minus.jsx"
+    },
+    "./circle-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-off.jsx"
+    },
+    "./circle-pause": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-pause.jsx"
+    },
+    "./circle-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-plus.jsx"
+    },
+    "./circle-rewind": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-rewind.jsx"
+    },
+    "./circle-slash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-slash.jsx"
+    },
+    "./circle-stop": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-stop.jsx"
+    },
+    "./circle-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-x.jsx"
+    },
+    "./circle-yuan": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-yuan.jsx"
+    },
+    "./circuit-board": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-board.jsx"
+    },
+    "./clapperboard": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clapperboard.jsx"
+    },
+    "./clipboard": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard.jsx"
+    },
+    "./clipboard-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-check.jsx"
+    },
+    "./clipboard-copy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-copy.jsx"
+    },
+    "./clipboard-list": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-list.jsx"
+    },
+    "./clipboard-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-minus.jsx"
+    },
+    "./clipboard-paste": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-paste.jsx"
+    },
+    "./clipboard-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-plus.jsx"
+    },
+    "./clipboard-type": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-type.jsx"
+    },
+    "./clipboard-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-x.jsx"
+    },
+    "./clock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clock.jsx"
+    },
+    "./clock-alert": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clock-alert.jsx"
+    },
+    "./clock-arrow-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clock-arrow-down.jsx"
+    },
+    "./clock-arrow-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clock-arrow-up.jsx"
+    },
+    "./clock-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clock-check.jsx"
+    },
+    "./clock-fading": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clock-fading.jsx"
+    },
+    "./clock-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clock-plus.jsx"
+    },
+    "./closed-caption": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/closed-caption.jsx"
+    },
+    "./cloud": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud.jsx"
+    },
+    "./cloud-backup": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-backup.jsx"
+    },
+    "./cloud-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-check.jsx"
+    },
+    "./cloud-download": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-download.jsx"
+    },
+    "./cloud-drizzle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-drizzle.jsx"
+    },
+    "./cloud-fog": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-fog.jsx"
+    },
+    "./cloud-hail": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-hail.jsx"
+    },
+    "./cloud-lightning": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-lightning.jsx"
+    },
+    "./cloud-lightning-rain": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-lightning-rain.jsx"
+    },
+    "./cloud-moon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-moon.jsx"
+    },
+    "./cloud-moon-rain": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-moon-rain.jsx"
+    },
+    "./cloud-rain": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-rain.jsx"
+    },
+    "./cloud-rain-heavy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-rain-heavy.jsx"
+    },
+    "./cloud-rain-wind": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-rain-wind.jsx"
+    },
+    "./cloud-sleet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-sleet.jsx"
+    },
+    "./cloud-snow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-snow.jsx"
+    },
+    "./cloud-sun": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-sun.jsx"
+    },
+    "./cloud-sun-rain": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-sun-rain.jsx"
+    },
+    "./cloud-upload": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-upload.jsx"
+    },
+    "./clouds": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clouds.jsx"
+    },
+    "./clover": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clover.jsx"
+    },
+    "./club": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/club.jsx"
+    },
+    "./cocktail": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cocktail.jsx"
+    },
+    "./code": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/code.jsx"
+    },
+    "./coffee": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/coffee.jsx"
+    },
+    "./coin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/coin.jsx"
+    },
+    "./coins": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/coins.jsx"
+    },
+    "./columns": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/columns.jsx"
+    },
+    "./columns-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/columns-2.jsx"
+    },
+    "./command": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/command.jsx"
+    },
+    "./compass": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/compass.jsx"
+    },
+    "./compass-drawing": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/compass-drawing.jsx"
+    },
+    "./component": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/component.jsx"
+    },
+    "./computer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/computer.jsx"
+    },
+    "./concierge-bell": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/concierge-bell.jsx"
+    },
+    "./cone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cone.jsx"
+    },
+    "./construction": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/construction.jsx"
+    },
+    "./contact": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/contact.jsx"
+    },
+    "./contact-book": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/contact-book.jsx"
+    },
+    "./contact-round": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/contact-round.jsx"
+    },
+    "./container": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/container.jsx"
+    },
+    "./contract": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/contract.jsx"
+    },
+    "./contrast": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/contrast.jsx"
+    },
+    "./cookie": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cookie.jsx"
+    },
+    "./cooking-pot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cooking-pot.jsx"
+    },
+    "./copy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/copy.jsx"
+    },
+    "./corner-down-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/corner-down-left.jsx"
+    },
+    "./corner-down-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/corner-down-right.jsx"
+    },
+    "./corner-left-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/corner-left-down.jsx"
+    },
+    "./corner-left-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/corner-left-up.jsx"
+    },
+    "./corner-right-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/corner-right-down.jsx"
+    },
+    "./corner-right-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/corner-right-up.jsx"
+    },
+    "./corner-up-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/corner-up-left.jsx"
+    },
+    "./corner-up-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/corner-up-right.jsx"
+    },
+    "./cpu": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cpu.jsx"
+    },
+    "./credit-card": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/credit-card.jsx"
+    },
+    "./credit-card-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/credit-card-check.jsx"
+    },
+    "./credit-card-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/credit-card-off.jsx"
+    },
+    "./credit-card-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/credit-card-plus.jsx"
+    },
+    "./credit-card-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/credit-card-x.jsx"
+    },
+    "./credit-cards": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/credit-cards.jsx"
+    },
+    "./croissant": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/croissant.jsx"
+    },
+    "./crop": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/crop.jsx"
+    },
+    "./cross": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cross.jsx"
+    },
+    "./crosshair": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/crosshair.jsx"
+    },
+    "./crown": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/crown.jsx"
+    },
+    "./crutch": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/crutch.jsx"
+    },
+    "./cube": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cube.jsx"
+    },
+    "./cuboid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cuboid.jsx"
+    },
+    "./cup-soda": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cup-soda.jsx"
+    },
+    "./currency-bitcoin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/currency-bitcoin.jsx"
+    },
+    "./currency-cent": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/currency-cent.jsx"
+    },
+    "./currency-dollar": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/currency-dollar.jsx"
+    },
+    "./currency-euro": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/currency-euro.jsx"
+    },
+    "./currency-franc": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/currency-franc.jsx"
+    },
+    "./currency-lira": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/currency-lira.jsx"
+    },
+    "./currency-pound": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/currency-pound.jsx"
+    },
+    "./currency-ruble": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/currency-ruble.jsx"
+    },
+    "./currency-rupee": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/currency-rupee.jsx"
+    },
+    "./currency-won": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/currency-won.jsx"
+    },
+    "./currency-yuan": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/currency-yuan.jsx"
+    },
+    "./cursor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cursor.jsx"
+    },
+    "./curtains": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/curtains.jsx"
+    },
+    "./cylinder": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cylinder.jsx"
+    },
+    "./dartboard": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dartboard.jsx"
+    },
+    "./database": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/database.jsx"
+    },
+    "./database-backup": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/database-backup.jsx"
+    },
+    "./database-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/database-check.jsx"
+    },
+    "./database-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/database-minus.jsx"
+    },
+    "./database-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/database-plus.jsx"
+    },
+    "./database-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/database-x.jsx"
+    },
+    "./database-zap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/database-zap.jsx"
+    },
+    "./delete": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/delete.jsx"
+    },
+    "./desk-lamp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/desk-lamp.jsx"
+    },
+    "./desktop": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/desktop.jsx"
+    },
+    "./detective": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/detective.jsx"
+    },
+    "./diagram-flow-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/diagram-flow-horizontal.jsx"
+    },
+    "./diagram-flow-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/diagram-flow-vertical.jsx"
+    },
+    "./diagram-sankey": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/diagram-sankey.jsx"
+    },
+    "./dial-pad": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dial-pad.jsx"
+    },
+    "./diamond": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/diamond.jsx"
+    },
+    "./diamond-alert": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/diamond-alert.jsx"
+    },
+    "./diamond-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/diamond-minus.jsx"
+    },
+    "./diamond-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/diamond-plus.jsx"
+    },
+    "./dice": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dice.jsx"
+    },
+    "./diff": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/diff.jsx"
+    },
+    "./directions": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/directions.jsx"
+    },
+    "./disc": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/disc.jsx"
+    },
+    "./dishwasher": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dishwasher.jsx"
+    },
+    "./divide": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/divide.jsx"
+    },
+    "./dna": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dna.jsx"
+    },
+    "./dna-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dna-off.jsx"
+    },
+    "./dock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dock.jsx"
+    },
+    "./dog": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dog.jsx"
+    },
+    "./donut": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/donut.jsx"
+    },
+    "./door": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/door.jsx"
+    },
+    "./door-open": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/door-open.jsx"
+    },
+    "./doorbell": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/doorbell.jsx"
+    },
+    "./dot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dot.jsx"
+    },
+    "./download": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/download.jsx"
+    },
+    "./drill": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/drill.jsx"
+    },
+    "./droplet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/droplet.jsx"
+    },
+    "./droplet-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/droplet-off.jsx"
+    },
+    "./droplets": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/droplets.jsx"
+    },
+    "./dumbbell": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dumbbell.jsx"
+    },
+    "./e-reader": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/e-reader.jsx"
+    },
+    "./ear": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/ear.jsx"
+    },
+    "./ear-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/ear-off.jsx"
+    },
+    "./earbuds": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/earbuds.jsx"
+    },
+    "./eclipse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eclipse.jsx"
+    },
+    "./egg": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/egg.jsx"
+    },
+    "./eject": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eject.jsx"
+    },
+    "./equal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/equal.jsx"
+    },
+    "./equal-not": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/equal-not.jsx"
+    },
+    "./equalizer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/equalizer.jsx"
+    },
+    "./eraser": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eraser.jsx"
+    },
+    "./ethernet-port": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/ethernet-port.jsx"
+    },
+    "./ev-charger": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/ev-charger.jsx"
+    },
+    "./ev-charger-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/ev-charger-check.jsx"
+    },
+    "./ev-charger-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/ev-charger-off.jsx"
+    },
+    "./exclamation-mark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/exclamation-mark.jsx"
+    },
+    "./expand": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/expand.jsx"
+    },
+    "./export": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/export.jsx"
+    },
+    "./external-link": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/external-link.jsx"
+    },
+    "./eye": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eye.jsx"
+    },
+    "./eye-closed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eye-closed.jsx"
+    },
+    "./eye-drops": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eye-drops.jsx"
+    },
+    "./eye-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eye-off.jsx"
+    },
+    "./face-mask": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/face-mask.jsx"
+    },
+    "./factory": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/factory.jsx"
+    },
+    "./fan": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fan.jsx"
+    },
+    "./fan-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fan-off.jsx"
+    },
+    "./fast-forward": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fast-forward.jsx"
+    },
+    "./faucet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/faucet.jsx"
+    },
+    "./feather": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/feather.jsx"
+    },
+    "./ferris-wheel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/ferris-wheel.jsx"
+    },
+    "./file": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file.jsx"
+    },
+    "./file-archive": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-archive.jsx"
+    },
+    "./file-audio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-audio.jsx"
+    },
+    "./file-box": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-box.jsx"
+    },
+    "./file-chart": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-chart.jsx"
+    },
+    "./file-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-check.jsx"
+    },
+    "./file-code": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-code.jsx"
+    },
+    "./file-database": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-database.jsx"
+    },
+    "./file-diff": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-diff.jsx"
+    },
+    "./file-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-down.jsx"
+    },
+    "./file-heart": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-heart.jsx"
+    },
+    "./file-image": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-image.jsx"
+    },
+    "./file-input": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-input.jsx"
+    },
+    "./file-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-lock.jsx"
+    },
+    "./file-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-minus.jsx"
+    },
+    "./file-music": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-music.jsx"
+    },
+    "./file-output": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-output.jsx"
+    },
+    "./file-pie-chart": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-pie-chart.jsx"
+    },
+    "./file-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-plus.jsx"
+    },
+    "./file-scan": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-scan.jsx"
+    },
+    "./file-search": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-search.jsx"
+    },
+    "./file-sliders": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-sliders.jsx"
+    },
+    "./file-spreadsheet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-spreadsheet.jsx"
+    },
+    "./file-stack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-stack.jsx"
+    },
+    "./file-symlink": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-symlink.jsx"
+    },
+    "./file-terminal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-terminal.jsx"
+    },
+    "./file-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-text.jsx"
+    },
+    "./file-type": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type.jsx"
+    },
+    "./file-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-up.jsx"
+    },
+    "./file-user": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-user.jsx"
+    },
+    "./file-video": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-video.jsx"
+    },
+    "./file-warning": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-warning.jsx"
+    },
+    "./file-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-x.jsx"
+    },
+    "./files": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/files.jsx"
+    },
+    "./filing-cabinet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/filing-cabinet.jsx"
+    },
+    "./film": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/film.jsx"
+    },
+    "./filter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/filter.jsx"
+    },
+    "./fingerprint": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fingerprint.jsx"
+    },
+    "./fire-truck": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fire-truck.jsx"
+    },
+    "./fireplace": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fireplace.jsx"
+    },
+    "./first-aid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/first-aid.jsx"
+    },
+    "./fish": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fish.jsx"
+    },
+    "./fitness-band": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fitness-band.jsx"
+    },
+    "./flag": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flag.jsx"
+    },
+    "./flag-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flag-off.jsx"
+    },
+    "./flag-triangle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flag-triangle.jsx"
+    },
+    "./flag-triangle-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flag-triangle-right.jsx"
+    },
+    "./flame": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flame.jsx"
+    },
+    "./flashlight": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flashlight.jsx"
+    },
+    "./flashlight-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flashlight-off.jsx"
+    },
+    "./flask": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flask.jsx"
+    },
+    "./flask-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flask-off.jsx"
+    },
+    "./flask-round": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flask-round.jsx"
+    },
+    "./floor-lamp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/floor-lamp.jsx"
+    },
+    "./flower": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flower.jsx"
+    },
+    "./flower-tulip": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flower-tulip.jsx"
+    },
+    "./focus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/focus.jsx"
+    },
+    "./fold-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fold-horizontal.jsx"
+    },
+    "./fold-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fold-vertical.jsx"
+    },
+    "./folder": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder.jsx"
+    },
+    "./folder-archive": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-archive.jsx"
+    },
+    "./folder-bookmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-bookmark.jsx"
+    },
+    "./folder-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-check.jsx"
+    },
+    "./folder-code": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-code.jsx"
+    },
+    "./folder-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-down.jsx"
+    },
+    "./folder-git": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-git.jsx"
+    },
+    "./folder-input": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-input.jsx"
+    },
+    "./folder-kanban": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-kanban.jsx"
+    },
+    "./folder-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-lock.jsx"
+    },
+    "./folder-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-minus.jsx"
+    },
+    "./folder-network": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-network.jsx"
+    },
+    "./folder-open": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-open.jsx"
+    },
+    "./folder-output": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-output.jsx"
+    },
+    "./folder-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-plus.jsx"
+    },
+    "./folder-search": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-search.jsx"
+    },
+    "./folder-symlink": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-symlink.jsx"
+    },
+    "./folder-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-up.jsx"
+    },
+    "./folder-user": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-user.jsx"
+    },
+    "./folder-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-x.jsx"
+    },
+    "./folders": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folders.jsx"
+    },
+    "./footprints": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/footprints.jsx"
+    },
+    "./forklift": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/forklift.jsx"
+    },
+    "./form": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/form.jsx"
+    },
+    "./forward": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/forward.jsx"
+    },
+    "./frame": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/frame.jsx"
+    },
+    "./fridge": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fridge.jsx"
+    },
+    "./frown": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/frown.jsx"
+    },
+    "./frying-pan": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/frying-pan.jsx"
+    },
+    "./fuel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fuel.jsx"
+    },
+    "./fullscreen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fullscreen.jsx"
+    },
+    "./function": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/function.jsx"
+    },
+    "./funnel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/funnel.jsx"
+    },
+    "./gallery-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gallery-horizontal.jsx"
+    },
+    "./gallery-horizontal-end": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gallery-horizontal-end.jsx"
+    },
+    "./gallery-thumbnails": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gallery-thumbnails.jsx"
+    },
+    "./gallery-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gallery-vertical.jsx"
+    },
+    "./gallery-vertical-end": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gallery-vertical-end.jsx"
+    },
+    "./gallery-view": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gallery-view.jsx"
+    },
+    "./game-console": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/game-console.jsx"
+    },
+    "./gamepad": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gamepad.jsx"
+    },
+    "./gamepad-directional": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gamepad-directional.jsx"
+    },
+    "./gap-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gap-horizontal.jsx"
+    },
+    "./gap-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gap-vertical.jsx"
+    },
+    "./garage": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/garage.jsx"
+    },
+    "./gas-can": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gas-can.jsx"
+    },
+    "./gauge": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gauge.jsx"
+    },
+    "./gem": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gem.jsx"
+    },
+    "./ghost": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/ghost.jsx"
+    },
+    "./gift": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gift.jsx"
+    },
+    "./gift-bag": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gift-bag.jsx"
+    },
+    "./gift-card": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gift-card.jsx"
+    },
+    "./git-branch": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-branch.jsx"
+    },
+    "./git-branch-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-branch-minus.jsx"
+    },
+    "./git-branch-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-branch-plus.jsx"
+    },
+    "./git-commit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-commit.jsx"
+    },
+    "./git-commit-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-commit-vertical.jsx"
+    },
+    "./git-compare": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-compare.jsx"
+    },
+    "./git-compare-arrows": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-compare-arrows.jsx"
+    },
+    "./git-fork": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-fork.jsx"
+    },
+    "./git-graph": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-graph.jsx"
+    },
+    "./git-merge": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-merge.jsx"
+    },
+    "./git-merge-conflict": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-merge-conflict.jsx"
+    },
+    "./git-pull-request": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-pull-request.jsx"
+    },
+    "./git-pull-request-closed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-pull-request-closed.jsx"
+    },
+    "./git-pull-request-create": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-pull-request-create.jsx"
+    },
+    "./git-pull-request-draft": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-pull-request-draft.jsx"
+    },
+    "./glass-water": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/glass-water.jsx"
+    },
+    "./glasses": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/glasses.jsx"
+    },
+    "./globe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/globe.jsx"
+    },
+    "./globe-code": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/globe-code.jsx"
+    },
+    "./globe-stand": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/globe-stand.jsx"
+    },
+    "./golf-flag": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/golf-flag.jsx"
+    },
+    "./graduation-cap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/graduation-cap.jsx"
+    },
+    "./graph-hub": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/graph-hub.jsx"
+    },
+    "./grid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/grid.jsx"
+    },
+    "./grid-3x3": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/grid-3x3.jsx"
+    },
+    "./grip": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/grip.jsx"
+    },
+    "./grip-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/grip-horizontal.jsx"
+    },
+    "./grip-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/grip-vertical.jsx"
+    },
+    "./group": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/group.jsx"
+    },
+    "./hammer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hammer.jsx"
+    },
+    "./hand": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hand.jsx"
+    },
+    "./hand-grab": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hand-grab.jsx"
+    },
+    "./hand-tap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hand-tap.jsx"
+    },
+    "./hanger": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hanger.jsx"
+    },
+    "./hard-drive": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hard-drive.jsx"
+    },
+    "./hard-drive-download": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hard-drive-download.jsx"
+    },
+    "./hard-drive-upload": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hard-drive-upload.jsx"
+    },
+    "./hard-hat": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hard-hat.jsx"
+    },
+    "./hash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hash.jsx"
+    },
+    "./hat-glasses": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hat-glasses.jsx"
+    },
+    "./haze": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/haze.jsx"
+    },
+    "./hd": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hd.jsx"
+    },
+    "./hdmi-port": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hdmi-port.jsx"
+    },
+    "./heading": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heading.jsx"
+    },
+    "./heading-1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heading-1.jsx"
+    },
+    "./heading-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heading-2.jsx"
+    },
+    "./heading-3": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heading-3.jsx"
+    },
+    "./heading-4": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heading-4.jsx"
+    },
+    "./heading-5": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heading-5.jsx"
+    },
+    "./heading-6": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heading-6.jsx"
+    },
+    "./headlights": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/headlights.jsx"
+    },
+    "./headphones": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/headphones.jsx"
+    },
+    "./headphones-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/headphones-off.jsx"
+    },
+    "./headset": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/headset.jsx"
+    },
+    "./heart": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heart.jsx"
+    },
+    "./heart-circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heart-circle.jsx"
+    },
+    "./heart-pulse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heart-pulse.jsx"
+    },
+    "./heater": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heater.jsx"
+    },
+    "./heatmap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heatmap.jsx"
+    },
+    "./helicopter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/helicopter.jsx"
+    },
+    "./hexagon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hexagon.jsx"
+    },
+    "./highlighter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/highlighter.jsx"
+    },
+    "./history": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/history.jsx"
+    },
+    "./home": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/home.jsx"
+    },
+    "./hook": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hook.jsx"
+    },
+    "./hospital": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hospital.jsx"
+    },
+    "./hospital-bed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hospital-bed.jsx"
+    },
+    "./hospital-cross": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hospital-cross.jsx"
+    },
+    "./hospital-cross-circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hospital-cross-circle.jsx"
+    },
+    "./hospital-cross-square": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hospital-cross-square.jsx"
+    },
+    "./hot-air-balloon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hot-air-balloon.jsx"
+    },
+    "./hotel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hotel.jsx"
+    },
+    "./hourglass": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hourglass.jsx"
+    },
+    "./hurricane": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hurricane.jsx"
+    },
+    "./ice-cream": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ice-cream.jsx"
+    },
+    "./ice-cream-bowl": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ice-cream-bowl.jsx"
+    },
+    "./ice-pop": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ice-pop.jsx"
+    },
+    "./id-badge": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/id-badge.jsx"
+    },
+    "./image": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image.jsx"
+    },
+    "./image-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-check.jsx"
+    },
+    "./image-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-down.jsx"
+    },
+    "./image-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-minus.jsx"
+    },
+    "./image-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-off.jsx"
+    },
+    "./image-play": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-play.jsx"
+    },
+    "./image-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-plus.jsx"
+    },
+    "./image-sparkles": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-sparkles.jsx"
+    },
+    "./image-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-up.jsx"
+    },
+    "./image-upscale": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-upscale.jsx"
+    },
+    "./images": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/images.jsx"
+    },
+    "./import": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/import.jsx"
+    },
+    "./inbox": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/inbox.jsx"
+    },
+    "./inbox-arrow-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/inbox-arrow-down.jsx"
+    },
+    "./inbox-arrow-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/inbox-arrow-up.jsx"
+    },
+    "./indent": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/indent.jsx"
+    },
+    "./infinity": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/infinity.jsx"
+    },
+    "./info": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/info.jsx"
+    },
+    "./inhaler": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/inhaler.jsx"
+    },
+    "./inspect": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/inspect.jsx"
+    },
+    "./invoice": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/invoice.jsx"
+    },
+    "./invoice-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/invoice-check.jsx"
+    },
+    "./invoice-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/invoice-x.jsx"
+    },
+    "./iron": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/iron.jsx"
+    },
+    "./italic": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/italic.jsx"
+    },
+    "./iteration-ccw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/iteration-ccw.jsx"
+    },
+    "./iteration-cw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/iteration-cw.jsx"
+    },
+    "./joystick": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/joystick.jsx"
+    },
+    "./jump-rope": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jump-rope.jsx"
+    },
+    "./kanban": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kanban.jsx"
+    },
+    "./kettle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kettle.jsx"
+    },
+    "./kettlebell": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kettlebell.jsx"
+    },
+    "./key": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/key.jsx"
+    },
+    "./key-card": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/key-card.jsx"
+    },
+    "./key-round": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/key-round.jsx"
+    },
+    "./key-skeleton": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/key-skeleton.jsx"
+    },
+    "./key-square": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/key-square.jsx"
+    },
+    "./keyboard": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard.jsx"
+    },
+    "./ladder": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/ladder.jsx"
+    },
+    "./ladybug": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/ladybug.jsx"
+    },
+    "./lambda": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lambda.jsx"
+    },
+    "./lamp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lamp.jsx"
+    },
+    "./lamp-ceiling": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lamp-ceiling.jsx"
+    },
+    "./landmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/landmark.jsx"
+    },
+    "./languages": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/languages.jsx"
+    },
+    "./laptop": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/laptop.jsx"
+    },
+    "./lasso": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lasso.jsx"
+    },
+    "./lasso-select": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lasso-select.jsx"
+    },
+    "./laugh": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/laugh.jsx"
+    },
+    "./layers": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/layers.jsx"
+    },
+    "./layers-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/layers-minus.jsx"
+    },
+    "./layers-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/layers-plus.jsx"
+    },
+    "./layout-dashboard": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/layout-dashboard.jsx"
+    },
+    "./layout-grid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/layout-grid.jsx"
+    },
+    "./layout-list": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/layout-list.jsx"
+    },
+    "./layout-panel-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/layout-panel-left.jsx"
+    },
+    "./layout-panel-top": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/layout-panel-top.jsx"
+    },
+    "./layout-template": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/layout-template.jsx"
+    },
+    "./leaf": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/leaf.jsx"
+    },
+    "./letter-spacing": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/letter-spacing.jsx"
+    },
+    "./letters": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/letters.jsx"
+    },
+    "./library": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/library.jsx"
+    },
+    "./lifebuoy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lifebuoy.jsx"
+    },
+    "./ligature": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/ligature.jsx"
+    },
+    "./light-switch": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/light-switch.jsx"
+    },
+    "./lightbulb": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lightbulb.jsx"
+    },
+    "./lightbulb-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lightbulb-off.jsx"
+    },
+    "./lighthouse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lighthouse.jsx"
+    },
+    "./line-height": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/line-height.jsx"
+    },
+    "./line-squiggle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/line-squiggle.jsx"
+    },
+    "./line-style": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/line-style.jsx"
+    },
+    "./link": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link.jsx"
+    },
+    "./link-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-2.jsx"
+    },
+    "./list": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/list.jsx"
+    },
+    "./list-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/list-check.jsx"
+    },
+    "./list-checks": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/list-checks.jsx"
+    },
+    "./list-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/list-minus.jsx"
+    },
+    "./list-ordered": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/list-ordered.jsx"
+    },
+    "./list-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/list-plus.jsx"
+    },
+    "./list-todo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/list-todo.jsx"
+    },
+    "./list-tree": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/list-tree.jsx"
+    },
+    "./list-video": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/list-video.jsx"
+    },
+    "./list-view": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/list-view.jsx"
+    },
+    "./list-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/list-x.jsx"
+    },
+    "./live": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/live.jsx"
+    },
+    "./live-photo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/live-photo.jsx"
+    },
+    "./loader": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/loader.jsx"
+    },
+    "./loader-circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/loader-circle.jsx"
+    },
+    "./loader-pinwheel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/loader-pinwheel.jsx"
+    },
+    "./locate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/locate.jsx"
+    },
+    "./locate-fixed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/locate-fixed.jsx"
+    },
+    "./locate-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/locate-off.jsx"
+    },
+    "./location-arrow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/location-arrow.jsx"
+    },
+    "./lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lock.jsx"
+    },
+    "./lock-keyhole": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lock-keyhole.jsx"
+    },
+    "./lock-keyhole-open": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lock-keyhole-open.jsx"
+    },
+    "./lock-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lock-off.jsx"
+    },
+    "./lock-open": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lock-open.jsx"
+    },
+    "./locker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/locker.jsx"
+    },
+    "./log-in": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/log-in.jsx"
+    },
+    "./log-out": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/log-out.jsx"
+    },
+    "./logs": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/logs.jsx"
+    },
+    "./luggage": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/luggage.jsx"
+    },
+    "./lungs": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lungs.jsx"
+    },
+    "./magnet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/magnet.jsx"
+    },
+    "./mail": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail.jsx"
+    },
+    "./mail-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-check.jsx"
+    },
+    "./mail-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-lock.jsx"
+    },
+    "./mail-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-minus.jsx"
+    },
+    "./mail-open": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-open.jsx"
+    },
+    "./mail-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-plus.jsx"
+    },
+    "./mail-question-mark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-question-mark.jsx"
+    },
+    "./mail-search": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-search.jsx"
+    },
+    "./mail-unread": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-unread.jsx"
+    },
+    "./mail-warning": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-warning.jsx"
+    },
+    "./mail-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-x.jsx"
+    },
+    "./mailbox": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mailbox.jsx"
+    },
+    "./mails": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mails.jsx"
+    },
+    "./map": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/map.jsx"
+    },
+    "./map-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/map-minus.jsx"
+    },
+    "./map-pin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/map-pin.jsx"
+    },
+    "./map-pin-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/map-pin-check.jsx"
+    },
+    "./map-pin-house": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/map-pin-house.jsx"
+    },
+    "./map-pin-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/map-pin-minus.jsx"
+    },
+    "./map-pin-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/map-pin-off.jsx"
+    },
+    "./map-pin-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/map-pin-plus.jsx"
+    },
+    "./map-pin-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/map-pin-x.jsx"
+    },
+    "./map-pinned": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/map-pinned.jsx"
+    },
+    "./map-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/map-plus.jsx"
+    },
+    "./margin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/margin.jsx"
+    },
+    "./mars": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mars.jsx"
+    },
+    "./maximize": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/maximize.jsx"
+    },
+    "./medal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/medal.jsx"
+    },
+    "./megaphone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/megaphone.jsx"
+    },
+    "./megaphone-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/megaphone-off.jsx"
+    },
+    "./meh": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/meh.jsx"
+    },
+    "./memory-card": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/memory-card.jsx"
+    },
+    "./memory-stick": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/memory-stick.jsx"
+    },
+    "./menu": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/menu.jsx"
+    },
+    "./merge": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/merge.jsx"
+    },
+    "./message-circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-circle.jsx"
+    },
+    "./message-circle-heart": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-circle-heart.jsx"
+    },
+    "./message-circle-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-circle-off.jsx"
+    },
+    "./message-circle-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-circle-plus.jsx"
+    },
+    "./message-circle-question": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-circle-question.jsx"
+    },
+    "./message-circle-reply": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-circle-reply.jsx"
+    },
+    "./message-circle-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-circle-x.jsx"
+    },
+    "./message-square": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square.jsx"
+    },
+    "./message-square-code": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square-code.jsx"
+    },
+    "./message-square-diff": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square-diff.jsx"
+    },
+    "./message-square-dot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square-dot.jsx"
+    },
+    "./message-square-heart": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square-heart.jsx"
+    },
+    "./message-square-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square-lock.jsx"
+    },
+    "./message-square-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square-off.jsx"
+    },
+    "./message-square-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square-plus.jsx"
+    },
+    "./message-square-quote": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square-quote.jsx"
+    },
+    "./message-square-reply": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square-reply.jsx"
+    },
+    "./message-square-share": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square-share.jsx"
+    },
+    "./message-square-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square-text.jsx"
+    },
+    "./message-square-warning": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square-warning.jsx"
+    },
+    "./message-square-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/message-square-x.jsx"
+    },
+    "./messages": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/messages.jsx"
+    },
+    "./messages-square": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/messages-square.jsx"
+    },
+    "./metronome": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/metronome.jsx"
+    },
+    "./mic": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mic.jsx"
+    },
+    "./mic-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mic-off.jsx"
+    },
+    "./microscope": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/microscope.jsx"
+    },
+    "./microwave": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/microwave.jsx"
+    },
+    "./milk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/milk.jsx"
+    },
+    "./minimize": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/minimize.jsx"
+    },
+    "./minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/minus.jsx"
+    },
+    "./mirror": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mirror.jsx"
+    },
+    "./modem": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/modem.jsx"
+    },
+    "./molecule": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/molecule.jsx"
+    },
+    "./monitor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/monitor.jsx"
+    },
+    "./monitor-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/monitor-check.jsx"
+    },
+    "./monitor-cloud": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/monitor-cloud.jsx"
+    },
+    "./monitor-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/monitor-off.jsx"
+    },
+    "./monitor-pause": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/monitor-pause.jsx"
+    },
+    "./monitor-play": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/monitor-play.jsx"
+    },
+    "./monitor-smartphone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/monitor-smartphone.jsx"
+    },
+    "./monitor-stop": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/monitor-stop.jsx"
+    },
+    "./monitor-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/monitor-x.jsx"
+    },
+    "./moon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/moon.jsx"
+    },
+    "./moon-star": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/moon-star.jsx"
+    },
+    "./more-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/more-horizontal.jsx"
+    },
+    "./more-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/more-vertical.jsx"
+    },
+    "./mortar-pestle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mortar-pestle.jsx"
+    },
+    "./motorcycle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/motorcycle.jsx"
+    },
+    "./mountain": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mountain.jsx"
+    },
+    "./mountain-snow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mountain-snow.jsx"
+    },
+    "./mouse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mouse.jsx"
+    },
+    "./mouse-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mouse-off.jsx"
+    },
+    "./mouse-pointer-ban": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mouse-pointer-ban.jsx"
+    },
+    "./mouse-pointer-click": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mouse-pointer-click.jsx"
+    },
+    "./move": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/move.jsx"
+    },
+    "./move-diagonal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/move-diagonal.jsx"
+    },
+    "./move-diagonal-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/move-diagonal-2.jsx"
+    },
+    "./move-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/move-horizontal.jsx"
+    },
+    "./move-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/move-vertical.jsx"
+    },
+    "./mug": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mug.jsx"
+    },
+    "./mushroom": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mushroom.jsx"
+    },
+    "./music": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/music.jsx"
+    },
+    "./music-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/music-2.jsx"
+    },
+    "./music-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/music-off.jsx"
+    },
+    "./music-player": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/music-player.jsx"
+    },
+    "./nail": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nail.jsx"
+    },
+    "./navigation": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation.jsx"
+    },
+    "./navigation-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation-off.jsx"
+    },
+    "./network": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/network.jsx"
+    },
+    "./newspaper": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/newspaper.jsx"
+    },
+    "./nfc": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nfc.jsx"
+    },
+    "./notebook": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/notebook.jsx"
+    },
+    "./notebook-pen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/notebook-pen.jsx"
+    },
+    "./notebook-tabs": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/notebook-tabs.jsx"
+    },
+    "./notebook-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/notebook-text.jsx"
+    },
+    "./notepad": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/notepad.jsx"
+    },
+    "./nut-bolt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nut-bolt.jsx"
+    },
+    "./octagon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/octagon.jsx"
+    },
+    "./octagon-alert": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/octagon-alert.jsx"
+    },
+    "./octagon-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/octagon-minus.jsx"
+    },
+    "./octagon-pause": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/octagon-pause.jsx"
+    },
+    "./octagon-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/octagon-x.jsx"
+    },
+    "./oil-can": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/oil-can.jsx"
+    },
+    "./ointment": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/ointment.jsx"
+    },
+    "./option": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/option.jsx"
+    },
+    "./orbit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/orbit.jsx"
+    },
+    "./outdent": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/outdent.jsx"
+    },
+    "./oval": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/oval.jsx"
+    },
+    "./oven": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/oven.jsx"
+    },
+    "./overline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/overline.jsx"
+    },
+    "./owl": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/owl.jsx"
+    },
+    "./package": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/package.jsx"
+    },
+    "./paint-bucket": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paint-bucket.jsx"
+    },
+    "./paint-roller": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paint-roller.jsx"
+    },
+    "./paintbrush": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paintbrush.jsx"
+    },
+    "./palette": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/palette.jsx"
+    },
+    "./panel-bottom": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-bottom.jsx"
+    },
+    "./panel-bottom-close": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-bottom-close.jsx"
+    },
+    "./panel-bottom-open": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-bottom-open.jsx"
+    },
+    "./panel-left-close": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-left-close.jsx"
+    },
+    "./panel-left-open": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-left-open.jsx"
+    },
+    "./panel-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-right.jsx"
+    },
+    "./panel-right-close": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-right-close.jsx"
+    },
+    "./panel-right-open": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-right-open.jsx"
+    },
+    "./panel-top-close": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-top-close.jsx"
+    },
+    "./panel-top-open": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-top-open.jsx"
+    },
+    "./panels-left-bottom": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panels-left-bottom.jsx"
+    },
+    "./panels-right-bottom": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panels-right-bottom.jsx"
+    },
+    "./panels-top-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panels-top-left.jsx"
+    },
+    "./panorama": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panorama.jsx"
+    },
+    "./paperclip": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paperclip.jsx"
+    },
+    "./parachute": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/parachute.jsx"
+    },
+    "./parallelogram": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/parallelogram.jsx"
+    },
+    "./parentheses": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/parentheses.jsx"
+    },
+    "./parking": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/parking.jsx"
+    },
+    "./parking-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/parking-off.jsx"
+    },
+    "./passkey": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/passkey.jsx"
+    },
+    "./passport": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/passport.jsx"
+    },
+    "./password": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/password.jsx"
+    },
+    "./password-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/password-check.jsx"
+    },
+    "./pause": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pause.jsx"
+    },
+    "./paw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paw.jsx"
+    },
+    "./pc-case": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pc-case.jsx"
+    },
+    "./pen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pen.jsx"
+    },
+    "./pen-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pen-off.jsx"
+    },
+    "./pen-tool": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pen-tool.jsx"
+    },
+    "./pencil": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pencil.jsx"
+    },
+    "./pencil-case": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pencil-case.jsx"
+    },
+    "./pencil-cup": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pencil-cup.jsx"
+    },
+    "./pencil-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pencil-line.jsx"
+    },
+    "./pencil-ruler": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pencil-ruler.jsx"
+    },
+    "./pencil-sparkles": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pencil-sparkles.jsx"
+    },
+    "./pentagon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pentagon.jsx"
+    },
+    "./percent": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/percent.jsx"
+    },
+    "./person-running": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-running.jsx"
+    },
+    "./person-standing": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-standing.jsx"
+    },
+    "./person-walking": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-walking.jsx"
+    },
+    "./person-waving": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-waving.jsx"
+    },
+    "./petri-dish": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/petri-dish.jsx"
+    },
+    "./phone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/phone.jsx"
+    },
+    "./phone-call": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/phone-call.jsx"
+    },
+    "./phone-forwarded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/phone-forwarded.jsx"
+    },
+    "./phone-hang-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/phone-hang-up.jsx"
+    },
+    "./phone-incoming": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/phone-incoming.jsx"
+    },
+    "./phone-log": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/phone-log.jsx"
+    },
+    "./phone-missed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/phone-missed.jsx"
+    },
+    "./phone-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/phone-off.jsx"
+    },
+    "./phone-outgoing": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/phone-outgoing.jsx"
+    },
+    "./phone-vibrate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/phone-vibrate.jsx"
+    },
+    "./pi": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pi.jsx"
+    },
+    "./pickaxe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pickaxe.jsx"
+    },
+    "./picture-in-picture": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/picture-in-picture.jsx"
+    },
+    "./piggy-bank": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/piggy-bank.jsx"
+    },
+    "./pilcrow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pilcrow.jsx"
+    },
+    "./pilcrow-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pilcrow-left.jsx"
+    },
+    "./pilcrow-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pilcrow-right.jsx"
+    },
+    "./pill": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pill.jsx"
+    },
+    "./pill-bottle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pill-bottle.jsx"
+    },
+    "./pills": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pills.jsx"
+    },
+    "./pin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pin.jsx"
+    },
+    "./pin-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pin-off.jsx"
+    },
+    "./ping-pong": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/ping-pong.jsx"
+    },
+    "./pipette": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pipette.jsx"
+    },
+    "./pizza": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pizza.jsx"
+    },
+    "./plane": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/plane.jsx"
+    },
+    "./plane-landing": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/plane-landing.jsx"
+    },
+    "./plane-takeoff": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/plane-takeoff.jsx"
+    },
+    "./planet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/planet.jsx"
+    },
+    "./plant": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/plant.jsx"
+    },
+    "./play": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/play.jsx"
+    },
+    "./play-circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/play-circle.jsx"
+    },
+    "./play-pause": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/play-pause.jsx"
+    },
+    "./playlist": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/playlist.jsx"
+    },
+    "./plug": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/plug.jsx"
+    },
+    "./plug-zap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/plug-zap.jsx"
+    },
+    "./plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/plus.jsx"
+    },
+    "./plus-square": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/plus-square.jsx"
+    },
+    "./podcast": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/podcast.jsx"
+    },
+    "./podium": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/podium.jsx"
+    },
+    "./pointer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pointer.jsx"
+    },
+    "./police-car": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/police-car.jsx"
+    },
+    "./pos-terminal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pos-terminal.jsx"
+    },
+    "./power": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/power.jsx"
+    },
+    "./presentation": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/presentation.jsx"
+    },
+    "./printer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/printer.jsx"
+    },
+    "./printer-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/printer-check.jsx"
+    },
+    "./printer-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/printer-x.jsx"
+    },
+    "./projector": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/projector.jsx"
+    },
+    "./projector-screen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/projector-screen.jsx"
+    },
+    "./protractor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/protractor.jsx"
+    },
+    "./puzzle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/puzzle.jsx"
+    },
+    "./pyramid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pyramid.jsx"
+    },
+    "./qr-code": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/q/qr-code.jsx"
+    },
+    "./question-mark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/q/question-mark.jsx"
+    },
+    "./quote": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/q/quote.jsx"
+    },
+    "./rabbit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rabbit.jsx"
+    },
+    "./radar": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/radar.jsx"
+    },
+    "./radiation": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/radiation.jsx"
+    },
+    "./radio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/radio.jsx"
+    },
+    "./radio-tower": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/radio-tower.jsx"
+    },
+    "./rainbow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rainbow.jsx"
+    },
+    "./rake": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rake.jsx"
+    },
+    "./ratio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/ratio.jsx"
+    },
+    "./receipt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/receipt.jsx"
+    },
+    "./record": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/record.jsx"
+    },
+    "./rectangle-ellipsis": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-ellipsis.jsx"
+    },
+    "./rectangle-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-horizontal.jsx"
+    },
+    "./rectangle-horizontal-play": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-horizontal-play.jsx"
+    },
+    "./rectangle-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-vertical.jsx"
+    },
+    "./redo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/redo.jsx"
+    },
+    "./redo-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/redo-2.jsx"
+    },
+    "./regex": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/regex.jsx"
+    },
+    "./remote": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/remote.jsx"
+    },
+    "./remove-formatting": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/remove-formatting.jsx"
+    },
+    "./repeat": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/repeat.jsx"
+    },
+    "./repeat-1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/repeat-1.jsx"
+    },
+    "./replace": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/replace.jsx"
+    },
+    "./replace-all": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/replace-all.jsx"
+    },
+    "./reply": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/reply.jsx"
+    },
+    "./reply-all": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/reply-all.jsx"
+    },
+    "./rewind": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rewind.jsx"
+    },
+    "./road": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/road.jsx"
+    },
+    "./robot-vacuum": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/robot-vacuum.jsx"
+    },
+    "./rocket": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rocket.jsx"
+    },
+    "./rotate-3d": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rotate-3d.jsx"
+    },
+    "./rotate-ccw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rotate-ccw.jsx"
+    },
+    "./rotate-cw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rotate-cw.jsx"
+    },
+    "./route": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/route.jsx"
+    },
+    "./router": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/router.jsx"
+    },
+    "./rows": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rows.jsx"
+    },
+    "./rss": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rss.jsx"
+    },
+    "./ruler": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/ruler.jsx"
+    },
+    "./running-shoe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/running-shoe.jsx"
+    },
+    "./safe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/safe.jsx"
+    },
+    "./sailboat": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sailboat.jsx"
+    },
+    "./salad": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/salad.jsx"
+    },
+    "./satellite": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/satellite.jsx"
+    },
+    "./satellite-dish": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/satellite-dish.jsx"
+    },
+    "./save": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/save.jsx"
+    },
+    "./save-all": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/save-all.jsx"
+    },
+    "./scale": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scale.jsx"
+    },
+    "./scale-3d": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scale-3d.jsx"
+    },
+    "./scaling": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scaling.jsx"
+    },
+    "./scalpel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scalpel.jsx"
+    },
+    "./scan": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scan.jsx"
+    },
+    "./scan-barcode": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scan-barcode.jsx"
+    },
+    "./scan-eye": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scan-eye.jsx"
+    },
+    "./scan-face": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scan-face.jsx"
+    },
+    "./scan-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scan-line.jsx"
+    },
+    "./scan-qr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scan-qr.jsx"
+    },
+    "./scan-search": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scan-search.jsx"
+    },
+    "./scan-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scan-text.jsx"
+    },
+    "./scan-user": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scan-user.jsx"
+    },
+    "./scanner": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scanner.jsx"
+    },
+    "./school": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/school.jsx"
+    },
+    "./school-bell": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/school-bell.jsx"
+    },
+    "./scissors": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scissors.jsx"
+    },
+    "./scooter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scooter.jsx"
+    },
+    "./screen-share": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/screen-share.jsx"
+    },
+    "./screen-share-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/screen-share-off.jsx"
+    },
+    "./screwdriver": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/screwdriver.jsx"
+    },
+    "./scroll": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scroll.jsx"
+    },
+    "./sd-card": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sd-card.jsx"
+    },
+    "./search": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/search.jsx"
+    },
+    "./search-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/search-check.jsx"
+    },
+    "./search-code": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/search-code.jsx"
+    },
+    "./search-slash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/search-slash.jsx"
+    },
+    "./search-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/search-x.jsx"
+    },
+    "./section": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/section.jsx"
+    },
+    "./semicircle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/semicircle.jsx"
+    },
+    "./send": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/send.jsx"
+    },
+    "./send-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/send-horizontal.jsx"
+    },
+    "./send-to-back": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/send-to-back.jsx"
+    },
+    "./separator-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/separator-horizontal.jsx"
+    },
+    "./separator-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/separator-vertical.jsx"
+    },
+    "./server": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/server.jsx"
+    },
+    "./server-crash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/server-crash.jsx"
+    },
+    "./server-nas": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/server-nas.jsx"
+    },
+    "./server-rack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/server-rack.jsx"
+    },
+    "./settings": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/settings.jsx"
+    },
+    "./shapes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shapes.jsx"
+    },
+    "./share": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/share.jsx"
+    },
+    "./share-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/share-2.jsx"
+    },
+    "./sheet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sheet.jsx"
+    },
+    "./shield": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield.jsx"
+    },
+    "./shield-alert": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-alert.jsx"
+    },
+    "./shield-ban": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-ban.jsx"
+    },
+    "./shield-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-check.jsx"
+    },
+    "./shield-half": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-half.jsx"
+    },
+    "./shield-heart": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-heart.jsx"
+    },
+    "./shield-keyhole": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-keyhole.jsx"
+    },
+    "./shield-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-lock.jsx"
+    },
+    "./shield-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-minus.jsx"
+    },
+    "./shield-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-off.jsx"
+    },
+    "./shield-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-plus.jsx"
+    },
+    "./shield-question-mark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-question-mark.jsx"
+    },
+    "./shield-search": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-search.jsx"
+    },
+    "./shield-user": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-user.jsx"
+    },
+    "./shield-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-x.jsx"
+    },
+    "./ship": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/ship.jsx"
+    },
+    "./ship-wheel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/ship-wheel.jsx"
+    },
+    "./shipping-container": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shipping-container.jsx"
+    },
+    "./shirt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shirt.jsx"
+    },
+    "./shopping-bag": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shopping-bag.jsx"
+    },
+    "./shopping-bag-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shopping-bag-check.jsx"
+    },
+    "./shopping-bag-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shopping-bag-plus.jsx"
+    },
+    "./shopping-cart": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shopping-cart.jsx"
+    },
+    "./shopping-cart-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shopping-cart-check.jsx"
+    },
+    "./shopping-cart-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shopping-cart-minus.jsx"
+    },
+    "./shopping-cart-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shopping-cart-plus.jsx"
+    },
+    "./shortcut": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shortcut.jsx"
+    },
+    "./shovel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shovel.jsx"
+    },
+    "./shower": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shower.jsx"
+    },
+    "./shrink": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shrink.jsx"
+    },
+    "./shuffle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shuffle.jsx"
+    },
+    "./sidebar": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sidebar.jsx"
+    },
+    "./sigma": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sigma.jsx"
+    },
+    "./signal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/signal.jsx"
+    },
+    "./signal-high": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/signal-high.jsx"
+    },
+    "./signal-low": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/signal-low.jsx"
+    },
+    "./signal-medium": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/signal-medium.jsx"
+    },
+    "./signal-zero": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/signal-zero.jsx"
+    },
+    "./signature": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/signature.jsx"
+    },
+    "./signpost": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/signpost.jsx"
+    },
+    "./signpost-big": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/signpost-big.jsx"
+    },
+    "./sim-card": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sim-card.jsx"
+    },
+    "./siren": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/siren.jsx"
+    },
+    "./sitemap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sitemap.jsx"
+    },
+    "./skateboard": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/skateboard.jsx"
+    },
+    "./skip-back": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/skip-back.jsx"
+    },
+    "./skip-forward": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/skip-forward.jsx"
+    },
+    "./sleep": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sleep.jsx"
+    },
+    "./sliders": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sliders.jsx"
+    },
+    "./sliders-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sliders-vertical.jsx"
+    },
+    "./slideshow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/slideshow.jsx"
+    },
+    "./smart-speaker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/smart-speaker.jsx"
+    },
+    "./smartphone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/smartphone.jsx"
+    },
+    "./smartphone-charging": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/smartphone-charging.jsx"
+    },
+    "./smartphone-nfc": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/smartphone-nfc.jsx"
+    },
+    "./smile": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/smile.jsx"
+    },
+    "./smoke-detector": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/smoke-detector.jsx"
+    },
+    "./snail": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/snail.jsx"
+    },
+    "./snowflake": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/snowflake.jsx"
+    },
+    "./snowman": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/snowman.jsx"
+    },
+    "./soccer-ball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/soccer-ball.jsx"
+    },
+    "./socket": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/socket.jsx"
+    },
+    "./sofa": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sofa.jsx"
+    },
+    "./solar-panel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/solar-panel.jsx"
+    },
+    "./sort": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sort.jsx"
+    },
+    "./soup": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/soup.jsx"
+    },
+    "./space": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/space.jsx"
+    },
+    "./spade": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spade.jsx"
+    },
+    "./sparkle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sparkle.jsx"
+    },
+    "./sparkles": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sparkles.jsx"
+    },
+    "./speaker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/speaker.jsx"
+    },
+    "./speaker-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/speaker-off.jsx"
+    },
+    "./speech": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/speech.jsx"
+    },
+    "./spell-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spell-check.jsx"
+    },
+    "./spirit-level": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spirit-level.jsx"
+    },
+    "./spline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spline.jsx"
+    },
+    "./spline-pointer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spline-pointer.jsx"
+    },
+    "./split": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/split.jsx"
+    },
+    "./split-view": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/split-view.jsx"
+    },
+    "./spray-can": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spray-can.jsx"
+    },
+    "./sprout": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sprout.jsx"
+    },
+    "./square": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square.jsx"
+    },
+    "./square-activity": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-activity.jsx"
+    },
+    "./square-arrow-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-arrow-down.jsx"
+    },
+    "./square-arrow-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-arrow-left.jsx"
+    },
+    "./square-arrow-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-arrow-right.jsx"
+    },
+    "./square-arrow-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-arrow-up.jsx"
+    },
+    "./square-arrow-up-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-arrow-up-right.jsx"
+    },
+    "./square-chevron-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-chevron-down.jsx"
+    },
+    "./square-chevron-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-chevron-left.jsx"
+    },
+    "./square-chevron-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-chevron-right.jsx"
+    },
+    "./square-chevron-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-chevron-up.jsx"
+    },
+    "./square-code": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-code.jsx"
+    },
+    "./square-dashed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-dashed.jsx"
+    },
+    "./square-dot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-dot.jsx"
+    },
+    "./square-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-minus.jsx"
+    },
+    "./square-pause": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-pause.jsx"
+    },
+    "./square-pen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-pen.jsx"
+    },
+    "./square-play": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-play.jsx"
+    },
+    "./square-root": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-root.jsx"
+    },
+    "./square-slash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-slash.jsx"
+    },
+    "./square-split-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-split-horizontal.jsx"
+    },
+    "./square-split-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-split-vertical.jsx"
+    },
+    "./square-terminal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-terminal.jsx"
+    },
+    "./square-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-x.jsx"
+    },
+    "./squares-exclude": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/squares-exclude.jsx"
+    },
+    "./squares-intersect": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/squares-intersect.jsx"
+    },
+    "./squares-subtract": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/squares-subtract.jsx"
+    },
+    "./squares-unite": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/squares-unite.jsx"
+    },
+    "./squircle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/squircle.jsx"
+    },
+    "./stamp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stamp.jsx"
+    },
+    "./star": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/star.jsx"
+    },
+    "./star-circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/star-circle.jsx"
+    },
+    "./star-half": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/star-half.jsx"
+    },
+    "./star-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/star-off.jsx"
+    },
+    "./star-square": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/star-square.jsx"
+    },
+    "./steering-wheel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/steering-wheel.jsx"
+    },
+    "./step-back": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/step-back.jsx"
+    },
+    "./step-forward": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/step-forward.jsx"
+    },
+    "./stethoscope": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stethoscope.jsx"
+    },
+    "./sticker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sticker.jsx"
+    },
+    "./sticky-note": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sticky-note.jsx"
+    },
+    "./sticky-notes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sticky-notes.jsx"
+    },
+    "./stop": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stop.jsx"
+    },
+    "./stopwatch": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stopwatch.jsx"
+    },
+    "./store": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/store.jsx"
+    },
+    "./street-lamp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/street-lamp.jsx"
+    },
+    "./stretch-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stretch-horizontal.jsx"
+    },
+    "./stretch-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stretch-vertical.jsx"
+    },
+    "./strikethrough": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/strikethrough.jsx"
+    },
+    "./stroke-width": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stroke-width.jsx"
+    },
+    "./stylus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stylus.jsx"
+    },
+    "./submarine": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/submarine.jsx"
+    },
+    "./subscript": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/subscript.jsx"
+    },
+    "./subtitles": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/subtitles.jsx"
+    },
+    "./subway": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/subway.jsx"
+    },
+    "./suitcase-rolling": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/suitcase-rolling.jsx"
+    },
+    "./sun": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sun.jsx"
+    },
+    "./sun-dim": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sun-dim.jsx"
+    },
+    "./sun-horizon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sun-horizon.jsx"
+    },
+    "./sun-medium": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sun-medium.jsx"
+    },
+    "./sun-moon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sun-moon.jsx"
+    },
+    "./sunflower": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sunflower.jsx"
+    },
+    "./sunrise": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sunrise.jsx"
+    },
+    "./sunset": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sunset.jsx"
+    },
+    "./superscript": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/superscript.jsx"
+    },
+    "./swatch-book": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/swatch-book.jsx"
+    },
+    "./switch-camera": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/switch-camera.jsx"
+    },
+    "./sync": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sync.jsx"
+    },
+    "./syringe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/syringe.jsx"
+    },
+    "./tab-group": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tab-group.jsx"
+    },
+    "./table": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table.jsx"
+    },
+    "./table-of-contents": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-of-contents.jsx"
+    },
+    "./tablet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tablet.jsx"
+    },
+    "./tablet-smartphone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tablet-smartphone.jsx"
+    },
+    "./tag": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tag.jsx"
+    },
+    "./tags": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tags.jsx"
+    },
+    "./tape-measure": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tape-measure.jsx"
+    },
+    "./tape-roll": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tape-roll.jsx"
+    },
+    "./target": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/target.jsx"
+    },
+    "./target-arrow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/target-arrow.jsx"
+    },
+    "./taxi": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/taxi.jsx"
+    },
+    "./teapot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/teapot.jsx"
+    },
+    "./telescope": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/telescope.jsx"
+    },
+    "./tennis-ball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tennis-ball.jsx"
+    },
+    "./tent": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tent.jsx"
+    },
+    "./terminal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/terminal.jsx"
+    },
+    "./test-tube": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/test-tube.jsx"
+    },
+    "./test-tube-diagonal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/test-tube-diagonal.jsx"
+    },
+    "./test-tubes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/test-tubes.jsx"
+    },
+    "./text-cursor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-cursor.jsx"
+    },
+    "./text-cursor-input": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-cursor-input.jsx"
+    },
+    "./text-initial": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-initial.jsx"
+    },
+    "./text-quote": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-quote.jsx"
+    },
+    "./text-search": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-search.jsx"
+    },
+    "./text-select": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-select.jsx"
+    },
+    "./text-size": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-size.jsx"
+    },
+    "./thermometer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thermometer.jsx"
+    },
+    "./thermometer-medical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thermometer-medical.jsx"
+    },
+    "./thermometer-snowflake": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thermometer-snowflake.jsx"
+    },
+    "./thermometer-sun": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thermometer-sun.jsx"
+    },
+    "./thermostat": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thermostat.jsx"
+    },
+    "./thumbs-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thumbs-down.jsx"
+    },
+    "./thumbs-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thumbs-up.jsx"
+    },
+    "./ticket": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/ticket.jsx"
+    },
+    "./tickets": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tickets.jsx"
+    },
+    "./timeline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/timeline.jsx"
+    },
+    "./timer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/timer.jsx"
+    },
+    "./timer-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/timer-off.jsx"
+    },
+    "./timer-reset": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/timer-reset.jsx"
+    },
+    "./toaster": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/toaster.jsx"
+    },
+    "./toggle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/toggle.jsx"
+    },
+    "./toggle-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/toggle-left.jsx"
+    },
+    "./toilet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/toilet.jsx"
+    },
+    "./toolbox": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/toolbox.jsx"
+    },
+    "./tooth": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tooth.jsx"
+    },
+    "./tornado": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tornado.jsx"
+    },
+    "./trackpad": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trackpad.jsx"
+    },
+    "./tractor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tractor.jsx"
+    },
+    "./traffic-cone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/traffic-cone.jsx"
+    },
+    "./traffic-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/traffic-light.jsx"
+    },
+    "./trailer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trailer.jsx"
+    },
+    "./train": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/train.jsx"
+    },
+    "./train-track": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/train-track.jsx"
+    },
+    "./tram": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tram.jsx"
+    },
+    "./trapezoid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trapezoid.jsx"
+    },
+    "./trash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trash.jsx"
+    },
+    "./tree": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tree.jsx"
+    },
+    "./tree-palm": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tree-palm.jsx"
+    },
+    "./tree-pine": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tree-pine.jsx"
+    },
+    "./treemap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/treemap.jsx"
+    },
+    "./trees": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trees.jsx"
+    },
+    "./trending-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trending-down.jsx"
+    },
+    "./trending-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trending-up.jsx"
+    },
+    "./trending-up-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trending-up-down.jsx"
+    },
+    "./triangle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/triangle.jsx"
+    },
+    "./triangle-alert": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/triangle-alert.jsx"
+    },
+    "./triangle-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/triangle-right.jsx"
+    },
+    "./triangle-ruler": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/triangle-ruler.jsx"
+    },
+    "./trophy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trophy.jsx"
+    },
+    "./trowel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trowel.jsx"
+    },
+    "./truck": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/truck.jsx"
+    },
+    "./truck-front": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/truck-front.jsx"
+    },
+    "./turtle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/turtle.jsx"
+    },
+    "./tv": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tv.jsx"
+    },
+    "./tv-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tv-off.jsx"
+    },
+    "./tweezers": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tweezers.jsx"
+    },
+    "./two-factor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/two-factor.jsx"
+    },
+    "./type": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/type.jsx"
+    },
+    "./type-outline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/type-outline.jsx"
+    },
+    "./type-square": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/type-square.jsx"
+    },
+    "./umbrella": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/umbrella.jsx"
+    },
+    "./umbrella-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/umbrella-off.jsx"
+    },
+    "./underline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/underline.jsx"
+    },
+    "./undo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/undo.jsx"
+    },
+    "./undo-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/undo-2.jsx"
+    },
+    "./unfold-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unfold-horizontal.jsx"
+    },
+    "./unfold-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unfold-vertical.jsx"
+    },
+    "./ungroup": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/ungroup.jsx"
+    },
+    "./unlink": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unlink.jsx"
+    },
+    "./unplug": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unplug.jsx"
+    },
+    "./upload": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/upload.jsx"
+    },
+    "./usb": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/usb.jsx"
+    },
+    "./usb-c-port": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/usb-c-port.jsx"
+    },
+    "./usb-port": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/usb-port.jsx"
+    },
+    "./user": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user.jsx"
+    },
+    "./user-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-check.jsx"
+    },
+    "./user-cog": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-cog.jsx"
+    },
+    "./user-group": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-group.jsx"
+    },
+    "./user-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-lock.jsx"
+    },
+    "./user-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-minus.jsx"
+    },
+    "./user-pen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-pen.jsx"
+    },
+    "./user-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-plus.jsx"
+    },
+    "./user-round": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round.jsx"
+    },
+    "./user-round-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-check.jsx"
+    },
+    "./user-round-cog": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-cog.jsx"
+    },
+    "./user-round-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-lock.jsx"
+    },
+    "./user-round-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-minus.jsx"
+    },
+    "./user-round-pen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-pen.jsx"
+    },
+    "./user-round-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-plus.jsx"
+    },
+    "./user-round-search": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-search.jsx"
+    },
+    "./user-round-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-x.jsx"
+    },
+    "./user-search": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-search.jsx"
+    },
+    "./user-shield": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-shield.jsx"
+    },
+    "./user-square": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-square.jsx"
+    },
+    "./user-star": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-star.jsx"
+    },
+    "./user-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-x.jsx"
+    },
+    "./users": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/users.jsx"
+    },
+    "./users-round": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/users-round.jsx"
+    },
+    "./utensils": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/utensils.jsx"
+    },
+    "./utensils-crossed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/utensils-crossed.jsx"
+    },
+    "./van": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/van.jsx"
+    },
+    "./variable": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/variable.jsx"
+    },
+    "./vault": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vault.jsx"
+    },
+    "./vector-polygon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vector-polygon.jsx"
+    },
+    "./vector-square": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vector-square.jsx"
+    },
+    "./venus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/venus.jsx"
+    },
+    "./video": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/video.jsx"
+    },
+    "./video-call": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/video-call.jsx"
+    },
+    "./video-library": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/video-library.jsx"
+    },
+    "./video-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/video-off.jsx"
+    },
+    "./virus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/virus.jsx"
+    },
+    "./voicemail": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/voicemail.jsx"
+    },
+    "./volcano": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/volcano.jsx"
+    },
+    "./volleyball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/volleyball.jsx"
+    },
+    "./volume": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/volume.jsx"
+    },
+    "./volume-1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/volume-1.jsx"
+    },
+    "./volume-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/volume-2.jsx"
+    },
+    "./volume-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/volume-minus.jsx"
+    },
+    "./volume-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/volume-plus.jsx"
+    },
+    "./volume-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/volume-x.jsx"
+    },
+    "./vote": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vote.jsx"
+    },
+    "./walker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/walker.jsx"
+    },
+    "./walkie-talkie": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/walkie-talkie.jsx"
+    },
+    "./wallet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wallet.jsx"
+    },
+    "./wallet-cards": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wallet-cards.jsx"
+    },
+    "./wand": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wand.jsx"
+    },
+    "./wand-sparkles": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wand-sparkles.jsx"
+    },
+    "./wardrobe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wardrobe.jsx"
+    },
+    "./warehouse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/warehouse.jsx"
+    },
+    "./washing-machine": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/washing-machine.jsx"
+    },
+    "./watch": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/watch.jsx"
+    },
+    "./waves": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/waves.jsx"
+    },
+    "./waypoints": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/waypoints.jsx"
+    },
+    "./webcam": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/webcam.jsx"
+    },
+    "./webcam-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/webcam-off.jsx"
+    },
+    "./webhook": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/webhook.jsx"
+    },
+    "./webhook-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/webhook-off.jsx"
+    },
+    "./weight-scale": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/weight-scale.jsx"
+    },
+    "./wheelchair": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wheelchair.jsx"
+    },
+    "./whistle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/whistle.jsx"
+    },
+    "./whiteboard": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/whiteboard.jsx"
+    },
+    "./whole-word": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/whole-word.jsx"
+    },
+    "./wifi": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wifi.jsx"
+    },
+    "./wifi-high": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wifi-high.jsx"
+    },
+    "./wifi-low": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wifi-low.jsx"
+    },
+    "./wifi-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wifi-off.jsx"
+    },
+    "./wind": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wind.jsx"
+    },
+    "./wind-snow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wind-snow.jsx"
+    },
+    "./window-frame": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-frame.jsx"
+    },
+    "./wine": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wine.jsx"
+    },
+    "./wine-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wine-off.jsx"
+    },
+    "./wink": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wink.jsx"
+    },
+    "./wireless-charger": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wireless-charger.jsx"
+    },
+    "./workflow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/workflow.jsx"
+    },
+    "./wrap-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wrap-text.jsx"
+    },
+    "./wrench": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wrench.jsx"
+    },
+    "./wristwatch": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wristwatch.jsx"
+    },
+    "./x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/x/x.jsx"
+    },
+    "./x-ray": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/x/x-ray.jsx"
+    },
+    "./zap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zap.jsx"
+    },
+    "./zap-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zap-off.jsx"
+    },
+    "./zoom-in": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zoom-in.jsx"
+    },
+    "./zoom-out": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zoom-out.jsx"
+    },
+    "./*": "./*"
+  },
+  "dependencies": {
+    "@iconify/css-react": "^1.0.1"
+  },
+  "repository": "github:iconify/icons-react#kubai-line"
+}

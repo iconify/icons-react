@@ -1,0 +1,7 @@
+.jafo0ybls {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M21 15.5A5.5 5.5 0 1 0 15.5 21H21Z");
+}

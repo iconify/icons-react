@@ -1,0 +1,8 @@
+.b_7p8472u {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 20L10 20A5 5 0 0 0 15 15L15 4M10 9L15 4L20 9");
+}

@@ -1,0 +1,7 @@
+.lteh_c4dg {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 7A4 4 0 1 1 11 7A4 4 0 1 1 3 7Z");
+}

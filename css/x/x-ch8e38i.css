@@ -1,0 +1,7 @@
+.x-ch8e38i {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 15C3 12.791 4.791 11 7 11L17 11C19.209 11 21 12.791 21 15L21 15C21 17.209 19.209 19 17 19L7 19C4.791 19 3 17.209 3 15Z");
+}

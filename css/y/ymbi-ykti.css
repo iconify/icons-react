@@ -1,0 +1,7 @@
+.ymbi-ykti {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 9.5C3 7.643 3 6.464 3.732 5.732C4.464 5 5.643 5 7.5 5L16.5 5C18.357 5 19.536 5 20.268 5.732C21 6.464 21 7.643 21 9.5L21 11.5C21 13.357 21 14.536 20.268 15.268C19.536 16 18.357 16 16.5 16L7.5 16C5.643 16 4.464 16 3.732 15.268C3 14.536 3 13.357 3 11.5Z");
+}

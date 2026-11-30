@@ -1,0 +1,7 @@
+.wkea8-brg {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 8.5L9 12.5M15 8.5L15 12.5");
+}

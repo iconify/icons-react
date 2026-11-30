@@ -1,0 +1,7 @@
+.tj2rcoswp {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 11L21 11M9 5L9 11M15 5L15 11");
+}

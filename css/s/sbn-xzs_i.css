@@ -1,0 +1,7 @@
+.sbn-xzs_i {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 9H14A2.5 2.5 0 1 0 11.5 6.5");
+}

@@ -1,0 +1,7 @@
+.vwjphrbly {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 10.7C6 9.585 6 8.879 6.439 8.439C6.879 8 7.585 8 8.7 8L11.3 8C12.415 8 13.121 8 13.561 8.439C14 8.879 14 9.585 14 10.7L14 12L6 12Z");
+}

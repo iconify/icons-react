@@ -1,0 +1,8 @@
+.cxzuobbya {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 4L20 20M20 14.343L20 20L14.343 20M4 9.657L4 4L9.657 4");
+}

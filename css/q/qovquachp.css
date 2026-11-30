@@ -1,0 +1,6 @@
+.qovquachp {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--3-75px, 3.75px);
+  d: path("M3.119 1.881L22.119 20.881");
+}

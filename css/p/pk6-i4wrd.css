@@ -1,0 +1,7 @@
+.pk6-i4wrd {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18 12L21 12M16.243 16.243L18.364 18.364M12 18L12 21M7.757 16.243L5.636 18.364M6 12L3 12M7.757 7.757L5.636 5.636M12 6L12 3M16.243 7.757L18.364 5.636M6 12L18 12M12 6L12 18");
+}

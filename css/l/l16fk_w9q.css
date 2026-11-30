@@ -1,0 +1,7 @@
+.l16fk_w9q {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 9L4 7M21 9L20 7");
+}

@@ -1,0 +1,7 @@
+.i_15sigqe {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.5 13L9.25 10.25L12.75 9.25L15.25 11.75L17 14M12.75 9.25L11.25 14.5M7 21L9.25 17.75L11.25 14.5L14 17.5L15 21");
+}

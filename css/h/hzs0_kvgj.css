@@ -1,0 +1,8 @@
+.hzs0_kvgj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 20L4 14A5 5 0 0 1 9 9L20 9M15 14L20 9L15 4");
+}

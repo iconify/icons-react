@@ -1,0 +1,7 @@
+.px6sjdbli {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 9.3C4 6.7 4 5.05 5.025 4.025C6.05 3 7.7 3 10.3 3L13.7 3C16.3 3 17.95 3 18.975 4.025C20 5.05 20 6.7 20 9.3L20 14.7C20 17.3 20 18.95 18.975 19.975C17.95 21 16.3 21 13.7 21L10.3 21C7.7 21 6.05 21 5.025 19.975C4 18.95 4 17.3 4 14.7Z");
+}

@@ -1,0 +1,7 @@
+.x-c8qaclt {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 8L16 8M12 16L16 16");
+}

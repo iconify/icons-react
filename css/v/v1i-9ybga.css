@@ -1,0 +1,7 @@
+.v1i-9ybga {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 12L18.364 5.636");
+}

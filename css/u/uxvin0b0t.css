@@ -1,0 +1,7 @@
+.uxvin0b0t {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.172 9.172L4 4M14.828 9.172L20 4M14.828 14.828L20 20M9.172 14.828L4 20");
+}

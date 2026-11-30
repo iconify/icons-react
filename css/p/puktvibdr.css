@@ -1,0 +1,7 @@
+.puktvibdr {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 21L12 12M8 16L12 12L16 16");
+}

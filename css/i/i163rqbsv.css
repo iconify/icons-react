@@ -1,0 +1,8 @@
+.i163rqbsv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 4H15A3 3 0 0 0 12 7V17A3 3 0 0 0 15 20H16M8 4H9A3 3 0 0 1 12 7V17A3 3 0 0 1 9 20H8");
+}

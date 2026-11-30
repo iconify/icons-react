@@ -1,0 +1,7 @@
+.qarea5boa {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5.404 13.596L5.05 13.95M3.5 9L3 9M5.404 4.404L5.05 4.05M10 2.5L10 2M14.596 4.404L14.95 4.05");
+}

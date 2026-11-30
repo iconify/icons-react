@@ -1,0 +1,7 @@
+.fhhdn4bzx {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 13.536V5A2 2 0 0 1 19 5V13.536A4 4 0 1 1 15 13.536Z");
+}

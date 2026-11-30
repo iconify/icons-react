@@ -1,0 +1,7 @@
+.ydmu0ba_h {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M12 16.1L8.628 13.274A5.25 5.25 0 1 1 15.372 13.274Z");
+}

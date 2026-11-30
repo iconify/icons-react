@@ -1,0 +1,8 @@
+.vwyb0bbdc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 21L6.5 16L10 5A2 2 0 0 1 14 5L17.5 16L14 21");
+}

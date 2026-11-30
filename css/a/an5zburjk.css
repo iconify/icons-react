@@ -1,0 +1,7 @@
+.an5zburjk {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 12L17 12L13.643 19.506C12.965 21.022 12.648 21.731 12 21.731C11.352 21.731 11.035 21.022 10.357 19.506Z");
+}

@@ -1,0 +1,7 @@
+.putxli5bn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.5 7L14.5 7M9.5 11L14.5 11");
+}

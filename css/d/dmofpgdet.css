@@ -1,0 +1,7 @@
+.dmofpgdet {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.5 13A3.5 3.5 0 1 1 14.5 13A3.5 3.5 0 1 1 7.5 13Z");
+}

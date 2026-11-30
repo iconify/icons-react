@@ -1,0 +1,7 @@
+.rb6r02bjs {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 9.5A2.5 2.5 0 0 0 10 9.5L10 9.95");
+}

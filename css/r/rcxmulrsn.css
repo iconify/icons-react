@@ -1,0 +1,7 @@
+.rcxmulrsn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 15.8C5 15.057 5 14.586 5.293 14.293C5.586 14 6.057 14 6.8 14L17.2 14C17.943 14 18.414 14 18.707 14.293C19 14.586 19 15.057 19 15.8L19 16.2C19 16.943 19 17.414 18.707 17.707C18.414 18 17.943 18 17.2 18L6.8 18C6.057 18 5.586 18 5.293 17.707C5 17.414 5 16.943 5 16.2Z");
+}

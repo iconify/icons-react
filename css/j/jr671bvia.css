@@ -1,0 +1,7 @@
+.jr671bvia {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 16A2.9 2.9 0 0 0 8 16A2.9 2.9 0 0 1 12 16A2.9 2.9 0 0 0 16 16A2.9 2.9 0 0 1 20 16");
+}

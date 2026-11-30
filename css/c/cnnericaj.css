@@ -1,0 +1,8 @@
+.cnnericaj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 6V4h14v2m-7-2v9m-2 0h4M4 19h16m-2 2l2-2l-2-2M6 17l-2 2l2 2");
+}

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/tabler",
   "type": "module",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "homepage": "https://icon-sets.iconify.design/tabler/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -3370,6 +3370,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/brain.jsx"
     },
+    "./brain-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/brain-ai.jsx"
+    },
+    "./brain-circuit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/brain-circuit.jsx"
+    },
     "./brand-4chan": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/brand-4chan.jsx"
@@ -6526,6 +6534,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chart-funnel-filled.jsx"
     },
+    "./chart-gantt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-gantt.jsx"
+    },
     "./chart-grid-dots": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chart-grid-dots.jsx"
@@ -8566,9 +8578,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/columns-3-filled.jsx"
     },
+    "./columns-balanced": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/columns-balanced.jsx"
+    },
     "./columns-off": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/columns-off.jsx"
+    },
+    "./columns-unbalanced": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/columns-unbalanced.jsx"
     },
     "./comet": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10902,6 +10922,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dragon.jsx"
     },
+    "./drawbar-trailer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/drawbar-trailer.jsx"
+    },
     "./drone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/drone.jsx"
@@ -12753,6 +12777,10 @@
     "./folder-ai": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-ai.jsx"
+    },
+    "./folder-arrow-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-arrow-right.jsx"
     },
     "./folder-bolt": {
       "types": "./types/hqrkovbr.d.ts",
@@ -19006,6 +19034,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/parking-circle-filled.jsx"
     },
+    "./parking-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/parking-filled.jsx"
+    },
     "./parking-meter": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/parking-meter.jsx"
@@ -19477,6 +19509,14 @@
     "./photo-cog": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/photo-cog.jsx"
+    },
+    "./photo-compare": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/photo-compare.jsx"
+    },
+    "./photo-compare-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/photo-compare-filled.jsx"
     },
     "./photo-dollar": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21486,6 +21526,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/selector.jsx"
     },
+    "./semi-trailer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/semi-trailer.jsx"
+    },
     "./send": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/send.jsx"
@@ -22258,6 +22302,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/snowflake-off.jsx"
     },
+    "./snowflake-sun": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/snowflake-sun.jsx"
+    },
     "./snowman": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/snowman.jsx"
@@ -22330,6 +22378,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sort-ascending-numbers.jsx"
     },
+    "./sort-ascending-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sort-ascending-off.jsx"
+    },
     "./sort-ascending-shapes": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sort-ascending-shapes.jsx"
@@ -22362,6 +22414,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sort-descending-numbers.jsx"
     },
+    "./sort-descending-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sort-descending-off.jsx"
+    },
     "./sort-descending-shapes": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sort-descending-shapes.jsx"
@@ -22373,6 +22429,10 @@
     "./sort-descending-small-big": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sort-descending-small-big.jsx"
+    },
+    "./sort-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sort-off.jsx"
     },
     "./sort-z-a": {
       "types": "./types/hqrkovbr.d.ts",
@@ -24442,6 +24502,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-grammar.jsx"
     },
+    "./text-height": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-height.jsx"
+    },
     "./text-increase": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-increase.jsx"
@@ -24501,6 +24565,10 @@
     "./text-spellcheck": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-spellcheck.jsx"
+    },
+    "./text-width": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-width.jsx"
     },
     "./text-wrap": {
       "types": "./types/hqrkovbr.d.ts",
@@ -25477,6 +25545,10 @@
     "./users-x": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/users-x.jsx"
+    },
+    "./utility-trailer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/utility-trailer.jsx"
     },
     "./uv-index": {
       "types": "./types/hqrkovbr.d.ts",

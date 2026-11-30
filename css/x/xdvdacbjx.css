@@ -1,0 +1,8 @@
+.xdvdacbjx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11 6V4h10v2m-5-2v16m-2 0h4M5 4v16M3 6l2-2l2 2M3 18l2 2l2-2");
+}

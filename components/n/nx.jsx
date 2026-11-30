@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/i/i7pj_bcdj.css';
+import '../../css/y/y2g4is_ts.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="i7pj_bcdj"/>`,
+		"content": `<path class="y2g4is_ts"/>`,
 		"fallback": "simple-icons:nx",
 	});
 }

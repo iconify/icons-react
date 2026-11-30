@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/simple-icons",
   "type": "module",
-  "version": "1.0.35",
+  "version": "1.0.36",
   "homepage": "https://icon-sets.iconify.design/simple-icons/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC0-1.0",
@@ -433,6 +433,10 @@
     "./airtransat": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/airtransat.jsx"
+    },
+    "./aisdk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aisdk.jsx"
     },
     "./ajv": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1965,6 +1969,10 @@
     "./broadcom": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/broadcom.jsx"
+    },
+    "./browserslist": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/browserslist.jsx"
     },
     "./bruno": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4105,6 +4113,10 @@
     "./europeanunion": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/europeanunion.jsx"
+    },
+    "./eve": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eve.jsx"
     },
     "./eventbrite": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9329,6 +9341,10 @@
     "./openvpn": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/openvpn.jsx"
+    },
+    "./openvsx": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/openvsx.jsx"
     },
     "./openwrt": {
       "types": "./types/hqrkovbr.d.ts",

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/y/yzbtfs3un.css';
+import '../../css/y/y2r4vjbib.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="yzbtfs3un"/>`,
+		"content": `<path class="y2r4vjbib"/>`,
 		"fallback": "simple-icons:docker",
 	});
 }

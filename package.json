@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/codex",
   "type": "module",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "homepage": "https://icon-sets.iconify.design/codex/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -330,6 +330,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/film.jsx"
     },
+    "./filmstrip": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/filmstrip.jsx"
+    },
     "./filter": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/filter.jsx"
@@ -442,6 +446,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/info.jsx"
     },
+    "./inspect": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/inspect.jsx"
+    },
     "./instagram": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/instagram.jsx"
@@ -509,6 +517,10 @@
     "./mail": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mail.jsx"
+    },
+    "./mail-open": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-open.jsx"
     },
     "./marker": {
       "types": "./types/hqrkovbr.d.ts",
@@ -617,6 +629,10 @@
     "./quote": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/quote.jsx"
+    },
+    "./record": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/record.jsx"
     },
     "./redo": {
       "types": "./types/hqrkovbr.d.ts",

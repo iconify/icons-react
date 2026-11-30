@@ -1,6 +1,6 @@
 # Icon components for React
 
-This repository contains icon components for React for all 269 icon sets available on [Iconify](https://icon-sets.iconify.design/).
+This repository contains icon components for React for all 273 icon sets available on [Iconify](https://icon-sets.iconify.design/).
 
 Each icon set is published in a separate branch of this repository, see list of branches below.
 
@@ -77,7 +77,7 @@ Additionally you can find usage examples in README.md files in each branch of th
 
 ## Icon sets
 
-There are 269 branches in this repository, one for each icon set.
+There are 273 branches in this repository, one for each icon set.
 
 ### Material
 
@@ -90,14 +90,14 @@ There are 269 branches in this repository, one for each icon set.
 
 ### UI 24px
 
-- [#solar](https://github.com/iconify/icons-react/tree/solar): **Solar** (9576 icons, CC BY 4.0)
-- [#tabler](https://github.com/iconify/icons-react/tree/tabler): **Tabler Icons** (6563 icons, MIT)
+- [#solar](https://github.com/iconify/icons-react/tree/solar): **Solar** (10152 icons, CC BY 4.0)
+- [#tabler](https://github.com/iconify/icons-react/tree/tabler): **Tabler Icons** (6581 icons, MIT)
 - [#iconoven](https://github.com/iconify/icons-react/tree/iconoven): **IconOven** (18236 icons, MIT)
 - [#coolicons](https://github.com/iconify/icons-react/tree/coolicons): **coolicons** (28770 icons, MIT)
-- [#iconaut](https://github.com/iconify/icons-react/tree/iconaut): **Iconaut** (6720 icons, MIT)
+- [#iconaut](https://github.com/iconify/icons-react/tree/iconaut): **Iconaut** (6824 icons, MIT)
 - [#boxicons](https://github.com/iconify/icons-react/tree/boxicons): **Boxicons** (3768 icons, MIT)
 - [#mingcute](https://github.com/iconify/icons-react/tree/mingcute): **MingCute Icon** (4526 icons, Apache 2.0)
-- [#keyline-icons](https://github.com/iconify/icons-react/tree/keyline-icons): **Keyline Icons** (19040 icons, MIT)
+- [#keyline-icons](https://github.com/iconify/icons-react/tree/keyline-icons): **Keyline Icons** (19432 icons, MIT)
 - [#ri](https://github.com/iconify/icons-react/tree/ri): **Remix Icon** (3188 icons, Apache 2.0)
 - [#mynaui](https://github.com/iconify/icons-react/tree/mynaui): **Myna UI Icons** (2622 icons, MIT)
 - [#andrsrxn](https://github.com/iconify/icons-react/tree/andrsrxn): **andrsrxn/icons** (3317 icons, MIT)
@@ -106,8 +106,8 @@ There are 269 branches in this repository, one for each icon set.
 - [#griddy-icons](https://github.com/iconify/icons-react/tree/griddy-icons): **Griddy Icons** (2010 icons, MIT)
 - [#iconamoon](https://github.com/iconify/icons-react/tree/iconamoon): **IconaMoon** (1781 icons, CC BY 4.0)
 - [#iconoir](https://github.com/iconify/icons-react/tree/iconoir): **Iconoir** (1671 icons, MIT)
-- [#lucide](https://github.com/iconify/icons-react/tree/lucide): **Lucide** (2140 icons, ISC)
-- [#lucide-extended](https://github.com/iconify/icons-react/tree/lucide-extended): **Lucide Extended** (3005 icons, ISC)
+- [#lucide](https://github.com/iconify/icons-react/tree/lucide): **Lucide** (2151 icons, ISC)
+- [#lucide-extended](https://github.com/iconify/icons-react/tree/lucide-extended): **Lucide Extended** (3069 icons, ISC)
 - [#lucide-lab](https://github.com/iconify/icons-react/tree/lucide-lab): **Lucide Lab** (373 icons, ISC)
 - [#uil](https://github.com/iconify/icons-react/tree/uil): **Unicons** (1215 icons, Apache 2.0)
 - [#tdesign](https://github.com/iconify/icons-react/tree/tdesign): **TDesign Icons** (2358 icons, MIT)
@@ -143,6 +143,7 @@ There are 269 branches in this repository, one for each icon set.
 - [#uix](https://github.com/iconify/icons-react/tree/uix): **UIX Icons Regular** (23322 icons, MIT)
 - [#uix-sharp](https://github.com/iconify/icons-react/tree/uix-sharp): **UIX Icons Sharp** (23322 icons, MIT)
 - [#uix-solid](https://github.com/iconify/icons-react/tree/uix-solid): **UIX Icons Solid** (23322 icons, MIT)
+- [#kineticons](https://github.com/iconify/icons-react/tree/kineticons): **Kineticons** (8550 icons, MIT)
 - [#withicons](https://github.com/iconify/icons-react/tree/withicons): **with icons** (7000 icons, MIT)
 - [#reicon](https://github.com/iconify/icons-react/tree/reicon): **Reicon** (6590 icons, MIT)
 - [#hugeicons](https://github.com/iconify/icons-react/tree/hugeicons): **Huge Icons** (6114 icons, MIT)
@@ -150,6 +151,8 @@ There are 269 branches in this repository, one for each icon set.
 - [#streamline-ultimate](https://github.com/iconify/icons-react/tree/streamline-ultimate): **Ultimate free icons** (1999 icons, CC BY 4.0)
 - [#streamline-plump](https://github.com/iconify/icons-react/tree/streamline-plump): **Plump free icons** (1499 icons, CC BY 4.0)
 - [#streamline-sharp](https://github.com/iconify/icons-react/tree/streamline-sharp): **Sharp free icons** (1500 icons, CC BY 4.0)
+- [#kubai-line](https://github.com/iconify/icons-react/tree/kubai-line): **Kubai Line** (1438 icons, MIT)
+- [#kubai-duotone](https://github.com/iconify/icons-react/tree/kubai-duotone): **Kubai Two-tone** (802 icons, MIT)
 - [#mage](https://github.com/iconify/icons-react/tree/mage): **Mage Icons** (1042 icons, Apache 2.0)
 - [#stash](https://github.com/iconify/icons-react/tree/stash): **Stash Icons** (982 icons, MIT)
 - [#lineicons](https://github.com/iconify/icons-react/tree/lineicons): **Lineicons** (606 icons, MIT)
@@ -204,7 +207,7 @@ There are 269 branches in this repository, one for each icon set.
 - [#radix-icons](https://github.com/iconify/icons-react/tree/radix-icons): **Radix Icons** (332 icons, MIT)
 - [#zondicons](https://github.com/iconify/icons-react/tree/zondicons): **Zondicons** (297 icons, MIT)
 - [#uiw](https://github.com/iconify/icons-react/tree/uiw): **uiw icons** (214 icons, MIT)
-- [#codex](https://github.com/iconify/icons-react/tree/codex): **CodeX Icons** (212 icons, MIT)
+- [#codex](https://github.com/iconify/icons-react/tree/codex): **CodeX Icons** (216 icons, MIT)
 - [#ei](https://github.com/iconify/icons-react/tree/ei): **Evil Icons** (70 icons, MIT)
 - [#heroicons](https://github.com/iconify/icons-react/tree/heroicons): **HeroIcons** (1288 icons, MIT)
 - [#sidekickicons](https://github.com/iconify/icons-react/tree/sidekickicons): **SidekickIcons** (672 icons, MIT)
@@ -262,10 +265,10 @@ There are 269 branches in this repository, one for each icon set.
 
 - [#vscode-icons](https://github.com/iconify/icons-react/tree/vscode-icons): **VSCode Icons** (1723 icons, MIT)
 - [#codicon](https://github.com/iconify/icons-react/tree/codicon): **Codicons** (661 icons, CC BY 4.0)
-- [#material-icon-theme](https://github.com/iconify/icons-react/tree/material-icon-theme): **Material Icon Theme** (910 icons, MIT)
+- [#material-icon-theme](https://github.com/iconify/icons-react/tree/material-icon-theme): **Material Icon Theme** (911 icons, MIT)
 - [#file-icons](https://github.com/iconify/icons-react/tree/file-icons): **File Icons** (930 icons, ISC)
-- [#devicon](https://github.com/iconify/icons-react/tree/devicon): **Devicon** (1171 icons, MIT)
-- [#devicon-plain](https://github.com/iconify/icons-react/tree/devicon-plain): **Devicon Plain** (843 icons, MIT)
+- [#devicon](https://github.com/iconify/icons-react/tree/devicon): **Devicon** (1175 icons, MIT)
+- [#devicon-plain](https://github.com/iconify/icons-react/tree/devicon-plain): **Devicon Plain** (846 icons, MIT)
 - [#catppuccin](https://github.com/iconify/icons-react/tree/catppuccin): **Catppuccin Icons** (656 icons, MIT)
 - [#skill-icons](https://github.com/iconify/icons-react/tree/skill-icons): **Skill Icons** (400 icons, MIT)
 - [#gcp](https://github.com/iconify/icons-react/tree/gcp): **Google Cloud Icons** (214 icons, Apache 2.0)
@@ -274,7 +277,7 @@ There are 269 branches in this repository, one for each icon set.
 
 ### Logos
 
-- [#simple-icons](https://github.com/iconify/icons-react/tree/simple-icons): **Simple Icons** (3472 icons, CC0 1.0)
+- [#simple-icons](https://github.com/iconify/icons-react/tree/simple-icons): **Simple Icons** (3476 icons, CC0 1.0)
 - [#logos](https://github.com/iconify/icons-react/tree/logos): **SVG Logos** (2093 icons, CC0)
 - [#streamline-logos](https://github.com/iconify/icons-react/tree/streamline-logos): **Logos free icons** (1362 icons, CC BY 4.0)
 - [#cib](https://github.com/iconify/icons-react/tree/cib): **CoreUI Brands** (830 icons, CC0 1.0)
@@ -309,7 +312,7 @@ There are 269 branches in this repository, one for each icon set.
 
 ### Location
 
-- [#pinhead](https://github.com/iconify/icons-react/tree/pinhead): **Pinhead Map Icons** (2870 icons, CC0)
+- [#pinhead](https://github.com/iconify/icons-react/tree/pinhead): **Pinhead Map Icons** (2878 icons, CC0)
 - [#roentgen](https://github.com/iconify/icons-react/tree/roentgen): **Röntgen** (574 icons, CC BY 4.0)
 - [#maki](https://github.com/iconify/icons-react/tree/maki): **Maki** (215 icons, CC0)
 - [#temaki](https://github.com/iconify/icons-react/tree/temaki): **Temaki** (557 icons, CC0)
@@ -348,6 +351,7 @@ There are 269 branches in this repository, one for each icon set.
 - [#medical-icon](https://github.com/iconify/icons-react/tree/medical-icon): **Medical Icons** (144 icons, MIT)
 - [#covid](https://github.com/iconify/icons-react/tree/covid): **Covid Icons** (142 icons, CC BY 4.0)
 - [#ginetex](https://github.com/iconify/icons-react/tree/ginetex): **Ginetex Care Symbols** (50 icons, MIT)
+- [#esoteric](https://github.com/iconify/icons-react/tree/esoteric): **Esoteric Icons** (64 icons, CC BY 4.0)
 - [#evicons](https://github.com/iconify/icons-react/tree/evicons): **EVicons** (92 icons, MIT)
 
 ### High Detail
@@ -396,4 +400,4 @@ There are 269 branches in this repository, one for each icon set.
 - [#vaadin](https://github.com/iconify/icons-react/tree/vaadin): **Vaadin Icons** (636 icons, Apache 2.0)
 - [#grommet-icons](https://github.com/iconify/icons-react/tree/grommet-icons): **Grommet Icons** (636 icons, Apache 2.0)
 
-Total: 269 icon sets, 568524 icons.
+Total: 273 icon sets, 580567 icons.

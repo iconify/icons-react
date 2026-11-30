@@ -1,0 +1,271 @@
+{
+  "name": "@iconify-react/esoteric",
+  "type": "module",
+  "version": "1.0.0",
+  "homepage": "https://icon-sets.iconify.design/esoteric/",
+  "bugs": "https://github.com/iconify/icons-react/issues",
+  "license": "CC-BY-4.0",
+  "exports": {
+    "./alchemy-philosophers-stone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alchemy-philosophers-stone.jsx"
+    },
+    "./alchemy-salt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alchemy-salt.jsx"
+    },
+    "./alchemy-sulfur": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alchemy-sulfur.jsx"
+    },
+    "./angle-ascendant": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/angle-ascendant.jsx"
+    },
+    "./angle-descendant": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/angle-descendant.jsx"
+    },
+    "./angle-imum-coeli": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/angle-imum-coeli.jsx"
+    },
+    "./angle-midheaven": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/angle-midheaven.jsx"
+    },
+    "./aspect-conjunction": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aspect-conjunction.jsx"
+    },
+    "./aspect-opposition": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aspect-opposition.jsx"
+    },
+    "./aspect-quincunx": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aspect-quincunx.jsx"
+    },
+    "./aspect-quintile": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aspect-quintile.jsx"
+    },
+    "./aspect-semi-sextile": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aspect-semi-sextile.jsx"
+    },
+    "./aspect-semi-square": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aspect-semi-square.jsx"
+    },
+    "./aspect-sesquiquadrate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aspect-sesquiquadrate.jsx"
+    },
+    "./aspect-sextile": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aspect-sextile.jsx"
+    },
+    "./aspect-square": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aspect-square.jsx"
+    },
+    "./aspect-trine": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aspect-trine.jsx"
+    },
+    "./asteroid-ceres": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/asteroid-ceres.jsx"
+    },
+    "./asteroid-juno": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/asteroid-juno.jsx"
+    },
+    "./asteroid-pallas": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/asteroid-pallas.jsx"
+    },
+    "./asteroid-vesta": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/asteroid-vesta.jsx"
+    },
+    "./element-air": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/element-air.jsx"
+    },
+    "./element-earth": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/element-earth.jsx"
+    },
+    "./element-fire": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/element-fire.jsx"
+    },
+    "./element-water": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/element-water.jsx"
+    },
+    "./planet-earth": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/planet-earth.jsx"
+    },
+    "./planet-jupiter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/planet-jupiter.jsx"
+    },
+    "./planet-mars": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/planet-mars.jsx"
+    },
+    "./planet-mercury": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/planet-mercury.jsx"
+    },
+    "./planet-moon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/planet-moon.jsx"
+    },
+    "./planet-neptune": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/planet-neptune.jsx"
+    },
+    "./planet-pluto": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/planet-pluto.jsx"
+    },
+    "./planet-saturn": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/planet-saturn.jsx"
+    },
+    "./planet-sun": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/planet-sun.jsx"
+    },
+    "./planet-uranus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/planet-uranus.jsx"
+    },
+    "./planet-venus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/planet-venus.jsx"
+    },
+    "./point-chiron": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/point-chiron.jsx"
+    },
+    "./point-lilith": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/point-lilith.jsx"
+    },
+    "./point-north-node": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/point-north-node.jsx"
+    },
+    "./point-part-of-fortune": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/point-part-of-fortune.jsx"
+    },
+    "./point-south-node": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/point-south-node.jsx"
+    },
+    "./point-vertex": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/point-vertex.jsx"
+    },
+    "./retrograde": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/retrograde.jsx"
+    },
+    "./sign-aquarius": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-aquarius.jsx"
+    },
+    "./sign-aries": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-aries.jsx"
+    },
+    "./sign-cancer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-cancer.jsx"
+    },
+    "./sign-capricorn": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-capricorn.jsx"
+    },
+    "./sign-gemini": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-gemini.jsx"
+    },
+    "./sign-leo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-leo.jsx"
+    },
+    "./sign-libra": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-libra.jsx"
+    },
+    "./sign-pisces": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-pisces.jsx"
+    },
+    "./sign-sagittarius": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-sagittarius.jsx"
+    },
+    "./sign-scorpio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-scorpio.jsx"
+    },
+    "./sign-taurus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-taurus.jsx"
+    },
+    "./sign-virgo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-virgo.jsx"
+    },
+    "./trigram-earth": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trigram-earth.jsx"
+    },
+    "./trigram-fire": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trigram-fire.jsx"
+    },
+    "./trigram-heaven": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trigram-heaven.jsx"
+    },
+    "./trigram-lake": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trigram-lake.jsx"
+    },
+    "./trigram-mountain": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trigram-mountain.jsx"
+    },
+    "./trigram-thunder": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trigram-thunder.jsx"
+    },
+    "./trigram-water": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trigram-water.jsx"
+    },
+    "./trigram-wind": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trigram-wind.jsx"
+    },
+    "./yin-yang": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/yin-yang.jsx"
+    },
+    "./*": "./*"
+  },
+  "dependencies": {
+    "@iconify/css-react": "^1.0.1"
+  },
+  "repository": "github:iconify/icons-react#esoteric"
+}

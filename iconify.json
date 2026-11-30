@@ -1,0 +1,31 @@
+{
+	"prefix": "esoteric",
+	"info": {
+		"name": "Esoteric Icons",
+		"total": 64,
+		"author": {
+			"name": "Rosmaryn",
+			"url": "https://github.com/Rosmaryn-Dev/esoteric-icons"
+		},
+		"license": {
+			"title": "CC BY 4.0",
+			"spdx": "CC-BY-4.0",
+			"url": "https://creativecommons.org/licenses/by/4.0/"
+		},
+		"samples": [
+			"planet-sun",
+			"aspect-conjunction",
+			"alchemy-salt",
+			"point-north-node",
+			"aspect-square",
+			"element-water"
+		],
+		"height": 24,
+		"category": "Thematic",
+		"tags": [
+			"Has Padding"
+		],
+		"palette": false
+	},
+	"lastModified": 1796021907
+}

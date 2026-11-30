@@ -10,36 +10,26 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.bh3xxybmj {
-  fill: var(--svg-color--dda85b, #dda85b);
-  d: path("M15.6 7.2H8.4v1.6h2.8v2.8h1.6V8.8h2.8z");
-}
-
-.fg1miyb4x {
-  fill: var(--svg-color--fff, #fff);
-  fill-rule: evenodd;
-  d: path("M17.006 4.8H6.972L4 11.322l8 7.878l8-7.878zM12.8 12.383c2.27-.095 4.002-.588 4.002-1.183c0-.663-2.15-1.2-4.8-1.2s-4.8.537-4.8 1.2c0 .594 1.729 1.088 3.998 1.183V16h1.6z");
+		"content": `<style>.bcahjachw {
+  fill: var(--svg-color--d3b25b, #d3b25b);
+  d: path("M24 0H0v24h24z");
 }
 
 .ft5dv1b6b {
   fill: none;
 }
 
-.mumfproca {
-  fill: var(--svg-color--000, #000);
-  d: path("M24 0H0v24h24z");
+.fv8p36bla {
+  fill: var(--svg-color--fff, #fff);
+  fill-rule: evenodd;
+  d: path("M7.485 5.6H16.7c.22 0 .422.114.532.298l2.685 4.526a.58.58 0 0 1-.1.722l-7.391 7.082a.63.63 0 0 1-.864 0l-7.38-7.073a.58.58 0 0 1-.092-.736l2.87-4.535a.62.62 0 0 1 .524-.284m8.026 2.02v1.27h-2.626v.88c1.844.095 3.227.481 3.238.944v.966c-.01.463-1.394.85-3.238.944v2.16h-1.743v-2.16c-1.844-.094-3.227-.48-3.237-.944v-.966c.01-.463 1.393-.85 3.237-.943v-.88H8.517V7.62zm-3.497 4.34c1.967 0 3.612-.326 4.015-.763c-.342-.37-1.576-.661-3.144-.741v.922a17 17 0 0 1-1.743 0v-.922c-1.567.08-2.802.371-3.143.741c.402.437 2.047.763 4.015.763");
 }
 
 .py7ktqbvf {
   fill: var(--svg-color--fff, #fff);
   d: path("M0 0h24v24H0z");
 }
-
-.r352l6bak {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M12 12c2.43 0 4.4-.358 4.4-.8c0-.441-1.97-.8-4.4-.8s-4.4.358-4.4.8s1.97.8 4.4.8");
-}
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="mumfproca"/><path class="r352l6bak"/><path clip-rule="evenodd" class="fg1miyb4x"/><path class="bh3xxybmj"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="bcahjachw"/><path clip-rule="evenodd" class="fv8p36bla"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
 		"fallback": "token-branded:xaut-background",
 	});
 }

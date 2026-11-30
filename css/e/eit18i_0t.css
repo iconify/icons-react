@@ -1,0 +1,5 @@
+.eit18i_0t {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  d: path("M14 20 A2 2 0 1 0 18 20 A2 2 0 1 0 14 20 Z");
+}

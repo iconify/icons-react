@@ -1,0 +1,5 @@
+.otal_lblj {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M10 11 A2 2 0 1 0 14 11 A2 2 0 1 0 10 11 Z");
+}

@@ -1,0 +1,5 @@
+.r8f_p-b7z {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M2 10 L22 10");
+}

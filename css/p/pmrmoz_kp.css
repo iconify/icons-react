@@ -1,0 +1,8 @@
+.pmrmoz_kp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M7.96 6.72H2.5L7.78 12 2.5 17.28h5.46L13.24 12 7.96 6.72z m8.26 0H10.76L16.04 12l-5.28 5.28h5.46L21.5 12l-5.28-5.28z");
+}

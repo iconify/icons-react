@@ -1,0 +1,5 @@
+.tub1i_bhj {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M10 7v10a5 5 0 0 0 5-5");
+}

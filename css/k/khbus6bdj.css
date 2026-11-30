@@ -1,0 +1,5 @@
+.khbus6bdj {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  d: path("M5 12 A7 7 0 1 0 19 12 A7 7 0 1 0 5 12 Z");
+}

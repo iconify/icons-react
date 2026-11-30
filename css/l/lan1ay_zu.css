@@ -1,0 +1,8 @@
+.lan1ay_zu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M6 4h11.5a.5.5 0 01.387.817L6.114 19.183a.5.5 0 00.387.817H18");
+}

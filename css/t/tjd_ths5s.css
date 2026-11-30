@@ -1,0 +1,5 @@
+.tjd_ths5s {
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--5-25px, 5.25px);
+  d: path("M4 12 A1 1 0 1 0 6 12 A1 1 0 1 0 4 12 Z");
+}

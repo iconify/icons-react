@@ -1,0 +1,8 @@
+.hw7la_bmb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("m6 4 5.765 15.835a.25.25 0 00.47 0L18 4");
+}

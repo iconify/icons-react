@@ -1,0 +1,5 @@
+.mvavqis2m {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M8 3.1V7a4 4 0 0 0 8 0V3.1");
+}

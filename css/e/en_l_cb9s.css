@@ -1,0 +1,5 @@
+.en_l_cb9s {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M10 9.17a3 3 0 1 0 0 5.66");
+}

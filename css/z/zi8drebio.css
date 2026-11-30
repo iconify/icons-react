@@ -1,0 +1,8 @@
+.zi8drebio {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M4.88 2.5C3.56 2.5 2.5 3.56 2.5 4.88v14.25c0 1.32 1.06 2.38 2.38 2.37h14.25c1.32 0 2.38-1.06 2.37-2.37V4.88c0-1.32-1.06-2.38-2.37-2.38Zm3.32 5.7h6.84c0.42 0 0.76 0.34 0.76 0.76v2.58c0 0.42-0.34 0.76-0.76 0.76h-0.76v0.61h1.52V15.8h-3.5v-2.28h-0.6v2.28H8.2Zm2.89 2.89v0.61h1.82v-0.61z");
+}

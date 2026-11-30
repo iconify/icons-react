@@ -1,0 +1,8 @@
+.s4o7-hbay {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M6.66 2.5v4.16h10.68v10.68H21.5V8.44L15.56 2.5Zm10.68 14.84H6.66V6.66H2.5V15.56L8.44 21.5h8.9Z");
+}

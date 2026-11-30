@@ -1,0 +1,8 @@
+.l3pliybtv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M2 16s9-15 20-4C11 23 2 8 2 8");
+}

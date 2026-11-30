@@ -1,0 +1,5 @@
+.bf3fu2b5z {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M8 12v-2a4 4 0 0 1 8 0v2");
+}

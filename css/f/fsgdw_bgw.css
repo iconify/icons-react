@@ -1,0 +1,5 @@
+.fsgdw_bgw {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  d: path("M4 12 A8 8 0 1 0 20 12 A8 8 0 1 0 4 12 Z");
+}

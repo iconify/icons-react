@@ -1,0 +1,8 @@
+.tfsp-thgl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M3.77 2.5V21.5L20.23 12 3.77 2.5M7.06 8.2L10.46 10.16 7.06 12.13V8.2M12.44 11.3L13.65 12 7.06 15.8V14.41L12.44 11.3Z");
+}

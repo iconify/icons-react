@@ -1,0 +1,8 @@
+.fi7nisbvs {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M9.63 21.32V13.94l-6 1.78Zm0-10.98L3.22 5.53l0.4 9.92 6.01-1.78ZM10.08 21.5l9.78-4.07-6.56-4.58-3.22 0.96ZM20.78 7.1l-7.33 2.26v3.28l6.52 4.55ZM10.08 10.4v3.14l3.11-0.93v-3.17Zm-0.18-0.41l3.29-1.02V2.5L3.47 5.17ZM20.48 6.73L13.45 2.54v6.35Z");
+}

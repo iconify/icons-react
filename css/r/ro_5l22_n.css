@@ -1,0 +1,5 @@
+.ro_5l22_n {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M19 17h-9a1 1 0 00-1 1v3");
+}

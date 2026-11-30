@@ -1,0 +1,8 @@
+.osmovobxr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M2.75 2.75 L9.25 9.25 M9.25 2.75 L2.75 9.25");
+}

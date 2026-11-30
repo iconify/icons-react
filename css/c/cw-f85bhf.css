@@ -1,0 +1,5 @@
+.cw-f85bhf {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M14 14a2 2 0 0 0 2-2V8h-2");
+}

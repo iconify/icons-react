@@ -1,0 +1,8 @@
+.itc_svbdr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M12 2.5L8.73 9.2l8.99 5.04zM7.75 11.22L2.73 21.5l14.88-6.14z m10.96 5.03l-4.69 2.69L21.27 21.5Z");
+}

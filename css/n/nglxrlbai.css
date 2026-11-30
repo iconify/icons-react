@@ -1,0 +1,5 @@
+.nglxrlbai {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M15 22V11a1 1 0 00-1-1h-4a1 1 0 00-1 1v11");
+}

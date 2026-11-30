@@ -1,0 +1,5 @@
+.qw9th2zmc {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M9 11 A3 2 0 1 0 15 11 A3 2 0 1 0 9 11 Z");
+}

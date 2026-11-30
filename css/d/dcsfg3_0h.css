@@ -1,0 +1,5 @@
+.dcsfg3_0h {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M7.41 20.546v-4a1 1 0 011-1h2a1 1 0 011 1v4");
+}

@@ -1,0 +1,5 @@
+.enat0xbgs {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--3-246px, 3.246px);
+  d: path("M6 12h8a4 4 0 000-8H7a1 1 0 00-1 1v15");
+}

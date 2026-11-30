@@ -1,0 +1,5 @@
+.enq9x1b8s {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  d: path("M18 9 A2 2 0 1 0 22 9 A2 2 0 1 0 18 9 Z");
+}

@@ -1,0 +1,8 @@
+.rga8anbpk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M12 2.5C6.75 2.5 2.5 6.75 2.5 12s4.25 9.5 9.5 9.5 9.5-4.25 9.5-9.5S17.25 2.5 12 2.5z m1.1 14.68l-0.19-2.98-1.89-1.27 0.12 4.06-3.42 0.12-0.14-10.62L10.81 6.44l0.07 4.23 1.76-1.27 0.08-2.99 3.5 0.22-0.28 3.63-2.06 1.28 2.11 0.93 0.72 4.5-3.61 0.21z");
+}

@@ -1,0 +1,5 @@
+.uqmsslcsd {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M10 8.5 A2.5 2.5 0 1 0 15 8.5 A2.5 2.5 0 1 0 10 8.5 Z");
+}

@@ -1,0 +1,8 @@
+.jcd4_tbjh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M5.67 19.13L18.33 19.13 10.42 21.5zM5.67 18.33L10.42 17.54 10.42 8.83zM11.21 17.54L18.33 18.33 11.21 2.5z");
+}

@@ -1,0 +1,5 @@
+.ud0-s17wu {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M10 8 A2 2 0 1 0 14 8 A2 2 0 1 0 10 8 Z");
+}

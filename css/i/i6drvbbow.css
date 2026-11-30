@@ -1,0 +1,8 @@
+.i6drvbbow {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M2.5 21.5H21.5V2.5H2.5V4.44H19.56V19.56H4.44V2.5H2.5Z");
+}

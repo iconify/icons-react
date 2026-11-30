@@ -1,0 +1,5 @@
+.xdsz1xbud {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("m16 13-3.5 3.5-2-2L8 17");
+}

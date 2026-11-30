@@ -1,0 +1,8 @@
+.edgh1u02t {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M12 20 C 12 20 3.5 15.2 3.5 9.2 A4.7 4.7 0 0 1 12 6.6 A4.7 4.7 0 0 1 20.5 9.2 C 20.5 15.2 12 20 12 20 Z");
+}

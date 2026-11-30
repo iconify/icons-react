@@ -1,0 +1,8 @@
+.u929pacze {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M19.7 14.83v0.82c0 1.39-1.1 2.52-2.45 2.52h-0.72L13.3 21.5v-3.33H6.75c-1.35 0-2.45-1.13-2.45-2.52v-0.82h15.4zM4.3 10.78h15.3v3.15H4.3v-3.15z m0-4.07h15.3v3.15H4.3V6.71zM17.21 2.5c1.33 0 2.39 1.12 2.39 2.52v0.81H4.3V5.02C4.3 3.63 5.41 2.5 6.76 2.5h10.45z");
+}

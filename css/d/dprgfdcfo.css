@@ -1,0 +1,5 @@
+.dprgfdcfo {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M13.5 2a34.5 34.5 0 010 20");
+}

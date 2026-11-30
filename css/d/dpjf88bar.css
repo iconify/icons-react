@@ -1,0 +1,5 @@
+.dpjf88bar {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M12.75 7.09a3 3 0 0 1 2.16 2.16");
+}

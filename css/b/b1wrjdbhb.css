@@ -1,0 +1,5 @@
+.b1wrjdbhb {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  d: path("M14 6 A4 4 0 1 0 22 6 A4 4 0 1 0 14 6 Z");
+}

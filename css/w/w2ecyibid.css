@@ -1,0 +1,5 @@
+.w2ecyibid {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M19 9h-3a1 1 0 00-1 1v3");
+}

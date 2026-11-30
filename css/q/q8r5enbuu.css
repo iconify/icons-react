@@ -1,0 +1,5 @@
+.q8r5enbuu {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6");
+}

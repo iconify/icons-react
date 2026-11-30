@@ -1,0 +1,5 @@
+.bvpucrbbo {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M13.33 13H8a1 1 0 00-1 1v7");
+}

@@ -1,0 +1,8 @@
+.d11i84beg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M4 12 A8 8 0 1 0 20 12 A8 8 0 1 0 4 12 Z");
+}

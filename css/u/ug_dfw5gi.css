@@ -1,0 +1,5 @@
+.ug_dfw5gi {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  d: path("M16 20 A2 2 0 1 0 20 20 A2 2 0 1 0 16 20 Z");
+}

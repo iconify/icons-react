@@ -1,0 +1,5 @@
+.bijo83g6g {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7");
+}

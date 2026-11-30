@@ -1,0 +1,5 @@
+.rm_p__w5f {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--3-246px, 3.246px);
+  d: path("M19 6.708a8 8 0 10-.526 11.126c.355-.333.526-.811.526-1.299V13a1 1 0 00-1-1h-4");
+}

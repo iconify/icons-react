@@ -1,0 +1,5 @@
+.w1i-q-bye {
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--6-75px, 6.75px);
+  d: path("M19.5 10.5 V13.5");
+}

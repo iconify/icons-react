@@ -1,0 +1,5 @@
+.hm07-9hta {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M13 17v-6H7");
+}

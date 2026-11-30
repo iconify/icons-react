@@ -1,0 +1,8 @@
+.cuofedb9k {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M2.5 2.5v19h19V2.5H8.84Zm2.72 2.72h3.59l0.03 0.01 3.59 3.6h2.4l-3.62-3.61h7.58v7.57l-0.63-0.62-2.99-3v2.4l1.8 1.79 1.79 1.8 0.03 0.03v3.59h-3.6l-0.02-0.01-1.8-1.81-1.8-1.8H9.17l3 3 0.62 0.62H5.22v-7.57l3.62 3.62v-2.4l-3.61-3.6-0.01-0.02Z");
+}

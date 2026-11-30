@@ -1,0 +1,5 @@
+.xl_vd7-ag {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M16 16.5 A0.5 0.5 0 1 0 17 16.5 A0.5 0.5 0 1 0 16 16.5 Z");
+}

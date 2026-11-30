@@ -1,0 +1,5 @@
+.s9klsjtid {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M9 13 A3 3 0 1 0 15 13 A3 3 0 1 0 9 13 Z");
+}

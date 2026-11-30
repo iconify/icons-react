@@ -1,0 +1,8 @@
+.wpaz_gsnu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M2.5 16.41h3.36l-1.04 3.15H2.5z m0-5.98h5.34l-1.04 3.14H2.5z m0-5.99h7.32L8.78 7.59H2.5z m10.64 0H21.5v3.15H12.1zM10.12 13.57l1.04-3.14H21.5v3.14zM9.18 16.41H21.5v3.15H8.14Z");
+}

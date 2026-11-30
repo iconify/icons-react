@@ -1,0 +1,5 @@
+.xel1hybhc {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M7 8 H13 A1 1 0 0 1 14 9 V14 A1 1 0 0 1 13 15 H7 A1 1 0 0 1 6 14 V9 A1 1 0 0 1 7 8 Z");
+}

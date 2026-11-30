@@ -1,0 +1,5 @@
+.vkbdprb9f {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  d: path("M9 2h6a1 1 0 0 1 1 1v3l2.461 2.633A2 2 0 0 1 19 10v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V10a2 2 0 0 1 .539-1.367L8 6V3a1 1 0 0 1 1-1Z");
+}

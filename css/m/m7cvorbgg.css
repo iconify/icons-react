@@ -1,0 +1,8 @@
+.m7cvorbgg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M19.92 21.5H4.08V2.5h15.84zM15.96 6.3H8.04v11.4h7.92z");
+}

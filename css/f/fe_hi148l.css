@@ -1,0 +1,5 @@
+.fe_hi148l {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("m17 8 1.53-1.53");
+}

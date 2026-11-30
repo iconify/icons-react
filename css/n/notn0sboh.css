@@ -1,0 +1,5 @@
+.notn0sboh {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--3-246px, 3.246px);
+  d: path("M17 4v11a5 5 0 01-10 0");
+}

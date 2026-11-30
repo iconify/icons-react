@@ -1,0 +1,8 @@
+.eqjebsbty {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M8.14 11.27a0.54 0.54 0 0 0-0.92 0.1L2.56 20.69a0.56 0.56 0 0 0 0.5 0.8h6.48a0.54 0.54 0 0 0 0.5-0.31c1.4-2.89 0.55-7.29-1.9-9.91zM11.55 2.81a12.28 12.28 0 0 0-0.72 12.12l3.13 6.26a0.56 0.56 0 0 0 0.5 0.3h6.48a0.56 0.56 0 0 0 0.5-0.8L12.5 2.8a0.53 0.53 0 0 0-0.95 0.01z");
+}

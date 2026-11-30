@@ -1,0 +1,8 @@
+.lw6f1mmli {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M11.32 16.41a4.41 4.41 0 1 1-8.82 0 4.41 4.41 0 1 1 8.82 0z m5.09-8.82a4.41 4.41 0 1 1-8.82 0 4.41 4.41 0 1 1 8.82 0zM21.5 16.41a4.41 4.41 0 1 1-8.82 0 4.41 4.41 0 1 1 8.82 0z");
+}

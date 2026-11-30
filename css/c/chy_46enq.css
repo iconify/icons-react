@@ -1,0 +1,8 @@
+.chy_46enq {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M5.37 2.5v19H18.63V2.5zM16.43 19.29H7.58V10.89h6.19V7.8h2.65v11.49z m-6.2-6.18h3.54v3.97H10.23z");
+}

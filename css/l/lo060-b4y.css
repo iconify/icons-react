@@ -1,0 +1,5 @@
+.lo060-b4y {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M7 3.3a1 1 0 1 1 5 8.6 1 1 0 1 0 5 8.6");
+}

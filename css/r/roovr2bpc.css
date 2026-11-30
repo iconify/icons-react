@@ -1,0 +1,5 @@
+.roovr2bpc {
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--5-25px, 5.25px);
+  d: path("M20 10.536a4 4 0 011.533 5.34");
+}

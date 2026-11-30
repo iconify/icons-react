@@ -1,0 +1,5 @@
+.rmr_30b9g {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M7 15.5 A1.5 1.5 0 1 0 10 15.5 A1.5 1.5 0 1 0 7 15.5 Z");
+}

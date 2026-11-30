@@ -1,0 +1,8 @@
+.grzjwreux {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M10.51 5.74L5.84 8.44v10.36L3.03 17.18V6.81L10.51 2.5v3.24z m2.98 10.59l2.81-1.63V4.12L13.49 2.5v8.25h-2.98v-3.08L7.69 9.3v10.57l2.82 1.63V13.27h2.98v3.06zM18.16 5.2V15.56l-4.67 2.7V21.5l7.48-4.31V6.82l-2.81-1.62z");
+}

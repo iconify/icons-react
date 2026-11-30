@@ -1,0 +1,5 @@
+.mng4-vboa {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M4.5 18.5c2-5 5-2 7-7s5-2 7-7");
+}

@@ -1,0 +1,5 @@
+.tc2clpbyf {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M9.25 12 A2.75 2.75 0 1 0 14.75 12 A2.75 2.75 0 1 0 9.25 12 Z");
+}

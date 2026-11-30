@@ -1,0 +1,32 @@
+{
+	"prefix": "kineticons",
+	"info": {
+		"name": "Kineticons",
+		"total": 8550,
+		"author": {
+			"name": "Waseem Anjum",
+			"url": "https://github.com/fabwaseem/kineticons"
+		},
+		"license": {
+			"title": "MIT",
+			"spdx": "MIT",
+			"url": "https://github.com/fabwaseem/kineticons/blob/main/LICENSE"
+		},
+		"samples": [
+			"activity-duotone",
+			"bluetooth",
+			"shovel-duotone",
+			"stackblitz-logo-filled",
+			"mountain",
+			"vercel-logo-filled"
+		],
+		"height": 24,
+		"category": "UI 24px",
+		"tags": [
+			"Has Padding",
+			"Uses Stroke"
+		],
+		"palette": false
+	},
+	"lastModified": 1795936507
+}

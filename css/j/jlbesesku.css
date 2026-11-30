@@ -1,0 +1,5 @@
+.jlbesesku {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  d: path("M12 2A10 10 0 1 1 2 12Z");
+}

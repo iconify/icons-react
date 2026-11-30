@@ -1,0 +1,5 @@
+.xs3in9bbn {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("m14.28 14-4.56 8");
+}

@@ -1,0 +1,5 @@
+.wnnyisb1t {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M10 10 H14 A2 2 0 0 1 16 12 V16 A2 2 0 0 1 14 18 H10 A2 2 0 0 1 8 16 V12 A2 2 0 0 1 10 10 Z");
+}

@@ -1,0 +1,5 @@
+.bs3dxfiog {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M8 12.5 A3.5 3.5 0 1 0 15 12.5 A3.5 3.5 0 1 0 8 12.5 Z");
+}

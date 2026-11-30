@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide",
   "type": "module",
-  "version": "1.0.68",
+  "version": "1.0.69",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -694,9 +694,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/barrel.jsx"
     },
+    "./baseball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/baseball.jsx"
+    },
     "./baseline": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/baseline.jsx"
+    },
+    "./basketball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/basketball.jsx"
     },
     "./bath": {
       "types": "./types/hqrkovbr.d.ts",
@@ -729,6 +737,10 @@
     "./battery-plus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/battery-plus.jsx"
+    },
+    "./beach-ball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beach-ball.jsx"
     },
     "./beaker": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1077,6 +1089,10 @@
     "./bowl-chopsticks": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bowl-chopsticks.jsx"
+    },
+    "./bowling": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bowling.jsx"
     },
     "./box": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3630,6 +3646,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folders.jsx"
     },
+    "./football": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/football.jsx"
+    },
+    "./football-helmet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/football-helmet.jsx"
+    },
     "./footprints": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/footprints.jsx"
@@ -3877,6 +3901,10 @@
     "./goal": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/goal.jsx"
+    },
+    "./golf-ball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/golf-ball.jsx"
     },
     "./gpu": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4233,6 +4261,10 @@
     "./ice-cream-cone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ice-cream-cone.jsx"
+    },
+    "./ice-skate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ice-skate.jsx"
     },
     "./id-card": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6882,6 +6914,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shuffle.jsx"
     },
+    "./shuttlecock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shuttlecock.jsx"
+    },
     "./sigma": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sigma.jsx"
@@ -7902,6 +7938,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table-rows-split.jsx"
     },
+    "./table-tennis": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-tennis.jsx"
+    },
     "./tablet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tablet.jsx"
@@ -7961,6 +8001,10 @@
     "./telescope": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/telescope.jsx"
+    },
+    "./tennis-ball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tennis-ball.jsx"
     },
     "./tent": {
       "types": "./types/hqrkovbr.d.ts",

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/w/wakluybgk.css';
+import '../../css/r/rlxixzbtj.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="wakluybgk"/>`,
+		"content": `<path class="rlxixzbtj"/>`,
 		"fallback": "lucide:rugby-ball",
 	});
 }

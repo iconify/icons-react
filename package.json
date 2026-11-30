@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/material-icon-theme",
   "type": "module",
-  "version": "1.0.27",
+  "version": "1.0.28",
   "homepage": "https://icon-sets.iconify.design/material-icon-theme/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -4049,6 +4049,10 @@
     "./rust": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rust.jsx"
+    },
+    "./safetensors": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/safetensors.jsx"
     },
     "./salesforce": {
       "types": "./types/hqrkovbr.d.ts",

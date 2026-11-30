@@ -1,0 +1,7 @@
+.bz-juccva {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.498 15.758A14.5 14.5 0 0 1 12 22A10 10 0 0 1 9.5 2.316M17 5.5v1.7l1 .625M2 12h7.5");
+}

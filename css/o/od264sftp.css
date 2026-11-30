@@ -1,0 +1,7 @@
+.od264sftp {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17 22a4 4 0 0 1-.848-7.91c2.723-.587 3.621-.885 4.568-1.996a.25.25 0 0 1 .346-.045a.25.25 0 0 1 .08.098c.46 1.067.853 2.459.853 4.353c0 3-2.239 5.5-5 5.5");
+}

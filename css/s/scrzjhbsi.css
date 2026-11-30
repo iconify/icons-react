@@ -1,0 +1,7 @@
+.scrzjhbsi {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-385px, 1.385px);
+  d: path("M9.5 5H11V11H9.5");
+}

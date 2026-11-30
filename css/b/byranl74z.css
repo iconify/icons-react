@@ -1,0 +1,7 @@
+.byranl74z {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M1 9.75C1 8.507 2.007 7.5 3.25 7.5L12.75 7.5C13.993 7.5 15 8.507 15 9.75L15 9.75C15 10.993 13.993 12 12.75 12L3.25 12C2.007 12 1 10.993 1 9.75Z");
+}

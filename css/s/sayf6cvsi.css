@@ -1,0 +1,7 @@
+.sayf6cvsi {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 11.5A2.5 2.5 0 1 1 9 11.5A2.5 2.5 0 1 1 4 11.5Z");
+}

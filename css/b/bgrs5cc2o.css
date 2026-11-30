@@ -1,0 +1,6 @@
+.bgrs5cc2o {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M8 9.5V16");
+}

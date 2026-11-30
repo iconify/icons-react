@@ -1,0 +1,7 @@
+.lrnnc-bfx {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M1.068 7.638A6.096 6.096 0 0 1 12.432 7.638A1 1 0 0 1 12.432 8.362A6.096 6.096 0 0 1 1.068 8.362A1 1 0 0 1 1.068 7.638Z");
+}

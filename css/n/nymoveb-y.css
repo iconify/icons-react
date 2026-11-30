@@ -1,0 +1,8 @@
+.nymoveb-y {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 7H7.5A1.75 1.75 0 1 0 5.75 5.25");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

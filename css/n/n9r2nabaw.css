@@ -1,0 +1,7 @@
+.n9r2nabaw {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-25px, 1.25px);
+  d: path("M9.714 6.5A1.5 1.5 0 1 0 8 8A1.5 1.5 0 1 1 6.286 9.5");
+}

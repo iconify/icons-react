@@ -1,0 +1,7 @@
+.o9moeitdv {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M1 8.367C1 7.888 1.388 7.5 1.867 7.5L14.133 7.5C14.612 7.5 15 7.888 15 8.367L15 8.367C15 11.478 12.478 14 9.367 14L6.633 14C3.522 14 1 11.478 1 8.367Z");
+}

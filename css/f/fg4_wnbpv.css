@@ -1,0 +1,5 @@
+.fg4_wnbpv {
+  fill: currentColor;
+  d: path("M4 9.75L12 9.75L12 11L4 11ZM4 12L12 12L12 13.25L4 13.25Z");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

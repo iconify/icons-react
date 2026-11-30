@@ -1,0 +1,8 @@
+.vm5lal0sm {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M3 6.5V5A2 2 0 0 1 5 3H6.5");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

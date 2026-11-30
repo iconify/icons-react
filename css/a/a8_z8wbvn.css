@@ -1,0 +1,7 @@
+.a8_z8wbvn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M4.25 6.25L2.5 8L4.25 9.75M7 8H14");
+}

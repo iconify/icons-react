@@ -1,0 +1,7 @@
+.knslg3b3p {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-154px, 1.154px);
+  d: path("M8 7.125V8M3.667 8.875V8H12.333V8.875M8 8V8.875");
+}

@@ -1,0 +1,7 @@
+.q81-peb3x {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-154px, 1.154px);
+  d: path("M4.75 5.75L6.25 4.75V11.25");
+}

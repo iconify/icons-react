@@ -1,0 +1,7 @@
+.uvj-glbmb {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.152 6.992A5.375 5.375 0 0 1 10.848 6.992");
+}

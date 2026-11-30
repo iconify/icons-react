@@ -1,0 +1,7 @@
+.din3lkb_u {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M4 9.357C4 7.227 5.727 5.5 7.857 5.5L10.143 5.5C12.273 5.5 14 7.227 14 9.357L14 9.357C14 9.712 13.712 10 13.357 10L4.643 10C4.288 10 4 9.712 4 9.357Z");
+}

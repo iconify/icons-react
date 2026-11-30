@@ -1,0 +1,7 @@
+.y7trafb1p {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M4.6 10.687A8.385 8.385 0 0 1 13.375 1.912A0.75 0.75 0 0 1 14.088 2.625A8.385 8.385 0 0 1 5.313 11.4A0.75 0.75 0 0 1 4.6 10.687Z");
+}

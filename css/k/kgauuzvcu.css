@@ -1,0 +1,8 @@
+.kgauuzvcu {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 8A2 2 0 0 1 5 8A2 2 0 0 0 8 8A2 2 0 0 1 11 8A2 2 0 0 0 14 8");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

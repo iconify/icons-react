@@ -1,0 +1,8 @@
+.u41d7g14x {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 8L8 2M6.545 3.279L8 4.5L9.455 3.279M8 8L13.196 5M11.361 4.379L11.031 6.25L12.816 6.9M8 8L13.196 11M12.816 9.1L11.031 9.75L11.361 11.621M8 8L8 14M9.455 12.721L8 11.5L6.545 12.721M8 8L2.804 11M4.639 11.621L4.969 9.75L3.184 9.1M8 8L2.804 5M3.184 6.9L4.969 6.25L4.639 4.379");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

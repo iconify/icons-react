@@ -1,0 +1,6 @@
+.sp0pbacwt {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M8 5L14.062 1.5M10.598 6.5L16.66 10M10.598 9.5L10.598 16.5M8 11L1.938 14.5M5.402 9.5L-0.66 6M5.402 6.5L5.402 -0.5");
+}

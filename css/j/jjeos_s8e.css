@@ -1,0 +1,7 @@
+.jjeos_s8e {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6 8L7.25 9.25L10 6.5");
+}

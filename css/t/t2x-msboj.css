@@ -1,0 +1,7 @@
+.t2x-msboj {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.67 3.58A1.75 1.75 0 1 1 14.17 3.58A1.75 1.75 0 1 1 10.67 3.58Z");
+}

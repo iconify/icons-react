@@ -1,0 +1,7 @@
+.y57swjbbj {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.25 9.25A2.75 2.75 0 1 1 13.75 9.25A2.75 2.75 0 1 1 8.25 9.25Z");
+}

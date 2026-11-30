@@ -1,0 +1,7 @@
+.v87fw11nr {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M12.5 12.5V6A2 2 0 0 0 10.5 4H8.75");
+}

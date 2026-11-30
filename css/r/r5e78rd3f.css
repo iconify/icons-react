@@ -1,0 +1,8 @@
+.r5e78rd3f {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 4A2 2 0 1 1 14 4A2 2 0 1 1 10 4Z");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

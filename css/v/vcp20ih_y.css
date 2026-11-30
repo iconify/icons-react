@@ -1,0 +1,7 @@
+.vcp20ih_y {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M3.5 3.5V10A2 2 0 0 0 5.5 12H7.25");
+}

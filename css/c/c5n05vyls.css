@@ -1,0 +1,7 @@
+.c5n05vyls {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 2L10 2L10 14L6 14Z");
+}

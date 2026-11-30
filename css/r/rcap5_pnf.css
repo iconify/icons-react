@@ -1,0 +1,7 @@
+.rcap5_pnf {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-385px, 1.385px);
+  d: path("M2.767 13.233L5.525 10.475");
+}

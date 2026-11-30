@@ -1,0 +1,7 @@
+.xqen21bkz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11 11.25V9.5A2.5 2.5 0 0 0 8.5 7H5.5");
+}

@@ -1,0 +1,7 @@
+.toqzk8bcs {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 7.5H12.25A2 2 0 0 1 12.25 11.5H9.25");
+}

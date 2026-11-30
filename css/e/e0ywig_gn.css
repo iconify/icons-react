@@ -1,0 +1,7 @@
+.e0ywig_gn {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2.25 11.25A2.25 2.25 0 1 1 6.75 11.25A2.25 2.25 0 1 1 2.25 11.25ZM9.25 11.25A2.25 2.25 0 1 1 13.75 11.25A2.25 2.25 0 1 1 9.25 11.25Z");
+}

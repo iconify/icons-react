@@ -1,0 +1,8 @@
+.o33ocnbct {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.908 3.612A6 6 0 0 0 3.908 12.388M12.092 3.612A6 6 0 0 1 12.092 12.388");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

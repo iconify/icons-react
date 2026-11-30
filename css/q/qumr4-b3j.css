@@ -1,0 +1,7 @@
+.qumr4-b3j {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11.75 4.75H12.25A1 1 0 0 1 13.25 5.75V11.75A1 1 0 0 1 12.25 12.75H11.75");
+}

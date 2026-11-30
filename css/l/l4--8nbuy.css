@@ -1,0 +1,8 @@
+.l4--8nbuy {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13.909 9.042A6 6 0 1 1 12.243 3.757");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

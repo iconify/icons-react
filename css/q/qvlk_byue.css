@@ -1,0 +1,7 @@
+.qvlk_byue {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M1 12.5A1.5 1.5 0 1 1 4 12.5A1.5 1.5 0 1 1 1 12.5ZM12 12.5A1.5 1.5 0 1 1 15 12.5A1.5 1.5 0 1 1 12 12.5Z");
+}

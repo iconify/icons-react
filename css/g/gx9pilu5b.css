@@ -1,0 +1,7 @@
+.gx9pilu5b {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 13.75C2 13.06 2.56 12.5 3.25 12.5L12.75 12.5C13.44 12.5 14 13.06 14 13.75L14 13.75C14 14.44 13.44 15 12.75 15L3.25 15C2.56 15 2 14.44 2 13.75Z");
+}

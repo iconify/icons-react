@@ -1,0 +1,7 @@
+.pxdkrib_b {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-154px, 1.154px);
+  d: path("M9.08 5.84V10.16A1.08 1.08 0 1 0 10.16 9.08H5.84A1.08 1.08 0 1 0 6.92 10.16V5.84A1.08 1.08 0 1 0 5.84 6.92H10.16A1.08 1.08 0 1 0 9.08 5.84");
+}

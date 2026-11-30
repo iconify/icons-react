@@ -1,0 +1,7 @@
+.appnux25d {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M6.5 12.5A1.5 1.5 0 1 1 9.5 12.5A1.5 1.5 0 1 1 6.5 12.5Z");
+}

@@ -1,0 +1,7 @@
+.j1n_b7bmm {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.5 5.75L10.5 10.25L8 12.5V3.5L10.5 5.75L5.5 10.25");
+}

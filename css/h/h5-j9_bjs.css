@@ -1,0 +1,7 @@
+.h5-j9_bjs {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-25px, 1.25px);
+  d: path("M10.75 5.25L5.25 10.75");
+}

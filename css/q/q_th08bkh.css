@@ -1,0 +1,7 @@
+.q_th08bkh {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-385px, 1.385px);
+  d: path("M8 6V2.75M6 4.75L8 2.75L10 4.75");
+}

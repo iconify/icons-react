@@ -1,0 +1,7 @@
+.sd8-l-byi {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-25px, 1.25px);
+  d: path("M7 5.25L8 4.25L9 5.25");
+}

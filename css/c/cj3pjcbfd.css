@@ -1,0 +1,7 @@
+.cj3pjcbfd {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2.5 10.542C2.5 7.757 4.757 5.5 7.542 5.5L8.458 5.5C11.243 5.5 13.5 7.757 13.5 10.542L13.5 10.542C13.5 10.795 13.295 11 13.042 11L2.958 11C2.705 11 2.5 10.795 2.5 10.542Z");
+}

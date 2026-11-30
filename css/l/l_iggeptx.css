@@ -1,0 +1,5 @@
+.l_iggeptx {
+  fill: currentColor;
+  d: path("M2.5 13.5A4.5 4.5 0 1 1 11.5 13.5A4.5 4.5 0 1 1 2.5 13.5Z");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

@@ -1,0 +1,7 @@
+.l01qodmui {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M13 7.39V9.7A2.5 2.5 0 0 1 10.5 12.2H4");
+}

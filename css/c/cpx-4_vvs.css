@@ -1,0 +1,7 @@
+.cpx-4_vvs {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M4 9.5L12 9.5L12 11.3C12 12.415 12 13.121 11.561 13.561C11.121 14 10.415 14 9.3 14L6.7 14C5.585 14 4.879 14 4.439 13.561C4 13.121 4 12.415 4 11.3Z");
+}

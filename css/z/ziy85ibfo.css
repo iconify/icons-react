@@ -1,0 +1,7 @@
+.ziy85ibfo {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-5px, 3.5px);
+  d: path("M2.75 2.75L13.25 13.25");
+}

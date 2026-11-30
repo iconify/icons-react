@@ -1,0 +1,7 @@
+.pubfaw_8s {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3.75 6A4.25 4.25 0 0 1 12.25 6");
+}

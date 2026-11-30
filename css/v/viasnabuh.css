@@ -1,0 +1,7 @@
+.viasnabuh {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M2 13C2 12.448 2.448 12 3 12L13 12C13.552 12 14 12.448 14 13L14 13C14 13.552 13.552 14 13 14L3 14C2.448 14 2 13.552 2 13Z");
+}

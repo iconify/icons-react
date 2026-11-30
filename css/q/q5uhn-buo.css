@@ -1,0 +1,8 @@
+.q5uhn-buo {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M3.5 12.5H6A6.5 6.5 0 0 0 12.5 6V3.5");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

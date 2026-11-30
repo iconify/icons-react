@@ -1,0 +1,5 @@
+.slip-r1ki {
+  fill: currentColor;
+  d: path("M1 6.75A5.75 5.75 0 1 1 12.5 6.75A5.75 5.75 0 1 1 1 6.75Z");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

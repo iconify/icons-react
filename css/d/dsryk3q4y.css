@@ -1,0 +1,8 @@
+.dsryk3q4y {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 4.5V11.5");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

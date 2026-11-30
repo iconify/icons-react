@@ -1,0 +1,8 @@
+.f5n5yu60k {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 3.5H14");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

@@ -1,0 +1,7 @@
+.uexr1xbss {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M1 6.333L15 6.333L15 9.667L1 9.667Z");
+}

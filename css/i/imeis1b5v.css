@@ -1,0 +1,7 @@
+.imeis1b5v {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M8.49 10.495A2.25 2.25 0 1 0 5.505 7.51A3.25 3.25 0 1 0 8.49 10.495Z");
+}

@@ -1,0 +1,7 @@
+.mrt7nablh {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.5 8.5V8A1.5 1.5 0 0 1 9.5 8V8.5");
+}

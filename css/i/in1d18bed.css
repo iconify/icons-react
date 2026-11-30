@@ -1,0 +1,7 @@
+.in1d18bed {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-154px, 1.154px);
+  d: path("M8.5 11.25V4.75H10.75V11.25");
+}

@@ -1,0 +1,7 @@
+.byzkibc2d {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-154px, 1.154px);
+  d: path("M8 6.75L9.5 5");
+}

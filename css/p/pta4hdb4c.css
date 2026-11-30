@@ -1,0 +1,7 @@
+.pta4hdb4c {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-154px, 1.154px);
+  d: path("M5.75 4.75A5.78 5.78 0 0 0 5.75 11.25M10.25 4.75A5.78 5.78 0 0 1 10.25 11.25");
+}

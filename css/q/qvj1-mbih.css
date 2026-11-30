@@ -1,0 +1,7 @@
+.qvj1-mbih {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.25 8.5V7.75A1.75 1.75 0 0 1 9.75 7.75V8.5");
+}

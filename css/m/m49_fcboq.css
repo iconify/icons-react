@@ -1,0 +1,7 @@
+.m49_fcboq {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M3 12.2H3.5L11.9 3.8H12.5");
+}

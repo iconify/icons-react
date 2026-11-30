@@ -1,0 +1,7 @@
+.xvz4-4btt {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-154px, 1.154px);
+  d: path("M6.5 11.25V9.5H4.75");
+}

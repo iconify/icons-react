@@ -1,0 +1,6 @@
+.dm3kfzbrj {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M8 8L1.765 4.4M8 8L14.235 4.4M8 8V16");
+}

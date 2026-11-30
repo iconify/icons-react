@@ -1,0 +1,7 @@
+.msjn1zb5u {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-5px, 3.5px);
+  d: path("M1 8.75A5.25 5.25 0 0 1 6.25 14");
+}

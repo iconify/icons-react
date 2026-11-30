@@ -1,0 +1,8 @@
+.mns41obhm {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M3.75 3.75L12.25 12.25M12.25 3.75L3.75 12.25");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

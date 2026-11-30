@@ -1,0 +1,7 @@
+.qutx04bea {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9.25 6L11.25 8L9.25 10");
+}

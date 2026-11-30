@@ -1,0 +1,7 @@
+.qu67ambws {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.75 3.5V3A1.25 1.25 0 0 1 9.25 3V3.5");
+}

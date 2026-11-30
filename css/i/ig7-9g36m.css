@@ -1,0 +1,7 @@
+.ig7-9g36m {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8 4.375V8.375");
+}

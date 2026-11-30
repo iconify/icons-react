@@ -1,0 +1,7 @@
+.xx3wraczl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-385px, 1.385px);
+  d: path("M5 9.25A3.5 3.5 0 0 1 6.5 5.25");
+}

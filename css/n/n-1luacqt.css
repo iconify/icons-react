@@ -1,0 +1,7 @@
+.n-1luacqt {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M1.9 7.9A1.7 1.7 0 1 1 5.3 7.9A1.7 1.7 0 1 1 1.9 7.9ZM6.3 7.9A1.7 1.7 0 1 1 9.7 7.9A1.7 1.7 0 1 1 6.3 7.9ZM10.7 7.9A1.7 1.7 0 1 1 14.1 7.9A1.7 1.7 0 1 1 10.7 7.9Z");
+}

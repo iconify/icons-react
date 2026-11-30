@@ -1,0 +1,8 @@
+.qtv-mib3t {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 12A2 2 0 1 1 6 12A2 2 0 1 1 2 12Z");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

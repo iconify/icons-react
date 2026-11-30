@@ -1,0 +1,7 @@
+.tfrtoccke {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-385px, 1.385px);
+  d: path("M5 11V10.25A3 3 0 0 1 8 7.25H11");
+}

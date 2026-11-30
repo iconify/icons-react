@@ -1,0 +1,7 @@
+.x-gfmzhel {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M4.75 7V5a3.25 3.25 0 0 1 6.5 0V7");
+}

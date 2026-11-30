@@ -1,0 +1,7 @@
+.h20z-2m-v {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8 5.75V9.75M6 7.75L8 9.75L10 7.75");
+}

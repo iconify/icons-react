@@ -1,0 +1,8 @@
+.wlyviyjcu {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-25px, 1.25px);
+  d: path("M3 13.25H8.5");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

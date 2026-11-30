@@ -1,0 +1,5 @@
+.lsjmy_rme {
+  fill: currentColor;
+  d: path("M8.5 4.25A3.25 3.25 0 1 1 15 4.25A3.25 3.25 0 1 1 8.5 4.25Z");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

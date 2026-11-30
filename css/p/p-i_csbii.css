@@ -1,0 +1,4 @@
+.p-i_csbii {
+  fill: var(--svg-color--000, #000);
+  d: path("M5 8A3 3 0 1 1 11 8A3 3 0 1 1 5 8Z");
+}

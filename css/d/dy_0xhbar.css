@@ -1,0 +1,7 @@
+.dy_0xhbar {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-385px, 1.385px);
+  d: path("M3.25 2.75V6.5H10.25L12 10.75");
+}

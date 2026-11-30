@@ -1,0 +1,7 @@
+.cec-qebtq {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-231px, 3.231px);
+  d: path("M7 10.75V7.65A3.5 3.5 0 0 1 10.5 4.15H11.5");
+}

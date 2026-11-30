@@ -1,0 +1,7 @@
+.z_mg1tbqa {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 12.5H2");
+}

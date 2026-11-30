@@ -1,0 +1,8 @@
+.kt_ptrdfh {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5.75 5H5a3 3 0 0 0 0 6H5.75M10.25 5H11a3 3 0 0 1 0 6H10.25");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

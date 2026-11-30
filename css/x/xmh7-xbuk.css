@@ -1,0 +1,7 @@
+.xmh7-xbuk {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 8C5 6.343 6.343 5 8 5L8 5C9.657 5 11 6.343 11 8L11 12C11 13.657 9.657 15 8 15L8 15C6.343 15 5 13.657 5 12Z");
+}

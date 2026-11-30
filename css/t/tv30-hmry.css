@@ -1,0 +1,5 @@
+.tv30-hmry {
+  fill: currentColor;
+  d: path("M8 7A3.5 3.5 0 1 1 15 7A3.5 3.5 0 1 1 8 7Z");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

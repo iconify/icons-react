@@ -1,0 +1,7 @@
+.ae4_uwb8m {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.51 6.161A3.25 3.25 0 1 0 10.49 6.161M8 4.5V8");
+}

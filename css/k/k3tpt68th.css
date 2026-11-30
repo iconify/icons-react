@@ -1,0 +1,7 @@
+.k3tpt68th {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 8C3 5.791 4.791 4 7 4L9 4C11.209 4 13 5.791 13 8L13 8C13 10.209 11.209 12 9 12L7 12C4.791 12 3 10.209 3 8Z");
+}

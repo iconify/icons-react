@@ -1,0 +1,7 @@
+.pn_e1nb1s {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-154px, 1.154px);
+  d: path("M4.5 8.625V9.5A2 2 0 0 0 6.5 11.5H7.375");
+}

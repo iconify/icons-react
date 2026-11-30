@@ -1,0 +1,7 @@
+.mldgztv1k {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10.75 9.75L9 11.5L10.75 13.25");
+}

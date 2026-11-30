@@ -1,0 +1,7 @@
+.zeuxgd-su {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-25px, 1.25px);
+  d: path("M5.25 9L4.25 8L5.25 7");
+}

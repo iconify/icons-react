@@ -1,0 +1,7 @@
+.xc3s_rj8i {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M1 11.25C1 9.731 2.231 8.5 3.75 8.5L9.75 8.5C11.269 8.5 12.5 9.731 12.5 11.25L12.5 11.25C12.5 12.769 11.269 14 9.75 14L3.75 14C2.231 14 1 12.769 1 11.25ZM2.75 8.5A3.5 3.5 0 1 1 9.75 8.5A3.5 3.5 0 1 1 2.75 8.5Z");
+}

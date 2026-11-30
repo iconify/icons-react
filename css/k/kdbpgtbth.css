@@ -1,0 +1,7 @@
+.kdbpgtbth {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5 6.5V4.75a3 3 0 0 1 6 0V6.5");
+}

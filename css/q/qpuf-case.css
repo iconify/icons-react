@@ -1,0 +1,5 @@
+.qpuf-case {
+  fill: currentColor;
+  d: path("M2 9A6 6 0 1 1 14 9A6 6 0 1 1 2 9Z");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

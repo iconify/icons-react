@@ -1,0 +1,7 @@
+.xl_m36n8g {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 2.5L5.5 2.5L5.5 7.25C5.5 7.443 5.5 7.914 5.207 8.207C4.914 8.5 4.443 8.5 4.25 8.5L4.25 8.5C4.057 8.5 3.586 8.5 3.293 8.207C3 7.914 3 7.443 3 7.25Z");
+}

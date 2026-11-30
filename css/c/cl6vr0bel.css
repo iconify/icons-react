@@ -1,0 +1,7 @@
+.cl6vr0bel {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.75 9.5L7.25 11L10.25 8");
+}

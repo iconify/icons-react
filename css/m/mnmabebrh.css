@@ -1,0 +1,7 @@
+.mnmabebrh {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M4.75 8H11.25M8.5 5.25L11.25 8L8.5 10.75");
+}

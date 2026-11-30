@@ -1,0 +1,5 @@
+.ddswf1b_s {
+  fill: currentColor;
+  d: path("M2 11A3 3 0 1 1 8 11A3 3 0 1 1 2 11Z");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

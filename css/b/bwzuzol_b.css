@@ -1,0 +1,7 @@
+.bwzuzol_b {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-385px, 1.385px);
+  d: path("M9.25 4.75H11.25V6.75");
+}

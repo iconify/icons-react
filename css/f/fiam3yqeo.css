@@ -1,0 +1,7 @@
+.fiam3yqeo {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5.75 7.25A2.25 2.25 0 1 1 10.25 7.25A2.25 2.25 0 1 1 5.75 7.25ZM4.75 11.75A3.25 3.25 0 1 1 11.25 11.75A3.25 3.25 0 1 1 4.75 11.75Z");
+}

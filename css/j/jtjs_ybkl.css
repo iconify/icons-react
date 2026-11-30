@@ -1,0 +1,7 @@
+.jtjs_ybkl {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M11 12.5A1.5 1.5 0 1 1 14 12.5A1.5 1.5 0 1 1 11 12.5Z");
+}

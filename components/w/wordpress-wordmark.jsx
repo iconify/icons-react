@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/y/y2072ym-d.css';
+import '../../css/c/csgqutbdr.css';
 
 const viewBox = {"width":128,"height":128};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="y2072ym-d"/>`,
+		"content": `<path class="csgqutbdr"/>`,
 		"fallback": "devicon-plain:wordpress-wordmark",
 	});
 }

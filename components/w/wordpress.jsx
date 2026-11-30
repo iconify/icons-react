@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/i/ilndq7y4j.css';
+import '../../css/v/vrfb0acpg.css';
 
 const viewBox = {"width":128,"height":128};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="ilndq7y4j"/>`,
+		"content": `<path class="vrfb0acpg"/>`,
 		"fallback": "devicon-plain:wordpress",
 	});
 }

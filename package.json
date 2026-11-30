@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon-plain",
   "type": "module",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -529,6 +529,14 @@
     "./codex": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/codex.jsx"
+    },
+    "./cohere": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cohere.jsx"
+    },
+    "./cohere-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cohere-wordmark.jsx"
     },
     "./confluence": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3401,6 +3409,10 @@
     "./wireguard-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wireguard-wordmark.jsx"
+    },
+    "./wireshark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wireshark.jsx"
     },
     "./wolfram": {
       "types": "./types/hqrkovbr.d.ts",

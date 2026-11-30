@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/s/sbr94kb0h.css';
+import '../../css/b/b65tpqljq.css';
 
 const viewBox = {"width":128,"height":128};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="sbr94kb0h"/>`,
+		"content": `<path class="b65tpqljq"/>`,
 		"fallback": "devicon-plain:vscode-wordmark",
 	});
 }

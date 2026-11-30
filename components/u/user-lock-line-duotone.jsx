@@ -1,0 +1,38 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.b0bda8awi {
+  d: path("M15.3945 18.5421V17.9734C15.3945 17.0313 16.1583 16.2675 17.1005 16.2675C18.0426 16.2675 18.8064 17.0313 18.8064 17.9734V18.5421");
+}
+
+.hntgybcog {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+}
+
+.k4tzicb4y {
+  d: path("M15.9618 21.9541H18.2363C19.0405 21.9541 19.4425 21.9541 19.6924 21.7043C19.9422 21.4544 19.9422 21.0524 19.9422 20.2481C19.9422 19.444 19.9422 19.0419 19.6924 18.7921C19.4425 18.5423 19.0405 18.5423 18.2363 18.5423H15.9618C15.1576 18.5423 14.7555 18.5423 14.5057 18.7921C14.2559 19.0419 14.2559 19.444 14.2559 20.2481C14.2559 21.0524 14.2559 21.4544 14.5057 21.7043C14.7555 21.9541 15.1576 21.9541 15.9618 21.9541Z");
+}
+
+.ovdez_boi {
+  d: path("M11.3374 21.9952C4 21.8852 4 19.9147 4 17.5C4 15.0147 7.5817 13 12 13C13.2824 13 14.4944 13.1697 15.5687 13.4714M16 6C16 8.2091 14.2091 10 12 10C9.7909 10 8 8.2091 8 6C8 3.7909 9.7909 2 12 2C14.2091 2 16 3.7909 16 6Z");
+  opacity: var(--svg-opacity--0-5, 0.5);
+}
+</style><g class="hntgybcog"><path class="ovdez_boi"/><path class="k4tzicb4y"/><path class="b0bda8awi"/></g>`,
+		"fallback": "solar:user-lock-line-duotone",
+	});
+}
+
+export default Component;

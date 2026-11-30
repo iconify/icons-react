@@ -2,7 +2,7 @@
 	"prefix": "solar",
 	"info": {
 		"name": "Solar",
-		"total": 9576,
+		"total": 10152,
 		"author": {
 			"name": "480 Design",
 			"url": "https://www.figma.com/community/file/1166831539721848736"
@@ -29,5 +29,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1795283610
+	"lastModified": 1796023165
 }

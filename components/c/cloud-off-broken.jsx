@@ -10,12 +10,16 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.gyeb1ubcp {
-  d: path("M7.11523 11.6089C7.67963 11.7184 8.20433 11.9374 8.66573 12.2426");
+		"content": `<style>.ayo73pbzj {
+  d: path("M2 2L22 22");
 }
 
-.h2jfsxbsc {
-  d: path("M7.11602 11.6089C6.88692 10.9978 6.76172 10.3369 6.76172 9.6471C6.76172 6.5283 9.32012 4 12.476 4C14.5256 4 16.3231 5.0664 17.3315 6.6683");
+.dhycjvbry {
+  d: path("M8.78906 5.333C9.78436 4.5014 11.0713 4 12.4767 4C15.4164 4 17.8376 6.1937 18.1556 9.015");
+}
+
+.gyeb1ubcp {
+  d: path("M7.11523 11.6089C7.67963 11.7184 8.20433 11.9374 8.66573 12.2426");
 }
 
 .hntgybcog {
@@ -26,22 +30,26 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-.j01vwdklg {
-  d: path("M18.3652 9.09119C18.9667 9.32339 19.5185 9.65339 20.0008 10.0614");
+.jx3pabcua {
+  d: path("M21.9997 14.3529C21.9997 15.5374 21.6307 16.6367 21 17.5447");
 }
 
-.j8e9uqz0a {
-  d: path("M22 14.3529C22 17.4717 19.4416 20 16.2857 20H11");
+.o50xffclf {
+  d: path("M7.11602 11.6089C6.88692 10.9978 6.76172 10.3369 6.76172 9.64708C6.76172 8.80358 6.94882 8.00328 7.28432 7.28448");
 }
 
-.rsrhfac5n {
-  d: path("M22 2L2 22");
+.qe8rke5so {
+  d: path("M7.1162 11.6089C6.8475 11.5567 6.5698 11.5294 6.2857 11.5294C3.9188 11.5294 2 13.4256 2 15.7647C2 18.1038 3.9188 20 6.2857 20H7");
 }
 
-.zgranabys {
-  d: path("M7.1162 11.6089C6.8475 11.5567 6.5698 11.5294 6.2857 11.5294C3.9188 11.5294 2 13.4256 2 15.7647C2 17.4433 2.9881 18.8938 4.4209 19.5791");
+.tlzrceb2a {
+  d: path("M19.2072 19.2072C18.3523 19.7107 17.3532 20 16.2857 20H11");
 }
-</style><g class="hntgybcog"><path class="rsrhfac5n"/><path class="zgranabys"/><path class="j8e9uqz0a"/><path class="j01vwdklg"/><path class="h2jfsxbsc"/><path class="gyeb1ubcp"/></g>`,
+
+.u8p29z1nc {
+  d: path("M19.9999 10.0614C19.4622 9.6065 18.838 9.2485 18.155 9.015C17.5692 8.8147 16.9403 8.7059 16.2856 8.7059C15.6177 8.7059 14.9766 8.8191 14.3809 9.0272");
+}
+</style><g class="hntgybcog"><path class="jx3pabcua"/><path class="tlzrceb2a"/><path class="u8p29z1nc"/><path class="qe8rke5so"/><path class="o50xffclf"/><path class="dhycjvbry"/><path class="gyeb1ubcp"/><path class="ayo73pbzj"/></g>`,
 		"fallback": "solar:cloud-off-broken",
 	});
 }

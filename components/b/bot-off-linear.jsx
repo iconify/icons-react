@@ -1,0 +1,61 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.ayo73pbzj {
+  d: path("M2 2L22 22");
+}
+
+.bao-kfjxk {
+  d: path("M9.5 13.5C9.5 14.0523 9.2761 14.5 9 14.5C8.7239 14.5 8.5 14.0523 8.5 13.5C8.5 12.9477 8.7239 12.5 9 12.5C9.2761 12.5 9.5 12.9477 9.5 13.5Z");
+}
+
+.g0nozo-sp {
+  d: path("M12 5V8.5444");
+}
+
+.hntgybcog {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+}
+
+.jfch48bkc {
+  d: path("M19.9458 12.5732C20.5207 12.6331 20.9393 12.7418 21.268 12.9391C22.0003 13.3784 22.0003 14.0855 22.0003 15.4997C22.0003 16.8114 22.0003 17.5147 21.416 17.9604");
+}
+
+.jk7ym80qt {
+  d: path("M9.0045 9.00452C6.8929 9.02682 5.7173 9.15972 4.9373 9.95192C4.3631 10.5351 4.1406 11.336 4.0545 12.5735C4 13.356 4 14.3131 4 15.5C4 16.6869 4 17.644 4.0545 18.4265C4.1406 19.664 4.3631 20.4649 4.9373 21.0481C5.8745 22 7.383 22 10.4 22H13.6C16.617 22 18.1255 22 19.0627 21.0481C19.3994 20.7061 19.6152 20.2893 19.7534 19.7534");
+}
+
+.k1qu7fbqs {
+  d: path("M19.9984 16.5428C20 16.2163 20 15.8693 20 15.5C20 14.3131 20 13.356 19.9455 12.5735C19.8594 11.336 19.6369 10.5351 19.0627 9.9519C18.1255 9 16.617 9 13.6 9H12.4556");
+}
+
+.oh8jhlb_e {
+  d: path("M13.5 3.5C13.5 4.3284 12.8284 5 12 5C11.1716 5 10.5 4.3284 10.5 3.5C10.5 2.6716 11.1716 2 12 2C12.8284 2 13.5 2.6716 13.5 3.5Z");
+}
+
+.xshic_xpg {
+  d: path("M9 18C9.8504 18.6303 10.8846 19 12 19C13.1154 19 14.1496 18.6303 15 18");
+}
+
+.z3ks8qgry {
+  d: path("M4.0545 18.4262C3.4796 18.3663 3.061 18.2576 2.7322 18.0604C2 17.621 2 16.9139 2 15.4997C2 14.0855 2 13.3784 2.7322 12.9391C3.061 12.7418 3.4796 12.6331 4.0545 12.5732");
+}
+</style><g class="hntgybcog"><path class="jfch48bkc"/><path class="z3ks8qgry"/><path class="jk7ym80qt"/><path class="k1qu7fbqs"/><path class="oh8jhlb_e"/><path class="g0nozo-sp"/><path class="xshic_xpg"/><path class="bao-kfjxk"/><path class="ayo73pbzj"/></g>`,
+		"fallback": "solar:bot-off-linear",
+	});
+}
+
+export default Component;

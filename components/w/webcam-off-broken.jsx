@@ -10,46 +10,46 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.bdz-ljbiy {
-  d: path("M9.6543 17.6507C10.3962 17.8779 11.1839 18.0002 12.0002 18.0002C16.4184 18.0002 20.0002 14.4184 20.0002 10.0002C20.0002 9.18388 19.8779 8.39616 19.6507 7.6543");
+		"content": `<style>.ayo73pbzj {
+  d: path("M2 2L22 22");
 }
 
-.cu1491zmm {
-  d: path("M14.8715 9.12853C14.4981 7.89669 13.3538 7 12 7C10.3431 7 9 8.34315 9 10C9 11.3538 9.8967 12.4981 11.1285 12.8715");
+.f-sdaoblk {
+  d: path("M4.5815 7C4.2065 7.9264 4 8.9391 4 10C4 14.4183 7.5817 18 12 18C13.6983 18 15.2731 17.4708 16.5683 16.5683");
 }
 
-.ipq1z-bjh {
+.hntgybcog {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
+  stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
-}
-
-.iy-m30bpe {
-  d: path("M9 2.58152C9.92643 2.20651 10.9391 2 12 2C14.7199 2 17.1229 3.3574 18.5683 5.43173");
 }
 
 .kva043bzk {
   d: path("M16 22H8");
 }
 
-.o5pqkb2dm {
-  d: path("M7.43173 16.5683C5.3574 15.1229 4 12.7199 4 10C4 8.9391 4.20651 7.92643 4.58152 7");
+.m5w2ovbfh {
+  d: path("M12 18.0029V21.9998");
 }
 
-.rsrhfac5n {
-  d: path("M22 2L2 22");
+.mt8l3kb4u {
+  d: path("M10.7344 7.2791C11.1189 7.1 11.5476 7 11.9997 7C13.6566 7 14.9997 8.3431 14.9997 10C14.9997 10.4521 14.8997 10.8808 14.7206 11.2653");
 }
 
-.t26d7g3rg {
-  d: path("M12 18.0031V22");
+.t_lulnbbx {
+  d: path("M12.8715 12.8714C12.5957 12.955 12.3031 12.9999 12 12.9999C10.3431 12.9999 9 11.6568 9 9.99992C9 9.69682 9.0449 9.40422 9.1285 9.12842");
 }
 
-.v_cyp7bey {
-  stroke-linejoin: round;
+.v6by__nde {
   d: path("M12 4.50098H12.0001");
 }
-</style><g class="ipq1z-bjh"><path class="v_cyp7bey"/><path class="kva043bzk"/><path class="t26d7g3rg"/><path class="cu1491zmm"/><path class="o5pqkb2dm"/><path class="bdz-ljbiy"/><path class="iy-m30bpe"/><path class="rsrhfac5n"/></g>`,
+
+.wavsgyb7l {
+  d: path("M18.3379 14.8823C19.3801 13.5315 20 11.8381 20 10C20 5.5817 16.4183 2 12 2C10.9391 2 9.9264 2.2065 9 2.5815");
+}
+</style><g class="hntgybcog"><path class="v6by__nde"/><path class="kva043bzk"/><path class="m5w2ovbfh"/><path class="t_lulnbbx"/><path class="mt8l3kb4u"/><path class="f-sdaoblk"/><path class="wavsgyb7l"/><path class="ayo73pbzj"/></g>`,
 		"fallback": "solar:webcam-off-broken",
 	});
 }

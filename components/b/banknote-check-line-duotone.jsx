@@ -1,0 +1,34 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.a0-52fblv {
+  d: path("M14.8167 19H9C6.1911 19 4.7866 19 3.7777 18.3259C3.341 18.034 2.966 17.659 2.6741 17.2223C2 16.2134 2 14.8089 2 12C2 9.1911 2 7.7866 2.6741 6.7777C2.966 6.341 3.341 5.966 3.7777 5.6741C4.7866 5 6.1911 5 9 5H15C17.8089 5 19.2134 5 20.2223 5.6741C20.659 5.966 21.034 6.341 21.3259 6.7777C22 7.7866 22 9.1911 22 12L21.9999 12.4M5.5 15V9M18.5 14.3629V9M12 9C13.6569 9 15 10.3431 15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9Z");
+  opacity: var(--svg-opacity--0-5, 0.5);
+}
+
+.hntgybcog {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+}
+
+.o83emk9-q {
+  d: path("M17.5 17.35L19.1 18.95L22 15.55");
+}
+</style><g class="hntgybcog"><path class="a0-52fblv"/><path class="o83emk9-q"/></g>`,
+		"fallback": "solar:banknote-check-line-duotone",
+	});
+}
+
+export default Component;

@@ -30,14 +30,14 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
+.obd2zzbcm {
+  d: path("M20.5355 20.5355C19.0711 22 16.714 22 12 22C7.2859 22 4.9289 22 3.4645 20.5355C2 19.0711 2 16.714 2 12C2 7.28588 2 4.92888 3.4645 3.46448");
+}
+
 .rdo5mkbyq {
   d: path("M5.76758 2.3113C7.21328 2 9.18718 2 12.0007 2C16.7147 2 19.0718 2 20.5362 3.4645C22.0007 4.9289 22.0007 7.2859 22.0007 12C22.0007 14.8135 22.0007 16.7874 21.6893 18.233");
 }
-
-.xymtshear {
-  d: path("M20.5355 20.5354C19.0711 21.9999 16.714 21.9999 12 21.9999C7.2859 21.9999 4.9289 21.9999 3.4645 20.5354C2 19.071 2 16.7139 2 11.9999C2 7.28576 2 4.92876 3.4645 3.46436");
-}
-</style><g class="hntgybcog"><path class="xymtshear"/><path class="rdo5mkbyq"/><path class="b86rpkbpc"/><path class="hjgg1hbjv"/><path class="ayo73pbzj"/></g>`,
+</style><g class="hntgybcog"><path class="obd2zzbcm"/><path class="rdo5mkbyq"/><path class="b86rpkbpc"/><path class="hjgg1hbjv"/><path class="ayo73pbzj"/></g>`,
 		"fallback": "solar:gallery-off-linear",
 	});
 }

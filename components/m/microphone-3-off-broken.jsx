@@ -10,8 +10,8 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.fd641zcer {
-  d: path("M11 8H13");
+		"content": `<style>.ayo73pbzj {
+  d: path("M2 2L22 22");
 }
 
 .hntgybcog {
@@ -22,34 +22,38 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-.iwo-yyb9j {
-  d: path("M10 11H13");
+.iol00db5e {
+  d: path("M17.1358 17.1348C16.7461 17.4614 16.3247 17.7516 15.877 18");
 }
 
-.j-r-_cchv {
-  d: path("M16.9995 10.4561V11.0001C16.9995 13.7615 14.7609 16.0001 11.9995 16.0001C11.8075 16.0001 11.6175 15.9891 11.4785 15.9771");
+.jr6_6u_9y {
+  d: path("M11.4551 8H12.9995");
 }
 
-.jc09h587p {
-  d: path("M8.98633 18.413C9.91633 18.792 10.9333 19 12.0003 19M15.8763 18C18.3353 16.635 20.0003 14.012 20.0003 11V10");
+.jtvt129xl {
+  d: path("M15.0002 15.0001C14.1645 15.6279 13.1257 15.9999 12 15.9999C9.2386 15.9999 7 13.7613 7 10.9999V7.99994C7 7.68694 7.0288 7.38074 7.0838 7.08374");
 }
 
 .obcs1cbgf {
   d: path("M12 19V22");
 }
 
-.rsrhfac5n {
-  d: path("M22 2L2 22");
+.ok2ly6b8s {
+  d: path("M4 10V11C4 15.4183 7.5817 19 12 19");
 }
 
-.rst3o_bug {
-  d: path("M9 15C7.785 14.088 7 12.636 7 11V8C7 5.2386 9.2386 3 12 3C14.448 3 16.486 4.76 16.916 7.084");
+.sp73_fb1w {
+  d: path("M10 11H11");
 }
 
-.viplyobnz {
-  d: path("M4 10V11C4 13.464 5.114 15.667 6.865 17.135");
+.ufdhihbso {
+  d: path("M19.9995 10V11C19.9995 12.5806 19.5411 14.0541 18.75 15.2949");
 }
-</style><g class="hntgybcog"><path class="rsrhfac5n"/><path class="rst3o_bug"/><path class="j-r-_cchv"/><path class="viplyobnz"/><path class="jc09h587p"/><path class="obcs1cbgf"/><path class="fd641zcer"/><path class="iwo-yyb9j"/></g>`,
+
+.yr6s5lanz {
+  d: path("M8.20312 4.7471C9.12012 3.6776 10.4811 3 12.0004 3C14.7618 3 17.0004 5.2386 17.0004 8V11C17.0004 11.7456 16.8372 12.453 16.5446 13.0886");
+}
+</style><g class="hntgybcog"><path class="jtvt129xl"/><path class="yr6s5lanz"/><path class="jr6_6u_9y"/><path class="sp73_fb1w"/><path class="ufdhihbso"/><path class="iol00db5e"/><path class="ok2ly6b8s"/><path class="obcs1cbgf"/><path class="ayo73pbzj"/></g>`,
 		"fallback": "solar:microphone-3-off-broken",
 	});
 }

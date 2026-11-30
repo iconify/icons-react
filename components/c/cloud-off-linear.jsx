@@ -10,12 +10,20 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.gyeb1ubcp {
-  d: path("M7.11523 11.6089C7.67963 11.7184 8.20433 11.9374 8.66573 12.2426");
+		"content": `<style>.ayo73pbzj {
+  d: path("M2 2L22 22");
 }
 
-.h2jfsxbsc {
-  d: path("M7.11602 11.6089C6.88692 10.9978 6.76172 10.3369 6.76172 9.6471C6.76172 6.5283 9.32012 4 12.476 4C14.5256 4 16.3231 5.0664 17.3315 6.6683");
+.dhycjvbry {
+  d: path("M8.78906 5.333C9.78436 4.5014 11.0713 4 12.4767 4C15.4164 4 17.8376 6.1937 18.1556 9.015");
+}
+
+.euxko_brn {
+  d: path("M21.0002 17.5447C21.6309 16.6367 21.9999 15.5374 21.9999 14.3529C21.9999 11.8811 20.3929 9.7802 18.155 9.015C17.5692 8.8147 16.9403 8.7059 16.2856 8.7059C15.6177 8.7059 14.9766 8.8191 14.3809 9.0272");
+}
+
+.gyeb1ubcp {
+  d: path("M7.11523 11.6089C7.67963 11.7184 8.20433 11.9374 8.66573 12.2426");
 }
 
 .hntgybcog {
@@ -26,18 +34,14 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-.kcgnukb2b {
-  d: path("M7.45508 20H16.2852C19.4411 20 21.9995 17.4717 21.9995 14.3529C21.9995 11.9589 20.492 9.91279 18.3639 9.09119");
+.o50xffclf {
+  d: path("M7.11602 11.6089C6.88692 10.9978 6.76172 10.3369 6.76172 9.64708C6.76172 8.80358 6.94882 8.00328 7.28432 7.28448");
 }
 
-.rsrhfac5n {
-  d: path("M22 2L2 22");
+.u8qi4zb4m {
+  d: path("M7.1162 11.6089C6.8475 11.5567 6.5698 11.5294 6.2857 11.5294C3.9188 11.5294 2 13.4256 2 15.7647C2 18.1038 3.9188 20 6.2857 20H16.2857C17.3532 20 18.3523 19.7107 19.2072 19.2072");
 }
-
-.zgranabys {
-  d: path("M7.1162 11.6089C6.8475 11.5567 6.5698 11.5294 6.2857 11.5294C3.9188 11.5294 2 13.4256 2 15.7647C2 17.4433 2.9881 18.8938 4.4209 19.5791");
-}
-</style><g class="hntgybcog"><path class="rsrhfac5n"/><path class="zgranabys"/><path class="kcgnukb2b"/><path class="h2jfsxbsc"/><path class="gyeb1ubcp"/></g>`,
+</style><g class="hntgybcog"><path class="u8qi4zb4m"/><path class="euxko_brn"/><path class="o50xffclf"/><path class="dhycjvbry"/><path class="gyeb1ubcp"/><path class="ayo73pbzj"/></g>`,
 		"fallback": "solar:cloud-off-linear",
 	});
 }

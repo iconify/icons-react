@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon",
   "type": "module",
-  "version": "1.0.29",
+  "version": "1.0.30",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -705,6 +705,14 @@
     "./coffeescript-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/coffeescript-wordmark.jsx"
+    },
+    "./cohere": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cohere.jsx"
+    },
+    "./cohere-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cohere-wordmark.jsx"
     },
     "./composer": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4593,6 +4601,14 @@
     "./wireguard-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wireguard-wordmark.jsx"
+    },
+    "./wireshark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wireshark.jsx"
+    },
+    "./wireshark-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wireshark-wordmark.jsx"
     },
     "./wolfram": {
       "types": "./types/hqrkovbr.d.ts",

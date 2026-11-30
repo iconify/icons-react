@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/r/rwyiyiyoz.css';
+import '../../css/l/lvpuvrb8r.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="rwyiyiyoz"/>`,
+		"content": `<path clip-rule="evenodd" class="lvpuvrb8r"/>`,
 		"fallback": "token:xaut",
 	});
 }

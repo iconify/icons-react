@@ -1,0 +1,5 @@
+.thi2bkbcr {
+  fill: var(--svg-color--fff, #fff);
+  d: path("M121.081 63.259H128v44.232H0l7.042-7.29h33.73l2.718 7.29l2.842-7.29h35.336l2.718 7.29l2.842-7.29h33.853z");
+  opacity: var(--svg-opacity--0-2, 0.2);
+}

@@ -1,8 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/i/io6e_qbnz.css';
+import '../../css/j/j1qz2s_0a.css';
+import '../../css/b/botv2ubel.css';
 
-const viewBox = {"width":24,"height":24};
+const viewBox = {"width":720,"height":720};
 
 /** @param {{width?: string; height?: string;}} */
 function Component({width, height, ...props}) {
@@ -11,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="io6e_qbnz"/>`,
+		"content": `<path class="j1qz2s_0a"/><path class="botv2ubel cls-1"/>`,
 		"fallback": "thesvg:whatsapp",
 	});
 }

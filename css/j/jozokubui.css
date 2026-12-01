@@ -1,0 +1,6 @@
+.jozokubui {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-25, 0.25);
+  fill-rule: evenodd;
+  d: path("M4.67 12.49 Q4.01 14.38 6.01 14.38 L9.22 14.38 Q11.22 14.38 10.56 12.49 L8.28 5.95 Q7.62 4.06 6.96 5.95 Z");
+}

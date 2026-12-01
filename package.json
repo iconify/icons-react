@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/iconaut",
   "type": "module",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "homepage": "https://icon-sets.iconify.design/iconaut/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -7494,6 +7494,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/columns-solid.jsx"
     },
+    "./columns-unbalanced": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/columns-unbalanced.jsx"
+    },
+    "./columns-unbalanced-duo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/columns-unbalanced-duo.jsx"
+    },
+    "./columns-unbalanced-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/columns-unbalanced-duotone.jsx"
+    },
+    "./columns-unbalanced-solid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/columns-unbalanced-solid.jsx"
+    },
     "./comma": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/comma.jsx"
@@ -8933,6 +8949,22 @@
     "./drafting-compass-solid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/drafting-compass-solid.jsx"
+    },
+    "./drawbar-trailer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/drawbar-trailer.jsx"
+    },
+    "./drawbar-trailer-duo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/drawbar-trailer-duo.jsx"
+    },
+    "./drawbar-trailer-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/drawbar-trailer-duotone.jsx"
+    },
+    "./drawbar-trailer-solid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/drawbar-trailer-solid.jsx"
     },
     "./dresser": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21238,6 +21270,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/semaphore-vertical-solid.jsx"
     },
+    "./semi-trailer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/semi-trailer.jsx"
+    },
+    "./semi-trailer-duo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/semi-trailer-duo.jsx"
+    },
+    "./semi-trailer-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/semi-trailer-duotone.jsx"
+    },
+    "./semi-trailer-solid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/semi-trailer-solid.jsx"
+    },
     "./semicircle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/semicircle.jsx"
@@ -21973,6 +22021,22 @@
     "./shuffle-sparkles-solid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shuffle-sparkles-solid.jsx"
+    },
+    "./shuttlecock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shuttlecock.jsx"
+    },
+    "./shuttlecock-duo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shuttlecock-duo.jsx"
+    },
+    "./shuttlecock-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shuttlecock-duotone.jsx"
+    },
+    "./shuttlecock-solid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shuttlecock-solid.jsx"
     },
     "./sidebar": {
       "types": "./types/hqrkovbr.d.ts",
@@ -23746,6 +23810,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sun-rain-solid.jsx"
     },
+    "./sun-snow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sun-snow.jsx"
+    },
+    "./sun-snow-duo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sun-snow-duo.jsx"
+    },
+    "./sun-snow-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sun-snow-duotone.jsx"
+    },
+    "./sun-snow-solid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sun-snow-solid.jsx"
+    },
     "./sun-solid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sun-solid.jsx"
@@ -24406,6 +24486,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-cursor-solid.jsx"
     },
+    "./text-height": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-height.jsx"
+    },
+    "./text-height-duo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-height-duo.jsx"
+    },
+    "./text-height-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-height-duotone.jsx"
+    },
+    "./text-height-solid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-height-solid.jsx"
+    },
     "./text-quote": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-quote.jsx"
@@ -24485,6 +24581,22 @@
     "./text-to-speech-solid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-to-speech-solid.jsx"
+    },
+    "./text-width": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-width.jsx"
+    },
+    "./text-width-duo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-width-duo.jsx"
+    },
+    "./text-width-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-width-duotone.jsx"
+    },
+    "./text-width-solid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-width-solid.jsx"
     },
     "./theater-mask": {
       "types": "./types/hqrkovbr.d.ts",
@@ -25877,6 +25989,22 @@
     "./utensils-solid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/utensils-solid.jsx"
+    },
+    "./utility-trailer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/utility-trailer.jsx"
+    },
+    "./utility-trailer-duo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/utility-trailer-duo.jsx"
+    },
+    "./utility-trailer-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/utility-trailer-duotone.jsx"
+    },
+    "./utility-trailer-solid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/utility-trailer-solid.jsx"
     },
     "./van": {
       "types": "./types/hqrkovbr.d.ts",

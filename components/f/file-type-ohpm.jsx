@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .uumho3jtv {
   stop-color: var(--svg-color--7ac943, #7ac943);
 }
-</style><defs><linearGradient id="SVGiwkXSbzl" x1="-.6" x2="161" y1="66.8" y2="66.8" gradientUnits="userSpaceOnUse"><stop offset="0" class="m3937pbho"/><stop offset=".9" class="uumho3jtv"/></linearGradient></defs><path fill="url(#SVGiwkXSbzl)" transform="translate(2 4.4)scale(.174)" class="rc6ymnums"/>`,
+</style><g transform="translate(.15)scale(.98886)"><defs><linearGradient id="SVGiwkXSbzl" x1="-.6" x2="161" y1="66.8" y2="66.8" gradientUnits="userSpaceOnUse"><stop offset="0" class="m3937pbho"/><stop offset=".9" class="uumho3jtv"/></linearGradient></defs><path fill="url(#SVGiwkXSbzl)" transform="translate(2 4.4)scale(.174)" class="rc6ymnums"/></g>`,
 		"fallback": "vscode-icons:file-type-ohpm",
 	});
 }

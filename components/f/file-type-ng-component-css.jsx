@@ -48,8 +48,8 @@ function Component({width, height, ...props}) {
   d: path("m23.64 28.67l4.09-1.14l.96-10.76h-5.05z");
 }
 
-.lzmzk1bgq {
-  d: path("m222.08 39.192l-8.019 125.92L137.39-.008zm-53.105 162.82l-57.933 33.056l-57.934-33.056l11.783-28.556h92.301zm-57.933-139.34l30.357 73.803H80.684zm-103.1 102.44L.005 39.192L84.695 0z");
+.qvdjvbboh {
+  d: path("m222.08 39.2l-8.02 125.91L137.4 0zM168.98 202l-57.94 33.06L53.11 202l11.78-28.55h92.3zM111.04 62.67l30.36 73.8H80.68zM7.94 165.11L.01 39.2L84.7 0z");
 }
 
 .yagxylmfe {
@@ -61,7 +61,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M23.64 21.33h2.05l.14-1.58h-2.19V18.2h3.88l-.04.42l-.38 4.26h-3.46z");
 }
-</style><defs><linearGradient id="SVGsG9qJbtn"><stop offset="0" class="ho413kbqm"/><stop offset="1" class="e2e82nbve"/></linearGradient><linearGradient id="SVGBu3X2bSJ"><stop offset="0" class="ho413kbqm"/><stop offset="1" class="yagxylmfe"/></linearGradient><clipPath id="SVGqpIVPcCN"><path class="ang0-8bkx"/></clipPath></defs><g clip-path="url(#SVGqpIVPcCN)" transform="translate(2.76 1.986)scale(.11923)"><path fill="url(#SVGsG9qJbtn)" class="lzmzk1bgq"/><path fill="url(#SVGBu3X2bSJ)" class="lzmzk1bgq"/></g><path class="f82dshb-y"/><path class="khha88boi"/><path class="yrz7khooq"/><path class="c-ph7zbxh"/><path class="cy0h4cf2u"/><path class="j_8ynpahf"/>`,
+</style><g transform="translate(0 .21)scale(.98666)"><defs><linearGradient id="SVGsG9qJbtn"><stop offset="0" class="ho413kbqm"/><stop offset="1" class="e2e82nbve"/></linearGradient><linearGradient id="SVGBu3X2bSJ"><stop offset="0" class="ho413kbqm"/><stop offset="1" class="yagxylmfe"/></linearGradient><clipPath id="SVGqpIVPcCN"><path class="ang0-8bkx"/></clipPath></defs><g clip-path="url(#SVGqpIVPcCN)" transform="translate(2.76 1.99)scale(.11923)"><path fill="url(#SVGsG9qJbtn)" class="qvdjvbboh"/><path fill="url(#SVGBu3X2bSJ)" class="qvdjvbboh"/></g><path class="f82dshb-y"/><path class="khha88boi"/><path class="yrz7khooq"/><path class="c-ph7zbxh"/><path class="cy0h4cf2u"/><path class="j_8ynpahf"/></g>`,
 		"fallback": "vscode-icons:file-type-ng-component-css",
 	});
 }

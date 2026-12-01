@@ -42,7 +42,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M14.5 15h4v12h-4zm6 0h1.75v12H20.5z");
 }
-</style><path class="itfaf6d7d"/><rect class="gw3pv5fcu"/><path class="yo9zh7bbx"/><circle class="p5l0i8bez"/><circle class="kfom7cc5r"/>`,
+</style><path class="itfaf6d7d"/><g transform="translate(-1.1 -1.1)"><rect class="gw3pv5fcu"/><path class="yo9zh7bbx"/><circle class="p5l0i8bez"/><circle class="kfom7cc5r"/></g>`,
 		"fallback": "vscode-icons:folder-type-kadence",
 	});
 }

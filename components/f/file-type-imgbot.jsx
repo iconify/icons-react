@@ -42,7 +42,7 @@ function Component({width, height, ...props}) {
   r: 1.41px;
   fill: var(--svg-color--438977, #438977);
 }
-</style><rect class="al7hjwl7p"/><path class="q758ihbbs"/><circle class="sb2as733r"/><path class="p-f69v8fk"/>`,
+</style><g transform="translate(0 .15)scale(.98886)"><rect class="al7hjwl7p"/><path class="q758ihbbs"/><circle class="sb2as733r"/><path class="p-f69v8fk"/></g>`,
 		"fallback": "vscode-icons:file-type-imgbot",
 	});
 }

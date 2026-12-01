@@ -10,8 +10,8 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.e5ta_gb9t {
-  d: path("M127.72 25.57h68.386c11.07 0 20.044 9.273 20.044 20.712v80.413c0 11.439-8.974 20.712-20.044 20.712H98.244z");
+		"content": `<style>.das4z4f7g {
+  d: path("M127.72 25.57h68.39c11.07 0 20.04 9.27 20.04 20.71v80.41c0 11.44-8.97 20.72-20.04 20.72H98.24z");
 }
 
 .ft5dv1b6b {
@@ -22,10 +22,10 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--121212, #121212);
 }
 
-.sh1fbfcly {
-  d: path("M109.96 48.652H54.87c-10.976 0-19.873 9.273-19.873 20.712v80.413c0 11.439 8.898 20.712 19.873 20.712h67.803l2.719-11.335H83.453z");
+.upbllc2ts {
+  d: path("M109.96 48.65H54.87C43.89 48.65 35 57.93 35 69.36v80.42c0 11.44 8.9 20.7 19.87 20.7h67.8l2.72-11.33H83.45z");
 }
-</style><g class="ft5dv1b6b"><g filter="url(#SVGSQhNybkz)" transform="translate(-.594 2.515)scale(.13111)" class="obg7u3o0l"><path class="e5ta_gb9t"/><path class="sh1fbfcly"/></g><defs><filter id="SVGSQhNybkz" width="213.57" height="178.91" x="19.784" y="13.398" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/><feOffset dy="3.043"/><feGaussianBlur stdDeviation="7.608"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0"/><feBlend in2="BackgroundImageFix" result="effect1_dropShadow_8_35"/><feBlend in="SourceGraphic" in2="effect1_dropShadow_8_35" result="shape"/></filter></defs></g>`,
+</style><g transform="translate(.2)scale(.99107)" class="ft5dv1b6b"><g filter="url(#SVGGoakmeTM)" transform="translate(-.6 2.52)scale(.13111)" class="obg7u3o0l"><path class="das4z4f7g"/><path class="upbllc2ts"/></g><defs><filter id="SVGGoakmeTM" width="213.57" height="178.91" x="19.78" y="13.4" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/><feOffset dy="3.04"/><feGaussianBlur stdDeviation="7.61"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0"/><feBlend in2="BackgroundImageFix" result="effect1_dropShadow_8_35"/><feBlend in="SourceGraphic" in2="effect1_dropShadow_8_35" result="shape"/></filter></defs></g>`,
 		"fallback": "vscode-icons:file-type-light-warp",
 	});
 }

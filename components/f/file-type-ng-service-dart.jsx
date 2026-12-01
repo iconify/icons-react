@@ -10,49 +10,49 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.b30s9ft8m {
-  fill: var(--svg-color--66c3fa, #66c3fa);
-  d: path("M23.178 17.69a.56.56 0 0 0-.394.162l-3.7 2.129l3.687 3.674L27.2 28.08l.845-1.517L25 19.274l-1.421-1.415a.56.56 0 0 0-.4-.166Z");
+		"content": `<style>.cg3cflbai {
+  fill: var(--svg-color--173d71, #173d71);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  d: path("m29.24 6.66l-.96 15.01l-9.14-19.69zm-6.33 19.41L16 30.01l-6.9-3.94l1.4-3.4h11zM16 9.46l3.62 8.8h-7.24zM3.7 21.67L2.77 6.66l10.1-4.67z");
 }
 
 .evjdkcb4a {
   stop-color: var(--svg-color--5794e8, #5794e8);
 }
 
-.j3l-ibboq {
-  fill: var(--svg-color--58b6f0, #58b6f0);
-  d: path("m19.1 19.994l3.773 3.76l4.342 4.328l-.315 1.651h-4.892l-1.708-1.74a2.8 2.8 0 0 1-.694-1.555h-.019Z");
-}
-
-.lzmzk1bgq {
-  d: path("m222.08 39.192l-8.019 125.92L137.39-.008zm-53.105 162.82l-57.933 33.056l-57.934-33.056l11.783-28.556h92.301zm-57.933-139.34l30.357 73.803H80.684zm-103.1 102.44L.005 39.192L84.695 0z");
-}
-
-.mhqjgt0vx {
-  fill: var(--svg-color--173d71, #173d71);
-  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
-  d: path("m29.24 6.659l-.957 15.013l-9.141-19.687zm-6.332 19.413L16 30.013l-6.907-3.941l1.405-3.405h11.005zM16 9.458l3.62 8.8h-7.24zM3.708 21.672L2.76 6.66l10.1-4.674z");
+.ftky09bif {
+  fill: var(--svg-color--66c3fa, #66c3fa);
+  d: path("M23.18 17.69a.6.6 0 0 0-.4.16l-3.7 2.13l3.7 3.68l4.42 4.42l.85-1.52L25 19.27l-1.42-1.41a.6.6 0 0 0-.4-.17");
 }
 
 .oe6c2jryq {
   stop-color: var(--svg-color--173d71, #173d71);
 }
 
-.q8t8rrbbl {
-  fill: var(--svg-color--215896, #215896);
-  d: path("m19.094 19.968l-2.136 3.68a.57.57 0 0 0-.163.394a.56.56 0 0 0 .166.4l1.77 1.764l6.921 2.713l1.565-.866l-.043-.043h-.011l-4.343-4.33Z");
-}
-
-.scy3g5kwj {
-  fill: var(--svg-color--fff, #fff);
-  d: path("m29.035 22.675l-1.744-1.7l-.009-.009a3.07 3.07 0 0 0-1.585-.744l-.443-1.061a.3.3 0 0 0-.059-.088l-1.421-1.415a.86.86 0 0 0-.562-.247h-.034a.83.83 0 0 0-.561.218l-3.6 2.071a.275.275 0 0 0-.223.23l-2.062 3.554a.83.83 0 0 0 .028 1.152l1.77 1.763a.3.3 0 0 0 .094.061l.749.294a3.05 3.05 0 0 0 .717 1.42l.009.009l1.709 1.74a.28.28 0 0 0 .2.083H26.9a.276.276 0 0 0 .271-.223l.286-1.491l1.438-.273a.274.274 0 0 0 .224-.27v-4.873a.27.27 0 0 0-.084-.201");
-}
-
-.sewrf2b1j {
+.pl4m74b7b {
   fill: var(--svg-color--235997, #235997);
-  d: path("m19.069 19.974l3.771 3.762l4.341 4.331l1.653-.314V22.88l-1.744-1.7a2.8 2.8 0 0 0-1.56-.693v-.019Z");
+  d: path("m19.07 19.97l3.77 3.77l4.34 4.33l1.65-.32v-4.87l-1.74-1.7a3 3 0 0 0-1.56-.7v-.01Z");
 }
-</style><defs><linearGradient id="SVG8bn92ckU"><stop offset="0" class="evjdkcb4a"/><stop offset="1" class="oe6c2jryq"/></linearGradient></defs><path fill="url(#SVG8bn92ckU)" transform="translate(2.76 1.986)scale(.11923)" class="lzmzk1bgq"/><path class="mhqjgt0vx"/><path class="scy3g5kwj"/><path class="q8t8rrbbl"/><path class="b30s9ft8m"/><path class="sewrf2b1j"/><path class="j3l-ibboq"/>`,
+
+.qvdjvbboh {
+  d: path("m222.08 39.2l-8.02 125.91L137.4 0zM168.98 202l-57.94 33.06L53.11 202l11.78-28.55h92.3zM111.04 62.67l30.36 73.8H80.68zM7.94 165.11L.01 39.2L84.7 0z");
+}
+
+.v0gg97qyp {
+  fill: var(--svg-color--fff, #fff);
+  d: path("m29.04 22.68l-1.75-1.7v-.01a3 3 0 0 0-1.6-.75l-.44-1.06l-.06-.09l-1.42-1.41a1 1 0 0 0-.56-.25h-.03a.8.8 0 0 0-.56.22l-3.6 2.07a.3.3 0 0 0-.23.23l-2.06 3.55a.83.83 0 0 0 .03 1.16l1.77 1.76l.1.06l.74.3a3 3 0 0 0 .72 1.41v.01l1.72 1.74a.3.3 0 0 0 .2.09h4.89a.3.3 0 0 0 .27-.23l.29-1.49l1.43-.27a.3.3 0 0 0 .23-.27v-4.87a.3.3 0 0 0-.09-.2");
+}
+
+.ys1wvda4y {
+  fill: var(--svg-color--58b6f0, #58b6f0);
+  d: path("m19.1 20l3.77 3.75l4.35 4.33l-.32 1.65H22L20.3 28a3 3 0 0 1-.7-1.55h-.01Z");
+}
+
+.z7ndbjq6l {
+  fill: var(--svg-color--215896, #215896);
+  d: path("m19.1 19.97l-2.14 3.68a.6.6 0 0 0-.16.4a.6.6 0 0 0 .16.4l1.77 1.76l6.92 2.7l1.57-.86l-.05-.04l-4.35-4.33Z");
+}
+</style><g transform="translate(0 .21)scale(.98666)"><defs><linearGradient id="SVG8bn92ckU"><stop offset="0" class="evjdkcb4a"/><stop offset="1" class="oe6c2jryq"/></linearGradient></defs><path fill="url(#SVG8bn92ckU)" transform="translate(2.76 1.99)scale(.11923)" class="qvdjvbboh"/><path class="cg3cflbai"/><path class="v0gg97qyp"/><path class="z7ndbjq6l"/><path class="ftky09bif"/><path class="pl4m74b7b"/><path class="ys1wvda4y"/></g>`,
 		"fallback": "vscode-icons:file-type-ng-service-dart",
 	});
 }

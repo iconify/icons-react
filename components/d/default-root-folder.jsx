@@ -10,21 +10,21 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.jxzdurb2m {
-  fill: var(--svg-color--c09553, #c09553);
-  d: path("M19.735 31.25h-5.924l9.794-21.5h5.985z");
+		"content": `<style>.ac5tk8b5g {
+  fill: var(--svg-color--ffeebe, #ffeebe);
+  d: path("M23.77 8.65h5.43l-9.62 21H14.2Z");
 }
 
-.qlahy-byj {
-  fill: var(--svg-color--ffeebe, #ffeebe);
-  d: path("M23.766 10H29.2l-9.625 21H14.2Z");
+.kxlpw-sem {
+  fill: var(--svg-color--c09553, #c09553);
+  d: path("M19.74 29.9H13.8l9.8-21.5h5.98z");
 }
 
 .zghy_mbjo {
   fill: var(--svg-color--c09553, #c09553);
   d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 4.2h-8.2l1.1-2.1h7.1Z");
 }
-</style><path class="zghy_mbjo"/><path class="jxzdurb2m"/><path class="qlahy-byj"/>`,
+</style><path class="zghy_mbjo"/><path class="kxlpw-sem"/><path class="ac5tk8b5g"/>`,
 		"fallback": "vscode-icons:default-root-folder",
 	});
 }

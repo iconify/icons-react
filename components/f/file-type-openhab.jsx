@@ -10,16 +10,16 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.r9n3sj6ek {
+		"content": `<style>.ha2py8-sv {
   fill: var(--svg-color--e64a19, #e64a19);
-  d: path("M3.449 21.989L14.4 11.025l1.6-1.6l1.6 1.6l8.087 8.087l-.012.041l-.16.47l-.181.459l-.2.448l-.224.437l-.2.354L16 12.62L4.613 24.016a13 13 0 0 1-1.164-2.028Z");
+  d: path("m3.56 21.9l10.83-10.85l1.58-1.58l1.58 1.58l8 8l-.01.04l-.16.46l-.18.45l-.2.45l-.22.43l-.2.35l-8.61-8.6L4.7 23.9a13 13 0 0 1-1.15-2.01");
 }
 
-.v00l_85cz {
+.soctsobrl {
   fill: var(--svg-color--b2b2b2, #b2b2b2);
-  d: path("M16 2A14 14 0 1 1 5.431 25.162l.495-.5l.359-.359l.36-.36l.36-.36l.015-.015a11.708 11.708 0 1 0-2.5-5.03l-.78.782l-1.04 1.045A13.994 13.994 0 0 1 16 2");
+  d: path("M15.97 2.13a13.84 13.84 0 1 1-10.45 22.9l.49-.5l.35-.35l.36-.36l.35-.35l.02-.02a11.58 11.58 0 1 0-2.47-4.97l-.77.77l-1.03 1.03A13.84 13.84 0 0 1 15.97 2.12");
 }
-</style><path class="r9n3sj6ek"/><path class="v00l_85cz"/>`,
+</style><path class="ha2py8-sv"/><path class="soctsobrl"/>`,
 		"fallback": "vscode-icons:file-type-openhab",
 	});
 }

@@ -10,9 +10,9 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.csyfxks9z {
-  fill: var(--svg-color--7daad3, #7daad3);
-  d: path("M27.4 5.5h-9.2l-2.1 4.2H4.3v4H.5l3.8 12.8h25.2v-21Zm-7.2 2.1h7.1v2.1h-8.1Zm5.5 6.1H6.6v-1.9h20.8v7.626Z");
+		"content": `<style>.azwpxsbuk {
+  fill: var(--svg-color--ffc107, #ffc107);
+  d: path("m26.75 19.17l-.15.1l-2.42 2.4c-.35.36-.27.28-.2.7q.27 1.7.57 3.4v.12l-.53-.27l-2.8-1.44a.4.4 0 0 0-.38-.01l-1.98 1.02l-1.2.62l-.2.08l.04-.23l.43-2.67l.13-.84a.3.3 0 0 0-.1-.3l-1.24-1.22l-1.32-1.31l-.14-.15l.61-.1l3.2-.5a.2.2 0 0 0 .18-.14l1.04-2.07l.6-1.2l.08-.16l.1.18l1.37 2.67q.16.31.34.61a.3.3 0 0 0 .15.1l2.14.33l1.6.23l.05.02Z");
 }
 
 .fi_zd0r9l {
@@ -29,11 +29,16 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--1976d2, #1976d2);
 }
 
-.lw9ofs1oy {
-  fill: var(--svg-color--ffc107, #ffc107);
-  d: path("M26.745 19.168a1 1 0 0 0-.146.111c-.807.8-1.617 1.591-2.416 2.4c-.352.355-.278.275-.211.689c.184 1.138.382 2.274.574 3.41c0 .03.006.06.011.109c-.188-.095-.364-.181-.538-.27l-2.808-1.442a.37.37 0 0 0-.371-.007c-.659.345-1.32.683-1.981 1.023q-.6.311-1.205.618c-.054.028-.11.051-.185.085c.01-.09.016-.162.027-.233l.435-2.67c.046-.281.085-.563.131-.845a.32.32 0 0 0-.1-.294l-1.241-1.223l-1.321-1.313c-.043-.043-.083-.087-.14-.148l.611-.095q1.594-.254 3.19-.506a.23.23 0 0 0 .186-.136q.52-1.037 1.045-2.07l.593-1.193l.089-.169c.04.071.072.124.1.179q.68 1.338 1.363 2.674q.162.311.344.611a.25.25 0 0 0 .15.1q1.067.168 2.135.325q.802.117 1.6.231a.3.3 0 0 1 .056.017Z");
+.syr0i8bwh {
+  fill: var(--svg-color--7daad3, #7daad3);
+  d: path("M25.7 13.7H.5l3.8 12.8h25.2z");
 }
-</style><path class="csyfxks9z"/><circle class="fi_zd0r9l"/><circle class="gg2gvfbwf"/><path class="lw9ofs1oy"/>`,
+
+.zljywbcka {
+  fill: var(--svg-color--7daad3, #7daad3);
+  d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 18.7H6.6V11.8h20.8Zm0-14.5h-8.2l1.1-2.1h7.1Z");
+}
+</style><path class="zljywbcka"/><path class="syr0i8bwh"/><g transform="translate(-1.1 -1.1)"><circle class="fi_zd0r9l"/><circle class="gg2gvfbwf"/><path class="azwpxsbuk"/></g>`,
 		"fallback": "vscode-icons:folder-type-favicon-opened",
 	});
 }

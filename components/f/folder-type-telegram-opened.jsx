@@ -15,9 +15,9 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
 }
 
-.j4zkc7bbw {
-  fill: var(--svg-color--1a739f, #1a739f);
-  d: path("M27.4 5.5h-9.2l-2.1 4.2H4.3v4H.5l3.8 12.8h25.2v-21Zm-7.2 2.1h7.1v2.1h-8.1Zm5.5 6.1H6.6v-1.9h20.8v7.626Z");
+.e4-79ebtp {
+  fill: var(--svg-color--fff, #fff);
+  d: path("M226.33 494.72q218.64-95.26 291.59-125.6c138.85-57.75 167.7-67.79 186.51-68.12c4.14-.07 13.39.96 19.38 5.82c5.06 4.1 6.45 9.65 7.11 13.54s1.5 12.75.84 19.68c-7.53 79.06-40.08 270.92-56.65 359.48c-7 37.47-20.8 50.03-34.17 51.26c-29.04 2.67-51.08-19.2-79.2-37.63c-44.01-28.84-68.87-46.8-111.59-74.95c-49.37-32.53-17.36-50.41 10.77-79.63c7.36-7.65 135.3-124.01 137.77-134.57c.31-1.32.6-6.24-2.33-8.84c-2.92-2.6-7.23-1.71-10.35-1q-6.62 1.5-210.9 139.4q-29.93 20.55-54.22 20.03c-17.86-.4-52.2-10.1-77.73-18.4c-31.31-10.18-56.2-15.56-54.03-32.84q1.7-13.5 37.2-27.63");
 }
 
 .lmk2kobiz {
@@ -30,15 +30,20 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--229ed9, #229ed9);
 }
 
+.nsiw3wb6u {
+  fill: var(--svg-color--1a739f, #1a739f);
+  d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 18.7H6.6V11.8h20.8Zm0-14.5h-8.2l1.1-2.1h7.1Z");
+}
+
 .od14k4bxt {
   stop-color: var(--svg-color--2aabee, #2aabee);
 }
 
-.q_l6jobnu {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M226.328 494.722q218.64-95.258 291.59-125.6c138.855-57.755 167.707-67.787 186.513-68.118c4.137-.073 13.385.952 19.375 5.813c5.059 4.104 6.45 9.649 7.117 13.54s1.495 12.757.836 19.684c-7.525 79.061-40.084 270.924-56.648 359.474c-7.009 37.47-20.81 50.033-34.17 51.262c-29.036 2.672-51.085-19.189-79.208-37.624c-44.006-28.847-68.867-46.804-111.583-74.953c-49.366-32.531-17.364-50.411 10.77-79.631C468.281 550.92 596.214 434.556 598.69 424c.31-1.32.597-6.241-2.326-8.84c-2.924-2.598-7.239-1.71-10.353-1.003q-6.62 1.503-210.902 139.4q-29.933 20.553-54.223 20.028c-17.853-.386-52.194-10.094-77.723-18.393c-31.313-10.178-56.2-15.56-54.032-32.846q1.692-13.505 37.196-27.624");
+.v5ivq2nxc {
+  fill: var(--svg-color--1a739f, #1a739f);
+  d: path("M25.7 13.7H.5l3.8 12.8h25.2z");
 }
-</style><defs><linearGradient id="SVGde1AEdHM" x1="500" x2="500" y1="0" y2="992.583" gradientUnits="userSpaceOnUse"><stop offset="0%" class="od14k4bxt"/><stop offset="100%" class="n-o4sdbun"/></linearGradient></defs><path class="j4zkc7bbw"/><g transform="translate(11 11)scale(.019)" class="bi12bsetm"><circle fill="url(#SVGde1AEdHM)" class="lmk2kobiz"/><path class="q_l6jobnu"/></g>`,
+</style><defs><linearGradient id="SVGPeOrrenl" x1="500" x2="500" y1="0" y2="992.58" gradientUnits="userSpaceOnUse"><stop offset="0%" class="od14k4bxt"/><stop offset="100%" class="n-o4sdbun"/></linearGradient></defs><path class="nsiw3wb6u"/><path class="v5ivq2nxc"/><g transform="translate(11 11)scale(.019)" class="bi12bsetm"><circle fill="url(#SVGPeOrrenl)" class="lmk2kobiz"/><path class="e4-79ebtp"/></g>`,
 		"fallback": "vscode-icons:folder-type-telegram-opened",
 	});
 }

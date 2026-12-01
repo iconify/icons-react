@@ -10,26 +10,26 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.gb-4qc3cl {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M16.375 16.4v8.144a1.13 1.13 0 0 0 .321.815a1.235 1.235 0 0 0 1.545.155a1.17 1.17 0 0 0 .514-.97v-5.9q2.688 3.218 5.386 6.426a2.12 2.12 0 0 0 1.954.587a1.17 1.17 0 0 0 .939-1.028q.006-4.156 0-8.311a1.186 1.186 0 0 0-2.364 0c0 2-.012 3.991 0 5.987c-1.76-2.074-3.5-4.167-5.248-6.249a2.11 2.11 0 0 0-2-.789a1.184 1.184 0 0 0-1.047 1.133");
-}
-
-.jujtyownd {
+		"content": `<style>.jujtyownd {
   fill: var(--svg-color--7bdb9d, #7bdb9d);
   d: path("M25.7 13.7H.5l3.8 12.8h25.2z");
 }
 
-.tan_5btrh {
-  fill: var(--svg-color--019639, #019639);
-  d: path("M21.761 10h.048a8 8 0 0 1 .729.4q4.072 2.341 8.144 4.685a.59.59 0 0 1 .311.591c-.006 3.292 0 6.582 0 9.873a.6.6 0 0 1-.267.381l-8.66 4.983a.44.44 0 0 1-.493.028q-4.335-2.484-8.662-4.981a.52.52 0 0 1-.3-.5v-9.872a.52.52 0 0 1 .29-.5q4.07-2.339 8.136-4.681c.242-.138.478-.284.731-.4");
+.oau8g3bdp {
+  fill: var(--svg-color--fff, #fff);
+  d: path("M15.23 15.25v8.14a1.1 1.1 0 0 0 .32.82a1.24 1.24 0 0 0 1.54.15a1.2 1.2 0 0 0 .52-.97v-5.9l5.38 6.43a2.1 2.1 0 0 0 1.96.58a1.2 1.2 0 0 0 .94-1.02v-8.31a1.19 1.19 0 0 0-2.37 0v5.98q-2.64-3.11-5.24-6.25a2.1 2.1 0 0 0-2-.79a1.2 1.2 0 0 0-1.05 1.14");
 }
 
-.uk__9kb2p {
-  fill: var(--svg-color--7bdb9d, #7bdb9d);
-  d: path("M27.4 5.5h-9.2l-2.1 4.2H4.3v16.8h25.2v-21Zm0 18.7H6.6V11.8h20.8Zm0-14.5h-8.2l1-2.1h7.1v2.1Z");
+.pvfpv4ysi {
+  fill: var(--svg-color--019639, #019639);
+  d: path("M20.61 8.85h.05a8 8 0 0 1 .73.4l8.14 4.68a.6.6 0 0 1 .32.6v9.87a.6.6 0 0 1-.27.38l-8.66 4.98a.4.4 0 0 1-.5.03l-8.66-4.98a.5.5 0 0 1-.3-.5v-9.88a.5.5 0 0 1 .3-.5l8.13-4.68l.73-.4");
 }
-</style><path class="uk__9kb2p"/><path class="jujtyownd"/><path class="tan_5btrh"/><path class="gb-4qc3cl"/>`,
+
+.wt6upd-ka {
+  fill: var(--svg-color--7bdb9d, #7bdb9d);
+  d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 18.7H6.6V11.8h20.8Zm0-14.5h-8.2l1.1-2.1h7.1Z");
+}
+</style><path class="wt6upd-ka"/><path class="jujtyownd"/><path class="pvfpv4ysi"/><path class="oau8g3bdp"/>`,
 		"fallback": "vscode-icons:folder-type-nginx-opened",
 	});
 }

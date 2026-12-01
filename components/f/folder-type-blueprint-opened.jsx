@@ -10,22 +10,22 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.ag1vlp1hn {
-  fill: var(--svg-color--7b9ddb, #7b9ddb);
-  d: path("M25.9 14H.3l3.8 13h25.6z");
-}
-
-.dcn4qobec {
+		"content": `<style>.dcn4qobec {
   stop-color: var(--svg-color--138fce, #138fce);
 }
 
-.gi-pwluoe {
-  fill: var(--svg-color--7b9ddb, #7b9ddb);
-  d: path("M27.9 6h-9.7l-2 4H5v17h25V6Zm.1 18H7V12h21Zm.1-14h-7.8l1-2H28Z");
+.fz4ucfqay {
+  d: path("M9.9 12.58h20v.36h-20zm0 2.86h20v.35h-20zm0 2.85h20v.36h-20zm0 2.86h20v.36h-20zm0 2.86h20v.35h-20zm0 2.85h20v.36h-20z");
 }
 
-.qcmalobfe {
-  d: path("M13.679 11h.357v20h-.357zm2.857 0h.357v20h-.357zm2.857 0h.357v20h-.357zm2.857 0h.357v20h-.357zm2.857 0h.357v20h-.357zm2.857 0h.357v20h-.357z");
+.lgdd6vbhf {
+  fill: var(--svg-color--7b9ddb, #7b9ddb);
+  d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 18.7H6.6V11.8h20.8Zm0-14.5h-8.2l1.1-2.1h7.1Z");
+}
+
+.nusavo1ue {
+  fill: var(--svg-color--7b9ddb, #7b9ddb);
+  d: path("M25.7 13.7H.5l3.8 12.8h25.2z");
 }
 
 .s_e6o76-f {
@@ -45,10 +45,10 @@ function Component({width, height, ...props}) {
   d: path("M11 11h20v20H11z");
 }
 
-.x-c3yuzdl {
-  d: path("M11 13.679h20v.357H11zm0 2.857h20v.357H11zm0 2.857h20v.357H11zm0 2.857h20v.357H11zm0 2.857h20v.357H11zm0 2.857h20v.357H11z");
+.zw7v44b0c {
+  d: path("M12.58 9.9h.36v20h-.36zm2.86 0h.35v20h-.35zm2.85 0h.36v20h-.36zm2.86 0h.36v20h-.36zm2.86 0h.35v20h-.35zm2.85 0h.36v20h-.36z");
 }
-</style><defs><radialGradient id="SVG4KxUuelT" cx="19.64" cy="19.72" r="15.24" gradientUnits="userSpaceOnUse"><stop offset="0" class="dcn4qobec"/><stop offset=".857" class="tp4o_uq6c"/><stop offset=".929" class="u8nsubbcj"/></radialGradient></defs><path class="gi-pwluoe"/><path class="ag1vlp1hn"/><path fill="url(#SVG4KxUuelT)" class="w3_nihb2d"/><g class="s_e6o76-f"><path class="qcmalobfe"/><path class="x-c3yuzdl"/></g>`,
+</style><defs><radialGradient id="SVGtNRmicgB" cx="19.64" cy="19.72" r="15.24" gradientUnits="userSpaceOnUse"><stop offset="0" class="dcn4qobec"/><stop offset=".86" class="tp4o_uq6c"/><stop offset=".93" class="u8nsubbcj"/></radialGradient></defs><path class="lgdd6vbhf"/><path class="nusavo1ue"/><path fill="url(#SVGtNRmicgB)" transform="translate(-1.1 -1.1)" class="w3_nihb2d"/><g class="s_e6o76-f"><path class="zw7v44b0c"/><path class="fz4ucfqay"/></g>`,
 		"fallback": "vscode-icons:folder-type-blueprint-opened",
 	});
 }

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/vscode-icons",
   "type": "module",
-  "version": "1.0.61",
+  "version": "1.0.62",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -4110,6 +4110,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-rust-toolchain.jsx"
     },
+    "./file-type-rustfmt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-rustfmt.jsx"
+    },
     "./file-type-s-lang": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-s-lang.jsx"
@@ -4333,6 +4337,10 @@
     "./file-type-sparql": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-sparql.jsx"
+    },
+    "./file-type-spectral": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-spectral.jsx"
     },
     "./file-type-spin": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6905,6 +6913,14 @@
     "./folder-type-windsurf-opened": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-windsurf-opened.jsx"
+    },
+    "./folder-type-wit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-wit.jsx"
+    },
+    "./folder-type-wit-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-wit-opened.jsx"
     },
     "./folder-type-www": {
       "types": "./types/hqrkovbr.d.ts",

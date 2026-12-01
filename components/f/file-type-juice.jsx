@@ -10,43 +10,43 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.bhf3vbcol {
-  d: path("M15.587 29.235h1.006V2.945h-1.006z");
+		"content": `<style>.e0-nw8bzf {
+  d: path("M15.59 29.24h1V2.93h-1z");
 }
 
-.jtzpmgtlp {
-  d: path("m7.155 6.436l-.711.71l18.581 18.598l.712-.71z");
+.fg3lt6bzg {
+  d: path("M2.95 15.59v1h26.29v-1z");
 }
 
-.lp-rl7goa {
-  d: path("m25.75 7.162l-.71-.713L6.427 25.02l.711.711z");
+.hd3y97bra {
+  d: path("m7.16 6.44l-.72.7l18.59 18.6l.7-.7z");
 }
 
-.vsjgcxtmh {
-  cx: 16.018px;
-  cy: 16.018px;
-  r: 13.516px;
+.j71o7juku {
+  d: path("m25.75 7.16l-.71-.71L6.43 25.02l.7.71z");
+}
+
+.uewdi5bnn {
+  cx: 16.02px;
+  cy: 16.02px;
+  r: 13.52px;
   fill: none;
   stroke: var(--svg-color--ffc108, #ffc108);
-  stroke-width: var(--svg-stroke-width--0-976px, 0.976px);
+  stroke-width: var(--svg-stroke-width--0-98px, 0.98px);
 }
 
-.x3fvoacqh {
-  d: path("M2.945 15.585v1.006l26.29.005V15.59z");
-}
-
-.ydyu7b0ro {
+.xhqtz654f {
   cx: 16px;
-  cy: 16.054px;
+  cy: 16.05px;
   fill: var(--svg-color--fce494, #fce494);
-  rx: 13.163px;
-  ry: 13.109px;
+  rx: 13.16px;
+  ry: 13.11px;
 }
 
 .yxh5jgofy {
   fill: var(--svg-color--ffc108, #ffc108);
 }
-</style><ellipse class="ydyu7b0ro"/><circle class="vsjgcxtmh"/><g class="yxh5jgofy"><path class="bhf3vbcol"/><path class="x3fvoacqh"/><path class="jtzpmgtlp"/><path class="lp-rl7goa"/></g>`,
+</style><g transform="translate(.15 .15)scale(.98886)"><ellipse class="xhqtz654f"/><circle class="uewdi5bnn"/><g class="yxh5jgofy"><path class="e0-nw8bzf"/><path class="fg3lt6bzg"/><path class="hd3y97bra"/><path class="j71o7juku"/></g></g>`,
 		"fallback": "vscode-icons:file-type-juice",
 	});
 }

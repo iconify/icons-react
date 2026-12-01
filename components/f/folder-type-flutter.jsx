@@ -10,36 +10,36 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.ecbenyb2y {
-  fill: var(--svg-color--584be2, #584be2);
-  d: path("M27.417 5.5H18.19l-2.083 4.2H4.5v16.8h25v-21Zm0 4.2h-8.135l1.091-2.1h7.044Z");
-}
-
-.h0-s51bln {
-  fill: var(--svg-color--0e5199, #0e5199);
-  d: path("m21.65 27.72l2.885-.96l-.972-.942z");
-}
-
-.n1bof1meo {
-  fill: var(--svg-color--40d0fd, #40d0fd);
-  d: path("m21.612 21.647l2.442-2.38h6.067l-5.374 5.375z");
-}
-
-.qdjedtwjh {
-  fill: var(--svg-color--095a9d, #095a9d);
-  d: path("M24.747 24.642L30.045 30h-6.1l-2.295-2.28z");
-}
-
-.sxo5ppb6b {
-  fill: var(--svg-color--1fbcfd, #1fbcfd);
-  d: path("m21.65 27.72l3.097-3.078l-3.135-2.995l-3.057 3.024z");
-}
-
-.xku-v5b9r {
+		"content": `<style>.fu2cotptf {
   fill: var(--svg-color--41d0fd, #41d0fd);
-  d: path("M17.051 23.178L30.121 10h-6.067L14 20.054z");
+  d: path("M16.83 23.08L29.9 9.9h-6.07L13.78 19.95z");
 }
-</style><path class="ecbenyb2y"/><path class="n1bof1meo"/><path class="xku-v5b9r"/><path class="sxo5ppb6b"/><path class="qdjedtwjh"/><path class="h0-s51bln"/>`,
+
+.g__cv2b6l {
+  fill: var(--svg-color--1fbcfd, #1fbcfd);
+  d: path("m21.43 27.62l3.1-3.08l-3.14-3l-3.06 3.03z");
+}
+
+.g4-2e8euo {
+  fill: var(--svg-color--40d0fd, #40d0fd);
+  d: path("m21.39 21.55l2.44-2.38h6.07l-5.38 5.37z");
+}
+
+.gcrhtqb7o {
+  fill: var(--svg-color--584be2, #584be2);
+  d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 4.2h-8.2l1.1-2.1h7.1Z");
+}
+
+.o_nb0ibmo {
+  fill: var(--svg-color--095a9d, #095a9d);
+  d: path("m24.52 24.54l5.3 5.36h-6.1l-2.3-2.28z");
+}
+
+.xd5arhb3v {
+  fill: var(--svg-color--0e5199, #0e5199);
+  d: path("m21.43 27.62l2.88-.96l-.97-.94z");
+}
+</style><path class="gcrhtqb7o"/><path class="g4-2e8euo"/><path class="fu2cotptf"/><path class="g__cv2b6l"/><path class="o_nb0ibmo"/><path class="xd5arhb3v"/>`,
 		"fallback": "vscode-icons:folder-type-flutter",
 	});
 }

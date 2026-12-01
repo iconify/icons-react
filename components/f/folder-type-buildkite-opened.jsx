@@ -10,21 +10,26 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.awtt9sbwi {
-  fill: var(--svg-color--14cc80, #14cc80);
-  d: path("M23.08 15L15 18.92v8L23.08 23ZM31 18.92L23.08 23v8L31 26.92Z");
-}
-
-.mnwf1zbdm {
-  fill: var(--svg-color--7bdbb6, #7bdbb6);
-  d: path("M27.4 5.5h-9.2l-2.1 4.2H4.3v4H.5l3.8 12.8h25.2v-21Zm-7.2 2.1h7.1v2.1h-8.1Zm5.5 6.1H6.6v-1.9h20.8v7.626Z");
-}
-
-.w_md5qbvy {
+		"content": `<style>.eq436ed5y {
   fill: var(--svg-color--30f2a2, #30f2a2);
-  d: path("m7 15l8 3.92v8L7 23Zm16.08 0L31 18.92L23.08 23Z");
+  d: path("m5.9 13.9l8 3.92v8l-8-3.92Zm16.08 0l7.92 3.92l-7.92 4.08Z");
 }
-</style><path class="mnwf1zbdm"/><path class="w_md5qbvy"/><path class="awtt9sbwi"/>`,
+
+.jcdku_opv {
+  fill: var(--svg-color--7bdbb6, #7bdbb6);
+  d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 18.7H6.6V11.8h20.8Zm0-14.5h-8.2l1.1-2.1h7.1Z");
+}
+
+.kfaetpt7y {
+  fill: var(--svg-color--14cc80, #14cc80);
+  d: path("m21.98 13.9l-8.08 3.92v8l8.08-3.92Zm7.92 3.92l-7.92 4.08v8l7.92-4.08Z");
+}
+
+.mmmtwuddg {
+  fill: var(--svg-color--7bdbb6, #7bdbb6);
+  d: path("M25.7 13.7H.5l3.8 12.8h25.2z");
+}
+</style><path class="jcdku_opv"/><path class="mmmtwuddg"/><path class="eq436ed5y"/><path class="kfaetpt7y"/>`,
 		"fallback": "vscode-icons:folder-type-buildkite-opened",
 	});
 }

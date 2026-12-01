@@ -10,13 +10,13 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.pbcq3abhv {
+		"content": `<style>.c41j38btr {
   fill: var(--svg-color--cc7b00, #cc7b00);
-  d: path("M27.417 5.5H18.19l-2.083 4.2H4.5v16.8h25v-21Zm0 4.2h-8.135l1.091-2.1h7.044Z");
+  d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21Zm0 4.2h-8.2l1.1-2.1h7.1Z");
 }
 
-.pl1ql5bqj {
-  d: path("M30 30H2V2h28L15.711 15.794z");
+.n3q_dkbtv {
+  d: path("M30 30H2V2h28L15.71 15.8z");
 }
 
 .qea20536a {
@@ -30,7 +30,7 @@ function Component({width, height, ...props}) {
 .z2w67ghwc {
   stop-color: var(--svg-color--7f52ff, #7f52ff);
 }
-</style><defs><radialGradient id="SVG5NiZhbGj" cx="0" cy="0" r="1" gradientTransform="matrix(-28 0 0 -28 30 2)" gradientUnits="userSpaceOnUse"><stop offset="0" class="qea20536a"/><stop offset=".504" class="u1ts3dbke"/><stop offset="1" class="z2w67ghwc"/></radialGradient></defs><path class="pbcq3abhv"/><path fill="url(#SVG5NiZhbGj)" transform="translate(10.714 10.714)scale(.64286)" class="pl1ql5bqj"/>`,
+</style><defs><radialGradient id="SVGhaxaPWsg" cx="0" cy="0" r="1" gradientTransform="matrix(-28 0 0 -28 30 2)" gradientUnits="userSpaceOnUse"><stop offset="0" class="qea20536a"/><stop offset=".5" class="u1ts3dbke"/><stop offset="1" class="z2w67ghwc"/></radialGradient></defs><path class="c41j38btr"/><path fill="url(#SVGhaxaPWsg)" transform="translate(10.61 10.61)scale(.64286)" class="n3q_dkbtv"/>`,
 		"fallback": "vscode-icons:folder-type-kotlin",
 	});
 }

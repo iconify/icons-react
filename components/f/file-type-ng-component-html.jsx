@@ -33,10 +33,6 @@ function Component({width, height, ...props}) {
   d: path("M23.69 21.39v1.53h1.88l-.18 1.98l-1.7.46v1.59l3.13-.87l.03-.26l.35-4.02l.04-.41zm0-3.1v1.53h3.69l.03-.35l.07-.77l.04-.41z");
 }
 
-.lzmzk1bgq {
-  d: path("m222.08 39.192l-8.019 125.92L137.39-.008zm-53.105 162.82l-57.933 33.056l-57.934-33.056l11.783-28.556h92.301zm-57.933-139.34l30.357 73.803H80.684zm-103.1 102.44L.005 39.192L84.695 0z");
-}
-
 .n54o3ib_j {
   fill: var(--svg-color--f1662a, #f1662a);
   d: path("m23.69 28.54l4.05-1.12l.95-10.66h-5z");
@@ -47,11 +43,15 @@ function Component({width, height, ...props}) {
   d: path("m18.69 28.21l-1.11-12.47H29.8l-1.11 12.47l-5.01 1.39z");
 }
 
+.qvdjvbboh {
+  d: path("m222.08 39.2l-8.02 125.91L137.4 0zM168.98 202l-57.94 33.06L53.11 202l11.78-28.55h92.3zM111.04 62.67l30.36 73.8H80.68zM7.94 165.11L.01 39.2L84.7 0z");
+}
+
 .yagxylmfe {
   stop-color: var(--svg-color--de3641, #de3641);
   stop-opacity: 0;
 }
-</style><defs><linearGradient id="SVGsG9qJbtn"><stop offset="0" class="ho413kbqm"/><stop offset="1" class="e2e82nbve"/></linearGradient><linearGradient id="SVGBu3X2bSJ"><stop offset="0" class="ho413kbqm"/><stop offset="1" class="yagxylmfe"/></linearGradient><clipPath id="SVGqpIVPcCN"><path class="ang0-8bkx"/></clipPath></defs><g clip-path="url(#SVGqpIVPcCN)" transform="translate(2.76 1.986)scale(.11923)"><path fill="url(#SVGsG9qJbtn)" class="lzmzk1bgq"/><path fill="url(#SVGBu3X2bSJ)" class="lzmzk1bgq"/></g><path class="obrcr5v8r"/><path class="n54o3ib_j"/><path class="fk1eaksiv"/><path class="k5f14_6il"/>`,
+</style><g transform="translate(0 .21)scale(.98666)"><defs><linearGradient id="SVGsG9qJbtn"><stop offset="0" class="ho413kbqm"/><stop offset="1" class="e2e82nbve"/></linearGradient><linearGradient id="SVGBu3X2bSJ"><stop offset="0" class="ho413kbqm"/><stop offset="1" class="yagxylmfe"/></linearGradient><clipPath id="SVGqpIVPcCN"><path class="ang0-8bkx"/></clipPath></defs><g clip-path="url(#SVGqpIVPcCN)" transform="translate(2.76 1.99)scale(.11923)"><path fill="url(#SVGsG9qJbtn)" class="qvdjvbboh"/><path fill="url(#SVGBu3X2bSJ)" class="qvdjvbboh"/></g><path class="obrcr5v8r"/><path class="n54o3ib_j"/><path class="fk1eaksiv"/><path class="k5f14_6il"/></g>`,
 		"fallback": "vscode-icons:file-type-ng-component-html",
 	});
 }

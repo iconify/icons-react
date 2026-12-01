@@ -18,21 +18,21 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--168f27, #168f27);
 }
 
-.krb_vzbzz {
-  fill: var(--svg-color--f7df1e, #f7df1e);
-  d: path("m15.64 27.93l1.67-1A1.51 1.51 0 0 0 18.62 28c.67 0 1.1-.26 1.1-1.29v-7h2v7a2.78 2.78 0 0 1-3.06 3.09a3.18 3.18 0 0 1-3.07-1.87m7.29-.22l1.67-1a2.23 2.23 0 0 0 2 1.24a1.18 1.18 0 0 0 1.431-.859q.011-.045.019-.091c0-.7-.56-1-1.49-1.36l-.51-.22c-1.48-.63-2.46-1.42-2.46-3.09a2.74 2.74 0 0 1 2.76-2.722q.121 0 .242.012a3 3 0 0 1 2.91 1.64l-1.59 1a1.39 1.39 0 0 0-1.32-.88a.89.89 0 0 0-1 .88c0 .61.38.86 1.26 1.24l.51.22C29 24.47 30 25.23 30 26.95s-1.45 2.85-3.39 2.85a3.93 3.93 0 0 1-3.73-2.09");
-}
-
-.lzmzk1bgq {
-  d: path("m222.08 39.192l-8.019 125.92L137.39-.008zm-53.105 162.82l-57.933 33.056l-57.934-33.056l11.783-28.556h92.301zm-57.933-139.34l30.357 73.803H80.684zm-103.1 102.44L.005 39.192L84.695 0z");
-}
-
-.ygqjmljzs {
+.mf-n8ebxw {
   fill: var(--svg-color--168f27, #168f27);
   fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
-  d: path("m29.24 6.659l-.957 15.013l-9.141-19.687zm-6.332 19.413L16 30.013l-6.907-3.941l1.405-3.405h11.005zM16 9.458l3.62 8.8h-7.24zM3.708 21.672L2.76 6.66l10.1-4.674z");
+  d: path("m29.24 6.66l-.96 15.01l-9.14-19.69zm-6.33 19.41L16 30.01l-6.9-3.94l1.4-3.4h11zM16 9.46l3.62 8.8h-7.24zM3.7 21.67L2.77 6.66l10.1-4.67z");
 }
-</style><defs><linearGradient id="SVGw2qVedLe"><stop offset="0" class="ai9j8hk2u"/><stop offset="1" class="c1zk0fbzi"/></linearGradient></defs><path fill="url(#SVGw2qVedLe)" transform="translate(2.76 1.986)scale(.11923)" class="lzmzk1bgq"/><path class="ygqjmljzs"/><path class="krb_vzbzz"/>`,
+
+.qvdjvbboh {
+  d: path("m222.08 39.2l-8.02 125.91L137.4 0zM168.98 202l-57.94 33.06L53.11 202l11.78-28.55h92.3zM111.04 62.67l30.36 73.8H80.68zM7.94 165.11L.01 39.2L84.7 0z");
+}
+
+.r3exxcc8z {
+  fill: var(--svg-color--f7df1e, #f7df1e);
+  d: path("m15.64 27.93l1.67-1A1.5 1.5 0 0 0 18.62 28c.67 0 1.1-.26 1.1-1.29v-7h2v7a2.78 2.78 0 0 1-3.06 3.09a3.2 3.2 0 0 1-3.07-1.87m7.29-.22l1.67-1a2.2 2.2 0 0 0 2 1.24a1.2 1.2 0 0 0 1.43-.86L28 27c0-.7-.56-1-1.49-1.36l-.51-.22c-1.48-.63-2.46-1.42-2.46-3.09a2.74 2.74 0 0 1 2.76-2.72l.24.01a3 3 0 0 1 2.91 1.64l-1.59 1a1.4 1.4 0 0 0-1.32-.88a.9.9 0 0 0-1 .88c0 .61.38.86 1.26 1.24l.51.22C29 24.47 30 25.23 30 26.95s-1.45 2.85-3.39 2.85a3.9 3.9 0 0 1-3.73-2.09");
+}
+</style><g transform="translate(0 .21)scale(.98666)"><defs><linearGradient id="SVGw2qVedLe"><stop offset="0" class="ai9j8hk2u"/><stop offset="1" class="c1zk0fbzi"/></linearGradient></defs><path fill="url(#SVGw2qVedLe)" transform="translate(2.76 1.99)scale(.11923)" class="qvdjvbboh"/><path class="mf-n8ebxw"/><path class="r3exxcc8z"/></g>`,
 		"fallback": "vscode-icons:file-type-ng-directive-js",
 	});
 }

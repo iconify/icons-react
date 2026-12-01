@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/s/s8xxp4bzp.css';
+import '../../css/h/hmbh71sod.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="s8xxp4bzp"/>`,
+		"content": `<path class="hmbh71sod"/>`,
 		"fallback": "cbi:smart-camera",
 	});
 }

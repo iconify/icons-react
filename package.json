@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/cbi",
   "type": "module",
-  "version": "1.0.54",
+  "version": "1.0.55",
   "homepage": "https://icon-sets.iconify.design/cbi/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC-BY-NC-SA-4.0",
@@ -2038,6 +2038,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eufy-doorbell.jsx"
     },
+    "./eufycam-2c": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eufycam-2c.jsx"
+    },
     "./euro-eur": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/euro-eur.jsx"
@@ -2418,6 +2422,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gardena.jsx"
     },
+    "./gardena-4700-2-inox": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gardena-4700-2-inox.jsx"
+    },
     "./gateandgarage": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gateandgarage.jsx"
@@ -2537,6 +2545,10 @@
     "./govee-h6076": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/govee-h6076.jsx"
+    },
+    "./govee-outdoor-flood-light-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/govee-outdoor-flood-light-2.jsx"
     },
     "./gradient-tube-long": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2793,6 +2805,10 @@
     "./hyundai-ioniq": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hyundai-ioniq.jsx"
+    },
+    "./ibc-tank": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ibc-tank.jsx"
     },
     "./icloud": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3197,6 +3213,10 @@
     "./kuwait-airways": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kuwait-airways.jsx"
+    },
+    "./kyocera-ecosys-m5526cdw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kyocera-ecosys-m5526cdw.jsx"
     },
     "./lamborghini": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5302,6 +5322,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/samsung.jsx"
     },
+    "./samsung-addwash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/samsung-addwash.jsx"
+    },
     "./samsung-serif": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/samsung-serif.jsx"
@@ -5545,6 +5569,10 @@
     "./single-wall-switch": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/single-wall-switch.jsx"
+    },
+    "./sitewatcher": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sitewatcher.jsx"
     },
     "./skoda": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6965,6 +6993,10 @@
     "./water-softener": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/water-softener.jsx"
+    },
+    "./waterform-aqua-tower": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/waterform-aqua-tower.jsx"
     },
     "./wdr1": {
       "types": "./types/hqrkovbr.d.ts",

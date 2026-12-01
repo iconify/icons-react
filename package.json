@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg-color",
   "type": "module",
-  "version": "1.0.32",
+  "version": "1.0.33",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -20173,6 +20173,14 @@
     "./whatsapp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/whatsapp.jsx"
+    },
+    "./whatsapp-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/whatsapp-dark.jsx"
+    },
+    "./whatsapp-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/whatsapp-light.jsx"
     },
     "./when-i-work": {
       "types": "./types/hqrkovbr.d.ts",

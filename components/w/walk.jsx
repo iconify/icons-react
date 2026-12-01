@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/k/k57n1abak.css';
+import '../../css/h/hwect0bvy.css';
 import '../../css/c/c-kvunkxb.css';
 
 const viewBox = {"width":24,"height":24};
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="k57n1abak"/><path class="c-kvunkxb"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="hwect0bvy"/><path class="c-kvunkxb"/></g>`,
 		"fallback": "tabler:walk",
 	});
 }

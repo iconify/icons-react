@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/p/pv9c24b8p.css';
+import '../../css/m/mub8pkbso.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="pv9c24b8p"/>`,
+		"content": `<path class="mub8pkbso"/>`,
 		"fallback": "tabler:fall",
 	});
 }

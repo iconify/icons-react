@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/a/asembcqpv.css';
+import '../../css/x/xsjkg5bks.css';
 import '../../css/s/s7tqzzhjg.css';
 
 const viewBox = {"width":24,"height":24};
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="asembcqpv"/><path class="s7tqzzhjg"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="xsjkg5bks"/><path class="s7tqzzhjg"/></g>`,
 		"fallback": "tabler:snowboarding",
 	});
 }

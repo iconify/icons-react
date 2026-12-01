@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/t/tf11re-me.css';
+import '../../css/s/s6p97c28b.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="tf11re-me"/>`,
+		"content": `<path class="s6p97c28b"/>`,
 		"fallback": "tabler:scuba-diving",
 	});
 }

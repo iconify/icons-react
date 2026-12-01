@@ -1,8 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/n/nrj6p8qat.css';
-import '../../css/t/tku_61b7b.css';
-import '../../css/g/gmhq_ybdn.css';
+import '../../css/k/kmavv2c6g.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="tku_61b7b"/><path class="gmhq_ybdn"/></g>`,
+		"content": `<path class="kmavv2c6g"/>`,
 		"fallback": "tabler:dumbbell",
 	});
 }

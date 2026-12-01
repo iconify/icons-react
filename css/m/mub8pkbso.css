@@ -1,0 +1,8 @@
+.mub8pkbso {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m11 21l1-5l-1-4l-3-4h4l3-3M6 16l-1-4l3-4M4 5a2 2 0 1 0 4 0a2 2 0 1 0-4 0m9.5 7H16l4 2");
+}

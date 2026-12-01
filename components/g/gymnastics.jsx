@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/j/j__y33b5f.css';
+import '../../css/j/j0rf6s31i.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="j__y33b5f"/>`,
+		"content": `<path class="j0rf6s31i"/>`,
 		"fallback": "tabler:gymnastics",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/h/huk7mmbrv.css';
+import '../../css/h/hcuw-vbxa.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="huk7mmbrv"/>`,
+		"content": `<path class="hcuw-vbxa"/>`,
 		"fallback": "tabler:stretching",
 	});
 }

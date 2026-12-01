@@ -2,8 +2,8 @@
 	"prefix": "tabler",
 	"info": {
 		"name": "Tabler Icons",
-		"total": 6581,
-		"version": "3.54.0",
+		"total": 6898,
+		"version": "3.55.0",
 		"author": {
 			"name": "Paweł Kuna",
 			"url": "https://github.com/tabler/tabler-icons"
@@ -30,5 +30,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1796023206
+	"lastModified": 1796133905
 }

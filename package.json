@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide",
   "type": "module",
-  "version": "1.0.69",
+  "version": "1.0.70",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -230,6 +230,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/app-window-mac-plus.jsx"
     },
+    "./app-window-mac-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/app-window-mac-x.jsx"
+    },
     "./app-window-minus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/app-window-minus.jsx"
@@ -237,6 +241,10 @@
     "./app-window-plus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/app-window-plus.jsx"
+    },
+    "./app-window-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/app-window-x.jsx"
     },
     "./apple": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2050,6 +2058,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-letter-z.jsx"
     },
+    "./circle-list": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-list.jsx"
+    },
     "./circle-minus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-minus.jsx"
@@ -2777,6 +2789,10 @@
     "./disc-album": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/disc-album.jsx"
+    },
+    "./display-port": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/display-port.jsx"
     },
     "./divide": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4766,13 +4782,29 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/link.jsx"
     },
-    "./link-2": {
+    "./link-broken": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/l/link-2.jsx"
+      "default": "./components/l/link-broken.jsx"
     },
-    "./link-2-off": {
+    "./link-horizontal": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/l/link-2-off.jsx"
+      "default": "./components/l/link-horizontal.jsx"
+    },
+    "./link-horizontal-broken": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-horizontal-broken.jsx"
+    },
+    "./link-horizontal-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-horizontal-off.jsx"
+    },
+    "./link-interlocked": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-interlocked.jsx"
+    },
+    "./link-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-off.jsx"
     },
     "./linkedin": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5938,9 +5970,65 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/perfume-bottle.jsx"
     },
+    "./person": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person.jsx"
+    },
+    "./person-arms-spread": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-arms-spread.jsx"
+    },
+    "./person-cycling": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-cycling.jsx"
+    },
+    "./person-ellipse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-ellipse.jsx"
+    },
+    "./person-height": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-height.jsx"
+    },
+    "./person-running": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-running.jsx"
+    },
+    "./person-sitting": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-sitting.jsx"
+    },
     "./person-standing": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/person-standing.jsx"
+    },
+    "./person-swimming": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-swimming.jsx"
+    },
+    "./person-walking": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-walking.jsx"
+    },
+    "./person-walking-cane": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-walking-cane.jsx"
+    },
+    "./person-walking-stick": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-walking-stick.jsx"
+    },
+    "./person-wheelchair": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-wheelchair.jsx"
+    },
+    "./person-wheelchair-mobility": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-wheelchair-mobility.jsx"
+    },
+    "./persons-holding-hands": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/persons-holding-hands.jsx"
     },
     "./phi": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6693,6 +6781,10 @@
     "./search-slash": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/search-slash.jsx"
+    },
+    "./search-sparkles": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/search-sparkles.jsx"
     },
     "./search-x": {
       "types": "./types/hqrkovbr.d.ts",
@@ -7485,6 +7577,10 @@
     "./square-library": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-library.jsx"
+    },
+    "./square-list": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-list.jsx"
     },
     "./square-m": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8425,10 +8521,6 @@
     "./unlink": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/unlink.jsx"
-    },
-    "./unlink-2": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/u/unlink-2.jsx"
     },
     "./unplug": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9498,6 +9590,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/library-square.jsx"
     },
+    "./link-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-2.jsx"
+    },
+    "./link-2-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-2-off.jsx"
+    },
     "./loader-2": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/loader-2.jsx"
@@ -9865,6 +9965,10 @@
     "./tv-2": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tv-2.jsx"
+    },
+    "./unlink-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unlink-2.jsx"
     },
     "./unlock": {
       "types": "./types/hqrkovbr.d.ts",

@@ -1,0 +1,8 @@
+.hhvgnab-l {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 3h2m-1-1v2m3.419 10A8 8 0 1 1 10 3.062M19 6v4m2 11l-4.34-4.34M21 8h-4");
+}

@@ -1,8 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/n/nrj6p8qat.css';
-import '../../css/m/m2bg69b8m.css';
-import '../../css/o/ousugemag.css';
+import '../../css/p/p_1melbga.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="m2bg69b8m"/><path class="ousugemag"/></g>`,
+		"content": `<path class="p_1melbga"/>`,
 		"fallback": "lucide:link",
 	});
 }

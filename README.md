@@ -1,6 +1,5 @@
 # @iconify-react/circle-flags
 
-⚠️ This is an alternative repository. Main repository has moved to [GitLab](https://gitlab.com/iconify-icons/react/-/tree/circle-flags).
 **Circle Flags**
 
 Author: [HatScripts](https://github.com/HatScripts/circle-flags)
@@ -27,7 +26,7 @@ For full documentation visit [Iconify website](https://iconify.design/docs/usage
 Few usage examples:
 
 ```jsx
-import SampleIcon from '@iconify-react/circle-flags/ee';
+import SampleIcon from '@iconify-react/circle-flags/klingon';
 
 function Test() {
   return (
@@ -39,7 +38,7 @@ function Test() {
 To resize icon, set `width` and/or `height` parameters:
 
 ```jsx
-import SampleIcon from '@iconify-react/circle-flags/klingon';
+import SampleIcon from '@iconify-react/circle-flags/de';
 
 function Test() {
   return (

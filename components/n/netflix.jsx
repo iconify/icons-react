@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/j/j15ygwb7c.css';
+import '../../css/t/tv78i4b6o.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="j15ygwb7c"/>`,
+		"content": `<path class="tv78i4b6o"/>`,
 		"fallback": "cbi:netflix",
 	});
 }

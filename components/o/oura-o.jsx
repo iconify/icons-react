@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/n/nkhdgsbcc.css';
+import '../../css/p/pe8yerbmp.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="nkhdgsbcc"/>`,
+		"content": `<path class="pe8yerbmp"/>`,
 		"fallback": "cbi:oura-o",
 	});
 }

@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/b98gg_91s.css';
+import '../../css/n/n55op_hzc.css';
+import '../../css/r/raxry2s-d.css';
+import '../../css/k/kko2tbc9a.css';
 
 const viewBox = {"width":512,"height":512};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="b98gg_91s"/>`,
+		"content": `<path class="n55op_hzc"/><path class="raxry2s-d"/><path class="kko2tbc9a"/>`,
 		"fallback": "selfhst:peertube-dark",
 	});
 }

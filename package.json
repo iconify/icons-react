@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/selfhst",
   "type": "module",
-  "version": "1.0.36",
+  "version": "1.0.37",
   "homepage": "https://icon-sets.iconify.design/selfhst/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC-BY-4.0",
@@ -1774,6 +1774,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/audible-light.jsx"
     },
+    "./audicle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/audicle.jsx"
+    },
+    "./audicle-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/audicle-dark.jsx"
+    },
+    "./audicle-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/audicle-light.jsx"
+    },
     "./audiobookrequest": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/audiobookrequest.jsx"
@@ -2945,6 +2957,18 @@
     "./bytechef": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bytechef.jsx"
+    },
+    "./bytesized-hosting": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bytesized-hosting.jsx"
+    },
+    "./bytesized-hosting-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bytesized-hosting-dark.jsx"
+    },
+    "./bytesized-hosting-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bytesized-hosting-light.jsx"
     },
     "./bytestash": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10486,6 +10510,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hortusfox-light.jsx"
     },
+    "./hostinger": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hostinger.jsx"
+    },
+    "./hostinger-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hostinger-dark.jsx"
+    },
+    "./hostinger-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hostinger-light.jsx"
+    },
     "./hpe-aruba": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hpe-aruba.jsx"
@@ -12734,6 +12770,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/leafwiki-light.jsx"
     },
+    "./league-voice-recorder-backend": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/league-voice-recorder-backend.jsx"
+    },
     "./leantime": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/leantime.jsx"
@@ -13801,6 +13841,18 @@
     "./mail-in-a-box": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mail-in-a-box.jsx"
+    },
+    "./mailcheap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mailcheap.jsx"
+    },
+    "./mailcheap-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mailcheap-dark.jsx"
+    },
+    "./mailcheap-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mailcheap-light.jsx"
     },
     "./mailchimp": {
       "types": "./types/hqrkovbr.d.ts",
@@ -15833,6 +15885,18 @@
     "./msgvault-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/msgvault-light.jsx"
+    },
+    "./mstream": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mstream.jsx"
+    },
+    "./mstream-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mstream-dark.jsx"
+    },
+    "./mstream-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mstream-light.jsx"
     },
     "./mullvad-vpn": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18822,6 +18886,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/osticket-light.jsx"
     },
+    "./osv-scanner": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/osv-scanner.jsx"
+    },
+    "./osv-scanner-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/osv-scanner-dark.jsx"
+    },
+    "./osv-scanner-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/osv-scanner-light.jsx"
+    },
     "./ots": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/ots.jsx"
@@ -21642,6 +21718,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/qnap-light.jsx"
     },
+    "./quackback": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/q/quackback.jsx"
+    },
+    "./quackback-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/q/quackback-dark.jsx"
+    },
+    "./quackback-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/q/quackback-light.jsx"
+    },
     "./questdb": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/questdb.jsx"
@@ -23294,6 +23382,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rybbit-light.jsx"
     },
+    "./sable-matrix": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sable-matrix.jsx"
+    },
+    "./sable-matrix-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sable-matrix-dark.jsx"
+    },
+    "./sable-matrix-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sable-matrix-light.jsx"
+    },
     "./sablier": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sablier.jsx"
@@ -24237,6 +24337,18 @@
     "./sipeed-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sipeed-light.jsx"
+    },
+    "./sitewatcher": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sitewatcher.jsx"
+    },
+    "./sitewatcher-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sitewatcher-dark.jsx"
+    },
+    "./sitewatcher-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sitewatcher-light.jsx"
     },
     "./siyuan": {
       "types": "./types/hqrkovbr.d.ts",
@@ -27549,6 +27661,18 @@
     "./unregistry-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/unregistry-light.jsx"
+    },
+    "./upbrr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/upbrr.jsx"
+    },
+    "./upbrr-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/upbrr-dark.jsx"
+    },
+    "./upbrr-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/upbrr-light.jsx"
     },
     "./upload-assistant": {
       "types": "./types/hqrkovbr.d.ts",

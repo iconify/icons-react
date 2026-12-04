@@ -1,0 +1,8 @@
+.fx2_941br {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m10.26 4.6l.81-1.98a1 1 0 0 1 1.86 0l3.25 7.9M2 2l20 20m-2-2.03a1 1 0 0 1-1.43.93l-5.28-2.5a3 3 0 0 0-2.58 0l-5.28 2.5a1 1 0 0 1-1.36-1.28L8.61 8.61");
+}

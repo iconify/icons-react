@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide",
   "type": "module",
-  "version": "1.0.70",
+  "version": "1.0.71",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -1225,6 +1225,14 @@
     "./bug-play": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bug-play.jsx"
+    },
+    "./bug-stop": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bug-stop.jsx"
+    },
+    "./bug-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bug-x.jsx"
     },
     "./building": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3978,6 +3986,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/grid-3x3-off.jsx"
     },
+    "./grid-lines": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/grid-lines.jsx"
+    },
+    "./grid-lines-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/grid-lines-horizontal.jsx"
+    },
+    "./grid-lines-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/grid-lines-vertical.jsx"
+    },
     "./grip": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/grip.jsx"
@@ -4065,6 +4085,10 @@
     "./handle-bottom-right": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/handle-bottom-right.jsx"
+    },
+    "./hands-folded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hands-folded.jsx"
     },
     "./handshake": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4261,6 +4285,10 @@
     "./house-plus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/house-plus.jsx"
+    },
+    "./house-plus-center": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/house-plus-center.jsx"
     },
     "./house-wifi": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5622,6 +5650,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/navigation-off.jsx"
     },
+    "./navigation-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation-vertical.jsx"
+    },
+    "./navigation-vertical-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation-vertical-off.jsx"
+    },
     "./nepali-rupee": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nepali-rupee.jsx"
@@ -6401,6 +6437,10 @@
     "./rectangle-vertical": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rectangle-vertical.jsx"
+    },
+    "./rectangle-vertical-arrow-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-vertical-arrow-down.jsx"
     },
     "./recycle": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8633,6 +8673,10 @@
     "./user-round-star": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user-round-star.jsx"
+    },
+    "./user-round-stethoscope": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-stethoscope.jsx"
     },
     "./user-round-x": {
       "types": "./types/hqrkovbr.d.ts",

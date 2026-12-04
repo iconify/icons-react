@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/f/fp-z3s_rl.css';
+import '../../css/v/vuq955bbo.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="fp-z3s_rl"/>`,
+		"content": `<path class="vuq955bbo"/>`,
 		"fallback": "lucide:mouse-pointer-2",
 	});
 }

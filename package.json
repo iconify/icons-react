@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg",
   "type": "module",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "homepage": "https://icon-sets.iconify.design/thesvg/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -25,6 +25,10 @@
     "./1and1": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/1/1and1.jsx"
+    },
+    "./1c": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/1/1c.jsx"
     },
     "./1dot1dot1dot1": {
       "types": "./types/hqrkovbr.d.ts",
@@ -517,6 +521,10 @@
     "./alpha-vantage": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/alpha-vantage.jsx"
+    },
+    "./alphaxiv": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alphaxiv.jsx"
     },
     "./alpine-linux": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1058,6 +1066,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/askverdict-ai.jsx"
     },
+    "./aspire": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aspire.jsx"
+    },
     "./assemblyai": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/assemblyai.jsx"
@@ -1401,6 +1413,10 @@
     "./battledotnet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/battledotnet.jsx"
+    },
+    "./bayerischerrundfunk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bayerischerrundfunk.jsx"
     },
     "./bazel": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1814,6 +1830,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/broadcom.jsx"
     },
+    "./browserslist": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/browserslist.jsx"
+    },
     "./browserstack": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/browserstack.jsx"
@@ -1993,6 +2013,10 @@
     "./camunda": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/camunda.jsx"
+    },
+    "./canadapost": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/canadapost.jsx"
     },
     "./canonical": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3190,6 +3214,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dazn.jsx"
     },
+    "./dbdiagramdotio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dbdiagramdotio.jsx"
+    },
     "./dbeaver": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dbeaver.jsx"
@@ -3393,6 +3421,10 @@
     "./dictionarydotcom": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dictionarydotcom.jsx"
+    },
+    "./diesel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/diesel.jsx"
     },
     "./dify": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3745,6 +3777,10 @@
     "./ebox": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/ebox.jsx"
+    },
+    "./echo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/echo.jsx"
     },
     "./eclipse-adoptium": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4946,6 +4982,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gitbook.jsx"
     },
+    "./gitcliff": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gitcliff.jsx"
+    },
     "./gitcode": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gitcode.jsx"
@@ -5129,6 +5169,10 @@
     "./godot-engine": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/godot-engine.jsx"
+    },
+    "./godox": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/godox.jsx"
     },
     "./gofundme": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5654,6 +5698,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/happycow.jsx"
     },
+    "./haproxy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/haproxy.jsx"
+    },
     "./harbor": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/harbor.jsx"
@@ -6038,6 +6086,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hyperx.jsx"
     },
+    "./hypit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hypit.jsx"
+    },
     "./hypothesis": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hypothesis.jsx"
@@ -6189,6 +6241,10 @@
     "./imgur": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/imgur.jsx"
+    },
+    "./imhex": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/imhex.jsx"
     },
     "./immer": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6481,6 +6537,10 @@
     "./iveco": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/iveco.jsx"
+    },
+    "./izzyondroid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/izzyondroid.jsx"
     },
     "./jabber": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8154,6 +8214,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mermaid.jsx"
     },
+    "./meson": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/meson.jsx"
+    },
     "./messenger": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/messenger.jsx"
@@ -8334,6 +8398,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/miro.jsx"
     },
+    "./miseenplace": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/miseenplace.jsx"
+    },
     "./misskey": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/misskey.jsx"
@@ -8485,6 +8553,10 @@
     "./moodle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/moodle.jsx"
+    },
+    "./moonlight": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/moonlight.jsx"
     },
     "./moonrepo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9206,6 +9278,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/obtainium.jsx"
     },
+    "./ocado": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/ocado.jsx"
+    },
     "./ocaml": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/ocaml.jsx"
@@ -9266,6 +9342,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/odysee.jsx"
     },
+    "./offsec": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/offsec.jsx"
+    },
     "./oh-dear": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/oh-dear.jsx"
@@ -9325,6 +9405,10 @@
     "./onstar": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/onstar.jsx"
+    },
+    "./oomol": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/oomol.jsx"
     },
     "./opel": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9525,6 +9609,10 @@
     "./openvpn": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/openvpn.jsx"
+    },
+    "./openvsx": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/openvsx.jsx"
     },
     "./openwebui": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9841,6 +9929,10 @@
     "./paypal": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/paypal.jsx"
+    },
+    "./paypay": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paypay.jsx"
     },
     "./paysafe": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11890,6 +11982,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sequelize.jsx"
     },
+    "./serpapi": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/serpapi.jsx"
+    },
     "./servbay": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/servbay.jsx"
@@ -12282,6 +12378,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sonatype.jsx"
     },
+    "./sonatypenexus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sonatypenexus.jsx"
+    },
     "./songkick": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/songkick.jsx"
@@ -12289,6 +12389,10 @@
     "./songoda": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/songoda.jsx"
+    },
+    "./songsterr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/songsterr.jsx"
     },
     "./sonicwall": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12546,6 +12650,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/stadia.jsx"
     },
+    "./stadler": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stadler.jsx"
+    },
     "./staffbase": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/staffbase.jsx"
@@ -12797,6 +12905,10 @@
     "./sumo-logic": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sumo-logic.jsx"
+    },
+    "./sumup": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sumup.jsx"
     },
     "./suno": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13562,6 +13674,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/traefik-proxy.jsx"
     },
+    "./trafficdotcv": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trafficdotcv.jsx"
+    },
     "./trailforks": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trailforks.jsx"
@@ -14122,6 +14238,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vega.jsx"
     },
+    "./vegaaltair": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vegaaltair.jsx"
+    },
     "./vegas": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vegas.jsx"
@@ -14177,6 +14297,10 @@
     "./vfairs": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vfairs.jsx"
+    },
+    "./vgen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vgen.jsx"
     },
     "./viadeo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14381,6 +14505,10 @@
     "./vrchat": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vrchat.jsx"
+    },
+    "./vrr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vrr.jsx"
     },
     "./vsco": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14822,6 +14950,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/writedotas.jsx"
     },
+    "./writeupcafe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/writeupcafe.jsx"
+    },
     "./wwe": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wwe.jsx"
@@ -14973,6 +15105,10 @@
     "./yapi-kredi": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yapi-kredi.jsx"
+    },
+    "./yara": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/yara.jsx"
     },
     "./yarn": {
       "types": "./types/hqrkovbr.d.ts",
@@ -15154,6 +15290,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zensar.jsx"
     },
+    "./zensical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zensical.jsx"
+    },
     "./zero": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zero.jsx"
@@ -15197,6 +15337,10 @@
     "./zilch": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zilch.jsx"
+    },
+    "./zilliz": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zilliz.jsx"
     },
     "./zillow": {
       "types": "./types/hqrkovbr.d.ts",

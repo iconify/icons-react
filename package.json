@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon-plain",
   "type": "module",
-  "version": "1.0.27",
+  "version": "1.0.28",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -269,6 +269,10 @@
     "./backbonejs-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/backbonejs-wordmark.jsx"
+    },
+    "./backstage-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/backstage-wordmark.jsx"
     },
     "./bash": {
       "types": "./types/hqrkovbr.d.ts",
@@ -625,6 +629,14 @@
     "./cypressio-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cypressio-wordmark.jsx"
+    },
+    "./dapr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dapr.jsx"
+    },
+    "./dapr-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dapr-wordmark.jsx"
     },
     "./dart": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1154,6 +1166,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/google-wordmark.jsx"
     },
+    "./googleanalytics": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/googleanalytics.jsx"
+    },
     "./googleappscript": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/googleappscript.jsx"
@@ -1169,6 +1185,14 @@
     "./googlecolab": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/googlecolab.jsx"
+    },
+    "./goravel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/goravel.jsx"
+    },
+    "./goravel-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/goravel-wordmark.jsx"
     },
     "./gradle": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1225,6 +1249,14 @@
     "./grunt-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/grunt-wordmark.jsx"
+    },
+    "./gstreamer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gstreamer.jsx"
+    },
+    "./gstreamer-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gstreamer-wordmark.jsx"
     },
     "./gulp": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1694,6 +1726,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/laraveljetstream-wordmark.jsx"
     },
+    "./lean4-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lean4-wordmark.jsx"
+    },
     "./leetcode": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/leetcode.jsx"
@@ -1737,6 +1773,10 @@
     "./linuxmint-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/linuxmint-wordmark.jsx"
+    },
+    "./livekit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/livekit.jsx"
     },
     "./livewire": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2497,6 +2537,14 @@
     "./pycharm-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pycharm-wordmark.jsx"
+    },
+    "./pygame": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pygame.jsx"
+    },
+    "./pygame-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pygame-wordmark.jsx"
     },
     "./pypi": {
       "types": "./types/hqrkovbr.d.ts",

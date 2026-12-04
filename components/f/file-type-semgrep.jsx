@@ -1,0 +1,33 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":32,"height":32};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.cvuv-9b8m {
+  d: path("M7.469 10.531a5.469 5.469 0 1 0 4.265 2.047c-.317.364-.431.58-.765 1.125h-.192c.17-.418.418-.824.753-1.365a5.47 5.47 0 0 0-4.06-1.808m0 2.406a3.063 3.063 0 1 1 0 6.125a3.063 3.063 0 0 1 0-6.125");
+}
+
+.fntu3sb9q {
+  d: path("M16 10.531a5.469 5.469 0 0 0-4.266 8.889l.007-.008q0 .002.002.003q.078-.1.152-.202c.23-.3.388-.553.543-.934l.041-.092h.185q-.06.244-.164.486a10 10 0 0 1-.536.99l-.008.015A5.47 5.47 0 0 0 16 21.468c1.54 0 3.009-.65 4.044-1.79l-.008-.014a10 10 0 0 1-.536-.99a3 3 0 0 1-.164-.487h.185l.041.092c.155.381.314.633.543.934q.074.102.153.202l.002-.003l.006.008A5.469 5.469 0 0 0 16 10.531m0 2.406a3.063 3.063 0 1 1 0 6.125a3.063 3.063 0 0 1 0-6.125");
+}
+
+.i8-llfgnm {
+  fill: var(--svg-color--13bf95, #13bf95);
+}
+
+.vp72gibgi {
+  d: path("M24.531 10.531a5.469 5.469 0 1 1-4.265 2.047c.317.364.432.58.765 1.125h.192c-.17-.418-.418-.824-.753-1.365a5.47 5.47 0 0 1 4.061-1.807m0 2.406a3.063 3.063 0 1 0 0 6.125a3.063 3.063 0 0 0 0-6.125");
+}
+</style><g class="i8-llfgnm"><path class="vp72gibgi"/><path class="fntu3sb9q"/><path class="cvuv-9b8m"/></g>`,
+		"fallback": "vscode-icons:file-type-semgrep",
+	});
+}
+
+export default Component;

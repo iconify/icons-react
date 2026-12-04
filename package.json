@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/material-symbols",
   "type": "module",
-  "version": "1.0.41",
+  "version": "1.0.42",
   "homepage": "https://icon-sets.iconify.design/material-symbols/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "Apache-2.0",
@@ -6057,22 +6057,6 @@
     "./backspace-sharp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/backspace-sharp.jsx"
-    },
-    "./backup": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/b/backup.jsx"
-    },
-    "./backup-outline": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/b/backup-outline.jsx"
-    },
-    "./backup-outline-rounded": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/b/backup-outline-rounded.jsx"
-    },
-    "./backup-rounded": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/b/backup-rounded.jsx"
     },
     "./backup-table": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12537,6 +12521,22 @@
     "./chess-queen": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chess-queen.jsx"
+    },
+    "./chess-queen-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chess-queen-off.jsx"
+    },
+    "./chess-queen-off-outline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chess-queen-off-outline.jsx"
+    },
+    "./chess-queen-off-outline-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chess-queen-off-outline-rounded.jsx"
+    },
+    "./chess-queen-off-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chess-queen-off-rounded.jsx"
     },
     "./chess-queen-outline": {
       "types": "./types/hqrkovbr.d.ts",
@@ -35013,6 +35013,30 @@
     "./mail-asterisk-sharp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mail-asterisk-sharp.jsx"
+    },
+    "./mail-gear": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-gear.jsx"
+    },
+    "./mail-gear-outline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-gear-outline.jsx"
+    },
+    "./mail-gear-outline-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-gear-outline-rounded.jsx"
+    },
+    "./mail-gear-outline-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-gear-outline-sharp.jsx"
+    },
+    "./mail-gear-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-gear-rounded.jsx"
+    },
+    "./mail-gear-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-gear-sharp.jsx"
     },
     "./mail-lock": {
       "types": "./types/hqrkovbr.d.ts",
@@ -69530,9 +69554,25 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/backlight-low-sharp.jsx"
     },
+    "./backup": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/backup.jsx"
+    },
+    "./backup-outline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/backup-outline.jsx"
+    },
+    "./backup-outline-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/backup-outline-rounded.jsx"
+    },
     "./backup-outline-sharp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/backup-outline-sharp.jsx"
+    },
+    "./backup-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/backup-rounded.jsx"
     },
     "./backup-sharp": {
       "types": "./types/hqrkovbr.d.ts",
@@ -72201,6 +72241,14 @@
     "./chess-pawn-sharp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chess-pawn-sharp.jsx"
+    },
+    "./chess-queen-off-outline-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chess-queen-off-outline-sharp.jsx"
+    },
+    "./chess-queen-off-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chess-queen-off-sharp.jsx"
     },
     "./chess-queen-outline-sharp": {
       "types": "./types/hqrkovbr.d.ts",

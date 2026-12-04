@@ -1,0 +1,22 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.vn_7bbgde {
+  fill: currentColor;
+  d: path("M4 18V9.9v.3V6zM20 6H4l8 5zM2 20V4h20v7.15q-.45-.325-.95-.55T20 10.2V8l-8 5l-8-5v10h6.975q.075.525.225 1.025t.375.975zm15 2l-.3-1.5q-.3-.125-.562-.262T15.6 19.9l-1.45.45l-1-1.7l1.15-1q-.05-.325-.05-.65t.05-.65l-1.15-1l1-1.7l1.45.45q.275-.2.538-.337t.562-.263L17 12h2l.3 1.5q.3.125.563.263t.537.337l1.45-.45l1 1.7l-1.15 1q.05.325.05.65t-.05.65l1.15 1l-1 1.7l-1.45-.45q-.275.2-.537.338t-.563.262L19 22zm2.413-3.588Q20 17.826 20 17t-.587-1.412T18 15t-1.412.588T16 17t.588 1.413T18 19t1.413-.587");
+}
+</style><path class="vn_7bbgde"/>`,
+		"fallback": "material-symbols:mail-gear-outline-sharp",
+	});
+}
+
+export default Component;

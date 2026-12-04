@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg-color",
   "type": "module",
-  "version": "1.0.33",
+  "version": "1.0.34",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -25,6 +25,10 @@
     "./1and1": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/1/1and1.jsx"
+    },
+    "./1c": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/1/1c.jsx"
     },
     "./1dot1dot1dot1": {
       "types": "./types/hqrkovbr.d.ts",
@@ -165,6 +169,10 @@
     "./accountantos-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/accountantos-light.jsx"
+    },
+    "./accuknox": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/accuknox.jsx"
     },
     "./accusoft": {
       "types": "./types/hqrkovbr.d.ts",
@@ -410,6 +418,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/agent-qa.jsx"
     },
+    "./agentz": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/agentz.jsx"
+    },
     "./agora": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/agora.jsx"
@@ -533,6 +545,10 @@
     "./airtel": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/airtel.jsx"
+    },
+    "./aisdk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aisdk.jsx"
     },
     "./aizome": {
       "types": "./types/hqrkovbr.d.ts",
@@ -670,6 +686,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/allegro.jsx"
     },
+    "./allianz": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/allianz.jsx"
+    },
     "./alliedmodders": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/alliedmodders.jsx"
@@ -693,6 +713,14 @@
     "./alpha-vantage": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/alpha-vantage.jsx"
+    },
+    "./alphabet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alphabet.jsx"
+    },
+    "./alphaxiv": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alphaxiv.jsx"
     },
     "./alpine-linux": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1374,6 +1402,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/asiana-airlines.jsx"
     },
+    "./asics": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/asics.jsx"
+    },
     "./askverdict-ai-dark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/askverdict-ai-dark.jsx"
@@ -1381,6 +1413,14 @@
     "./askverdict-ai-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/askverdict-ai-light.jsx"
+    },
+    "./asml": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/asml.jsx"
+    },
+    "./aspire": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aspire.jsx"
     },
     "./assemblyai": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1397,6 +1437,10 @@
     "./aston-martin": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/aston-martin.jsx"
+    },
+    "./aston-martin-lagonda": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aston-martin-lagonda.jsx"
     },
     "./astra": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1462,6 +1506,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/attio.jsx"
     },
+    "./attio-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/attio-dark.jsx"
+    },
+    "./attio-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/attio-light.jsx"
+    },
     "./auchan": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/auchan.jsx"
@@ -1525,6 +1577,10 @@
     "./authentik": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/authentik.jsx"
+    },
+    "./authier": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/authier.jsx"
     },
     "./authy": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1886,6 +1942,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/basilisk.jsx"
     },
+    "./baskin-robbins": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/baskin-robbins.jsx"
+    },
     "./bastyon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bastyon.jsx"
@@ -1909,6 +1969,10 @@
     "./bayer": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bayer.jsx"
+    },
+    "./bayerischerrundfunk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bayerischerrundfunk.jsx"
     },
     "./bayzat": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2194,6 +2258,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/blackmagic-design.jsx"
     },
+    "./blackrock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/blackrock.jsx"
+    },
     "./blazemeter": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/blazemeter.jsx"
@@ -2217,6 +2285,10 @@
     "./blitz": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/blitz.jsx"
+    },
+    "./blizzard-entertainment": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/blizzard-entertainment.jsx"
     },
     "./blockbench": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2462,6 +2534,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bridge.jsx"
     },
+    "./bridgestone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bridgestone.jsx"
+    },
     "./british-airways": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/british-airways.jsx"
@@ -2485,6 +2561,10 @@
     "./browserless-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/browserless-light.jsx"
+    },
+    "./browserslist": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/browserslist.jsx"
     },
     "./browserstack": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2710,6 +2790,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/camunda.jsx"
     },
+    "./canadapost": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/canadapost.jsx"
+    },
+    "./canon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/canon.jsx"
+    },
     "./canonical": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/canonical.jsx"
@@ -2809,6 +2897,10 @@
     "./cash-app": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cash-app.jsx"
+    },
+    "./casio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/casio.jsx"
     },
     "./castbox": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2914,6 +3006,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chakra-ui.jsx"
     },
+    "./chanel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chanel.jsx"
+    },
     "./change-detection": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/change-detection.jsx"
@@ -3017,6 +3113,10 @@
     "./chevrolet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chevrolet.jsx"
+    },
+    "./chevron": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevron.jsx"
     },
     "./chezmoi": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3710,9 +3810,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/conda-forge.jsx"
     },
+    "./conduyt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/conduyt.jsx"
+    },
     "./conekta": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/conekta.jsx"
+    },
+    "./confidentai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/confidentai.jsx"
     },
     "./confluence": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3857,6 +3965,14 @@
     "./cora": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cora.jsx"
+    },
+    "./coralogix-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/coralogix-dark.jsx"
+    },
+    "./coralogix-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/coralogix-light.jsx"
     },
     "./coreboot": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4102,6 +4218,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cultura.jsx"
     },
+    "./curio-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/curio-dark.jsx"
+    },
+    "./curio-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/curio-light.jsx"
+    },
     "./curl": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/curl.jsx"
@@ -4346,6 +4470,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dazn.jsx"
     },
+    "./dbdiagramdotio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dbdiagramdotio.jsx"
+    },
     "./dbeaver": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dbeaver.jsx"
@@ -4486,6 +4614,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/depositphotos.jsx"
     },
+    "./depot-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/depot-dark.jsx"
+    },
+    "./depot-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/depot-light.jsx"
+    },
     "./der-spiegel": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/der-spiegel.jsx"
@@ -4546,6 +4682,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/devicon.jsx"
     },
+    "./devin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/devin.jsx"
+    },
     "./devpost": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/devpost.jsx"
@@ -4597,6 +4737,10 @@
     "./dictionarydotcom": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dictionarydotcom.jsx"
+    },
+    "./diesel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/diesel.jsx"
     },
     "./dify": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4745,6 +4889,14 @@
     "./docker": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/docker.jsx"
+    },
+    "./docker-new-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/docker-new-dark.jsx"
+    },
+    "./docker-new-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/docker-new-light.jsx"
     },
     "./docmost": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5078,6 +5230,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eagle.jsx"
     },
+    "./earendil": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/earendil.jsx"
+    },
     "./earmark-dark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/earmark-dark.jsx"
@@ -5117,6 +5273,10 @@
     "./ebox": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/ebox.jsx"
+    },
+    "./echo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/echo.jsx"
     },
     "./eclipse-adoptium": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5214,6 +5374,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/egnyte.jsx"
     },
+    "./egui": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/egui.jsx"
+    },
     "./eight": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eight.jsx"
@@ -5249,6 +5413,10 @@
     "./elavon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/elavon.jsx"
+    },
+    "./electrolux": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/electrolux.jsx"
     },
     "./electron": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5341,6 +5509,10 @@
     "./emberdotjs": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/emberdotjs.jsx"
+    },
+    "./embraer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/embraer.jsx"
     },
     "./emby": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6218,6 +6390,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/foodpanda.jsx"
     },
+    "./forbes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/forbes.jsx"
+    },
     "./ford": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/ford.jsx"
@@ -6233,6 +6409,10 @@
     "./formance-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/formance-light.jsx"
+    },
+    "./format": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/format.jsx"
     },
     "./format-json-online": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6430,6 +6610,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/frnkln-technologies.jsx"
     },
+    "./fromkai-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fromkai-dark.jsx"
+    },
+    "./fromkai-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fromkai-light.jsx"
+    },
     "./front": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/front.jsx"
@@ -6493,6 +6681,10 @@
     "./futurelearn": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/futurelearn.jsx"
+    },
+    "./fx": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fx.jsx"
     },
     "./fyle": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6682,6 +6874,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/ghostfolio.jsx"
     },
+    "./ghosting-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/ghosting-dark.jsx"
+    },
+    "./ghosting-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/ghosting-light.jsx"
+    },
     "./ghostty": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/ghostty.jsx"
@@ -6717,6 +6917,10 @@
     "./gitbook": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gitbook.jsx"
+    },
+    "./gitcliff": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gitcliff.jsx"
     },
     "./gitcode": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6898,6 +7102,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gmail-2026.jsx"
     },
+    "./gmm-grammy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gmm-grammy.jsx"
+    },
     "./gmx": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gmx.jsx"
@@ -6977,6 +7185,10 @@
     "./godot-engine": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/godot-engine.jsx"
+    },
+    "./godox": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/godox.jsx"
     },
     "./gofundme": {
       "types": "./types/hqrkovbr.d.ts",
@@ -7370,6 +7582,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/goose-codename.jsx"
     },
+    "./gopro": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gopro.jsx"
+    },
     "./gotify": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gotify.jsx"
@@ -7538,6 +7754,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/grunt.jsx"
     },
+    "./grupo-televisa": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/grupo-televisa.jsx"
+    },
     "./gsap": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gsap.jsx"
@@ -7701,6 +7921,10 @@
     "./happycow": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/happycow.jsx"
+    },
+    "./haproxy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/haproxy.jsx"
     },
     "./harbor": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8218,6 +8442,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hyperx.jsx"
     },
+    "./hypit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hypit.jsx"
+    },
     "./hypothesis": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hypothesis.jsx"
@@ -8386,6 +8614,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/imagej.jsx"
     },
+    "./imax": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/imax.jsx"
+    },
     "./imdb": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/imdb.jsx"
@@ -8401,6 +8633,10 @@
     "./imgur": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/imgur.jsx"
+    },
+    "./imhex": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/imhex.jsx"
     },
     "./immer": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8802,6 +9038,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ivy-framework.jsx"
     },
+    "./izzyondroid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/izzyondroid.jsx"
+    },
     "./jabber": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jabber.jsx"
@@ -8869,6 +9109,14 @@
     "./jcb": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jcb.jsx"
+    },
+    "./jcode-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jcode-dark.jsx"
+    },
+    "./jcode-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jcode-light.jsx"
     },
     "./jdoodle": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9458,6 +9706,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kitsu.jsx"
     },
+    "./kitty": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kitty.jsx"
+    },
     "./kiwix": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kiwix.jsx"
@@ -9662,6 +9914,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kuaishou.jsx"
     },
+    "./kubearmor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kubearmor.jsx"
+    },
     "./kubeedge-dark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kubeedge-dark.jsx"
@@ -9862,6 +10118,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/layers-light.jsx"
     },
+    "./layerwise-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/layerwise-dark.jsx"
+    },
+    "./layerwise-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/layerwise-light.jsx"
+    },
     "./lazarus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lazarus.jsx"
@@ -10029,6 +10293,10 @@
     "./librechat": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/librechat.jsx"
+    },
+    "./libredb-studio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/libredb-studio.jsx"
     },
     "./libreoffice": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10354,6 +10622,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lodgify.jsx"
     },
+    "./logbrew": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/logbrew.jsx"
+    },
     "./logitech-g": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/logitech-g.jsx"
@@ -10570,6 +10842,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/macy-s.jsx"
     },
+    "./maersk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/maersk.jsx"
+    },
     "./mafl": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mafl.jsx"
@@ -10641,6 +10917,10 @@
     "./major-league-hacking": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/major-league-hacking.jsx"
+    },
+    "./major-league-soccer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/major-league-soccer.jsx"
     },
     "./make": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11098,6 +11378,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/merry-ai.jsx"
     },
+    "./meson": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/meson.jsx"
+    },
     "./messenger": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/messenger.jsx"
@@ -11166,6 +11450,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/metro-de-paris.jsx"
     },
+    "./metro-goldwyn-mayer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/metro-goldwyn-mayer.jsx"
+    },
     "./metube": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/metube.jsx"
@@ -11181,6 +11469,10 @@
     "./mg": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mg.jsx"
+    },
+    "./michelin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/michelin.jsx"
     },
     "./micro-bit": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11590,6 +11882,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/miro-light.jsx"
     },
+    "./miseenplace": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/miseenplace.jsx"
+    },
     "./misskey": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/misskey.jsx"
@@ -11810,6 +12106,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/moon.jsx"
     },
+    "./moonlight": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/moonlight.jsx"
+    },
     "./moonrepo": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/moonrepo.jsx"
@@ -11949,6 +12249,10 @@
     "./mural": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mural.jsx"
+    },
+    "./muse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/muse.jsx"
     },
     "./musescore-studio": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12174,9 +12478,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/neptune.jsx"
     },
+    "./nereo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nereo.jsx"
+    },
     "./nestjs": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nestjs.jsx"
+    },
+    "./nestle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nestle.jsx"
     },
     "./netapp": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12798,6 +13110,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/obtainium.jsx"
     },
+    "./ocado": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/ocado.jsx"
+    },
     "./ocaml": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/ocaml.jsx"
@@ -12874,6 +13190,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/office-depot.jsx"
     },
+    "./offsec": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/offsec.jsx"
+    },
     "./oh-dear": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/oh-dear.jsx"
@@ -12917,6 +13237,10 @@
     "./omarchy": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/omarchy.jsx"
+    },
+    "./omega": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/omega.jsx"
     },
     "./omniroute": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12965,6 +13289,10 @@
     "./onstar": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/onstar.jsx"
+    },
+    "./oomol": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/oomol.jsx"
     },
     "./opel": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13261,6 +13589,10 @@
     "./openvpn": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/openvpn.jsx"
+    },
+    "./openvsx": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/openvsx.jsx"
     },
     "./openwebui": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13690,6 +14022,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/paypal.jsx"
     },
+    "./paypay": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paypay.jsx"
+    },
     "./paysafe": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/paysafe.jsx"
@@ -13865,6 +14201,10 @@
     "./phidata": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/phidata.jsx"
+    },
+    "./philips": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/philips.jsx"
     },
     "./philips-hue": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14097,6 +14437,10 @@
     "./pixabay": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pixabay.jsx"
+    },
+    "./pixar": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixar.jsx"
     },
     "./pixelfed": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14490,6 +14834,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/ppio.jsx"
     },
+    "./prada": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/prada.jsx"
+    },
     "./prdotco": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/prdotco.jsx"
@@ -14686,6 +15034,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/progress.jsx"
     },
+    "./project-gutenberg": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/project-gutenberg.jsx"
+    },
     "./prolog": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/prolog.jsx"
@@ -14858,6 +15210,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pwa.jsx"
     },
+    "./pwc": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pwc.jsx"
+    },
     "./pycharm": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pycharm.jsx"
@@ -15006,6 +15362,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/qq.jsx"
     },
+    "./qris": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/q/qris.jsx"
+    },
     "./qt": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/qt.jsx"
@@ -15145,6 +15505,14 @@
     "./radio-france": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/radio-france.jsx"
+    },
+    "./radius-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/radius-dark.jsx"
+    },
+    "./radius-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/radius-light.jsx"
     },
     "./radix-ui-dark": {
       "types": "./types/hqrkovbr.d.ts",
@@ -15590,6 +15958,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/resurrection-remix-os.jsx"
     },
+    "./retain-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/retain-dark.jsx"
+    },
+    "./retain-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/retain-light.jsx"
+    },
     "./retool": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/retool.jsx"
@@ -15794,9 +16170,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rolldown.jsx"
     },
+    "./rolling-stone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rolling-stone.jsx"
+    },
     "./rolls-royce": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rolls-royce.jsx"
+    },
+    "./rolls-royce-motor-cars": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rolls-royce-motor-cars.jsx"
     },
     "./rollupdotjs": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16050,6 +16434,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/s7-airlines.jsx"
     },
+    "./saab": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/saab.jsx"
+    },
     "./sabanci": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sabanci.jsx"
@@ -16213,6 +16601,10 @@
     "./scan": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/scan.jsx"
+    },
+    "./scandinavian-airlines": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scandinavian-airlines.jsx"
     },
     "./scanfile": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16418,6 +16810,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/seonib.jsx"
     },
+    "./seoul-broadcasting-system": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/seoul-broadcasting-system.jsx"
+    },
     "./sepa": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sepa.jsx"
@@ -16425,6 +16821,10 @@
     "./sequelize": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sequelize.jsx"
+    },
+    "./serpapi": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/serpapi.jsx"
     },
     "./servbay": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16962,6 +17362,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sonatype.jsx"
     },
+    "./sonatypenexus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sonatypenexus.jsx"
+    },
     "./songkick": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/songkick.jsx"
@@ -16969,6 +17373,10 @@
     "./songoda": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/songoda.jsx"
+    },
+    "./songsterr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/songsterr.jsx"
     },
     "./sonicwall": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16989,6 +17397,10 @@
     "./sony-group": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sony-group.jsx"
+    },
+    "./sony-music": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sony-music.jsx"
     },
     "./sophnet": {
       "types": "./types/hqrkovbr.d.ts",
@@ -17093,6 +17505,10 @@
     "./speaker-deck": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/speaker-deck.jsx"
+    },
+    "./spectr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spectr.jsx"
     },
     "./spectrum": {
       "types": "./types/hqrkovbr.d.ts",
@@ -17290,6 +17706,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/stadia.jsx"
     },
+    "./stadler": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stadler.jsx"
+    },
     "./staffbase": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/staffbase.jsx"
@@ -17421,6 +17841,10 @@
     "./steinberg": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/steinberg.jsx"
+    },
+    "./stellantis": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stellantis.jsx"
     },
     "./stellar": {
       "types": "./types/hqrkovbr.d.ts",
@@ -17609,6 +18033,10 @@
     "./sumo-logic": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sumo-logic.jsx"
+    },
+    "./sumup": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sumup.jsx"
     },
     "./sun-hung-kai": {
       "types": "./types/hqrkovbr.d.ts",
@@ -17886,6 +18314,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tanstack.jsx"
     },
+    "./tanstack-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tanstack-dark.jsx"
+    },
+    "./tanstack-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tanstack-light.jsx"
+    },
     "./taobao": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/taobao.jsx"
@@ -17893,6 +18329,14 @@
     "./tapas": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tapas.jsx"
+    },
+    "./tapetide-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tapetide-dark.jsx"
+    },
+    "./tapetide-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tapetide-light.jsx"
     },
     "./target": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18166,6 +18610,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tex.jsx"
     },
+    "./texas-instruments": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/texas-instruments.jsx"
+    },
     "./textpattern": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/textpattern.jsx"
@@ -18238,6 +18686,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/the-movie-database.jsx"
     },
+    "./the-new-yorker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/the-new-yorker.jsx"
+    },
     "./the-north-face": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/the-north-face.jsx"
@@ -18265,6 +18717,10 @@
     "./the-storygraph": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/the-storygraph.jsx"
+    },
+    "./the-wall-street-journal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/the-wall-street-journal.jsx"
     },
     "./the-washington-post": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18446,6 +18902,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tile.jsx"
     },
+    "./time": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/time.jsx"
+    },
     "./timescale": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/timescale.jsx"
@@ -18517,6 +18977,10 @@
     "./togetherdotai": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/togetherdotai.jsx"
+    },
+    "./togg": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/togg.jsx"
     },
     "./toggl": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18661,6 +19125,10 @@
     "./traefik-proxy": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/traefik-proxy.jsx"
+    },
+    "./trafficdotcv": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trafficdotcv.jsx"
     },
     "./trailbase": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18910,6 +19378,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tuxedo-computers.jsx"
     },
+    "./tv-azteca": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tv-azteca.jsx"
+    },
     "./tv-time": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tv-time.jsx"
@@ -18929,6 +19401,14 @@
     "./twilio": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/twilio.jsx"
+    },
+    "./twingate-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/twingate-dark.jsx"
+    },
+    "./twingate-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/twingate-light.jsx"
     },
     "./twinkly": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18969,6 +19449,14 @@
     "./typer": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/typer.jsx"
+    },
+    "./typesafe-ai-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/typesafe-ai-dark.jsx"
+    },
+    "./typesafe-ai-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/typesafe-ai-light.jsx"
     },
     "./typescript": {
       "types": "./types/hqrkovbr.d.ts",
@@ -19157,6 +19645,10 @@
     "./unity-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/unity-light.jsx"
+    },
+    "./universal-music-group": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/universal-music-group.jsx"
     },
     "./unix": {
       "types": "./types/hqrkovbr.d.ts",
@@ -19378,6 +19870,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vanio.jsx"
     },
+    "./vans": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vans.jsx"
+    },
     "./vapi": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vapi.jsx"
@@ -19437,6 +19933,10 @@
     "./vega": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vega.jsx"
+    },
+    "./vegaaltair": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vegaaltair.jsx"
     },
     "./vegas": {
       "types": "./types/hqrkovbr.d.ts",
@@ -19513,6 +20013,10 @@
     "./vfairs": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vfairs.jsx"
+    },
+    "./vgen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vgen.jsx"
     },
     "./viadeo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -19597,6 +20101,10 @@
     "./vinted": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vinted.jsx"
+    },
+    "./virastack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/virastack.jsx"
     },
     "./virgin": {
       "types": "./types/hqrkovbr.d.ts",
@@ -19714,6 +20222,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/voelkner.jsx"
     },
+    "./vogue": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vogue.jsx"
+    },
     "./voicemod-dark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/voicemod-dark.jsx"
@@ -19778,9 +20290,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/voyage.jsx"
     },
+    "./vramglass": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vramglass.jsx"
+    },
     "./vrchat": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vrchat.jsx"
+    },
+    "./vrr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vrr.jsx"
     },
     "./vrs": {
       "types": "./types/hqrkovbr.d.ts",
@@ -20442,6 +20962,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/writedotas.jsx"
     },
+    "./writeupcafe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/writeupcafe.jsx"
+    },
     "./wwe": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wwe.jsx"
@@ -20562,6 +21086,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/x/xo.jsx"
     },
+    "./xquik": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/x/xquik.jsx"
+    },
     "./xrp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/x/xrp.jsx"
@@ -20649,6 +21177,10 @@
     "./yapi-kredi-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yapi-kredi-light.jsx"
+    },
+    "./yara": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/yara.jsx"
     },
     "./yarn": {
       "types": "./types/hqrkovbr.d.ts",
@@ -20874,6 +21406,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zensar.jsx"
     },
+    "./zensical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zensical.jsx"
+    },
     "./zephyr": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zephyr.jsx"
@@ -20921,6 +21457,10 @@
     "./zilch": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zilch.jsx"
+    },
+    "./zilliz": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zilliz.jsx"
     },
     "./zillow": {
       "types": "./types/hqrkovbr.d.ts",

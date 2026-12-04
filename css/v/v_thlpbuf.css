@@ -1,0 +1,7 @@
+.v_thlpbuf {
+  fill: var(--svg-color--00baa6, #00baa6);
+  stroke: var(--svg-color--00baa6, #00baa6);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5px, 5px);
+  d: path("m22 34l20.53-14L73 98H47Z");
+}

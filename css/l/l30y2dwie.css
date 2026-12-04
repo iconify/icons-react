@@ -1,0 +1,8 @@
+.l30y2dwie {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--8px, 8px);
+  d: path("m30 66l15-20l10 8l15-20");
+}

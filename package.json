@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon",
   "type": "module",
-  "version": "1.0.31",
+  "version": "1.0.32",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -362,6 +362,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/backbonejs-wordmark.jsx"
     },
+    "./backstage": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/backstage.jsx"
+    },
+    "./backstage-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/backstage-wordmark.jsx"
+    },
     "./ballerina": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/ballerina.jsx"
@@ -401,6 +409,14 @@
     "./behance-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/behance-wordmark.jsx"
+    },
+    "./betterstack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/betterstack.jsx"
+    },
+    "./betterstack-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/betterstack-wordmark.jsx"
     },
     "./bevyengine": {
       "types": "./types/hqrkovbr.d.ts",
@@ -846,6 +862,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/d3js.jsx"
     },
+    "./dapr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dapr.jsx"
+    },
+    "./dapr-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dapr-wordmark.jsx"
+    },
     "./dart": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dart.jsx"
@@ -1286,6 +1310,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fish.jsx"
     },
+    "./fivetran": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fivetran.jsx"
+    },
+    "./fivetran-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fivetran-wordmark.jsx"
+    },
     "./flask": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/flask.jsx"
@@ -1574,6 +1606,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/google-wordmark.jsx"
     },
+    "./googleanalytics": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/googleanalytics.jsx"
+    },
     "./googleappscript": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/googleappscript.jsx"
@@ -1589,6 +1625,14 @@
     "./googlecolab": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/googlecolab.jsx"
+    },
+    "./goravel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/goravel.jsx"
+    },
+    "./goravel-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/goravel-wordmark.jsx"
     },
     "./gradle": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1641,6 +1685,14 @@
     "./grunt-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/grunt-wordmark.jsx"
+    },
+    "./gstreamer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gstreamer.jsx"
+    },
+    "./gstreamer-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gstreamer-wordmark.jsx"
     },
     "./hadoop": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1885,6 +1937,14 @@
     "./istio-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/istio-wordmark.jsx"
+    },
+    "./itchio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/itchio.jsx"
+    },
+    "./itchio-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/itchio-wordmark.jsx"
     },
     "./jaegertracing": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2226,6 +2286,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/latex.jsx"
     },
+    "./lean4-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lean4-wordmark.jsx"
+    },
     "./leetcode": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/leetcode.jsx"
@@ -2273,6 +2337,14 @@
     "./liquibase-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/liquibase-wordmark.jsx"
+    },
+    "./livekit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/livekit.jsx"
+    },
+    "./livekit-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/livekit-wordmark.jsx"
     },
     "./livewire": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2946,6 +3018,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/perl.jsx"
     },
+    "./pestphp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pestphp.jsx"
+    },
+    "./pestphp-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pestphp-wordmark.jsx"
+    },
     "./pfsense": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pfsense.jsx"
@@ -3229,6 +3309,14 @@
     "./pycharm-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pycharm-wordmark.jsx"
+    },
+    "./pygame": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pygame.jsx"
+    },
+    "./pygame-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pygame-wordmark.jsx"
     },
     "./pypi": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3765,6 +3853,10 @@
     "./spack": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/spack.jsx"
+    },
+    "./spacy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spacy.jsx"
     },
     "./spicedb": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4717,6 +4809,14 @@
     "./zend-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zend-wordmark.jsx"
+    },
+    "./zeromq": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zeromq.jsx"
+    },
+    "./zeromq-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zeromq-wordmark.jsx"
     },
     "./zig": {
       "types": "./types/hqrkovbr.d.ts",

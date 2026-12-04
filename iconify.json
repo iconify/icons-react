@@ -2,7 +2,7 @@
 	"prefix": "devicon",
 	"info": {
 		"name": "Devicon",
-		"total": 1177,
+		"total": 1202,
 		"author": {
 			"name": "konpa",
 			"url": "https://github.com/devicons/devicon/tree/master"
@@ -25,5 +25,5 @@
 		"category": "Programming",
 		"palette": true
 	},
-	"lastModified": 1796133547
+	"lastModified": 1796365390
 }

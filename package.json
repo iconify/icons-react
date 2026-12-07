@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon",
   "type": "module",
-  "version": "1.0.32",
+  "version": "1.0.33",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -970,6 +970,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/detaspace-wordmark.jsx"
     },
+    "./developmentcontainers": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/developmentcontainers.jsx"
+    },
     "./devicon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/devicon.jsx"
@@ -1553,6 +1557,10 @@
     "./glitch": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/glitch.jsx"
+    },
+    "./glpi": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/glpi.jsx"
     },
     "./gnome": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2178,6 +2186,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kdeneon.jsx"
     },
+    "./kdenlive": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kdenlive.jsx"
+    },
+    "./kdenlive-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kdenlive-wordmark.jsx"
+    },
     "./keras": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/keras.jsx"
@@ -2497,6 +2513,14 @@
     "./meteor-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/meteor-wordmark.jsx"
+    },
+    "./micronaut": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/micronaut.jsx"
+    },
+    "./micronaut-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/micronaut-wordmark.jsx"
     },
     "./microsoftgraph": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3141,6 +3165,10 @@
     "./polygon-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/polygon-wordmark.jsx"
+    },
+    "./pony": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pony.jsx"
     },
     "./portainer": {
       "types": "./types/hqrkovbr.d.ts",

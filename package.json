@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/qlementine-icons",
   "type": "module",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "homepage": "https://icon-sets.iconify.design/qlementine-icons/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -218,9 +218,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arrows-left-right-12.jsx"
     },
+    "./arrows-left-right-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-left-right-16.jsx"
+    },
     "./arrows-up-down-12": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arrows-up-down-12.jsx"
+    },
+    "./arrows-up-down-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-up-down-16.jsx"
     },
     "./asio-16": {
       "types": "./types/hqrkovbr.d.ts",
@@ -910,6 +918,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/duplicate-16.jsx"
     },
+    "./ear-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/ear-16.jsx"
+    },
+    "./ear-crossed-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/ear-crossed-16.jsx"
+    },
     "./education-16": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/education-16.jsx"
@@ -1186,6 +1202,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/function-angle-16.jsx"
     },
+    "./function-constant-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/function-constant-16.jsx"
+    },
     "./function-curve-16": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/function-curve-16.jsx"
@@ -1334,6 +1354,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/go-first-16.jsx"
     },
+    "./go-from-start-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/go-from-start-16.jsx"
+    },
     "./go-last-16": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/go-last-16.jsx"
@@ -1433,6 +1457,10 @@
     "./hand-rock-16": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hand-rock-16.jsx"
+    },
+    "./hare-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hare-16.jsx"
     },
     "./harmonica-16": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1706,6 +1734,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kick-24.jsx"
     },
+    "./language-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/language-16.jsx"
+    },
     "./laptop-16": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/laptop-16.jsx"
@@ -1782,6 +1814,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/library-16.jsx"
     },
+    "./light-bulb-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/light-bulb-16.jsx"
+    },
     "./light-bulb-off-16": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/light-bulb-off-16.jsx"
@@ -1809,6 +1845,10 @@
     "./lock-24": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lock-24.jsx"
+    },
+    "./lock-filled-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lock-filled-16.jsx"
     },
     "./lock-screen-16": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2810,6 +2850,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shuffle-16.jsx"
     },
+    "./signature-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/signature-16.jsx"
+    },
     "./sitar-16": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sitar-16.jsx"
@@ -3218,6 +3262,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tool-24.jsx"
     },
+    "./tortoise-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tortoise-16.jsx"
+    },
     "./tracklist-16": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tracklist-16.jsx"
@@ -3290,9 +3338,25 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/ui-panel-left-16.jsx"
     },
+    "./ui-panel-left-collapse-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/ui-panel-left-collapse-16.jsx"
+    },
+    "./ui-panel-left-expand-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/ui-panel-left-expand-16.jsx"
+    },
     "./ui-panel-right-16": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/ui-panel-right-16.jsx"
+    },
+    "./ui-panel-right-collapse-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/ui-panel-right-collapse-16.jsx"
+    },
+    "./ui-panel-right-expand-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/ui-panel-right-expand-16.jsx"
     },
     "./ui-panel-top-16": {
       "types": "./types/hqrkovbr.d.ts",

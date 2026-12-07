@@ -2,7 +2,7 @@
 	"prefix": "qlementine-icons",
 	"info": {
 		"name": "Qlementine Icons",
-		"total": 905,
+		"total": 921,
 		"author": {
 			"name": "Olivier Cléro",
 			"url": "https://github.com/oclero/qlementine-icons"
@@ -23,5 +23,5 @@
 		"category": "UI Other / Mixed Grid",
 		"palette": false
 	},
-	"lastModified": 1787576205
+	"lastModified": 1796626544
 }

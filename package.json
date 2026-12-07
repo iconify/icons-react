@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/reicon",
   "type": "module",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "homepage": "https://icon-sets.iconify.design/reicon/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -117,6 +117,10 @@
     "./address-card-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/address-card-filled.jsx"
+    },
+    "./adobe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/adobe.jsx"
     },
     "./airdrop": {
       "types": "./types/hqrkovbr.d.ts",
@@ -554,6 +558,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/align-vertically-filled.jsx"
     },
+    "./amazon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/amazon.jsx"
+    },
+    "./amazon-web-services": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/amazon-web-services.jsx"
+    },
+    "./american-express": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/american-express.jsx"
+    },
     "./anchor": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/anchor.jsx"
@@ -689,6 +705,14 @@
     "./angles-right2-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/angles-right2-filled.jsx"
+    },
+    "./apple": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apple.jsx"
+    },
+    "./apple-pay": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apple-pay.jsx"
     },
     "./aquarius": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2394,6 +2418,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bed-filled.jsx"
     },
+    "./behance": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/behance.jsx"
+    },
     "./bell": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bell.jsx"
@@ -2550,6 +2578,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bill4-filled.jsx"
     },
+    "./bitbucket": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bitbucket.jsx"
+    },
     "./bitcoin": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bitcoin.jsx"
@@ -2641,6 +2673,10 @@
     "./blend2-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/blend2-filled.jsx"
+    },
+    "./bluesky": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bluesky.jsx"
     },
     "./bluetooth": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5894,6 +5930,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clapperboard-text-filled.jsx"
     },
+    "./claude": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/claude.jsx"
+    },
     "./clipboard": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clipboard.jsx"
@@ -6493,6 +6533,10 @@
     "./cloud3-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud3-filled.jsx"
+    },
+    "./cloudflare": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloudflare.jsx"
     },
     "./clouds": {
       "types": "./types/hqrkovbr.d.ts",
@@ -7234,6 +7278,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cryptography-filled.jsx"
     },
+    "./css": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/css.jsx"
+    },
     "./cup": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cup.jsx"
@@ -7698,6 +7746,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/directbox-send-filled.jsx"
     },
+    "./discord": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/discord.jsx"
+    },
     "./discount-circle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/discount-circle.jsx"
@@ -7825,6 +7877,10 @@
     "./doc2-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/doc2-filled.jsx"
+    },
+    "./docker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/docker.jsx"
     },
     "./docs": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8161,6 +8217,10 @@
     "./draw-compass-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/draw-compass-filled.jsx"
+    },
+    "./dribbble": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dribbble.jsx"
     },
     "./driver": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9130,6 +9190,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/face-smile2-filled.jsx"
     },
+    "./facebook": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/facebook.jsx"
+    },
     "./facial-recognition": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/facial-recognition.jsx"
@@ -9589,6 +9653,10 @@
     "./fire2-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fire2-filled.jsx"
+    },
+    "./firebase": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/firebase.jsx"
     },
     "./firstline": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10418,6 +10486,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/frame6-filled.jsx"
     },
+    "./framer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/framer.jsx"
+    },
     "./fridge": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fridge.jsx"
@@ -10966,6 +11038,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gift4-filled.jsx"
     },
+    "./github": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/github.jsx"
+    },
+    "./gitlab": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gitlab.jsx"
+    },
     "./glass": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/glass.jsx"
@@ -11074,6 +11154,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/globe3-filled.jsx"
     },
+    "./gmail": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gmail.jsx"
+    },
     "./golf": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/golf.jsx"
@@ -11085,6 +11169,30 @@
     "./golf-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/golf-filled.jsx"
+    },
+    "./google": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/google.jsx"
+    },
+    "./google-cloud": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/google-cloud.jsx"
+    },
+    "./google-drive": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/google-drive.jsx"
+    },
+    "./google-maps": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/google-maps.jsx"
+    },
+    "./google-pay": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/google-pay.jsx"
+    },
+    "./google-play": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/google-play.jsx"
     },
     "./gps": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12442,6 +12550,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hq-filled.jsx"
     },
+    "./html5": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/html5.jsx"
+    },
+    "./hugging-face": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hugging-face.jsx"
+    },
     "./icon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/icon.jsx"
@@ -12817,6 +12933,10 @@
     "./italic-square-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/italic-square-filled.jsx"
+    },
+    "./javascript": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/javascript.jsx"
     },
     "./judge": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13334,25 +13454,13 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/link-2.jsx"
     },
-    "./link-2-filled": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/l/link-2-filled.jsx"
-    },
     "./link-3": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/link-3.jsx"
     },
-    "./link-3-filled": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/l/link-3-filled.jsx"
-    },
     "./link-4": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/link-4.jsx"
-    },
-    "./link-4-filled": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/l/link-4-filled.jsx"
     },
     "./link-broken": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13497,6 +13605,10 @@
     "./link8-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/link8-filled.jsx"
+    },
+    "./linkedin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/linkedin.jsx"
     },
     "./list": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14374,6 +14486,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/masks-filled.jsx"
     },
+    "./mastercard": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mastercard.jsx"
+    },
+    "./mastodon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mastodon.jsx"
+    },
     "./math": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/math.jsx"
@@ -14617,6 +14737,10 @@
     "./meditation2-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/meditation2-filled.jsx"
+    },
+    "./medium": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/medium.jsx"
     },
     "./meh-circle": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14990,6 +15114,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/messages4-filled.jsx"
     },
+    "./messenger": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/messenger.jsx"
+    },
     "./mic": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mic.jsx"
@@ -15109,6 +15237,10 @@
     "./microscope-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/microscope-filled.jsx"
+    },
+    "./microsoft": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/microsoft.jsx"
     },
     "./milk": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16118,6 +16250,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mute-filled.jsx"
     },
+    "./netlify": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/netlify.jsx"
+    },
     "./next": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/next.jsx"
@@ -16125,6 +16261,10 @@
     "./next-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/next-filled.jsx"
+    },
+    "./nextjs": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nextjs.jsx"
     },
     "./nightstand": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16173,6 +16313,10 @@
     "./nightstand4-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nightstand4-filled.jsx"
+    },
+    "./nodejs": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nodejs.jsx"
     },
     "./nodes": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16438,6 +16582,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/notification3-filled.jsx"
     },
+    "./notion": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/notion.jsx"
+    },
+    "./npm": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/npm.jsx"
+    },
     "./object-scan": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/object-scan.jsx"
@@ -16489,6 +16641,10 @@
     "./omega-square2-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/omega-square2-filled.jsx"
+    },
+    "./openai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/openai.jsx"
     },
     "./ordered-list": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16629,10 +16785,6 @@
     "./paperclip-2": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/paperclip-2.jsx"
-    },
-    "./paperclip-2-filled": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/p/paperclip-2-filled.jsx"
     },
     "./paperclip-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16806,6 +16958,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/path2-filled.jsx"
     },
+    "./patreon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/patreon.jsx"
+    },
     "./pause": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pause.jsx"
@@ -16857,6 +17013,14 @@
     "./paw-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/paw-filled.jsx"
+    },
+    "./paypal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paypal.jsx"
+    },
+    "./paytm": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paytm.jsx"
     },
     "./pen": {
       "types": "./types/hqrkovbr.d.ts",
@@ -17101,6 +17265,10 @@
     "./perfume-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/perfume-filled.jsx"
+    },
+    "./perplexity": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/perplexity.jsx"
     },
     "./personalcard": {
       "types": "./types/hqrkovbr.d.ts",
@@ -17442,6 +17610,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/phone4-filled.jsx"
     },
+    "./phonepe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/phonepe.jsx"
+    },
     "./picture-frame": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/picture-frame.jsx"
@@ -17689,6 +17861,10 @@
     "./pin2-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pin2-filled.jsx"
+    },
+    "./pinterest": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pinterest.jsx"
     },
     "./pip": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18362,6 +18538,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/puzzle-piece-filled.jsx"
     },
+    "./python": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/python.jsx"
+    },
     "./qr": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/qr.jsx"
@@ -18545,6 +18725,14 @@
     "./ranking3-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/ranking3-filled.jsx"
+    },
+    "./razorpay": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/razorpay.jsx"
+    },
+    "./react": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/react.jsx"
     },
     "./receipt": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18789,6 +18977,10 @@
     "./recovery-convert-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/recovery-convert-filled.jsx"
+    },
+    "./reddit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/reddit.jsx"
     },
     "./redo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -20850,6 +21042,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shop5-filled.jsx"
     },
+    "./shopify": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shopify.jsx"
+    },
     "./shopping-bag": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shopping-bag.jsx"
@@ -20981,6 +21177,10 @@
     "./signal": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/signal.jsx"
+    },
+    "./signal-brand": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/signal-brand.jsx"
     },
     "./signal-circle": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21198,6 +21398,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/skateboarding2-filled.jsx"
     },
+    "./sketch": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sketch.jsx"
+    },
     "./skip-next": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/skip-next.jsx"
@@ -21233,6 +21437,10 @@
     "./skirt-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/skirt-filled.jsx"
+    },
+    "./slack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/slack.jsx"
     },
     "./slash": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21582,6 +21790,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sms-tracking-filled.jsx"
     },
+    "./snapchat": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/snapchat.jsx"
+    },
     "./snowflake": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/snowflake.jsx"
@@ -21901,6 +22113,10 @@
     "./speedometer3-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/speedometer3-filled.jsx"
+    },
+    "./spotify": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spotify.jsx"
     },
     "./square-arrow-down": {
       "types": "./types/hqrkovbr.d.ts",
@@ -22274,6 +22490,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/ssd2-filled.jsx"
     },
+    "./stack-overflow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stack-overflow.jsx"
+    },
     "./stack-perspective": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/stack-perspective.jsx"
@@ -22289,10 +22509,6 @@
     "./star-2": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/star-2.jsx"
-    },
-    "./star-2-filled": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/star-2-filled.jsx"
     },
     "./star-circle": {
       "types": "./types/hqrkovbr.d.ts",
@@ -22822,6 +23038,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/stretching2-filled.jsx"
     },
+    "./stripe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stripe.jsx"
+    },
     "./strongbox": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/strongbox.jsx"
@@ -22857,6 +23077,10 @@
     "./subscription-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/subscription-filled.jsx"
+    },
+    "./substack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/substack.jsx"
     },
     "./subtitle": {
       "types": "./types/hqrkovbr.d.ts",
@@ -23005,6 +23229,10 @@
     "./sunset-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sunset-filled.jsx"
+    },
+    "./supabase": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/supabase.jsx"
     },
     "./suspension": {
       "types": "./types/hqrkovbr.d.ts",
@@ -23170,6 +23398,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tags-filled.jsx"
     },
+    "./tailwind-css": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tailwind-css.jsx"
+    },
     "./target": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/target.jsx"
@@ -23225,6 +23457,10 @@
     "./teacher-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/teacher-filled.jsx"
+    },
+    "./telegram": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/telegram.jsx"
     },
     "./telescope": {
       "types": "./types/hqrkovbr.d.ts",
@@ -23562,6 +23798,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/thermometer-filled.jsx"
     },
+    "./threads": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/threads.jsx"
+    },
     "./three-d-cube": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/three-d-cube.jsx"
@@ -23789,6 +24029,10 @@
     "./ticket3-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/ticket3-filled.jsx"
+    },
+    "./tiktok": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tiktok.jsx"
     },
     "./time-back": {
       "types": "./types/hqrkovbr.d.ts",
@@ -24402,6 +24646,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/twenty-four-hour-support-filled.jsx"
     },
+    "./twitch": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/twitch.jsx"
+    },
+    "./typescript": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/typescript.jsx"
+    },
     "./ufo": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/ufo.jsx"
@@ -24581,6 +24833,10 @@
     "./unread-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/unread-filled.jsx"
+    },
+    "./upi": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/upi.jsx"
     },
     "./upload": {
       "types": "./types/hqrkovbr.d.ts",
@@ -25174,6 +25430,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vector-square-filled.jsx"
     },
+    "./vercel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vercel.jsx"
+    },
     "./verified": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/verified.jsx"
@@ -25438,6 +25698,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/virus-filled.jsx"
     },
+    "./visa": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/visa.jsx"
+    },
     "./voice-cricle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/voice-cricle.jsx"
@@ -25609,6 +25873,10 @@
     "./volume3-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/volume3-filled.jsx"
+    },
+    "./vs-code": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vs-code.jsx"
     },
     "./walk": {
       "types": "./types/hqrkovbr.d.ts",
@@ -26022,6 +26290,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/weight2-filled.jsx"
     },
+    "./whatsapp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/whatsapp.jsx"
+    },
     "./wheel": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wheel.jsx"
@@ -26302,6 +26574,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/woman-filled.jsx"
     },
+    "./wordpress": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wordpress.jsx"
+    },
     "./x": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/x/x.jsx"
@@ -26334,6 +26610,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/x/x-square-filled.jsx"
     },
+    "./x-twitter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/x/x-twitter.jsx"
+    },
     "./xmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/x/xmark.jsx"
@@ -26354,6 +26634,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/x/xxx-filled.jsx"
     },
+    "./youtube": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/youtube.jsx"
+    },
     "./zip": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zip.jsx"
@@ -26365,6 +26649,30 @@
     "./zip-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zip-filled.jsx"
+    },
+    "./zoom": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zoom.jsx"
+    },
+    "./link-2-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-2-filled.jsx"
+    },
+    "./link-3-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-3-filled.jsx"
+    },
+    "./link-4-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-4-filled.jsx"
+    },
+    "./paperclip-2-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paperclip-2-filled.jsx"
+    },
+    "./star-2-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/star-2-filled.jsx"
     },
     "./*": "./*"
   },

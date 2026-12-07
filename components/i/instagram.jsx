@@ -1,8 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/h/hntgybcog.css';
-import '../../css/r/rvymobzlx.css';
-import '../../css/f/fw31dr8zn.css';
+import '../../css/e/eppnwzbgg.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="hntgybcog"><path class="rvymobzlx"/><path class="fw31dr8zn"/></g>`,
+		"content": `<path class="eppnwzbgg"/>`,
 		"fallback": "reicon:instagram",
 	});
 }

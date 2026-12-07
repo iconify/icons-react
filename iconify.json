@@ -2,7 +2,7 @@
 	"prefix": "reicon",
 	"info": {
 		"name": "Reicon",
-		"total": 6590,
+		"total": 6572,
 		"version": "1.4.1",
 		"author": {
 			"name": "REICON",
@@ -28,5 +28,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1790830957
+	"lastModified": 1796632121
 }

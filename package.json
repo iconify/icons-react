@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide-extended",
   "type": "module",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "homepage": "https://icon-sets.iconify.design/lucide-extended/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -294,6 +294,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/app-window-mac-plus-filled.jsx"
     },
+    "./app-window-mac-x-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/app-window-mac-x-filled.jsx"
+    },
     "./app-window-minus-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/app-window-minus-filled.jsx"
@@ -301,6 +305,10 @@
     "./app-window-plus-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/app-window-plus-filled.jsx"
+    },
+    "./app-window-x-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/app-window-x-filled.jsx"
     },
     "./apple-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -702,6 +710,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/barrel-filled.jsx"
     },
+    "./baseball-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/baseball-duotone.jsx"
+    },
+    "./baseball-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/baseball-filled.jsx"
+    },
+    "./basketball-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/basketball-duotone.jsx"
+    },
+    "./basketball-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/basketball-filled.jsx"
+    },
     "./bath-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bath-duotone.jsx"
@@ -753,6 +777,14 @@
     "./battery-plus-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/battery-plus-filled.jsx"
+    },
+    "./beach-ball-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beach-ball-duotone.jsx"
+    },
+    "./beach-ball-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beach-ball-filled.jsx"
     },
     "./beaker-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -909,14 +941,6 @@
     "./biceps-flexed-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/biceps-flexed-filled.jsx"
-    },
-    "./bike-duotone": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/b/bike-duotone.jsx"
-    },
-    "./bike-filled": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/b/bike-filled.jsx"
     },
     "./binoculars-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1306,6 +1330,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bowl-chopsticks-filled.jsx"
     },
+    "./bowling-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bowling-duotone.jsx"
+    },
+    "./bowling-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bowling-filled.jsx"
+    },
     "./box-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/box-duotone.jsx"
@@ -1501,6 +1533,18 @@
     "./bug-play-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bug-play-filled.jsx"
+    },
+    "./bug-stop-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bug-stop-duotone.jsx"
+    },
+    "./bug-stop-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bug-stop-filled.jsx"
+    },
+    "./bug-x-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bug-x-filled.jsx"
     },
     "./building-complex-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2617,6 +2661,14 @@
     "./circle-letter-z-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-letter-z-filled.jsx"
+    },
+    "./circle-list-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-list-duotone.jsx"
+    },
+    "./circle-list-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-list-filled.jsx"
     },
     "./circle-minus-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3741,6 +3793,14 @@
     "./disc-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/disc-filled.jsx"
+    },
+    "./display-port-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/display-port-duotone.jsx"
+    },
+    "./display-port-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/display-port-filled.jsx"
     },
     "./dock-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5030,6 +5090,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folders-filled.jsx"
     },
+    "./football-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/football-duotone.jsx"
+    },
+    "./football-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/football-filled.jsx"
+    },
+    "./football-helmet-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/football-helmet-duotone.jsx"
+    },
+    "./football-helmet-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/football-helmet-filled.jsx"
+    },
     "./footprints-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/footprints-duotone.jsx"
@@ -5442,6 +5518,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/goal-filled.jsx"
     },
+    "./golf-ball-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/golf-ball-duotone.jsx"
+    },
+    "./golf-ball-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/golf-ball-filled.jsx"
+    },
     "./gpu-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gpu-duotone.jsx"
@@ -5673,6 +5757,14 @@
     "./handbag-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/handbag-filled.jsx"
+    },
+    "./hands-folded-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hands-folded-duotone.jsx"
+    },
+    "./hands-folded-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hands-folded-filled.jsx"
     },
     "./handshake-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5946,6 +6038,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/house-plug-filled.jsx"
     },
+    "./house-plus-center-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/house-plus-center-duotone.jsx"
+    },
+    "./house-plus-center-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/house-plus-center-filled.jsx"
+    },
     "./house-plus-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/house-plus-filled.jsx"
@@ -5981,6 +6081,14 @@
     "./ice-cream-cone-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ice-cream-cone-filled.jsx"
+    },
+    "./ice-skate-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ice-skate-duotone.jsx"
+    },
+    "./ice-skate-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ice-skate-filled.jsx"
     },
     "./id-card-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -7586,18 +7694,6 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mouth-off-filled.jsx"
     },
-    "./navigation-2-duotone": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/n/navigation-2-duotone.jsx"
-    },
-    "./navigation-2-filled": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/n/navigation-2-filled.jsx"
-    },
-    "./navigation-2-off-filled": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/n/navigation-2-off-filled.jsx"
-    },
     "./navigation-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/navigation-duotone.jsx"
@@ -7609,6 +7705,18 @@
     "./navigation-off-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/navigation-off-filled.jsx"
+    },
+    "./navigation-vertical-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation-vertical-duotone.jsx"
+    },
+    "./navigation-vertical-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation-vertical-filled.jsx"
+    },
+    "./navigation-vertical-off-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation-vertical-off-filled.jsx"
     },
     "./network-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8198,6 +8306,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/perfume-bottle-filled.jsx"
     },
+    "./person-cycling-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-cycling-duotone.jsx"
+    },
+    "./person-cycling-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-cycling-filled.jsx"
+    },
     "./phone-call-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/phone-call-duotone.jsx"
@@ -8765,6 +8881,14 @@
     "./rectangle-horizontal-plus-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rectangle-horizontal-plus-filled.jsx"
+    },
+    "./rectangle-vertical-arrow-down-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-vertical-arrow-down-duotone.jsx"
+    },
+    "./rectangle-vertical-arrow-down-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-vertical-arrow-down-filled.jsx"
     },
     "./rectangle-vertical-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9542,6 +9666,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shrub-filled.jsx"
     },
+    "./shuttlecock-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shuttlecock-duotone.jsx"
+    },
+    "./shuttlecock-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shuttlecock-filled.jsx"
+    },
     "./signpost-big-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/signpost-big-duotone.jsx"
@@ -10314,6 +10446,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-library-filled.jsx"
     },
+    "./square-list-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-list-duotone.jsx"
+    },
+    "./square-list-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-list-filled.jsx"
+    },
     "./square-menu-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-menu-duotone.jsx"
@@ -10505,14 +10645,6 @@
     "./square-sparkles-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-sparkles-filled.jsx"
-    },
-    "./square-split-horizontal-filled": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/square-split-horizontal-filled.jsx"
-    },
-    "./square-split-vertical-filled": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/square-split-vertical-filled.jsx"
     },
     "./square-square-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11030,6 +11162,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table-rows-split-filled.jsx"
     },
+    "./table-tennis-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-tennis-duotone.jsx"
+    },
+    "./table-tennis-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-tennis-filled.jsx"
+    },
     "./tablet-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tablet-duotone.jsx"
@@ -11097,6 +11237,14 @@
     "./telescope-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/telescope-filled.jsx"
+    },
+    "./tennis-ball-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tennis-ball-duotone.jsx"
+    },
+    "./tennis-ball-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tennis-ball-filled.jsx"
     },
     "./tent-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11846,6 +11994,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user-round-star-filled.jsx"
     },
+    "./user-round-stethoscope-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-stethoscope-duotone.jsx"
+    },
+    "./user-round-stethoscope-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-stethoscope-filled.jsx"
+    },
     "./user-round-x-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user-round-x-duotone.jsx"
@@ -12306,6 +12462,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/battery-warning-filled.jsx"
     },
+    "./bike-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bike-duotone.jsx"
+    },
+    "./bike-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bike-filled.jsx"
+    },
     "./book-alert-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/book-alert-duotone.jsx"
@@ -12398,6 +12562,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/music-filled.jsx"
     },
+    "./navigation-2-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation-2-duotone.jsx"
+    },
+    "./navigation-2-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation-2-filled.jsx"
+    },
+    "./navigation-2-off-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation-2-off-filled.jsx"
+    },
     "./octagon-alert-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/octagon-alert-duotone.jsx"
@@ -12457,6 +12633,14 @@
     "./square-parking-off-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-parking-off-filled.jsx"
+    },
+    "./square-split-horizontal-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-split-horizontal-filled.jsx"
+    },
+    "./square-split-vertical-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-split-vertical-filled.jsx"
     },
     "./triangle-alert-duotone": {
       "types": "./types/hqrkovbr.d.ts",

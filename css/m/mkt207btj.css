@@ -1,0 +1,7 @@
+.mkt207btj {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m11.999 7.055l-4.703 3.417l-2.905-.944m11.26 11.784l1.051-2.84l-1.795-2.471l1.797-5.53L12 7.056V4m4.703 14.472l3.026-.122");
+}

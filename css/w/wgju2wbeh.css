@@ -1,0 +1,7 @@
+.wgju2wbeh {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 16h.01M13 13h.01m.99 4h.01M16 10h.01m.99 4h.01");
+}

@@ -1,0 +1,7 @@
+.hpfm8loff {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m19 10l2.316.772a1 1 0 0 1 .684.949v2.535a1 1 0 0 1-.713.958L12 18m-8.797-3.204l6 6M6 12l2.786-9.287A1 1 0 0 1 9.744 2h2.535a1 1 0 0 1 .949.684L14 5m-6 9l6-9h4a1 1 0 0 1 1 1v4l-9 6");
+}

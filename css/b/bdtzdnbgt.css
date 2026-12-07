@@ -1,0 +1,7 @@
+.bdtzdnbgt {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11 2v9m0-4L8 8m3-5L4 5v11a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2a3.08 3.08 0 0 0-1.8-2.8L11 11l-3 1");
+}

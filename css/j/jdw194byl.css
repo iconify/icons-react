@@ -1,0 +1,7 @@
+.jdw194byl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 12A10 10 0 0 0 12 2m10 10a10 10 0 0 0-10 10m-.5-13.5l-2-2m5 11l-2-2m5-1l-2-2m-7-1l-2-2");
+}

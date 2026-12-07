@@ -1,0 +1,7 @@
+.iyj065pyo {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 18v4m8-4v4M4 22h12c2.1 0 3.9-1.1 5-2.7");
+}

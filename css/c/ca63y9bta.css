@@ -1,0 +1,7 @@
+.ca63y9bta {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m12 18l-6-6l-2.796 2.796a4.243 4.243 0 1 0 6 6z");
+}

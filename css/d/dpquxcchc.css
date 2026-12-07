@@ -1,0 +1,7 @@
+.dpquxcchc {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19 4.9L5 19.1M2 12A10 10 0 0 0 12 2m10 10a10 10 0 0 0-10 10M5 4.9l14 14.2");
+}

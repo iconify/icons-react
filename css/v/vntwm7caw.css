@@ -1,0 +1,7 @@
+.vntwm7caw {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 21c0-.663.21-1.299.586-1.768c.375-.469.884-.732 1.414-.732s1.04.263 1.414.732c.375.47.586 1.105.586 1.768m-2-7.742V18.5");
+}

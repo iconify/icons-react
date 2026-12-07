@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/simple-icons",
   "type": "module",
-  "version": "1.0.36",
+  "version": "1.0.37",
   "homepage": "https://icon-sets.iconify.design/simple-icons/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC0-1.0",
@@ -1941,6 +1941,10 @@
     "./brave": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/brave.jsx"
+    },
+    "./braveorigin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/braveorigin.jsx"
     },
     "./breaker": {
       "types": "./types/hqrkovbr.d.ts",

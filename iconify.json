@@ -2,8 +2,8 @@
 	"prefix": "simple-icons",
 	"info": {
 		"name": "Simple Icons",
-		"total": 3476,
-		"version": "16.39.0",
+		"total": 3477,
+		"version": "16.40.0",
 		"author": {
 			"name": "Simple Icons Collaborators",
 			"url": "https://github.com/simple-icons/simple-icons"
@@ -25,5 +25,5 @@
 		"category": "Logos",
 		"palette": false
 	},
-	"lastModified": 1796023130
+	"lastModified": 1796632295
 }

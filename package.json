@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/vscode-icons",
   "type": "module",
-  "version": "1.0.63",
+  "version": "1.0.64",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -1161,6 +1161,10 @@
     "./file-type-fantasticon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-fantasticon.jsx"
+    },
+    "./file-type-fastlane": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-fastlane.jsx"
     },
     "./file-type-fastly": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5721,6 +5725,14 @@
     "./folder-type-expo-opened": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-expo-opened.jsx"
+    },
+    "./folder-type-fastlane": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-fastlane.jsx"
+    },
+    "./folder-type-fastlane-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-fastlane-opened.jsx"
     },
     "./folder-type-favicon": {
       "types": "./types/hqrkovbr.d.ts",

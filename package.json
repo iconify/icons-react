@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/pinhead",
   "type": "module",
-  "version": "1.0.45",
+  "version": "1.0.46",
   "homepage": "https://icon-sets.iconify.design/pinhead/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC0-1.0",
@@ -253,6 +253,10 @@
     "./a-frame-signboard": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/a-frame-signboard.jsx"
+    },
+    "./a-frame-signboard-with-flush-left-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/a-frame-signboard-with-flush-left-text.jsx"
     },
     "./a-frame-tent": {
       "types": "./types/hqrkovbr.d.ts",
@@ -978,6 +982,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/barred-door.jsx"
     },
+    "./barred-fence": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/barred-fence.jsx"
+    },
     "./barrel-with-bunghole": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/barrel-with-bunghole.jsx"
@@ -1025,6 +1033,10 @@
     "./bear-and-question-mark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bear-and-question-mark.jsx"
+    },
+    "./bear-behind-barred-fence": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bear-behind-barred-fence.jsx"
     },
     "./bear-on-zoo-uppercase": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1342,6 +1354,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bison.jsx"
     },
+    "./bison-behind-barred-fence": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bison-behind-barred-fence.jsx"
+    },
     "./bison-on-zoo-uppercase": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bison-on-zoo-uppercase.jsx"
@@ -1390,6 +1406,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/book.jsx"
     },
+    "./book-in-slot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-in-slot.jsx"
+    },
     "./book-with-arrows-recirculating": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/book-with-arrows-recirculating.jsx"
@@ -1405,6 +1425,22 @@
     "./book-with-bookmark-in-slot": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/book-with-bookmark-in-slot.jsx"
+    },
+    "./book-with-cover-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-with-cover-text.jsx"
+    },
+    "./book-with-cover-text-and-bookmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-with-cover-text-and-bookmark.jsx"
+    },
+    "./book-with-cover-text-and-bookmark-in-slot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-with-cover-text-and-bookmark-in-slot.jsx"
+    },
+    "./book-with-cover-text-in-slot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-with-cover-text-in-slot.jsx"
     },
     "./book-with-dna": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1630,9 +1666,25 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/briefcase-with-open-book.jsx"
     },
+    "./briefcase-with-palette": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/briefcase-with-palette.jsx"
+    },
     "./briefcase-with-pawprint": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/briefcase-with-pawprint.jsx"
+    },
+    "./briefcase-with-pen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/briefcase-with-pen.jsx"
+    },
+    "./briefcase-with-pen-nib-bottom-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/briefcase-with-pen-nib-bottom-right.jsx"
+    },
+    "./briefcase-with-pencil": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/briefcase-with-pencil.jsx"
     },
     "./briefcase-with-phone-top-right": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1934,13 +1986,13 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/campsite-on-platform.jsx"
     },
+    "./campsite-under-flush-left-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/campsite-under-flush-left-text.jsx"
+    },
     "./campsite-under-list-beside-checkmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/campsite-under-list-beside-checkmark.jsx"
-    },
-    "./campsite-under-paragraph": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/c/campsite-under-paragraph.jsx"
     },
     "./campsite-with-baht": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2410,6 +2462,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/celtic-cross.jsx"
     },
+    "./centered-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/centered-text.jsx"
+    },
     "./chainsaw": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chainsaw.jsx"
@@ -2846,6 +2902,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/conifer-tree-and-flower-and-snowcapped-mountain.jsx"
     },
+    "./conifer-tree-and-tag": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/conifer-tree-and-tag.jsx"
+    },
     "./conifer-tree-beside-conifer-tree": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/conifer-tree-beside-conifer-tree.jsx"
@@ -3122,13 +3182,13 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/deer-head.jsx"
     },
+    "./deer-head-under-flush-left-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/deer-head-under-flush-left-text.jsx"
+    },
     "./deer-head-under-list-beside-checkmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/deer-head-under-list-beside-checkmark.jsx"
-    },
-    "./deer-head-under-paragraph": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/d/deer-head-under-paragraph.jsx"
     },
     "./deer-head-with-antlers": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3286,6 +3346,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dog-sitting-and-question-mark.jsx"
     },
+    "./dog-sitting-behind-barred-fence": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dog-sitting-behind-barred-fence.jsx"
+    },
     "./dog-sitting-wearing-collar": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dog-sitting-wearing-collar.jsx"
@@ -3357,6 +3421,30 @@
     "./dog-wearing-harness-on-leash": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dog-wearing-harness-on-leash.jsx"
+    },
+    "./dogeared-paper": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dogeared-paper.jsx"
+    },
+    "./dogeared-paper-outline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dogeared-paper-outline.jsx"
+    },
+    "./dogeared-paper-outline-atop-paper-outline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dogeared-paper-outline-atop-paper-outline.jsx"
+    },
+    "./dogeared-paper-outline-with-justified-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dogeared-paper-outline-with-justified-text.jsx"
+    },
+    "./dogeared-paper-outline-with-justified-text-atop-paper-outline-with-justified-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dogeared-paper-outline-with-justified-text-atop-paper-outline-with-justified-text.jsx"
+    },
+    "./dogeared-paper-with-justified-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dogeared-paper-with-justified-text.jsx"
     },
     "./dollar": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3954,9 +4042,9 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fish-head-beside-barbed-hook-on-line-under-water.jsx"
     },
-    "./fish-head-beside-barbed-hook-under-paragraph": {
+    "./fish-head-beside-barbed-hook-under-flush-left-text": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/f/fish-head-beside-barbed-hook-under-paragraph.jsx"
+      "default": "./components/f/fish-head-beside-barbed-hook-under-flush-left-text.jsx"
     },
     "./fish-jumping-above-cascade": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3970,13 +4058,13 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fish-under-fillet-knife.jsx"
     },
+    "./fish-under-flush-left-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fish-under-flush-left-text.jsx"
+    },
     "./fish-under-list-beside-checkmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fish-under-list-beside-checkmark.jsx"
-    },
-    "./fish-under-paragraph": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/f/fish-under-paragraph.jsx"
     },
     "./fish-under-water": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4089,6 +4177,14 @@
     "./flush-curb-with-question-mark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/flush-curb-with-question-mark.jsx"
+    },
+    "./flush-left-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flush-left-text.jsx"
+    },
+    "./flush-right-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flush-right-text.jsx"
     },
     "./flying-saucer": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4389,6 +4485,10 @@
     "./giraffe": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/giraffe.jsx"
+    },
+    "./giraffe-behind-barred-fence": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/giraffe-behind-barred-fence.jsx"
     },
     "./glider-circles": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5098,6 +5198,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/junk-car.jsx"
     },
+    "./justified-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/justified-text.jsx"
+    },
     "./k": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/k.jsx"
@@ -5313,6 +5417,10 @@
     "./lion-and-whistle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lion-and-whistle.jsx"
+    },
+    "./lion-behind-barred-fence": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lion-behind-barred-fence.jsx"
     },
     "./lion-on-zoo-uppercase": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5678,6 +5786,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/memorial-stone-with-ankh.jsx"
     },
+    "./memorial-stone-with-centered-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/memorial-stone-with-centered-text.jsx"
+    },
     "./memorial-stone-with-dharma-wheel": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/memorial-stone-with-dharma-wheel.jsx"
@@ -5689,10 +5801,6 @@
     "./memorial-stone-with-flaming-chalice": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/memorial-stone-with-flaming-chalice.jsx"
-    },
-    "./memorial-stone-with-inscription": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/m/memorial-stone-with-inscription.jsx"
     },
     "./memorial-stone-with-khanda": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6498,6 +6606,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/paintbrush.jsx"
     },
+    "./paintbrush-with-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paintbrush-with-line.jsx"
+    },
     "./palace": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/palace.jsx"
@@ -6525,6 +6637,22 @@
     "./paper-and-pencil": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/paper-and-pencil.jsx"
+    },
+    "./paper-outline-with-justified-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paper-outline-with-justified-text.jsx"
+    },
+    "./paper-outline-with-justified-text-beside-pencil": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paper-outline-with-justified-text-beside-pencil.jsx"
+    },
+    "./paper-with-justified-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paper-with-justified-text.jsx"
+    },
+    "./paper-with-justified-text-beside-pencil": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paper-with-justified-text-beside-pencil.jsx"
     },
     "./paperclip": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6618,13 +6746,37 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/peace-sign.jsx"
     },
-    "./pen-nib": {
+    "./pen": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/p/pen-nib.jsx"
+      "default": "./components/p/pen.jsx"
+    },
+    "./pen-nib-bottom-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pen-nib-bottom-right.jsx"
+    },
+    "./pen-nib-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pen-nib-down.jsx"
+    },
+    "./pen-nib-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pen-nib-up.jsx"
+    },
+    "./pen-with-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pen-with-line.jsx"
+    },
+    "./pencil": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pencil.jsx"
     },
     "./pencil-and-apple": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pencil-and-apple.jsx"
+    },
+    "./pencil-beside-pen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pencil-beside-pen.jsx"
     },
     "./pencil-beside-ruler": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6633,6 +6785,10 @@
     "./pencil-bottom-left-to-square-outline": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pencil-bottom-left-to-square-outline.jsx"
+    },
+    "./pencil-with-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pencil-with-line.jsx"
     },
     "./pennsylvania": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6890,9 +7046,9 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/person-driving-motorboat-on-water.jsx"
     },
-    "./person-driving-motorboat-on-water-under-paragraph": {
+    "./person-driving-motorboat-on-water-under-flush-left-text": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/p/person-driving-motorboat-on-water-under-paragraph.jsx"
+      "default": "./components/p/person-driving-motorboat-on-water-under-flush-left-text.jsx"
     },
     "./person-dropping-trash-into-wheelie-bin": {
       "types": "./types/hqrkovbr.d.ts",
@@ -7874,6 +8030,46 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pint-glass.jsx"
     },
+    "./pixel-0": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-0.jsx"
+    },
+    "./pixel-1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-1.jsx"
+    },
+    "./pixel-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-2.jsx"
+    },
+    "./pixel-3": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-3.jsx"
+    },
+    "./pixel-4": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-4.jsx"
+    },
+    "./pixel-5": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-5.jsx"
+    },
+    "./pixel-6": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-6.jsx"
+    },
+    "./pixel-7": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-7.jsx"
+    },
+    "./pixel-8": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-8.jsx"
+    },
+    "./pixel-9": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-9.jsx"
+    },
     "./pixel-anchor": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pixel-anchor.jsx"
@@ -8145,6 +8341,10 @@
     "./pixel-transit-vehicle-on-railway-track": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pixel-transit-vehicle-on-railway-track.jsx"
+    },
+    "./pixel-unicycle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-unicycle.jsx"
     },
     "./pixel-water": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8730,9 +8930,9 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/round-rock.jsx"
     },
-    "./round-rock-with-inscription": {
+    "./round-rock-with-centered-text": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/r/round-rock-with-inscription.jsx"
+      "default": "./components/r/round-rock-with-centered-text.jsx"
     },
     "./round-structure-with-flag": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9222,6 +9422,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shopping-bag-with-open-book.jsx"
     },
+    "./shopping-bag-with-palette": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shopping-bag-with-palette.jsx"
+    },
     "./shopping-bag-with-pawprint": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shopping-bag-with-pawprint.jsx"
@@ -9326,9 +9530,37 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sign-beside-taxi.jsx"
     },
+    "./sign-on-post": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-on-post.jsx"
+    },
+    "./sign-on-post-with-base-plate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-on-post-with-base-plate.jsx"
+    },
+    "./sign-with-flush-left-text-on-post": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-with-flush-left-text-on-post.jsx"
+    },
+    "./sign-with-flush-left-text-on-post-with-base-plate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-with-flush-left-text-on-post-with-base-plate.jsx"
+    },
+    "./sign-with-justified-text-on-post-with-base-plate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sign-with-justified-text-on-post-with-base-plate.jsx"
+    },
     "./signboard": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/signboard.jsx"
+    },
+    "./signboard-outline-with-centered-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/signboard-outline-with-centered-text.jsx"
+    },
+    "./signboard-with-centered-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/signboard-with-centered-text.jsx"
     },
     "./silo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9606,13 +9838,13 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/spiky-fish-under-fillet-knife.jsx"
     },
+    "./spiky-fish-under-flush-left-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spiky-fish-under-flush-left-text.jsx"
+    },
     "./spiky-fish-under-list-beside-checkmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/spiky-fish-under-list-beside-checkmark.jsx"
-    },
-    "./spiky-fish-under-paragraph": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/spiky-fish-under-paragraph.jsx"
     },
     "./spiky-fish-under-water": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9698,6 +9930,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/spoon-beside-table-knife-under-gabled-roof.jsx"
     },
+    "./spouted-oil-lamp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spouted-oil-lamp.jsx"
+    },
+    "./spouted-oil-lamp-with-flame": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spouted-oil-lamp-with-flame.jsx"
+    },
+    "./spouted-oil-lamp-with-smoke-curl": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spouted-oil-lamp-with-smoke-curl.jsx"
+    },
+    "./spouted-oil-lamp-with-stardust": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spouted-oil-lamp-with-stardust.jsx"
+    },
     "./spray-paint-can": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/spray-paint-can.jsx"
@@ -9758,9 +10006,9 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/squat-rock.jsx"
     },
-    "./squat-rock-with-inscription": {
+    "./squat-rock-with-centered-text": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/squat-rock-with-inscription.jsx"
+      "default": "./components/s/squat-rock-with-centered-text.jsx"
     },
     "./squeeze-stile": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11054,6 +11302,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/unicorn-rearing.jsx"
     },
+    "./unicycle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unicycle.jsx"
+    },
     "./utah": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/utah.jsx"
@@ -11329,6 +11581,10 @@
     "./water-pipe-return-bend-with-motor-and-handle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/water-pipe-return-bend-with-motor-and-handle.jsx"
+    },
+    "./water-standpipe-with-base-plate-and-pump-handle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/water-standpipe-with-base-plate-and-pump-handle.jsx"
     },
     "./water-standpipe-with-handle": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11874,6 +12130,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/campsite-over-waters.jsx"
     },
+    "./campsite-under-paragraph": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/campsite-under-paragraph.jsx"
+    },
     "./campsite-with-canoe": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/campsite-with-canoe.jsx"
@@ -11961,6 +12221,10 @@
     "./crates-under-roof": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/crates-under-roof.jsx"
+    },
+    "./deer-head-under-paragraph": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/deer-head-under-paragraph.jsx"
     },
     "./desk-lamp": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12066,9 +12330,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/ethernet-port-in-square.jsx"
     },
+    "./fish-head-beside-barbed-hook-under-paragraph": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fish-head-beside-barbed-hook-under-paragraph.jsx"
+    },
     "./fish-jumping-up-cascade": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fish-jumping-up-cascade.jsx"
+    },
+    "./fish-under-paragraph": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fish-under-paragraph.jsx"
     },
     "./five": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12330,6 +12602,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/knife.jsx"
     },
+    "./memorial-stone-with-inscription": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/memorial-stone-with-inscription.jsx"
+    },
     "./motorboat-and-key": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/motorboat-and-key.jsx"
@@ -12526,6 +12802,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/parking-stall-markings-with-p-wide.jsx"
     },
+    "./pen-nib": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pen-nib.jsx"
+    },
     "./people-above-car": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/people-above-car.jsx"
@@ -12581,6 +12861,10 @@
     "./person-cricket-batting-at-cricket-ball": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/person-cricket-batting-at-cricket-ball.jsx"
+    },
+    "./person-driving-motorboat-on-water-under-paragraph": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-driving-motorboat-on-water-under-paragraph.jsx"
     },
     "./person-hanging-from-horizontal-bar": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12878,6 +13162,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/roofed-information-board.jsx"
     },
+    "./round-rock-with-inscription": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/round-rock-with-inscription.jsx"
+    },
     "./scissors-open": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/scissors-open.jsx"
@@ -12970,6 +13258,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sos-text.jsx"
     },
+    "./spiky-fish-under-paragraph": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spiky-fish-under-paragraph.jsx"
+    },
     "./spiky-fish-with-x": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/spiky-fish-with-x.jsx"
@@ -12985,6 +13277,10 @@
     "./spring-rider": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/spring-rider.jsx"
+    },
+    "./squat-rock-with-inscription": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/squat-rock-with-inscription.jsx"
     },
     "./step-ladder-doubled-sided": {
       "types": "./types/hqrkovbr.d.ts",

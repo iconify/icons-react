@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide",
   "type": "module",
-  "version": "1.0.71",
+  "version": "1.0.72",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -1358,6 +1358,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-range.jsx"
     },
+    "./calendar-rss": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-rss.jsx"
+    },
     "./calendar-search": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-search.jsx"
@@ -1377,6 +1381,14 @@
     "./calendars": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendars.jsx"
+    },
+    "./camcorder": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/camcorder.jsx"
+    },
+    "./camcorder-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/camcorder-off.jsx"
     },
     "./camera": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4325,6 +4337,10 @@
     "./image-down": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/image-down.jsx"
+    },
+    "./image-exclamation-point": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-exclamation-point.jsx"
     },
     "./image-minus": {
       "types": "./types/hqrkovbr.d.ts",

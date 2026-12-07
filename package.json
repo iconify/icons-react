@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg-color",
   "type": "module",
-  "version": "1.0.34",
+  "version": "1.0.35",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -821,6 +821,14 @@
     "./amul-info": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/amul-info.jsx"
+    },
+    "./amux-ai-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/amux-ai-dark.jsx"
+    },
+    "./amux-ai-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/amux-ai-light.jsx"
     },
     "./ana": {
       "types": "./types/hqrkovbr.d.ts",

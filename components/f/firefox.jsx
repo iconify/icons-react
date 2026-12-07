@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/ehapg43cu.css';
+import '../../css/l/lt20cnbam.css';
 
 const viewBox = {"width":128,"height":128};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="ehapg43cu"/>`,
+		"content": `<path class="lt20cnbam"/>`,
 		"fallback": "devicon-plain:firefox",
 	});
 }

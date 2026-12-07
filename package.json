@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon-plain",
   "type": "module",
-  "version": "1.0.28",
+  "version": "1.0.29",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -1134,6 +1134,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/glitch.jsx"
     },
+    "./glpi": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/glpi.jsx"
+    },
     "./gnuradio-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gnuradio-wordmark.jsx"
@@ -1633,6 +1637,14 @@
     "./kdeneon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kdeneon.jsx"
+    },
+    "./kdenlive": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kdenlive.jsx"
+    },
+    "./kdenlive-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kdenlive-wordmark.jsx"
     },
     "./keras": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2401,6 +2413,10 @@
     "./polygon-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/polygon-wordmark.jsx"
+    },
+    "./pony": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pony.jsx"
     },
     "./positron": {
       "types": "./types/hqrkovbr.d.ts",

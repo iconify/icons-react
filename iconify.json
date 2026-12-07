@@ -2,7 +2,7 @@
 	"prefix": "codex",
 	"info": {
 		"name": "CodeX Icons",
-		"total": 217,
+		"total": 222,
 		"author": {
 			"name": "CodeX",
 			"url": "https://github.com/davidabou/icons"
@@ -27,5 +27,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1796133505
+	"lastModified": 1796626181
 }

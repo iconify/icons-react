@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/codex",
   "type": "module",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "homepage": "https://icon-sets.iconify.design/codex/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -74,6 +74,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bar-chart.jsx"
     },
+    "./battery": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/battery.jsx"
+    },
+    "./battery-full": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/battery-full.jsx"
+    },
+    "./battery-half": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/battery-half.jsx"
+    },
     "./bell": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bell.jsx"
@@ -137,6 +149,10 @@
     "./calendar": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar.jsx"
+    },
+    "./camera": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/camera.jsx"
     },
     "./cart": {
       "types": "./types/hqrkovbr.d.ts",
@@ -597,6 +613,10 @@
     "./picture": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/picture.jsx"
+    },
+    "./pie-chart": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pie-chart.jsx"
     },
     "./pin": {
       "types": "./types/hqrkovbr.d.ts",

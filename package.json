@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/selfhst",
   "type": "module",
-  "version": "1.0.37",
+  "version": "1.0.38",
   "homepage": "https://icon-sets.iconify.design/selfhst/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC-BY-4.0",
@@ -1689,6 +1689,18 @@
     "./atlas-network-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/atlas-network-light.jsx"
+    },
+    "./atlas-ourplace": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/atlas-ourplace.jsx"
+    },
+    "./atlas-ourplace-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/atlas-ourplace-dark.jsx"
+    },
+    "./atlas-ourplace-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/atlas-ourplace-light.jsx"
     },
     "./atlasnode": {
       "types": "./types/hqrkovbr.d.ts",

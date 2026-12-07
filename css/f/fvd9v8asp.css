@@ -1,0 +1,8 @@
+.fvd9v8asp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 12a10 10 0 1 1 20 0a10 10 0 1 1-20 0m8.125 9.823a17 17 0 0 1 0-19.646m3.75 0a17 17 0 0 1 0 19.646");
+}

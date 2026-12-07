@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/vadivam",
   "type": "module",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "homepage": "https://icon-sets.iconify.design/vadivam/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -17,10 +17,6 @@
     "./a-large-small": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/a-large-small.jsx"
-    },
-    "./accessibility": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/a/accessibility.jsx"
     },
     "./activity": {
       "types": "./types/hqrkovbr.d.ts",
@@ -197,6 +193,30 @@
     "./app-window-mac": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/app-window-mac.jsx"
+    },
+    "./app-window-mac-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/app-window-mac-minus.jsx"
+    },
+    "./app-window-mac-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/app-window-mac-plus.jsx"
+    },
+    "./app-window-mac-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/app-window-mac-x.jsx"
+    },
+    "./app-window-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/app-window-minus.jsx"
+    },
+    "./app-window-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/app-window-plus.jsx"
+    },
+    "./app-window-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/app-window-x.jsx"
     },
     "./apple": {
       "types": "./types/hqrkovbr.d.ts",
@@ -398,6 +418,38 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arrow-up-z-a.jsx"
     },
+    "./arrows-from-axis-dashed-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-from-axis-dashed-horizontal.jsx"
+    },
+    "./arrows-from-axis-dashed-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-from-axis-dashed-vertical.jsx"
+    },
+    "./arrows-from-axis-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-from-axis-horizontal.jsx"
+    },
+    "./arrows-from-axis-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-from-axis-vertical.jsx"
+    },
+    "./arrows-to-axis-dashed-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-to-axis-dashed-horizontal.jsx"
+    },
+    "./arrows-to-axis-dashed-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-to-axis-dashed-vertical.jsx"
+    },
+    "./arrows-to-axis-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-to-axis-horizontal.jsx"
+    },
+    "./arrows-to-axis-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-to-axis-vertical.jsx"
+    },
     "./arrows-up-from-line": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arrows-up-from-line.jsx"
@@ -405,6 +457,10 @@
     "./asterisk": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/asterisk.jsx"
+    },
+    "./asterism": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/asterism.jsx"
     },
     "./astroid": {
       "types": "./types/hqrkovbr.d.ts",
@@ -542,6 +598,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/baggage-claim.jsx"
     },
+    "./balcony": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/balcony.jsx"
+    },
     "./ball-wave": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/ball-wave.jsx"
@@ -594,9 +654,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/barrel.jsx"
     },
+    "./baseball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/baseball.jsx"
+    },
     "./baseline": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/baseline.jsx"
+    },
+    "./basketball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/basketball.jsx"
     },
     "./bath": {
       "types": "./types/hqrkovbr.d.ts",
@@ -629,6 +697,10 @@
     "./battery-plus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/battery-plus.jsx"
+    },
+    "./beach-ball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beach-ball.jsx"
     },
     "./beaker": {
       "types": "./types/hqrkovbr.d.ts",
@@ -725,10 +797,6 @@
     "./biceps-flexed": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/biceps-flexed.jsx"
-    },
-    "./bike": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/b/bike.jsx"
     },
     "./binary": {
       "types": "./types/hqrkovbr.d.ts",
@@ -938,13 +1006,29 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bot.jsx"
     },
+    "./bot-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bot-check.jsx"
+    },
     "./bot-message-square": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bot-message-square.jsx"
     },
+    "./bot-minus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bot-minus.jsx"
+    },
     "./bot-off": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bot-off.jsx"
+    },
+    "./bot-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bot-plus.jsx"
+    },
+    "./bot-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bot-x.jsx"
     },
     "./bottle-wine": {
       "types": "./types/hqrkovbr.d.ts",
@@ -954,9 +1038,21 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bow-arrow.jsx"
     },
+    "./bowl-chopsticks": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bowl-chopsticks.jsx"
+    },
+    "./bowling": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bowling.jsx"
+    },
     "./box": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/box.jsx"
+    },
+    "./box-dashed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/box-dashed.jsx"
     },
     "./boxes": {
       "types": "./types/hqrkovbr.d.ts",
@@ -966,9 +1062,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/boxes-linked.jsx"
     },
+    "./boxing-glove": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/boxing-glove.jsx"
+    },
     "./braces": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/braces.jsx"
+    },
+    "./braces-sigma": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/braces-sigma.jsx"
     },
     "./brackets": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1065,6 +1169,14 @@
     "./bug-play": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bug-play.jsx"
+    },
+    "./bug-stop": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bug-stop.jsx"
+    },
+    "./bug-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bug-x.jsx"
     },
     "./building": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1250,6 +1362,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cannabis-off.jsx"
     },
+    "./cap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cap.jsx"
+    },
     "./captions": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/captions.jsx"
@@ -1281,6 +1397,38 @@
     "./card-sim": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/card-sim.jsx"
+    },
+    "./carets-from-axis-dashed-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/carets-from-axis-dashed-horizontal.jsx"
+    },
+    "./carets-from-axis-dashed-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/carets-from-axis-dashed-vertical.jsx"
+    },
+    "./carets-from-axis-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/carets-from-axis-horizontal.jsx"
+    },
+    "./carets-from-axis-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/carets-from-axis-vertical.jsx"
+    },
+    "./carets-to-axis-dashed-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/carets-to-axis-dashed-horizontal.jsx"
+    },
+    "./carets-to-axis-dashed-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/carets-to-axis-dashed-vertical.jsx"
+    },
+    "./carets-to-axis-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/carets-to-axis-horizontal.jsx"
+    },
+    "./carets-to-axis-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/carets-to-axis-vertical.jsx"
     },
     "./carrot": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1450,6 +1598,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/check-line.jsx"
     },
+    "./cheese": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cheese.jsx"
+    },
     "./chef-hat": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chef-hat.jsx"
@@ -1514,6 +1666,26 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chevrons-down-up.jsx"
     },
+    "./chevrons-down-up-offset": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-down-up-offset.jsx"
+    },
+    "./chevrons-from-axis-dashed-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-from-axis-dashed-horizontal.jsx"
+    },
+    "./chevrons-from-axis-dashed-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-from-axis-dashed-vertical.jsx"
+    },
+    "./chevrons-from-axis-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-from-axis-horizontal.jsx"
+    },
+    "./chevrons-from-axis-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-from-axis-vertical.jsx"
+    },
     "./chevrons-left": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chevrons-left.jsx"
@@ -1534,6 +1706,26 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chevrons-right-left.jsx"
     },
+    "./chevrons-right-left-offset": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-right-left-offset.jsx"
+    },
+    "./chevrons-to-axis-dashed-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-to-axis-dashed-horizontal.jsx"
+    },
+    "./chevrons-to-axis-dashed-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-to-axis-dashed-vertical.jsx"
+    },
+    "./chevrons-to-axis-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-to-axis-horizontal.jsx"
+    },
+    "./chevrons-to-axis-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-to-axis-vertical.jsx"
+    },
     "./chevrons-up": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chevrons-up.jsx"
@@ -1541,6 +1733,10 @@
     "./chevrons-up-down": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chevrons-up-down.jsx"
+    },
+    "./chocolate-bar": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chocolate-bar.jsx"
     },
     "./church": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1554,6 +1750,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cigarette-off.jsx"
     },
+    "./cinema": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cinema.jsx"
+    },
     "./circle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle.jsx"
@@ -1562,25 +1762,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-arrow-down.jsx"
     },
+    "./circle-arrow-down-left-exit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-arrow-down-left-exit.jsx"
+    },
+    "./circle-arrow-down-right-exit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-arrow-down-right-exit.jsx"
+    },
     "./circle-arrow-left": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-arrow-left.jsx"
-    },
-    "./circle-arrow-out-down-left": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/c/circle-arrow-out-down-left.jsx"
-    },
-    "./circle-arrow-out-down-right": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/c/circle-arrow-out-down-right.jsx"
-    },
-    "./circle-arrow-out-up-left": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/c/circle-arrow-out-up-left.jsx"
-    },
-    "./circle-arrow-out-up-right": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/c/circle-arrow-out-up-right.jsx"
     },
     "./circle-arrow-right": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1589,6 +1781,18 @@
     "./circle-arrow-up": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-arrow-up.jsx"
+    },
+    "./circle-arrow-up-left-exit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-arrow-up-left-exit.jsx"
+    },
+    "./circle-arrow-up-right-exit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-arrow-up-right-exit.jsx"
+    },
+    "./circle-bounce": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-bounce.jsx"
     },
     "./circle-check": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1673,6 +1877,10 @@
     "./circle-fading-arrow-up": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-fading-arrow-up.jsx"
+    },
+    "./circle-fading-check": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-fading-check.jsx"
     },
     "./circle-fading-play": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1794,6 +2002,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-letter-z.jsx"
     },
+    "./circle-list": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-list.jsx"
+    },
     "./circle-minus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-minus.jsx"
@@ -1817,6 +2029,10 @@
     "./circle-percent": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-percent.jsx"
+    },
+    "./circle-person-arms-spread": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-person-arms-spread.jsx"
     },
     "./circle-pile": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3102,14 +3318,6 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/focus.jsx"
     },
-    "./fold-horizontal": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/f/fold-horizontal.jsx"
-    },
-    "./fold-vertical": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/f/fold-vertical.jsx"
-    },
     "./folder": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder.jsx"
@@ -4258,13 +4466,21 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/link.jsx"
     },
-    "./link-2": {
+    "./link-broken": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/l/link-2.jsx"
+      "default": "./components/l/link-broken.jsx"
     },
-    "./link-2-off": {
+    "./link-horizontal": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/l/link-2-off.jsx"
+      "default": "./components/l/link-horizontal.jsx"
+    },
+    "./link-horizontal-broken": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-horizontal-broken.jsx"
+    },
+    "./link-horizontal-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-horizontal-off.jsx"
     },
     "./list": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5034,17 +5250,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/navigation.jsx"
     },
-    "./navigation-2": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/n/navigation-2.jsx"
-    },
-    "./navigation-2-off": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/n/navigation-2-off.jsx"
-    },
     "./navigation-off": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/navigation-off.jsx"
+    },
+    "./navigation-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation-vertical.jsx"
+    },
+    "./navigation-vertical-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation-vertical-off.jsx"
     },
     "./nepali-rupee": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5370,9 +5586,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/perfume-bottle.jsx"
     },
-    "./person-standing": {
+    "./person-arms-spread": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/p/person-standing.jsx"
+      "default": "./components/p/person-arms-spread.jsx"
+    },
+    "./person-cycling": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-cycling.jsx"
+    },
+    "./person-wheelchair-mobility": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-wheelchair-mobility.jsx"
     },
     "./phi": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6486,29 +6710,21 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-arrow-down-left.jsx"
     },
+    "./square-arrow-down-left-exit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-arrow-down-left-exit.jsx"
+    },
     "./square-arrow-down-right": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-arrow-down-right.jsx"
     },
+    "./square-arrow-down-right-exit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-arrow-down-right-exit.jsx"
+    },
     "./square-arrow-left": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-arrow-left.jsx"
-    },
-    "./square-arrow-out-down-left": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/square-arrow-out-down-left.jsx"
-    },
-    "./square-arrow-out-down-right": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/square-arrow-out-down-right.jsx"
-    },
-    "./square-arrow-out-up-left": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/square-arrow-out-up-left.jsx"
-    },
-    "./square-arrow-out-up-right": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/square-arrow-out-up-right.jsx"
     },
     "./square-arrow-right": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6530,13 +6746,37 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-arrow-up-left.jsx"
     },
+    "./square-arrow-up-left-exit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-arrow-up-left-exit.jsx"
+    },
     "./square-arrow-up-right": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-arrow-up-right.jsx"
     },
+    "./square-arrow-up-right-exit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-arrow-up-right-exit.jsx"
+    },
     "./square-asterisk": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-asterisk.jsx"
+    },
+    "./square-axis-dashed-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-axis-dashed-horizontal.jsx"
+    },
+    "./square-axis-dashed-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-axis-dashed-vertical.jsx"
+    },
+    "./square-axis-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-axis-horizontal.jsx"
+    },
+    "./square-axis-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-axis-vertical.jsx"
     },
     "./square-bookmark": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6545,14 +6785,6 @@
     "./square-bottom-dashed-scissors": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-bottom-dashed-scissors.jsx"
-    },
-    "./square-centerline-dashed-horizontal": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/square-centerline-dashed-horizontal.jsx"
-    },
-    "./square-centerline-dashed-vertical": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/square-centerline-dashed-vertical.jsx"
     },
     "./square-chart-gantt": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6885,14 +7117,6 @@
     "./square-sparkles": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-sparkles.jsx"
-    },
-    "./square-split-horizontal": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/square-split-horizontal.jsx"
-    },
-    "./square-split-vertical": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/square-split-vertical.jsx"
     },
     "./square-square": {
       "types": "./types/hqrkovbr.d.ts",
@@ -7510,14 +7734,6 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/triangle-right.jsx"
     },
-    "./triangles-centerline-dashed-horizontal": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/t/triangles-centerline-dashed-horizontal.jsx"
-    },
-    "./triangles-centerline-dashed-vertical": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/t/triangles-centerline-dashed-vertical.jsx"
-    },
     "./trophy": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trophy.jsx"
@@ -7590,14 +7806,6 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/undo-dot.jsx"
     },
-    "./unfold-horizontal": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/u/unfold-horizontal.jsx"
-    },
-    "./unfold-vertical": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/u/unfold-vertical.jsx"
-    },
     "./ungroup": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/ungroup.jsx"
@@ -7605,14 +7813,6 @@
     "./university": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/university.jsx"
-    },
-    "./unlink": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/u/unlink.jsx"
-    },
-    "./unlink-2": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/u/unlink-2.jsx"
     },
     "./unplug": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8110,6 +8310,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zoom-out.jsx"
     },
+    "./accessibility": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/accessibility.jsx"
+    },
     "./badge-alert": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/badge-alert.jsx"
@@ -8117,6 +8321,10 @@
     "./battery-warning": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/battery-warning.jsx"
+    },
+    "./bike": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bike.jsx"
     },
     "./bold": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8130,6 +8338,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-alert.jsx"
     },
+    "./circle-arrow-out-down-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-arrow-out-down-left.jsx"
+    },
+    "./circle-arrow-out-down-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-arrow-out-down-right.jsx"
+    },
+    "./circle-arrow-out-up-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-arrow-out-up-left.jsx"
+    },
+    "./circle-arrow-out-up-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-arrow-out-up-right.jsx"
+    },
     "./clock-alert": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clock-alert.jsx"
@@ -8138,9 +8362,25 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-alert.jsx"
     },
+    "./fold-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fold-horizontal.jsx"
+    },
+    "./fold-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fold-vertical.jsx"
+    },
     "./heading": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/heading.jsx"
+    },
+    "./link-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-2.jsx"
+    },
+    "./link-2-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/link-2-off.jsx"
     },
     "./mail-warning": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8158,9 +8398,21 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/music.jsx"
     },
+    "./navigation-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation-2.jsx"
+    },
+    "./navigation-2-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navigation-2-off.jsx"
+    },
     "./octagon-alert": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/octagon-alert.jsx"
+    },
+    "./person-standing": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-standing.jsx"
     },
     "./search-alert": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8169,6 +8421,30 @@
     "./shield-alert": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shield-alert.jsx"
+    },
+    "./square-arrow-out-down-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-arrow-out-down-left.jsx"
+    },
+    "./square-arrow-out-down-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-arrow-out-down-right.jsx"
+    },
+    "./square-arrow-out-up-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-arrow-out-up-left.jsx"
+    },
+    "./square-arrow-out-up-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-arrow-out-up-right.jsx"
+    },
+    "./square-centerline-dashed-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-centerline-dashed-horizontal.jsx"
+    },
+    "./square-centerline-dashed-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-centerline-dashed-vertical.jsx"
     },
     "./square-m": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8182,6 +8458,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-parking-off.jsx"
     },
+    "./square-split-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-split-horizontal.jsx"
+    },
+    "./square-split-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-split-vertical.jsx"
+    },
     "./trash-2": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trash-2.jsx"
@@ -8189,6 +8473,30 @@
     "./triangle-alert": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/triangle-alert.jsx"
+    },
+    "./triangles-centerline-dashed-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/triangles-centerline-dashed-horizontal.jsx"
+    },
+    "./triangles-centerline-dashed-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/triangles-centerline-dashed-vertical.jsx"
+    },
+    "./unfold-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unfold-horizontal.jsx"
+    },
+    "./unfold-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unfold-vertical.jsx"
+    },
+    "./unlink": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unlink.jsx"
+    },
+    "./unlink-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unlink-2.jsx"
     },
     "./*": "./*"
   },

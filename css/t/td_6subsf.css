@@ -1,0 +1,8 @@
+.td_6subsf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 2v20M8 12H2m3.6-4S4.492 10.266 2 12c2.492 1.734 3.6 4 3.6 4M16 12h6m-3.6-4s1.108 2.266 3.6 4c-2.492 1.734-3.6 4-3.6 4");
+}

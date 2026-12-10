@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/fluent",
   "type": "module",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "homepage": "https://icon-sets.iconify.design/fluent/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -865,6 +865,34 @@
     "./alert-on-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/alert-on-24-regular.jsx"
+    },
+    "./alert-settings-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alert-settings-16-filled.jsx"
+    },
+    "./alert-settings-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alert-settings-16-regular.jsx"
+    },
+    "./alert-settings-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alert-settings-20-filled.jsx"
+    },
+    "./alert-settings-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alert-settings-20-regular.jsx"
+    },
+    "./alert-settings-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alert-settings-24-filled.jsx"
+    },
+    "./alert-settings-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alert-settings-24-light.jsx"
+    },
+    "./alert-settings-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alert-settings-24-regular.jsx"
     },
     "./alert-snooze-12-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5494,6 +5522,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arrow-sort-down-lines-24-filled.jsx"
     },
+    "./arrow-sort-down-lines-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-sort-down-lines-24-light.jsx"
+    },
     "./arrow-sort-down-lines-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arrow-sort-down-lines-24-regular.jsx"
@@ -6010,6 +6042,34 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arrow-sync-dismiss-24-regular.jsx"
     },
+    "./arrow-sync-horizontal-dismiss-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-sync-horizontal-dismiss-16-filled.jsx"
+    },
+    "./arrow-sync-horizontal-dismiss-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-sync-horizontal-dismiss-16-regular.jsx"
+    },
+    "./arrow-sync-horizontal-dismiss-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-sync-horizontal-dismiss-20-filled.jsx"
+    },
+    "./arrow-sync-horizontal-dismiss-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-sync-horizontal-dismiss-20-regular.jsx"
+    },
+    "./arrow-sync-horizontal-dismiss-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-sync-horizontal-dismiss-24-filled.jsx"
+    },
+    "./arrow-sync-horizontal-dismiss-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-sync-horizontal-dismiss-24-light.jsx"
+    },
+    "./arrow-sync-horizontal-dismiss-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-sync-horizontal-dismiss-24-regular.jsx"
+    },
     "./arrow-sync-off-12-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arrow-sync-off-12-filled.jsx"
@@ -6105,6 +6165,22 @@
     "./arrow-trending-down-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arrow-trending-down-24-regular.jsx"
+    },
+    "./arrow-trending-lines-12-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-trending-lines-12-filled.jsx"
+    },
+    "./arrow-trending-lines-12-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-trending-lines-12-regular.jsx"
+    },
+    "./arrow-trending-lines-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-trending-lines-16-filled.jsx"
+    },
+    "./arrow-trending-lines-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-trending-lines-16-regular.jsx"
     },
     "./arrow-trending-lines-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8778,6 +8854,50 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/book-contacts-48-regular.jsx"
     },
+    "./book-contacts-arrow-down-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-contacts-arrow-down-16-filled.jsx"
+    },
+    "./book-contacts-arrow-down-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-contacts-arrow-down-16-regular.jsx"
+    },
+    "./book-contacts-arrow-down-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-contacts-arrow-down-20-filled.jsx"
+    },
+    "./book-contacts-arrow-down-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-contacts-arrow-down-20-regular.jsx"
+    },
+    "./book-contacts-arrow-down-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-contacts-arrow-down-24-filled.jsx"
+    },
+    "./book-contacts-arrow-down-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-contacts-arrow-down-24-light.jsx"
+    },
+    "./book-contacts-arrow-down-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-contacts-arrow-down-24-regular.jsx"
+    },
+    "./book-contacts-people-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-contacts-people-16-filled.jsx"
+    },
+    "./book-contacts-people-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-contacts-people-16-regular.jsx"
+    },
+    "./book-contacts-people-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-contacts-people-20-filled.jsx"
+    },
+    "./book-contacts-people-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-contacts-people-20-regular.jsx"
+    },
     "./book-database-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/book-database-16-filled.jsx"
@@ -9077,6 +9197,34 @@
     "./book-open-microphone-48-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/book-open-microphone-48-regular.jsx"
+    },
+    "./book-open-text-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-open-text-16-filled.jsx"
+    },
+    "./book-open-text-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-open-text-16-regular.jsx"
+    },
+    "./book-open-text-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-open-text-20-filled.jsx"
+    },
+    "./book-open-text-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-open-text-20-regular.jsx"
+    },
+    "./book-open-text-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-open-text-24-filled.jsx"
+    },
+    "./book-open-text-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-open-text-24-light.jsx"
+    },
+    "./book-open-text-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-open-text-24-regular.jsx"
     },
     "./book-pulse-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12942,9 +13090,45 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-pattern-20-regular.jsx"
     },
+    "./calendar-pattern-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-pattern-24-filled.jsx"
+    },
+    "./calendar-pattern-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-pattern-24-light.jsx"
+    },
+    "./calendar-pattern-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-pattern-24-regular.jsx"
+    },
     "./calendar-pattern-32-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-pattern-32-light.jsx"
+    },
+    "./calendar-people-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-people-16-filled.jsx"
+    },
+    "./calendar-people-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-people-16-regular.jsx"
+    },
+    "./calendar-people-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-people-20-filled.jsx"
+    },
+    "./calendar-people-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-people-20-regular.jsx"
+    },
+    "./calendar-people-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-people-24-filled.jsx"
+    },
+    "./calendar-people-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-people-24-regular.jsx"
     },
     "./calendar-person-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13190,6 +13374,30 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-rtl-48-regular.jsx"
     },
+    "./calendar-schedule-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-schedule-16-filled.jsx"
+    },
+    "./calendar-schedule-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-schedule-16-regular.jsx"
+    },
+    "./calendar-schedule-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-schedule-20-filled.jsx"
+    },
+    "./calendar-schedule-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-schedule-20-regular.jsx"
+    },
+    "./calendar-schedule-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-schedule-24-filled.jsx"
+    },
+    "./calendar-schedule-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-schedule-24-regular.jsx"
+    },
     "./calendar-search-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-search-16-filled.jsx"
@@ -13205,6 +13413,18 @@
     "./calendar-search-20-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-search-20-regular.jsx"
+    },
+    "./calendar-search-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-search-24-filled.jsx"
+    },
+    "./calendar-search-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-search-24-light.jsx"
+    },
+    "./calendar-search-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-search-24-regular.jsx"
     },
     "./calendar-settings-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13478,6 +13698,34 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-toolbox-24-regular.jsx"
     },
+    "./calendar-two-dots-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-two-dots-16-filled.jsx"
+    },
+    "./calendar-two-dots-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-two-dots-16-regular.jsx"
+    },
+    "./calendar-two-dots-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-two-dots-20-filled.jsx"
+    },
+    "./calendar-two-dots-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-two-dots-20-regular.jsx"
+    },
+    "./calendar-two-dots-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-two-dots-24-filled.jsx"
+    },
+    "./calendar-two-dots-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-two-dots-24-light.jsx"
+    },
+    "./calendar-two-dots-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-two-dots-24-regular.jsx"
+    },
     "./calendar-video-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-video-20-filled.jsx"
@@ -13501,6 +13749,30 @@
     "./calendar-video-28-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-video-28-regular.jsx"
+    },
+    "./calendar-week-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-week-16-filled.jsx"
+    },
+    "./calendar-week-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-week-16-regular.jsx"
+    },
+    "./calendar-week-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-week-20-filled.jsx"
+    },
+    "./calendar-week-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-week-20-regular.jsx"
+    },
+    "./calendar-week-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-week-24-filled.jsx"
+    },
+    "./calendar-week-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-week-24-regular.jsx"
     },
     "./calendar-week-numbers-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13737,6 +14009,22 @@
     "./call-chevron-down-48-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/call-chevron-down-48-regular.jsx"
+    },
+    "./call-chevron-down-circle-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/call-chevron-down-circle-20-filled.jsx"
+    },
+    "./call-chevron-down-circle-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/call-chevron-down-circle-20-regular.jsx"
+    },
+    "./call-chevron-down-circle-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/call-chevron-down-circle-24-filled.jsx"
+    },
+    "./call-chevron-down-circle-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/call-chevron-down-circle-24-regular.jsx"
     },
     "./call-connecting-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16894,6 +17182,34 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/checkmark-starburst-48-regular.jsx"
     },
+    "./checkmark-text-bullet-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/checkmark-text-bullet-16-filled.jsx"
+    },
+    "./checkmark-text-bullet-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/checkmark-text-bullet-16-regular.jsx"
+    },
+    "./checkmark-text-bullet-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/checkmark-text-bullet-20-filled.jsx"
+    },
+    "./checkmark-text-bullet-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/checkmark-text-bullet-20-regular.jsx"
+    },
+    "./checkmark-text-bullet-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/checkmark-text-bullet-24-filled.jsx"
+    },
+    "./checkmark-text-bullet-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/checkmark-text-bullet-24-light.jsx"
+    },
+    "./checkmark-text-bullet-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/checkmark-text-bullet-24-regular.jsx"
+    },
     "./checkmark-underline-circle-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/checkmark-underline-circle-16-filled.jsx"
@@ -17861,6 +18177,14 @@
     "./circle-multiple-concentric-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-multiple-concentric-24-regular.jsx"
+    },
+    "./circle-multiple-concentric-dashes-12-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-multiple-concentric-dashes-12-filled.jsx"
+    },
+    "./circle-multiple-concentric-dashes-12-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-multiple-concentric-dashes-12-regular.jsx"
     },
     "./circle-multiple-concentric-dashes-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18901,6 +19225,22 @@
     "./clipboard-paste-32-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clipboard-paste-32-regular.jsx"
+    },
+    "./clipboard-people-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-people-16-filled.jsx"
+    },
+    "./clipboard-people-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-people-16-regular.jsx"
+    },
+    "./clipboard-people-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-people-20-filled.jsx"
+    },
+    "./clipboard-people-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-people-20-regular.jsx"
     },
     "./clipboard-pulse-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -25774,6 +26114,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/device-eq-48-regular.jsx"
     },
+    "./device-eq-chevron-down-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/device-eq-chevron-down-20-filled.jsx"
+    },
+    "./device-eq-chevron-down-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/device-eq-chevron-down-20-regular.jsx"
+    },
+    "./device-eq-chevron-down-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/device-eq-chevron-down-24-filled.jsx"
+    },
+    "./device-eq-chevron-down-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/device-eq-chevron-down-24-regular.jsx"
+    },
     "./device-meeting-room-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/device-meeting-room-16-filled.jsx"
@@ -26546,6 +26902,34 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/diversity-48-regular.jsx"
     },
+    "./divider-horizontal-text-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/divider-horizontal-text-16-filled.jsx"
+    },
+    "./divider-horizontal-text-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/divider-horizontal-text-16-regular.jsx"
+    },
+    "./divider-horizontal-text-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/divider-horizontal-text-20-filled.jsx"
+    },
+    "./divider-horizontal-text-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/divider-horizontal-text-20-regular.jsx"
+    },
+    "./divider-horizontal-text-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/divider-horizontal-text-24-filled.jsx"
+    },
+    "./divider-horizontal-text-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/divider-horizontal-text-24-light.jsx"
+    },
+    "./divider-horizontal-text-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/divider-horizontal-text-24-regular.jsx"
+    },
     "./divider-short-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/divider-short-16-filled.jsx"
@@ -27233,6 +27617,22 @@
     "./document-code-16-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/document-code-16-regular.jsx"
+    },
+    "./document-code-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-code-20-filled.jsx"
+    },
+    "./document-code-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-code-20-regular.jsx"
+    },
+    "./document-code-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-code-24-filled.jsx"
+    },
+    "./document-code-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-code-24-regular.jsx"
     },
     "./document-contract-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -28190,6 +28590,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/document-markdown-20-regular.jsx"
     },
+    "./document-markdown-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-markdown-24-filled.jsx"
+    },
+    "./document-markdown-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-markdown-24-regular.jsx"
+    },
     "./document-mention-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/document-mention-16-filled.jsx"
@@ -28373,6 +28781,34 @@
     "./document-one-page-add-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/document-one-page-add-24-regular.jsx"
+    },
+    "./document-one-page-arrow-down-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-one-page-arrow-down-16-filled.jsx"
+    },
+    "./document-one-page-arrow-down-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-one-page-arrow-down-16-regular.jsx"
+    },
+    "./document-one-page-arrow-down-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-one-page-arrow-down-20-filled.jsx"
+    },
+    "./document-one-page-arrow-down-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-one-page-arrow-down-20-regular.jsx"
+    },
+    "./document-one-page-arrow-down-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-one-page-arrow-down-24-filled.jsx"
+    },
+    "./document-one-page-arrow-down-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-one-page-arrow-down-24-light.jsx"
+    },
+    "./document-one-page-arrow-down-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-one-page-arrow-down-24-regular.jsx"
     },
     "./document-one-page-beaker-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -29038,6 +29474,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/document-search-24-filled.jsx"
     },
+    "./document-search-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-search-24-light.jsx"
+    },
     "./document-search-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/document-search-24-regular.jsx"
@@ -29590,6 +30030,34 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/document-text-toolbox-24-regular.jsx"
     },
+    "./document-theme-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-theme-16-filled.jsx"
+    },
+    "./document-theme-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-theme-16-regular.jsx"
+    },
+    "./document-theme-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-theme-20-filled.jsx"
+    },
+    "./document-theme-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-theme-20-regular.jsx"
+    },
+    "./document-theme-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-theme-24-filled.jsx"
+    },
+    "./document-theme-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-theme-24-light.jsx"
+    },
+    "./document-theme-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-theme-24-regular.jsx"
+    },
     "./document-toolbox-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/document-toolbox-20-filled.jsx"
@@ -29613,6 +30081,22 @@
     "./document-ts-16-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/document-ts-16-regular.jsx"
+    },
+    "./document-ts-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-ts-20-filled.jsx"
+    },
+    "./document-ts-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-ts-20-regular.jsx"
+    },
+    "./document-ts-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-ts-24-filled.jsx"
+    },
+    "./document-ts-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/document-ts-24-regular.jsx"
     },
     "./document-unknown-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -29850,6 +30334,34 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/door-arrow-right-32-regular.jsx"
     },
+    "./door-search-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/door-search-16-filled.jsx"
+    },
+    "./door-search-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/door-search-16-regular.jsx"
+    },
+    "./door-search-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/door-search-20-filled.jsx"
+    },
+    "./door-search-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/door-search-20-regular.jsx"
+    },
+    "./door-search-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/door-search-24-filled.jsx"
+    },
+    "./door-search-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/door-search-24-light.jsx"
+    },
+    "./door-search-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/door-search-24-regular.jsx"
+    },
     "./door-tag-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/door-tag-20-filled.jsx"
@@ -30010,6 +30522,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/draw-image-24-regular.jsx"
     },
+    "./draw-shape-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/draw-shape-16-filled.jsx"
+    },
+    "./draw-shape-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/draw-shape-16-regular.jsx"
+    },
     "./draw-shape-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/draw-shape-20-filled.jsx"
@@ -30021,6 +30541,10 @@
     "./draw-shape-24-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/draw-shape-24-filled.jsx"
+    },
+    "./draw-shape-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/draw-shape-24-light.jsx"
     },
     "./draw-shape-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
@@ -34218,6 +34742,34 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-multiple-48-regular.jsx"
     },
+    "./folder-multiple-checkmark-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-multiple-checkmark-16-filled.jsx"
+    },
+    "./folder-multiple-checkmark-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-multiple-checkmark-16-regular.jsx"
+    },
+    "./folder-multiple-checkmark-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-multiple-checkmark-20-filled.jsx"
+    },
+    "./folder-multiple-checkmark-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-multiple-checkmark-20-regular.jsx"
+    },
+    "./folder-multiple-checkmark-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-multiple-checkmark-24-filled.jsx"
+    },
+    "./folder-multiple-checkmark-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-multiple-checkmark-24-light.jsx"
+    },
+    "./folder-multiple-checkmark-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-multiple-checkmark-24-regular.jsx"
+    },
     "./folder-open-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-open-16-filled.jsx"
@@ -34250,6 +34802,34 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-open-28-regular.jsx"
     },
+    "./folder-open-arrow-right-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-open-arrow-right-16-filled.jsx"
+    },
+    "./folder-open-arrow-right-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-open-arrow-right-16-regular.jsx"
+    },
+    "./folder-open-arrow-right-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-open-arrow-right-20-filled.jsx"
+    },
+    "./folder-open-arrow-right-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-open-arrow-right-20-regular.jsx"
+    },
+    "./folder-open-arrow-right-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-open-arrow-right-24-filled.jsx"
+    },
+    "./folder-open-arrow-right-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-open-arrow-right-24-light.jsx"
+    },
+    "./folder-open-arrow-right-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-open-arrow-right-24-regular.jsx"
+    },
     "./folder-open-down-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-open-down-16-filled.jsx"
@@ -34281,6 +34861,22 @@
     "./folder-open-down-28-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-open-down-28-regular.jsx"
+    },
+    "./folder-open-people-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-open-people-16-filled.jsx"
+    },
+    "./folder-open-people-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-open-people-16-regular.jsx"
+    },
+    "./folder-open-people-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-open-people-20-filled.jsx"
+    },
+    "./folder-open-people-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-open-people-20-regular.jsx"
     },
     "./folder-open-vertical-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -34493,6 +35089,22 @@
     "./folder-sync-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-sync-24-regular.jsx"
+    },
+    "./folder-warning-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-warning-16-filled.jsx"
+    },
+    "./folder-warning-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-warning-16-regular.jsx"
+    },
+    "./folder-warning-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-warning-20-filled.jsx"
+    },
+    "./folder-warning-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-warning-20-regular.jsx"
     },
     "./folder-zip-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -39017,6 +39629,34 @@
     "./image-copy-32-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/image-copy-32-light.jsx"
+    },
+    "./image-desktop-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-desktop-16-filled.jsx"
+    },
+    "./image-desktop-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-desktop-16-regular.jsx"
+    },
+    "./image-desktop-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-desktop-20-filled.jsx"
+    },
+    "./image-desktop-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-desktop-20-regular.jsx"
+    },
+    "./image-desktop-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-desktop-24-filled.jsx"
+    },
+    "./image-desktop-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-desktop-24-light.jsx"
+    },
+    "./image-desktop-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-desktop-24-regular.jsx"
     },
     "./image-dismiss-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -44466,6 +45106,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mail-inbox-24-filled.jsx"
     },
+    "./mail-inbox-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-inbox-24-light.jsx"
+    },
     "./mail-inbox-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mail-inbox-24-regular.jsx"
@@ -45085,6 +45729,14 @@
     "./mail-settings-20-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mail-settings-20-regular.jsx"
+    },
+    "./mail-settings-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-settings-24-filled.jsx"
+    },
+    "./mail-settings-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-settings-24-regular.jsx"
     },
     "./mail-settings-28-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -47858,6 +48510,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/note-edit-24-regular.jsx"
     },
+    "./note-people-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/note-people-16-filled.jsx"
+    },
+    "./note-people-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/note-people-16-regular.jsx"
+    },
+    "./note-people-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/note-people-20-filled.jsx"
+    },
+    "./note-people-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/note-people-20-regular.jsx"
+    },
     "./note-pin-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/note-pin-16-filled.jsx"
@@ -47969,6 +48637,22 @@
     "./notebook-lightning-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/notebook-lightning-24-regular.jsx"
+    },
+    "./notebook-people-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/notebook-people-16-filled.jsx"
+    },
+    "./notebook-people-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/notebook-people-16-regular.jsx"
+    },
+    "./notebook-people-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/notebook-people-20-filled.jsx"
+    },
+    "./notebook-people-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/notebook-people-20-regular.jsx"
     },
     "./notebook-question-mark-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -48949,6 +49633,22 @@
     "./open-48-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/open-48-regular.jsx"
+    },
+    "./open-dialog-12-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/open-dialog-12-filled.jsx"
+    },
+    "./open-dialog-12-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/open-dialog-12-regular.jsx"
+    },
+    "./open-dialog-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/open-dialog-16-filled.jsx"
+    },
+    "./open-dialog-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/open-dialog-16-regular.jsx"
     },
     "./open-folder-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -50385,6 +51085,30 @@
     "./panel-separate-window-20-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/panel-separate-window-20-regular.jsx"
+    },
+    "./panel-square-right-text-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-square-right-text-16-filled.jsx"
+    },
+    "./panel-square-right-text-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-square-right-text-16-regular.jsx"
+    },
+    "./panel-square-right-text-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-square-right-text-20-filled.jsx"
+    },
+    "./panel-square-right-text-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-square-right-text-20-regular.jsx"
+    },
+    "./panel-square-right-text-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-square-right-text-24-filled.jsx"
+    },
+    "./panel-square-right-text-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/panel-square-right-text-24-regular.jsx"
     },
     "./panel-top-contract-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -58146,6 +58870,62 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rectangle-portrait-location-target-20-regular.jsx"
     },
+    "./rectangle-portrait-slash-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-16-filled.jsx"
+    },
+    "./rectangle-portrait-slash-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-16-regular.jsx"
+    },
+    "./rectangle-portrait-slash-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-20-filled.jsx"
+    },
+    "./rectangle-portrait-slash-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-20-regular.jsx"
+    },
+    "./rectangle-portrait-slash-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-24-filled.jsx"
+    },
+    "./rectangle-portrait-slash-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-24-light.jsx"
+    },
+    "./rectangle-portrait-slash-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-24-regular.jsx"
+    },
+    "./rectangle-portrait-slash-multiple-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-multiple-16-filled.jsx"
+    },
+    "./rectangle-portrait-slash-multiple-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-multiple-16-regular.jsx"
+    },
+    "./rectangle-portrait-slash-multiple-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-multiple-20-filled.jsx"
+    },
+    "./rectangle-portrait-slash-multiple-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-multiple-20-regular.jsx"
+    },
+    "./rectangle-portrait-slash-multiple-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-multiple-24-filled.jsx"
+    },
+    "./rectangle-portrait-slash-multiple-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-multiple-24-light.jsx"
+    },
+    "./rectangle-portrait-slash-multiple-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rectangle-portrait-slash-multiple-24-regular.jsx"
+    },
     "./recycle-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/recycle-20-filled.jsx"
@@ -58973,6 +59753,62 @@
     "./row-child-32-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/row-child-32-regular.jsx"
+    },
+    "./row-three-focus-bottom-person-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-bottom-person-16-filled.jsx"
+    },
+    "./row-three-focus-bottom-person-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-bottom-person-16-regular.jsx"
+    },
+    "./row-three-focus-bottom-person-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-bottom-person-20-filled.jsx"
+    },
+    "./row-three-focus-bottom-person-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-bottom-person-20-regular.jsx"
+    },
+    "./row-three-focus-bottom-person-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-bottom-person-24-filled.jsx"
+    },
+    "./row-three-focus-bottom-person-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-bottom-person-24-light.jsx"
+    },
+    "./row-three-focus-bottom-person-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-bottom-person-24-regular.jsx"
+    },
+    "./row-three-focus-top-person-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-top-person-16-filled.jsx"
+    },
+    "./row-three-focus-top-person-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-top-person-16-regular.jsx"
+    },
+    "./row-three-focus-top-person-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-top-person-20-filled.jsx"
+    },
+    "./row-three-focus-top-person-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-top-person-20-regular.jsx"
+    },
+    "./row-three-focus-top-person-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-top-person-24-filled.jsx"
+    },
+    "./row-three-focus-top-person-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-top-person-24-light.jsx"
+    },
+    "./row-three-focus-top-person-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/row-three-focus-top-person-24-regular.jsx"
     },
     "./row-triple-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -61014,6 +61850,42 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shapes-48-regular.jsx"
     },
+    "./shapes-brush-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shapes-brush-16-filled.jsx"
+    },
+    "./shapes-brush-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shapes-brush-16-regular.jsx"
+    },
+    "./shapes-brush-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shapes-brush-20-filled.jsx"
+    },
+    "./shapes-brush-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shapes-brush-20-regular.jsx"
+    },
+    "./shapes-brush-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shapes-brush-24-filled.jsx"
+    },
+    "./shapes-brush-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shapes-brush-24-light.jsx"
+    },
+    "./shapes-brush-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shapes-brush-24-regular.jsx"
+    },
+    "./share-12-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/share-12-filled.jsx"
+    },
+    "./share-12-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/share-12-regular.jsx"
+    },
     "./share-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/share-16-filled.jsx"
@@ -61462,6 +62334,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shield-32-filled.jsx"
     },
+    "./shield-32-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-32-light.jsx"
+    },
     "./shield-32-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shield-32-regular.jsx"
@@ -61909,6 +62785,14 @@
     "./shield-settings-28-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shield-settings-28-regular.jsx"
+    },
+    "./shield-task-12-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-task-12-filled.jsx"
+    },
+    "./shield-task-12-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-task-12-regular.jsx"
     },
     "./shield-task-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -63273,6 +64157,10 @@
     "./slide-search-24-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/slide-search-24-filled.jsx"
+    },
+    "./slide-search-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/slide-search-24-light.jsx"
     },
     "./slide-search-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
@@ -65613,6 +66501,34 @@
     "./square-text-arrow-repeat-all-32-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-text-arrow-repeat-all-32-regular.jsx"
+    },
+    "./square-width-height-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-width-height-16-filled.jsx"
+    },
+    "./square-width-height-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-width-height-16-regular.jsx"
+    },
+    "./square-width-height-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-width-height-20-filled.jsx"
+    },
+    "./square-width-height-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-width-height-20-regular.jsx"
+    },
+    "./square-width-height-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-width-height-24-filled.jsx"
+    },
+    "./square-width-height-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-width-height-24-light.jsx"
+    },
+    "./square-width-height-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/square-width-height-24-regular.jsx"
     },
     "./squares-nested-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -68210,6 +69126,34 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table-checker-20-regular.jsx"
     },
+    "./table-column-add-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-column-add-16-filled.jsx"
+    },
+    "./table-column-add-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-column-add-16-regular.jsx"
+    },
+    "./table-column-add-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-column-add-20-filled.jsx"
+    },
+    "./table-column-add-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-column-add-20-regular.jsx"
+    },
+    "./table-column-add-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-column-add-24-filled.jsx"
+    },
+    "./table-column-add-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-column-add-24-light.jsx"
+    },
+    "./table-column-add-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-column-add-24-regular.jsx"
+    },
     "./table-column-top-bottom-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table-column-top-bottom-16-filled.jsx"
@@ -69046,6 +69990,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table-multiple-48-regular.jsx"
     },
+    "./table-offset-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-offset-16-filled.jsx"
+    },
+    "./table-offset-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-offset-16-regular.jsx"
+    },
     "./table-offset-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table-offset-20-filled.jsx"
@@ -69057,6 +70009,10 @@
     "./table-offset-24-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table-offset-24-filled.jsx"
+    },
+    "./table-offset-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-offset-24-light.jsx"
     },
     "./table-offset-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
@@ -71046,6 +72002,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-add-20-regular.jsx"
     },
+    "./text-add-space-after-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-add-space-after-16-filled.jsx"
+    },
+    "./text-add-space-after-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-add-space-after-16-regular.jsx"
+    },
     "./text-add-space-after-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-add-space-after-20-filled.jsx"
@@ -71057,6 +72021,10 @@
     "./text-add-space-after-24-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-add-space-after-24-filled.jsx"
+    },
+    "./text-add-space-after-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-add-space-after-24-light.jsx"
     },
     "./text-add-space-after-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
@@ -72930,6 +73898,34 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-direction-vertical-ac-24-regular.jsx"
     },
+    "./text-drop-cap-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-drop-cap-16-filled.jsx"
+    },
+    "./text-drop-cap-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-drop-cap-16-regular.jsx"
+    },
+    "./text-drop-cap-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-drop-cap-20-filled.jsx"
+    },
+    "./text-drop-cap-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-drop-cap-20-regular.jsx"
+    },
+    "./text-drop-cap-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-drop-cap-24-filled.jsx"
+    },
+    "./text-drop-cap-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-drop-cap-24-light.jsx"
+    },
+    "./text-drop-cap-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-drop-cap-24-regular.jsx"
+    },
     "./text-edit-style-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-edit-style-16-filled.jsx"
@@ -74574,6 +75570,34 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-period-asterisk-20-regular.jsx"
     },
+    "./text-plain-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-plain-16-filled.jsx"
+    },
+    "./text-plain-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-plain-16-regular.jsx"
+    },
+    "./text-plain-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-plain-20-filled.jsx"
+    },
+    "./text-plain-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-plain-20-regular.jsx"
+    },
+    "./text-plain-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-plain-24-filled.jsx"
+    },
+    "./text-plain-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-plain-24-light.jsx"
+    },
+    "./text-plain-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-plain-24-regular.jsx"
+    },
     "./text-position-behind-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-position-behind-20-filled.jsx"
@@ -74865,6 +75889,62 @@
     "./text-quote-opening-32-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-quote-opening-32-regular.jsx"
+    },
+    "./text-replace-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-replace-16-filled.jsx"
+    },
+    "./text-replace-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-replace-16-regular.jsx"
+    },
+    "./text-replace-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-replace-20-filled.jsx"
+    },
+    "./text-replace-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-replace-20-regular.jsx"
+    },
+    "./text-replace-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-replace-24-filled.jsx"
+    },
+    "./text-replace-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-replace-24-light.jsx"
+    },
+    "./text-replace-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-replace-24-regular.jsx"
+    },
+    "./text-rich-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-rich-16-filled.jsx"
+    },
+    "./text-rich-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-rich-16-regular.jsx"
+    },
+    "./text-rich-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-rich-20-filled.jsx"
+    },
+    "./text-rich-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-rich-20-regular.jsx"
+    },
+    "./text-rich-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-rich-24-filled.jsx"
+    },
+    "./text-rich-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-rich-24-light.jsx"
+    },
+    "./text-rich-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-rich-24-regular.jsx"
     },
     "./text-sort-ascending-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -75738,6 +76818,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/threat-actor-28-regular.jsx"
     },
+    "./thumb-dislike-12-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thumb-dislike-12-filled.jsx"
+    },
+    "./thumb-dislike-12-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thumb-dislike-12-regular.jsx"
+    },
     "./thumb-dislike-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/thumb-dislike-16-filled.jsx"
@@ -75777,6 +76865,14 @@
     "./thumb-dislike-48-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/thumb-dislike-48-regular.jsx"
+    },
+    "./thumb-like-12-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thumb-like-12-filled.jsx"
+    },
+    "./thumb-like-12-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thumb-like-12-regular.jsx"
     },
     "./thumb-like-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -78150,6 +79246,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/video-chat-48-regular.jsx"
     },
+    "./video-chevron-down-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/video-chevron-down-20-filled.jsx"
+    },
+    "./video-chevron-down-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/video-chevron-down-20-regular.jsx"
+    },
+    "./video-chevron-down-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/video-chevron-down-24-filled.jsx"
+    },
+    "./video-chevron-down-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/video-chevron-down-24-regular.jsx"
+    },
     "./video-clip-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/video-clip-16-filled.jsx"
@@ -79946,6 +81058,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/weather-moon-off-48-regular.jsx"
     },
+    "./weather-partly-cloudy-day-12-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/weather-partly-cloudy-day-12-filled.jsx"
+    },
+    "./weather-partly-cloudy-day-12-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/weather-partly-cloudy-day-12-regular.jsx"
+    },
     "./weather-partly-cloudy-day-16-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/weather-partly-cloudy-day-16-filled.jsx"
@@ -80754,6 +81874,34 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/window-arrow-up-24-regular.jsx"
     },
+    "./window-arrow-up-right-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-arrow-up-right-16-filled.jsx"
+    },
+    "./window-arrow-up-right-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-arrow-up-right-16-regular.jsx"
+    },
+    "./window-arrow-up-right-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-arrow-up-right-20-filled.jsx"
+    },
+    "./window-arrow-up-right-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-arrow-up-right-20-regular.jsx"
+    },
+    "./window-arrow-up-right-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-arrow-up-right-24-filled.jsx"
+    },
+    "./window-arrow-up-right-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-arrow-up-right-24-light.jsx"
+    },
+    "./window-arrow-up-right-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-arrow-up-right-24-regular.jsx"
+    },
     "./window-brush-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/window-brush-20-filled.jsx"
@@ -81146,6 +82294,34 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/window-play-20-regular.jsx"
     },
+    "./window-rectangle-portrait-16-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-rectangle-portrait-16-filled.jsx"
+    },
+    "./window-rectangle-portrait-16-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-rectangle-portrait-16-regular.jsx"
+    },
+    "./window-rectangle-portrait-20-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-rectangle-portrait-20-filled.jsx"
+    },
+    "./window-rectangle-portrait-20-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-rectangle-portrait-20-regular.jsx"
+    },
+    "./window-rectangle-portrait-24-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-rectangle-portrait-24-filled.jsx"
+    },
+    "./window-rectangle-portrait-24-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-rectangle-portrait-24-light.jsx"
+    },
+    "./window-rectangle-portrait-24-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/window-rectangle-portrait-24-regular.jsx"
+    },
     "./window-settings-20-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/window-settings-20-filled.jsx"
@@ -81405,6 +82581,14 @@
     "./xbox-console-24-regular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/x/xbox-console-24-regular.jsx"
+    },
+    "./xbox-controller-12-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/x/xbox-controller-12-filled.jsx"
+    },
+    "./xbox-controller-12-regular": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/x/xbox-controller-12-regular.jsx"
     },
     "./xbox-controller-16-filled": {
       "types": "./types/hqrkovbr.d.ts",

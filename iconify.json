@@ -2,8 +2,8 @@
 	"prefix": "fluent",
 	"info": {
 		"name": "Fluent UI System Icons",
-		"total": 20015,
-		"version": "1.1.346",
+		"total": 20311,
+		"version": "1.1.348",
 		"author": {
 			"name": "Microsoft Corporation",
 			"url": "https://github.com/microsoft/fluentui-system-icons"
@@ -28,5 +28,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1794674082
+	"lastModified": 1796885487
 }

@@ -10,16 +10,20 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.kst16lb8k {
-  d: path("M6 18.5V21");
+		"content": `<style>.as-9e0bit {
+  d: path("M3 8.5h18v4a4 4 0 0 1 -4 4H7a4 4 0 0 1 -4 -4Z");
 }
 
-.mfoopsbgc {
-  d: path("M3 11V7");
+.gwnb14bji {
+  d: path("M3 8.5v-4");
 }
 
-.njyk7_bbr {
-  d: path("M3 11h18v4a4 4 0 0 1 -4 4H7a4 4 0 0 1 -4 -4Z");
+.jnpf6fbqg {
+  d: path("M6 16v2.5");
+}
+
+.nfoii3b3c {
+  d: path("M18 16v2.5");
 }
 
 .nrj6p8qat {
@@ -30,17 +34,13 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.pcd4uib5v {
+.t6icjz88u {
   fill: currentColor;
-  d: path("M3 11h18v4a4 4 0 0 1 -4 4H7a4 4 0 0 1 -4 -4Z");
+  d: path("M3 8.5h18v4a4 4 0 0 1 -4 4H7a4 4 0 0 1 -4 -4Z");
   opacity: var(--svg-opacity--0-2, 0.2);
   stroke: none;
 }
-
-.yjd2gm3-w {
-  d: path("M18 18.5V21");
-}
-</style><g class="nrj6p8qat"><path class="pcd4uib5v"/><path class="njyk7_bbr"/><path class="kst16lb8k"/><path class="yjd2gm3-w"/><path class="mfoopsbgc"/></g>`,
+</style><g class="nrj6p8qat"><path class="t6icjz88u"/><path class="as-9e0bit"/><path class="jnpf6fbqg"/><path class="nfoii3b3c"/><path class="gwnb14bji"/></g>`,
 		"fallback": "iconmind:bathtub-duotone-regular",
 	});
 }

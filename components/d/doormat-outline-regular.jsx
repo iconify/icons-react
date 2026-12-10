@@ -10,8 +10,8 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.l0v-b4kbr {
-  d: path("M8 12h8");
+		"content": `<style>.iz-9jac4h {
+  d: path("M2 18 7 6h10l5 12Z");
 }
 
 .nrj6p8qat {
@@ -22,10 +22,10 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.okiuenbyh {
-  d: path("m3 16 7 -7h4l7 7Z");
+.uxyzhxvwz {
+  d: path("M7 12h10");
 }
-</style><g class="nrj6p8qat"><path class="okiuenbyh"/><path class="l0v-b4kbr"/></g>`,
+</style><g class="nrj6p8qat"><path class="iz-9jac4h"/><path class="uxyzhxvwz"/></g>`,
 		"fallback": "iconmind:doormat-outline-regular",
 	});
 }

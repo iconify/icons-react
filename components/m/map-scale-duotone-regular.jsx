@@ -10,36 +10,34 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.d8abqfbpc {
-  d: path("M3 11h18");
+		"content": `<style>.ae-e09b3w {
+  d: path("M3 12h18");
 }
 
-.digwvcbca {
+.g7c6_g9qq {
+  d: path("M9 12v3");
+}
+
+.h1h08f6go {
+  d: path("M15 12v3");
+}
+
+.jqp4d5bbv {
   stroke-width: var(--svg-stroke-width--5px, 5px);
-  d: path("M3 11h18");
+  d: path("M15 12v3");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.gjmq94baq {
-  d: path("M15 11v4");
-}
-
-.h_c4fk0bb {
-  d: path("M3 11v6");
-}
-
-.l3hfq7bhw {
-  d: path("M9 11v4");
-}
-
-.l9q4-o2vn {
+.lrdyfab4u {
   stroke-width: var(--svg-stroke-width--5px, 5px);
-  d: path("M3 11v6");
+  d: path("M3 7v10");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.lfyekl_xx {
-  d: path("M21 11v6");
+.mezup7btv {
+  stroke-width: var(--svg-stroke-width--5px, 5px);
+  d: path("M9 12v3");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
 
 .nrj6p8qat {
@@ -50,24 +48,26 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.o_dpikbpd {
+.o43ikbc_w {
   stroke-width: var(--svg-stroke-width--5px, 5px);
-  d: path("M21 11v6");
+  d: path("M21 7v10");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.qyu-vobur {
+.s9426ibpt {
+  d: path("M3 7v10");
+}
+
+.uobmn7udv {
   stroke-width: var(--svg-stroke-width--5px, 5px);
-  d: path("M9 11v4");
+  d: path("M3 12h18");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.za--46bps {
-  stroke-width: var(--svg-stroke-width--5px, 5px);
-  d: path("M15 11v4");
-  opacity: var(--svg-opacity--0-2, 0.2);
+.zb-4rhbsf {
+  d: path("M21 7v10");
 }
-</style><g class="nrj6p8qat"><path class="digwvcbca"/><path class="l9q4-o2vn"/><path class="qyu-vobur"/><path class="za--46bps"/><path class="o_dpikbpd"/><path class="d8abqfbpc"/><path class="h_c4fk0bb"/><path class="l3hfq7bhw"/><path class="gjmq94baq"/><path class="lfyekl_xx"/></g>`,
+</style><g class="nrj6p8qat"><path class="uobmn7udv"/><path class="lrdyfab4u"/><path class="mezup7btv"/><path class="jqp4d5bbv"/><path class="o43ikbc_w"/><path class="ae-e09b3w"/><path class="s9426ibpt"/><path class="g7c6_g9qq"/><path class="h1h08f6go"/><path class="zb-4rhbsf"/></g>`,
 		"fallback": "iconmind:map-scale-duotone-regular",
 	});
 }

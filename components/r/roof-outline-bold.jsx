@@ -10,12 +10,12 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.cfd43lbgp {
-  d: path("M7 13h10");
+		"content": `<style>.l01wrb87q {
+  d: path("M7 10.5h10");
 }
 
-.kc2e0qvxl {
-  d: path("M2 18 12 8l10 10Z");
+.lomzz5abh {
+  d: path("m2 15.5 10 -10 10 10Z");
 }
 
 .s0phu2bbs {
@@ -26,10 +26,10 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
 }
 
-.utcr20lug {
-  d: path("M12 13v5");
+.xtpdjx99u {
+  d: path("M12 10.5v5");
 }
-</style><g class="s0phu2bbs"><path class="kc2e0qvxl"/><path class="cfd43lbgp"/><path class="utcr20lug"/></g>`,
+</style><g class="s0phu2bbs"><path class="lomzz5abh"/><path class="l01wrb87q"/><path class="xtpdjx99u"/></g>`,
 		"fallback": "iconmind:roof-outline-bold",
 	});
 }

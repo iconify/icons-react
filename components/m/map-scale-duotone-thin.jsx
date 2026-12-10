@@ -10,28 +10,34 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.cpiyi4b5g {
+		"content": `<style>.a9p-whs5k {
   stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M15 11v4");
+  d: path("M15 12v3");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.d8abqfbpc {
-  d: path("M3 11h18");
+.ae-e09b3w {
+  d: path("M3 12h18");
 }
 
-.fkewqabpv {
+.d2wf4fbyq {
   stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M21 11v6");
+  d: path("M9 12v3");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.gjmq94baq {
-  d: path("M15 11v4");
+.fx63l30wc {
+  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
+  d: path("M3 12h18");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.h_c4fk0bb {
-  d: path("M3 11v6");
+.g7c6_g9qq {
+  d: path("M9 12v3");
+}
+
+.h1h08f6go {
+  d: path("M15 12v3");
 }
 
 .hntgybcog {
@@ -42,32 +48,26 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-.l3hfq7bhw {
-  d: path("M9 11v4");
-}
-
-.lfyekl_xx {
-  d: path("M21 11v6");
-}
-
-.srrwlob2l {
+.k_6oqcb3n {
   stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M3 11v6");
+  d: path("M3 7v10");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.vnzngacab {
+.m4gihbb5n {
   stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M9 11v4");
+  d: path("M21 7v10");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.yf_brbf0s {
-  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M3 11h18");
-  opacity: var(--svg-opacity--0-2, 0.2);
+.s9426ibpt {
+  d: path("M3 7v10");
 }
-</style><g class="hntgybcog"><path class="yf_brbf0s"/><path class="srrwlob2l"/><path class="vnzngacab"/><path class="cpiyi4b5g"/><path class="fkewqabpv"/><path class="d8abqfbpc"/><path class="h_c4fk0bb"/><path class="l3hfq7bhw"/><path class="gjmq94baq"/><path class="lfyekl_xx"/></g>`,
+
+.zb-4rhbsf {
+  d: path("M21 7v10");
+}
+</style><g class="hntgybcog"><path class="fx63l30wc"/><path class="k_6oqcb3n"/><path class="d2wf4fbyq"/><path class="a9p-whs5k"/><path class="m4gihbb5n"/><path class="ae-e09b3w"/><path class="s9426ibpt"/><path class="g7c6_g9qq"/><path class="h1h08f6go"/><path class="zb-4rhbsf"/></g>`,
 		"fallback": "iconmind:map-scale-duotone-thin",
 	});
 }

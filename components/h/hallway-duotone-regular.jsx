@@ -10,37 +10,29 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.g-g6w6buq {
-  d: path("M7 11a1 1 0 1 0 2 0 1 1 0 1 0 -2 0");
+		"content": `<style>.asewlgb2k {
+  d: path("M6 14a1 1 0 1 0 2 0 1 1 0 1 0 -2 0");
 }
 
-.guoi_acnp {
+.gscwveb_j {
+  d: path("M15 21V6h5v15");
+}
+
+.i_533lmja {
   fill: currentColor;
-  d: path("M7 11a1 1 0 1 0 2 0 1 1 0 1 0 -2 0");
+  d: path("M6 14a1 1 0 1 0 2 0 1 1 0 1 0 -2 0");
   opacity: var(--svg-opacity--0-2, 0.2);
   stroke: none;
 }
 
-.j8v_p1wrt {
-  fill: currentColor;
-  d: path("M15 11a1 1 0 1 0 2 0 1 1 0 1 0 -2 0");
+.lbkuffism {
+  stroke-width: var(--svg-stroke-width--5px, 5px);
+  d: path("M2 21h20");
   opacity: var(--svg-opacity--0-2, 0.2);
-  stroke: none;
 }
 
-.kdc5y_bms {
-  fill: currentColor;
-  d: path("M3 4h6v14H3Z");
-  opacity: var(--svg-opacity--0-2, 0.2);
-  stroke: none;
-}
-
-.maf2tbbex {
-  d: path("M15 4h6v14h-6Z");
-}
-
-.me7c_bbry {
-  d: path("M15 11a1 1 0 1 0 2 0 1 1 0 1 0 -2 0");
+.mtc590bck {
+  d: path("M16 14a1 1 0 1 0 2 0 1 1 0 1 0 -2 0");
 }
 
 .nrj6p8qat {
@@ -55,17 +47,29 @@ function Component({width, height, ...props}) {
   d: path("M2 21h20");
 }
 
-.oviqrkboq {
-  d: path("M3 4h6v14H3Z");
+.tga7cnz8k {
+  stroke-width: var(--svg-stroke-width--5px, 5px);
+  d: path("M15 21V6h5v15");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.qfclk5djd {
+.tkt8arb6a {
+  d: path("M4 21V6h5v15");
+}
+
+.u-o7sm7hr {
+  stroke-width: var(--svg-stroke-width--5px, 5px);
+  d: path("M4 21V6h5v15");
+  opacity: var(--svg-opacity--0-2, 0.2);
+}
+
+.vlhjfdbfm {
   fill: currentColor;
-  d: path("M15 4h6v14h-6Z");
+  d: path("M16 14a1 1 0 1 0 2 0 1 1 0 1 0 -2 0");
   opacity: var(--svg-opacity--0-2, 0.2);
   stroke: none;
 }
-</style><g class="nrj6p8qat"><path class="kdc5y_bms"/><path class="qfclk5djd"/><path class="guoi_acnp"/><path class="j8v_p1wrt"/><path class="oviqrkboq"/><path class="maf2tbbex"/><path class="oqfv9rb9x"/><path class="g-g6w6buq"/><path class="me7c_bbry"/></g>`,
+</style><g class="nrj6p8qat"><path class="i_533lmja"/><path class="vlhjfdbfm"/><path class="u-o7sm7hr"/><path class="tga7cnz8k"/><path class="lbkuffism"/><path class="tkt8arb6a"/><path class="gscwveb_j"/><path class="oqfv9rb9x"/><path class="asewlgb2k"/><path class="mtc590bck"/></g>`,
 		"fallback": "iconmind:hallway-duotone-regular",
 	});
 }

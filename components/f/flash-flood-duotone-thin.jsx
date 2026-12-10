@@ -10,7 +10,17 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.hntgybcog {
+		"content": `<style>.cqw1yd37m {
+  d: path("M13.5 2 11 4.5h2.5L11 7");
+}
+
+.f6-bx_siw {
+  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
+  d: path("m3 18 2.5 -2.5L8 18l2.5 -2.5L13 18l2.5 -2.5L18 18l2.5 -2.5");
+  opacity: var(--svg-opacity--0-2, 0.2);
+}
+
+.hntgybcog {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
@@ -18,36 +28,26 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-.kry_r4p8f {
-  d: path("m3 20 2.5 -2.5L8 20l2.5 -2.5L13 20l2.5 -2.5L18 20l2.5 -2.5");
+.hsdocabsb {
+  d: path("m3 13 2.5 -2.5L8 13l2.5 -2.5L13 13l2.5 -2.5L18 13l2.5 -2.5");
 }
 
-.r40ntfh0k {
+.p759u9b6l {
+  d: path("m3 18 2.5 -2.5L8 18l2.5 -2.5L13 18l2.5 -2.5L18 18l2.5 -2.5");
+}
+
+.q9bu0-bus {
   stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("m3 15 2.5 -2.5L8 15l2.5 -2.5L13 15l2.5 -2.5L18 15l2.5 -2.5");
+  d: path("m3 13 2.5 -2.5L8 13l2.5 -2.5L13 13l2.5 -2.5L18 13l2.5 -2.5");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.xr4pgs06d {
-  d: path("m3 15 2.5 -2.5L8 15l2.5 -2.5L13 15l2.5 -2.5L18 15l2.5 -2.5");
-}
-
-.z786wkb6u {
+.zkvpdi-ey {
   stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("m3 20 2.5 -2.5L8 20l2.5 -2.5L13 20l2.5 -2.5L18 20l2.5 -2.5");
+  d: path("M13.5 2 11 4.5h2.5L11 7");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
-
-.zmjbj80iu {
-  d: path("M13.5 4 11 6.5h2.5L11 9");
-}
-
-.zo132eb3n {
-  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M13.5 4 11 6.5h2.5L11 9");
-  opacity: var(--svg-opacity--0-2, 0.2);
-}
-</style><g class="hntgybcog"><path class="zo132eb3n"/><path class="r40ntfh0k"/><path class="z786wkb6u"/><path class="zmjbj80iu"/><path class="xr4pgs06d"/><path class="kry_r4p8f"/></g>`,
+</style><g class="hntgybcog"><path class="zkvpdi-ey"/><path class="q9bu0-bus"/><path class="f6-bx_siw"/><path class="cqw1yd37m"/><path class="hsdocabsb"/><path class="p759u9b6l"/></g>`,
 		"fallback": "iconmind:flash-flood-duotone-thin",
 	});
 }

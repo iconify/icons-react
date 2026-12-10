@@ -10,16 +10,20 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.bcqk9b5zt {
-  d: path("m13 13 3 3");
+		"content": `<style>.g5jrsybhk {
+  d: path("m15 12 -3 3");
 }
 
-.bm-drdp9q {
-  d: path("M8 19h6v3H8Z");
+.ka-rxzb9o {
+  d: path("m6 3 9 9");
 }
 
-.nqbub38-r {
-  d: path("m13 13 -3 3");
+.mboms7b8z {
+  d: path("m15 12 3 3");
+}
+
+.rwivcnwaw {
+  d: path("M10 17.5h6v3h-6Z");
 }
 
 .s0phu2bbs {
@@ -29,11 +33,7 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
 }
-
-.tns1-ur3v {
-  d: path("m4 4 9 9");
-}
-</style><g class="s0phu2bbs"><path class="tns1-ur3v"/><path class="nqbub38-r"/><path class="bcqk9b5zt"/><path class="bm-drdp9q"/></g>`,
+</style><g class="s0phu2bbs"><path class="ka-rxzb9o"/><path class="g5jrsybhk"/><path class="mboms7b8z"/><path class="rwivcnwaw"/></g>`,
 		"fallback": "iconmind:litter-pick-outline-bold",
 	});
 }

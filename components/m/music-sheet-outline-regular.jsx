@@ -14,8 +14,8 @@ function Component({width, height, ...props}) {
   d: path("M6 8h12");
 }
 
-.h33iclbph {
-  d: path("M11 16V9");
+.fqjbkn2kp {
+  d: path("M8 15a2 2 0 1 0 4 0 2 2 0 1 0 -4 0");
 }
 
 .nrj6p8qat {
@@ -30,14 +30,10 @@ function Component({width, height, ...props}) {
   d: path("M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2Z");
 }
 
-.rynjb5q0q {
-  d: path("M7 16a2 2 0 1 0 4 0 2 2 0 1 0 -4 0");
+.oz37zqhal {
+  d: path("M12 15v-4.5");
 }
-
-.vslz5yb3q {
-  d: path("M6 12h12");
-}
-</style><g class="nrj6p8qat"><path class="nzpsuduik"/><path class="f8gsx7b5s"/><path class="vslz5yb3q"/><path class="rynjb5q0q"/><path class="h33iclbph"/></g>`,
+</style><g class="nrj6p8qat"><path class="nzpsuduik"/><path class="f8gsx7b5s"/><path class="fqjbkn2kp"/><path class="oz37zqhal"/></g>`,
 		"fallback": "iconmind:music-sheet-outline-regular",
 	});
 }

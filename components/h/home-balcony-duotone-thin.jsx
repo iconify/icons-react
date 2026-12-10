@@ -38,18 +38,8 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-.hppiisbif {
-  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
-  d: path("M2 21h20");
-  opacity: var(--svg-opacity--0-2, 0.2);
-}
-
 .l8dn9jbyp {
   d: path("M2 15h20");
-}
-
-.oqfv9rb9x {
-  d: path("M2 21h20");
 }
 
 .p3uietbjg {
@@ -77,7 +67,7 @@ function Component({width, height, ...props}) {
 .w60p31c9m {
   d: path("M5 15v6");
 }
-</style><g class="hntgybcog"><path class="soutn321k"/><path class="uzkjx1-8e"/><path class="c511t3bab"/><path class="c5ywp_2gk"/><path class="p3uietbjg"/><path class="hppiisbif"/><path class="tj_906bjf"/><path class="l8dn9jbyp"/><path class="w60p31c9m"/><path class="e2nq-yvbg"/><path class="e-3fufbxq"/><path class="oqfv9rb9x"/></g>`,
+</style><g class="hntgybcog"><path class="soutn321k"/><path class="uzkjx1-8e"/><path class="c511t3bab"/><path class="c5ywp_2gk"/><path class="p3uietbjg"/><path class="tj_906bjf"/><path class="l8dn9jbyp"/><path class="w60p31c9m"/><path class="e2nq-yvbg"/><path class="e-3fufbxq"/></g>`,
 		"fallback": "iconmind:home-balcony-duotone-thin",
 	});
 }

@@ -18,18 +18,18 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-.j7s0b5bvf {
-  d: path("M15 13.5v5m-2.5 0 5 -5");
+.i8vylwb1k {
+  d: path("M15 12v5m-2.5 0 5 -5");
 }
 
-.o5dmv_b0u {
-  d: path("M9 11.5v5m-2.5 0 5 -5");
+.mm71im9oq {
+  d: path("M9 10v5m-2.5 0 5 -5");
 }
 
-.uweslxo3x {
-  d: path("M12 3.5 21.5 20h-19Z");
+.nm1j_m59p {
+  d: path("m12 2 9.5 16.5h-19Z");
 }
-</style><g class="hntgybcog"><path class="uweslxo3x"/><path class="o5dmv_b0u"/><path class="j7s0b5bvf"/></g>`,
+</style><g class="hntgybcog"><path class="nm1j_m59p"/><path class="mm71im9oq"/><path class="i8vylwb1k"/></g>`,
 		"fallback": "iconmind:ice-warning-outline-thin",
 	});
 }

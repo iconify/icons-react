@@ -14,23 +14,32 @@ function Component({width, height, ...props}) {
   d: path("M3 12h18");
 }
 
-.blzbt67pp {
-  d: path("M14 14v5");
-}
-
-.ih6mqvbrd {
-  d: path("M17 14v5");
-}
-
-.lfxwg8kjz {
-  d: path("M7 5v5");
-}
-
-.mzsthfbrb {
-  fill: currentColor;
-  d: path("M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2Z");
+.f3cebcb9d {
+  stroke-width: var(--svg-stroke-width--5px, 5px);
+  d: path("M3 3v18h18V3");
   opacity: var(--svg-opacity--0-2, 0.2);
-  stroke: none;
+}
+
+.giq5qlbej {
+  d: path("M15 14v7");
+}
+
+.gpxnhxg6y {
+  d: path("M7 5v7");
+}
+
+.i-1606sla {
+  stroke-width: var(--svg-stroke-width--5px, 5px);
+  d: path("M15 14v7");
+  opacity: var(--svg-opacity--0-2, 0.2);
+}
+
+.j0h368bpl {
+  d: path("M3 3v18h18V3");
+}
+
+.l_agrx4vc {
+  d: path("M10 5v7");
 }
 
 .nrj6p8qat {
@@ -41,14 +50,24 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.nz_ew84gn {
-  d: path("M10 5v5");
+.uobmn7udv {
+  stroke-width: var(--svg-stroke-width--5px, 5px);
+  d: path("M3 12h18");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.nzpsuduik {
-  d: path("M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2Z");
+.uw6h7m3cq {
+  stroke-width: var(--svg-stroke-width--5px, 5px);
+  d: path("M7 5v7");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
-</style><g class="nrj6p8qat"><path class="mzsthfbrb"/><path class="nzpsuduik"/><path class="ae-e09b3w"/><path class="lfxwg8kjz"/><path class="nz_ew84gn"/><path class="blzbt67pp"/><path class="ih6mqvbrd"/></g>`,
+
+.xpwqby-1h {
+  stroke-width: var(--svg-stroke-width--5px, 5px);
+  d: path("M10 5v7");
+  opacity: var(--svg-opacity--0-2, 0.2);
+}
+</style><g class="nrj6p8qat"><path class="f3cebcb9d"/><path class="uobmn7udv"/><path class="uw6h7m3cq"/><path class="xpwqby-1h"/><path class="i-1606sla"/><path class="j0h368bpl"/><path class="ae-e09b3w"/><path class="gpxnhxg6y"/><path class="l_agrx4vc"/><path class="giq5qlbej"/></g>`,
 		"fallback": "iconmind:bookshelf-duotone-regular",
 	});
 }

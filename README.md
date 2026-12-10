@@ -11,6 +11,11 @@ Browse all icons: [preview IconMind on Iconify](https://icon-sets.iconify.design
 ## Installation
 
 ```bash
+npm install gitlab:iconify-icons/react#iconmind
+```
+
+or
+```bash
 npm install github:iconify/icons-react#iconmind
 ```
 

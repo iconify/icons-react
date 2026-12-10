@@ -14,8 +14,24 @@ function Component({width, height, ...props}) {
   d: path("M3 12h18");
 }
 
-.blzbt67pp {
-  d: path("M14 14v5");
+.dm30ufqbv {
+  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
+  d: path("M10 5v7");
+  opacity: var(--svg-opacity--0-2, 0.2);
+}
+
+.fx63l30wc {
+  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
+  d: path("M3 12h18");
+  opacity: var(--svg-opacity--0-2, 0.2);
+}
+
+.giq5qlbej {
+  d: path("M15 14v7");
+}
+
+.gpxnhxg6y {
+  d: path("M7 5v7");
 }
 
 .hntgybcog {
@@ -26,29 +42,32 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-.ih6mqvbrd {
-  d: path("M17 14v5");
+.j0h368bpl {
+  d: path("M3 3v18h18V3");
 }
 
-.lfxwg8kjz {
-  d: path("M7 5v5");
+.l_agrx4vc {
+  d: path("M10 5v7");
 }
 
-.mzsthfbrb {
-  fill: currentColor;
-  d: path("M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2Z");
+.os8ad0bkg {
+  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
+  d: path("M7 5v7");
   opacity: var(--svg-opacity--0-2, 0.2);
-  stroke: none;
 }
 
-.nz_ew84gn {
-  d: path("M10 5v5");
+.pw_2w7sdv {
+  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
+  d: path("M3 3v18h18V3");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.nzpsuduik {
-  d: path("M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2Z");
+.qk25k6boh {
+  stroke-width: var(--svg-stroke-width--4-5px, 4.5px);
+  d: path("M15 14v7");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
-</style><g class="hntgybcog"><path class="mzsthfbrb"/><path class="nzpsuduik"/><path class="ae-e09b3w"/><path class="lfxwg8kjz"/><path class="nz_ew84gn"/><path class="blzbt67pp"/><path class="ih6mqvbrd"/></g>`,
+</style><g class="hntgybcog"><path class="pw_2w7sdv"/><path class="fx63l30wc"/><path class="os8ad0bkg"/><path class="dm30ufqbv"/><path class="qk25k6boh"/><path class="j0h368bpl"/><path class="ae-e09b3w"/><path class="gpxnhxg6y"/><path class="l_agrx4vc"/><path class="giq5qlbej"/></g>`,
 		"fallback": "iconmind:bookshelf-duotone-thin",
 	});
 }

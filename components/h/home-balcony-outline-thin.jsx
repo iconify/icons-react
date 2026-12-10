@@ -30,10 +30,6 @@ function Component({width, height, ...props}) {
   d: path("M2 15h20");
 }
 
-.oqfv9rb9x {
-  d: path("M2 21h20");
-}
-
 .tj_906bjf {
   d: path("M4 3v9h16V3");
 }
@@ -41,7 +37,7 @@ function Component({width, height, ...props}) {
 .w60p31c9m {
   d: path("M5 15v6");
 }
-</style><g class="hntgybcog"><path class="tj_906bjf"/><path class="l8dn9jbyp"/><path class="w60p31c9m"/><path class="e2nq-yvbg"/><path class="e-3fufbxq"/><path class="oqfv9rb9x"/></g>`,
+</style><g class="hntgybcog"><path class="tj_906bjf"/><path class="l8dn9jbyp"/><path class="w60p31c9m"/><path class="e2nq-yvbg"/><path class="e-3fufbxq"/></g>`,
 		"fallback": "iconmind:home-balcony-outline-thin",
 	});
 }

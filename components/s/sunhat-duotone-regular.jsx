@@ -10,20 +10,24 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.akhe8vn1q {
+		"content": `<style>.dtvh8ixkr {
   stroke-width: var(--svg-stroke-width--5px, 5px);
-  d: path("M2 15h20");
+  d: path("M7 16v-5a5 5 0 0 1 10 0v5");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.fu-hexb2o {
-  stroke-width: var(--svg-stroke-width--5px, 5px);
-  d: path("M6 15a6 6 0 0 1 12 0");
-  opacity: var(--svg-opacity--0-2, 0.2);
+.g597t8mkr {
+  d: path("M7 16v-5a5 5 0 0 1 10 0v5");
 }
 
-.l8dn9jbyp {
-  d: path("M2 15h20");
+.h_z6hlt9w {
+  d: path("M2 15c3 3 17 3 20 0");
+}
+
+.jpt876ljo {
+  stroke-width: var(--svg-stroke-width--5px, 5px);
+  d: path("M2 15c3 3 17 3 20 0");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
 
 .nrj6p8qat {
@@ -33,21 +37,7 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-
-.olqfcgidt {
-  d: path("M6 19h12");
-}
-
-.x043no3hn {
-  stroke-width: var(--svg-stroke-width--5px, 5px);
-  d: path("M6 19h12");
-  opacity: var(--svg-opacity--0-2, 0.2);
-}
-
-.y006j0y9x {
-  d: path("M6 15a6 6 0 0 1 12 0");
-}
-</style><g class="nrj6p8qat"><path class="akhe8vn1q"/><path class="fu-hexb2o"/><path class="x043no3hn"/><path class="l8dn9jbyp"/><path class="y006j0y9x"/><path class="olqfcgidt"/></g>`,
+</style><g class="nrj6p8qat"><path class="dtvh8ixkr"/><path class="jpt876ljo"/><path class="g597t8mkr"/><path class="h_z6hlt9w"/></g>`,
 		"fallback": "iconmind:sunhat-duotone-regular",
 	});
 }

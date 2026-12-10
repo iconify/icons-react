@@ -14,10 +14,6 @@ function Component({width, height, ...props}) {
   d: path("M6 4v16");
 }
 
-.nzcu_ibws {
-  d: path("M7.5 18a4.5 4.5 0 0 1 9 0");
-}
-
 .s0phu2bbs {
   fill: none;
   stroke: currentColor;
@@ -30,14 +26,18 @@ function Component({width, height, ...props}) {
   d: path("M18 4v16");
 }
 
+.uepfj3b0o {
+  d: path("M8.5 17.5a3.5 3.5 0 0 1 7 0");
+}
+
 .vyks9vbfn {
   d: path("M2 6a2 2 0 0 1 2 -2h16a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2H4a2 2 0 0 1 -2 -2Z");
 }
 
-.xrw775b-m {
-  d: path("M10 9.5a2 2 0 1 0 4 0 2 2 0 1 0 -4 0");
+.xedmbxbzm {
+  d: path("M10 10a2 2 0 1 0 4 0 2 2 0 1 0 -4 0");
 }
-</style><g class="s0phu2bbs"><path class="vyks9vbfn"/><path class="mpjdm200q"/><path class="tkeq0bpvv"/><path class="xrw775b-m"/><path class="nzcu_ibws"/></g>`,
+</style><g class="s0phu2bbs"><path class="vyks9vbfn"/><path class="mpjdm200q"/><path class="tkeq0bpvv"/><path class="xedmbxbzm"/><path class="uepfj3b0o"/></g>`,
 		"fallback": "iconmind:street-view-outline-bold",
 	});
 }

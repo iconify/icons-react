@@ -10,16 +10,12 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.fd_yklwbw {
-  d: path("M16 6a1 1 0 1 0 2 0 1 1 0 1 0 -2 0");
+		"content": `<style>.i-oorkbhz {
+  d: path("M3 8.5h18");
 }
 
-.j835zw5-z {
-  d: path("M3 9h18");
-}
-
-.kd8ucebka {
-  d: path("M6 6h8");
+.k6b5p7x3j {
+  d: path("M16 5.5a1 1 0 1 0 2 0 1 1 0 1 0 -2 0");
 }
 
 .nzpsuduik {
@@ -34,10 +30,10 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
 }
 
-.x-e8q2nft {
-  d: path("M7 12h10v6H7Z");
+.z77cz-bdw {
+  d: path("M8 12.5h8V17H8Z");
 }
-</style><g class="s0phu2bbs"><path class="nzpsuduik"/><path class="j835zw5-z"/><path class="kd8ucebka"/><path class="fd_yklwbw"/><path class="x-e8q2nft"/></g>`,
+</style><g class="s0phu2bbs"><path class="nzpsuduik"/><path class="i-oorkbhz"/><path class="k6b5p7x3j"/><path class="z77cz-bdw"/></g>`,
 		"fallback": "iconmind:oven-outline-bold",
 	});
 }

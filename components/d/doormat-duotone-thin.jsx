@@ -18,21 +18,21 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-.l0v-b4kbr {
-  d: path("M8 12h8");
+.iz-9jac4h {
+  d: path("M2 18 7 6h10l5 12Z");
 }
 
-.obcmadc5g {
+.uxyzhxvwz {
+  d: path("M7 12h10");
+}
+
+.y2z9g3bsb {
   fill: currentColor;
-  d: path("m3 16 7 -7h4l7 7Z");
+  d: path("M2 18 7 6h10l5 12Z");
   opacity: var(--svg-opacity--0-2, 0.2);
   stroke: none;
 }
-
-.okiuenbyh {
-  d: path("m3 16 7 -7h4l7 7Z");
-}
-</style><g class="hntgybcog"><path class="obcmadc5g"/><path class="okiuenbyh"/><path class="l0v-b4kbr"/></g>`,
+</style><g class="hntgybcog"><path class="y2z9g3bsb"/><path class="iz-9jac4h"/><path class="uxyzhxvwz"/></g>`,
 		"fallback": "iconmind:doormat-duotone-thin",
 	});
 }

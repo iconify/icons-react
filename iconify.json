@@ -2,8 +2,8 @@
 	"prefix": "flag",
 	"info": {
 		"name": "Flag Icons",
-		"total": 542,
-		"version": "7.6.0",
+		"total": 556,
+		"version": "7.8.0",
 		"author": {
 			"name": "Panayiotis Lipiridis",
 			"url": "https://github.com/lipis/flag-icons"
@@ -23,5 +23,5 @@
 		],
 		"palette": true
 	},
-	"lastModified": 1795679923
+	"lastModified": 1796885365
 }

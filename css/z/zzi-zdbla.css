@@ -1,0 +1,8 @@
+.zzi-zdbla {
+  fill: var(--svg-color--1353b4, #1353b4);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--162e52, #162e52);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M366.3 314c9 8 15 21.5 17.4 31.7a71 71 0 0 1 16.7-31.7");
+}

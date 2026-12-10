@@ -1,0 +1,4 @@
+.btnjj_bne {
+  fill: var(--svg-color--fff, #fff);
+  d: path("m350 240l108.5-35.3l-67 92.4V182.9l67 92.4z");
+}

@@ -1,0 +1,10 @@
+.tmvhggvde {
+  fill: var(--svg-color--ffcc20, #ffcc20);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-dashoffset: 0.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M465.7 195.6a74 74 0 0 1-9.7 18.5l1.5 1.3a81 81 0 0 0 10.2-19.2zM444 221v1.8c2 .3 4.8 0 6.5-.7l-1.2-1h-1.5q-2.9.2-3.8-.1m94.9-58.3l-11.1 10.5q-.7.7 0 1.7q.9.8 1.5 0l11.4-10.6c.4-.5.4-1.4 0-1.7s-1.4-.2-1.8.1");
+}

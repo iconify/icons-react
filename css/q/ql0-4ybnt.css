@@ -1,0 +1,8 @@
+.ql0-4ybnt {
+  fill: var(--svg-color--ccc, #ccc);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--gray, gray);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M400.4 314c-8.3-7.1-14-21.4-16.7-31.6a68 68 0 0 1-17.4 31.5c9 8 15 21.6 17.4 31.8a71 71 0 0 1 16.7-31.7z");
+}

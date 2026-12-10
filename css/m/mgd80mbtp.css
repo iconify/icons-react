@@ -1,0 +1,6 @@
+.mgd80mbtp {
+  fill: none;
+  stroke: var(--svg-color--ffd5d5, #ffd5d5);
+  stroke-width: var(--svg-stroke-width--0-2px, 0.2px);
+  d: path("m456.4 169.4l7.7-.7");
+}

@@ -1,0 +1,4 @@
+.vnmts-bar {
+  fill: var(--svg-color--fcd116, #fcd116);
+  d: path("M640 480H0V0h640z");
+}

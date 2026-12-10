@@ -1,0 +1,4 @@
+.skb2sbbct {
+  fill: var(--svg-color--3a75c4, #3a75c4);
+  d: path("M512 512H0V341.3h512z");
+}

@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/r/rglylsb5w.css';
-import '../../css/r/rjpniljif.css';
-import '../../css/t/tw3s6obnb.css';
+import '../../css/v/v72wjjzip.css';
+import '../../css/c/c1kcvvb4w.css';
+import '../../css/n/nh9al-bvy.css';
 import '../../css/v/v3canabei.css';
-import '../../css/j/j71tgsbte.css';
+import '../../css/e/evlb-cchq.css';
 import '../../css/h/hs0og3bqf.css';
 
 const viewBox = {"width":512,"height":512};
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="rglylsb5w"/><path class="rjpniljif"/><path class="tw3s6obnb"/><path class="v3canabei"/><path class="j71tgsbte"/><path class="hs0og3bqf"/>`,
+		"content": `<path class="v72wjjzip"/><path class="c1kcvvb4w"/><path class="nh9al-bvy"/><path class="v3canabei"/><path class="evlb-cchq"/><path class="hs0og3bqf"/>`,
 		"fallback": "flag:au-1x1",
 	});
 }

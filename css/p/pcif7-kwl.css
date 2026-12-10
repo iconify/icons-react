@@ -1,0 +1,8 @@
+.pcif7-kwl {
+  fill: var(--svg-color--1353b4, #1353b4);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--162e52, #162e52);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M459.3 308a77 77 0 0 1 20.4 37.2c3.1-12.1 9.8-28 19.5-37.1");
+}

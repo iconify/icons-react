@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/flag",
   "type": "module",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "homepage": "https://icon-sets.iconify.design/flag/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -29,6 +29,14 @@
     "./af-4x3": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/af-4x3.jsx"
+    },
+    "./afu-1x1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/afu-1x1.jsx"
+    },
+    "./afu-4x3": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/afu-4x3.jsx"
     },
     "./ag-1x1": {
       "types": "./types/hqrkovbr.d.ts",
@@ -261,6 +269,22 @@
     "./bq-4x3": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bq-4x3.jsx"
+    },
+    "./bq-bo-1x1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bq-bo-1x1.jsx"
+    },
+    "./bq-bo-4x3": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bq-bo-4x3.jsx"
+    },
+    "./bq-se-1x1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bq-se-1x1.jsx"
+    },
+    "./bq-se-4x3": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bq-se-4x3.jsx"
     },
     "./br-1x1": {
       "types": "./types/hqrkovbr.d.ts",
@@ -982,6 +1006,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/iq-4x3.jsx"
     },
+    "./iq-kr-1x1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/iq-kr-1x1.jsx"
+    },
+    "./iq-kr-4x3": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/iq-kr-4x3.jsx"
+    },
     "./ir-1x1": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ir-1x1.jsx"
@@ -1406,6 +1438,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/na-4x3.jsx"
     },
+    "./nato-1x1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nato-1x1.jsx"
+    },
+    "./nato-4x3": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nato-4x3.jsx"
+    },
     "./nc-1x1": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nc-1x1.jsx"
@@ -1601,6 +1641,22 @@
     "./pt-1x1": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pt-1x1.jsx"
+    },
+    "./pt-20-1x1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pt-20-1x1.jsx"
+    },
+    "./pt-20-4x3": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pt-20-4x3.jsx"
+    },
+    "./pt-30-1x1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pt-30-1x1.jsx"
+    },
+    "./pt-30-4x3": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pt-30-4x3.jsx"
     },
     "./pt-4x3": {
       "types": "./types/hqrkovbr.d.ts",

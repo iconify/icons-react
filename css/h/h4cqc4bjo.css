@@ -1,0 +1,8 @@
+.h4cqc4bjo {
+  fill: var(--svg-color--ccc, #ccc);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--gray, gray);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M499.2 308c-9.7-8.4-16.4-25-19.5-37.1a79 79 0 0 1-20.4 37a77 77 0 0 1 20.4 37.3c3.1-12.1 9.8-28 19.5-37.1z");
+}

@@ -1,0 +1,5 @@
+.hi-kjlb4u {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+}

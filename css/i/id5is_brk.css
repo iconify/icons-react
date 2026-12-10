@@ -1,0 +1,5 @@
+.id5is_brk {
+  fill: var(--svg-color--c9252c, #c9252c);
+  stroke-dashoffset: 0.6;
+  d: path("M747.8 594c-3.7 3.3-3.4 11-.5 7.9l5.7-4.4c2-2 2.2-10.5-.4-8c0 .2-4.8 4.5-4.8 4.5");
+}

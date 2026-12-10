@@ -1,0 +1,4 @@
+.evlb-cchq {
+  fill: var(--svg-color--e4002b, #e4002b);
+  d: path("M104 0v256h48V0zM0 104v48h256v-48z");
+}

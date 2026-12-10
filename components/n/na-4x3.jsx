@@ -3,12 +3,12 @@ import { createElement } from 'react';
 import '../../css/o/o83hmlbdl.css';
 import '../../css/d/d2kvgvbvc.css';
 import '../../css/y/y5vgbcb_s.css';
-import '../../css/z/zhsapdbyn.css';
-import '../../css/g/g-7s_5b2n.css';
-import '../../css/p/px5tk7x4y.css';
-import '../../css/g/gq27zvb6x.css';
-import '../../css/g/g-p5a2bic.css';
-import '../../css/r/r9wlwac9o.css';
+import '../../css/e/ekk6_wwhw.css';
+import '../../css/h/h-9v6v8ka.css';
+import '../../css/y/yxz0qzbsl.css';
+import '../../css/b/bfqc3gy6m.css';
+import '../../css/s/s8cztvnas.css';
+import '../../css/g/grgcdaccy.css';
 
 const viewBox = {"width":640,"height":480};
 
@@ -19,7 +19,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><clipPath id="SVGw2PjFdIA"><path class="o83hmlbdl"/></clipPath></defs><g clip-path="url(#SVGw2PjFdIA)" class="d2kvgvbvc"><path class="y5vgbcb_s"/><path class="zhsapdbyn"/><path class="g-7s_5b2n"/><path class="px5tk7x4y"/><path class="gq27zvb6x"/><path class="g-p5a2bic"/><path class="r9wlwac9o"/></g>`,
+		"content": `<defs><clipPath id="SVGw2PjFdIA"><path class="o83hmlbdl"/></clipPath></defs><g clip-path="url(#SVGw2PjFdIA)" class="d2kvgvbvc"><path class="y5vgbcb_s"/><path class="ekk6_wwhw"/><path class="h-9v6v8ka"/><path class="yxz0qzbsl"/><path class="bfqc3gy6m"/><path class="s8cztvnas"/><path class="grgcdaccy"/></g>`,
 		"fallback": "flag:na-4x3",
 	});
 }

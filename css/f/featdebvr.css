@@ -1,0 +1,5 @@
+.featdebvr {
+  fill: var(--svg-color--c9252c, #c9252c);
+  stroke-dashoffset: 0.6;
+  d: path("M759.2 607.1q-.3 0-.8.4l-5.3 4.5l-.5.7l-.1.2c2.5-2.1 2.3 3.7 1 6.4l4.7-4c2.7-2.6 2.6-8.2 1-8.2");
+}

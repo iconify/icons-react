@@ -1,0 +1,6 @@
+.sl_m16b8n {
+  fill: none;
+  stroke: var(--svg-color--gray, gray);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M408.2 176q-1.9 4.8-5.2 7.9m4.2-10.2c-2 3.6-4.1 6-7.4 8.2m5.1-8.5a8 8 0 0 1-2.7 3.6");
+}

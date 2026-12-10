@@ -1,0 +1,6 @@
+.jvm4rnber {
+  fill: none;
+  stroke: var(--svg-color--gray, gray);
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M361.6 176.2q1.9 4.6 5.2 7.8m-4.2-10.1c2 3.5 4.1 6 7.3 8.2m-5-8.6a8 8 0 0 0 2.7 3.6");
+}

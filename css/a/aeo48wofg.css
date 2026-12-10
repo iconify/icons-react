@@ -1,0 +1,10 @@
+.aeo48wofg {
+  fill: var(--svg-color--ffcc20, #ffcc20);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-dashoffset: 0.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m337.5 168.4l-2 2.6l-1.6-3l-2.5 2.1l2.3 2.2l-3.6 2l2.6 3l2.7-3.3l1.8 2.6l2.5-2l-2.5-2l2.7-1.6zm3 32.3l.5 3l-2.6-.6l-.3 3.2h2.8l-1 3.6h3.7l-.2-3.3l3 .4v-3.7l-3 .6l1-2.9zm29.3 18.2l-.5 3.2l-2-2l-1.5 3l2.5 1l-2.2 2.2l2.9 1.9l1-3.2l2.1 1.8l1.3-2.8l-2.7-1l2.2-2.2z");
+}

@@ -1,0 +1,6 @@
+.brjorsbla {
+  fill-rule: evenodd;
+  stroke-dasharray: none;
+  stroke-miterlimit: 4;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+}

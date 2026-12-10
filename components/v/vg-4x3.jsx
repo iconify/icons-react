@@ -2,12 +2,12 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/l/la1q1sbut.css';
 import '../../css/f/fbeq_z80i.css';
-import '../../css/n/nk9q-tp-o.css';
+import '../../css/f/ftp11sbfz.css';
 import '../../css/e/eqfn1osvn.css';
-import '../../css/d/dyyrp-bjw.css';
-import '../../css/h/hbsfsktfw.css';
-import '../../css/h/hhac8q-4i.css';
-import '../../css/q/qkia3kwly.css';
+import '../../css/k/k_cydbosl.css';
+import '../../css/u/ug9ja_b7x.css';
+import '../../css/r/rohv827mh.css';
+import '../../css/b/b-4su3blj.css';
 import '../../css/l/lswb95b1d.css';
 import '../../css/o/oxs11r4wm.css';
 import '../../css/x/xvun81brr.css';
@@ -46,7 +46,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><linearGradient id="SVG62V8meBj" x1="103.1" x2="92.6" y1="111.3" y2="107.8" gradientTransform="matrix(.99614 0 0 2.25255 703.8 -75)" gradientUnits="userSpaceOnUse"><stop offset="0" class="la1q1sbut"/><stop offset="1" class="fbeq_z80i"/></linearGradient></defs><path class="nk9q-tp-o"/><path class="eqfn1osvn"/><path class="dyyrp-bjw"/><path class="hbsfsktfw"/><path class="hhac8q-4i"/><path class="qkia3kwly"/><g transform="translate(-217.5 -9.4)scale(.77497)"><path class="lswb95b1d"/><path class="oxs11r4wm"/><g id="SVGpW93ncQw" class="xvun81brr"><path class="p5jbh0bru"/><path class="v5j2km3hs"/><path class="pz-i118hx"/><path class="uc2u85zss"/><path fill="url(#SVG62V8meBj)" class="ns-hoobgq"/><path class="i5hujx5xf"/></g><use width="100%" height="100%" x="-.8" y="41.3" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="-1.1" y="82" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="25.6" y="126.1" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="-4.6" y="162.2" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="-3.8" y="204.8" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="146.3" y=".7" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="144.9" y="41.2" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="143.1" y="82.7" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="145.2" y="123.4" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="144.7" y="164.2" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="144.9" y="205.2" href="#SVGpW93ncQw"/><g class="hd3evwt6i"><path class="xfdh50bmy"/><path class="loo3ofyhv"/><path class="ld7n-mhqq"/><path class="bxhbjbcgl"/><path class="b2a8uwmea"/><path class="me74kmbyb"/><path class="an1h1ckjv"/><g class="ft5dv1b6b"><path class="kpch11qqi"/><path class="lel6j57zh"/><path class="tcspdlqwt"/><path class="ogsuvvrhu"/></g></g><g class="lqbg6i_it"><path class="e6fwtjbwk"/><path class="q-zo58bxi"/><path class="rgbhuxbub"/><path class="kbhudobss"/></g><path class="yga-91r1c"/></g>`,
+		"content": `<defs><linearGradient id="SVG62V8meBj" x1="103.1" x2="92.6" y1="111.3" y2="107.8" gradientTransform="matrix(.99614 0 0 2.25255 703.8 -75)" gradientUnits="userSpaceOnUse"><stop offset="0" class="la1q1sbut"/><stop offset="1" class="fbeq_z80i"/></linearGradient></defs><path class="ftp11sbfz"/><path class="eqfn1osvn"/><path class="k_cydbosl"/><path class="ug9ja_b7x"/><path class="rohv827mh"/><path class="b-4su3blj"/><g transform="translate(-217.5 -9.4)scale(.77497)"><path class="lswb95b1d"/><path class="oxs11r4wm"/><g id="SVGpW93ncQw" class="xvun81brr"><path class="p5jbh0bru"/><path class="v5j2km3hs"/><path class="pz-i118hx"/><path class="uc2u85zss"/><path fill="url(#SVG62V8meBj)" class="ns-hoobgq"/><path class="i5hujx5xf"/></g><use width="100%" height="100%" x="-.8" y="41.3" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="-1.1" y="82" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="25.6" y="126.1" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="-4.6" y="162.2" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="-3.8" y="204.8" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="146.3" y=".7" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="144.9" y="41.2" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="143.1" y="82.7" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="145.2" y="123.4" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="144.7" y="164.2" href="#SVGpW93ncQw"/><use width="100%" height="100%" x="144.9" y="205.2" href="#SVGpW93ncQw"/><g class="hd3evwt6i"><path class="xfdh50bmy"/><path class="loo3ofyhv"/><path class="ld7n-mhqq"/><path class="bxhbjbcgl"/><path class="b2a8uwmea"/><path class="me74kmbyb"/><path class="an1h1ckjv"/><g class="ft5dv1b6b"><path class="kpch11qqi"/><path class="lel6j57zh"/><path class="tcspdlqwt"/><path class="ogsuvvrhu"/></g></g><g class="lqbg6i_it"><path class="e6fwtjbwk"/><path class="q-zo58bxi"/><path class="rgbhuxbub"/><path class="kbhudobss"/></g><path class="yga-91r1c"/></g>`,
 		"fallback": "flag:vg-4x3",
 	});
 }

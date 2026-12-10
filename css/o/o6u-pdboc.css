@@ -1,0 +1,9 @@
+.o6u-pdboc {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-dashoffset: 0.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M515.5 163.7c-1.9-.6-4.2-1-5 .3m10.5-10.4a47 47 0 0 0-9.6 9m-67 1.7c2.2-1 4.9-1.5 6-.3M439 153.5c3.6 1 9.8 8.2 10.9 9.9");
+}

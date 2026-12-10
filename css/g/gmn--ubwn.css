@@ -1,0 +1,6 @@
+.gmn--ubwn {
+  fill: var(--svg-color--e3e4e5, #e3e4e5);
+  stroke: var(--svg-color--gray, gray);
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M398.8 177.6q-1.5 5-3.9 9.6c2.4-1.1 4.5-1.8 7-1.2c1.8.6 2.5 1.5 3 3.4a44 44 0 0 0 5.4-17.4c-3.3-.9-6-2-11.2-2.7c1 2.5.3 5.7-.3 8.3z");
+}

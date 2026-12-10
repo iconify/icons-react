@@ -1,0 +1,6 @@
+.cp2xv6cfc {
+  fill: var(--svg-color--1f1a17, #1f1a17);
+  fill-rule: nonzero;
+  stroke-width: var(--svg-stroke-width--0-2px, 0.2px);
+  d: path("m464 137.6l.1.2l-14.3 3.6v-.2zm.6.3h-.3v-.1h-.2v-.2h.3v.1h.1zm.2.8h-.2l-.2-.8h.2zm-.3.5v-.3h.1v-.1l.2-.1v.3h-.1v.1zm-14.4 3.4l14.3-3.6v.2l-14.2 3.6zm-.4-.1h.3v.1h.1v.2h-.2v-.1h-.1v-.1h-.1zm0-.8l.1.7h-.1l-.2-.7zm0-.5l.1.2h-.1v.2l-.2.1v-.4z");
+}

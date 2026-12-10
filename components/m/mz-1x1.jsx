@@ -1,13 +1,13 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/x/xkkc99bna.css';
-import '../../css/o/of2em5ffm.css';
+import '../../css/w/wq1qmjb1h.css';
 import '../../css/b/bgwih2_7k.css';
 import '../../css/h/hzo5gcb3v.css';
 import '../../css/f/f_p8oibew.css';
-import '../../css/o/ocb92kbgt.css';
-import '../../css/t/tp-n57bco.css';
-import '../../css/w/wk4d1ggoe.css';
+import '../../css/u/uu29nobjv.css';
+import '../../css/z/zjevypxov.css';
+import '../../css/j/jzg11dbel.css';
 import '../../css/e/eesxqgtxe.css';
 import '../../css/i/iznpryb-i.css';
 import '../../css/e/e7fs6hb3g.css';
@@ -23,7 +23,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><clipPath id="SVGKmUmGbAK"><path class="xkkc99bna"/></clipPath></defs><g clip-path="url(#SVGKmUmGbAK)" transform="scale(1.0321)"><path class="of2em5ffm"/><path class="bgwih2_7k"/><path class="hzo5gcb3v"/><path class="f_p8oibew"/><path class="ocb92kbgt"/><path class="tp-n57bco"/><path class="wk4d1ggoe"/><path class="eesxqgtxe"/><path class="iznpryb-i"/><path class="e7fs6hb3g"/><path class="uv3rc_b5j"/><path class="exxf96x3c"/></g>`,
+		"content": `<defs><clipPath id="SVGKmUmGbAK"><path class="xkkc99bna"/></clipPath></defs><g clip-path="url(#SVGKmUmGbAK)" transform="scale(1.0321)"><path class="wq1qmjb1h"/><path class="bgwih2_7k"/><path class="hzo5gcb3v"/><path class="f_p8oibew"/><path class="uu29nobjv"/><path class="zjevypxov"/><path class="jzg11dbel"/><path class="eesxqgtxe"/><path class="iznpryb-i"/><path class="e7fs6hb3g"/><path class="uv3rc_b5j"/><path class="exxf96x3c"/></g>`,
 		"fallback": "flag:mz-1x1",
 	});
 }

@@ -1,0 +1,6 @@
+.r_feiobel {
+  fill: none;
+  stroke: var(--svg-color--806600, #806600);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m341 170.2l14.3 23.4z");
+}

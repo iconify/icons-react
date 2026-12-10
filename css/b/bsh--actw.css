@@ -1,0 +1,4 @@
+.bsh--actw {
+  stroke-width: var(--svg-stroke-width--0-2px, 0.2px);
+  d: path("M426.6 170.5h.2v-.1l.1-.1l.1-.1h.1v-.1h.1l.2-.1h.1v-.1h1.2l.2.1v-.1h-.1l-.1-.1h-.3l-.1-.1h-.8v.1h-.2v.1h-.2v.1h-.1l-.1.2h-.1v.1zm.6 2.1h-.1l-.1-.1v-.1h-.1v-.1h-.1v-.2h-.1v-.2l-.1-.1v-1.1h.1v-.2h-.1v.2h-.1v.4h-.1v.7l.1.1v.1l.1.1v.1l.1.2h.1l.1.2h.1zm2.3-2");
+}

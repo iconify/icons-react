@@ -2,7 +2,7 @@
 	"prefix": "thesvg-color",
 	"info": {
 		"name": "theSVG Color",
-		"total": 5378,
+		"total": 5383,
 		"author": {
 			"name": "thesvg.org",
 			"url": "https://github.com/glincker/thesvg"
@@ -23,5 +23,5 @@
 		"category": "Logos",
 		"palette": true
 	},
-	"lastModified": 1796632385
+	"lastModified": 1796886293
 }

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg-color",
   "type": "module",
-  "version": "1.0.35",
+  "version": "1.0.36",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -109,6 +109,10 @@
     "./a-frame": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/a-frame.jsx"
+    },
+    "./a11y-project": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/a11y-project.jsx"
     },
     "./aarch64": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2005,6 +2009,10 @@
     "./bbva": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bbva.jsx"
+    },
+    "./be-my-eyes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/be-my-eyes.jsx"
     },
     "./beacon": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5738,6 +5746,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/evidence-dev.jsx"
     },
+    "./evinced": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/evinced.jsx"
+    },
     "./evoto": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/evoto.jsx"
@@ -8549,6 +8561,10 @@
     "./ideogram": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ideogram.jsx"
+    },
+    "./idira": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/idira.jsx"
     },
     "./ie10": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13813,6 +13829,10 @@
     "./p5dotjs": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/p5dotjs.jsx"
+    },
+    "./pa11y": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pa11y.jsx"
     },
     "./packagist": {
       "types": "./types/hqrkovbr.d.ts",

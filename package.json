@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/pinhead",
   "type": "module",
-  "version": "1.0.46",
+  "version": "1.0.47",
   "homepage": "https://icon-sets.iconify.design/pinhead/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC0-1.0",
@@ -1754,6 +1754,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bull.jsx"
     },
+    "./bull-behind-barred-fence": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bull-behind-barred-fence.jsx"
+    },
+    "./bull-on-cattle-grid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bull-on-cattle-grid.jsx"
+    },
     "./bulldozer": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bulldozer.jsx"
@@ -2437,6 +2445,10 @@
     "./cattle-grid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cattle-grid.jsx"
+    },
+    "./cattle-grid-top": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cattle-grid-top.jsx"
     },
     "./cave": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3426,6 +3438,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dogeared-paper.jsx"
     },
+    "./dogeared-paper-atop-paper": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dogeared-paper-atop-paper.jsx"
+    },
     "./dogeared-paper-outline": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dogeared-paper-outline.jsx"
@@ -3445,6 +3461,10 @@
     "./dogeared-paper-with-justified-text": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dogeared-paper-with-justified-text.jsx"
+    },
+    "./dogeared-paper-with-justified-text-atop-paper-with-justified-text": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dogeared-paper-with-justified-text-atop-paper-with-justified-text.jsx"
     },
     "./dollar": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9189,6 +9209,10 @@
     "./sea-lion-and-whistle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sea-lion-and-whistle.jsx"
+    },
+    "./sea-lion-behind-barred-fence": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sea-lion-behind-barred-fence.jsx"
     },
     "./sea-star": {
       "types": "./types/hqrkovbr.d.ts",

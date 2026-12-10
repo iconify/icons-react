@@ -1,0 +1,8 @@
+.jsgju41wa {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M4.125 6A3.875 3.875 0 1 1 11.875 6A3.875 3.875 0 1 1 4.125 6Z");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

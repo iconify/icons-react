@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/kubai-line",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "homepage": "https://icon-sets.iconify.design/kubai-line/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -1458,6 +1458,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/columns-2.jsx"
     },
+    "./comb": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/comb.jsx"
+    },
     "./command": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/command.jsx"
@@ -2526,6 +2530,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/group.jsx"
     },
+    "./hair-dryer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hair-dryer.jsx"
+    },
     "./hammer": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hammer.jsx"
@@ -3013,6 +3021,10 @@
     "./link-2": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/link-2.jsx"
+    },
+    "./lipstick": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lipstick.jsx"
     },
     "./list": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3550,6 +3562,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nail.jsx"
     },
+    "./nail-polish": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nail-polish.jsx"
+    },
     "./navigation": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/navigation.jsx"
@@ -3821,6 +3837,10 @@
     "./percent": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/percent.jsx"
+    },
+    "./perfume": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/perfume.jsx"
     },
     "./person-running": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4169,6 +4189,10 @@
     "./rewind": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rewind.jsx"
+    },
+    "./ring-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/ring-light.jsx"
     },
     "./road": {
       "types": "./types/hqrkovbr.d.ts",

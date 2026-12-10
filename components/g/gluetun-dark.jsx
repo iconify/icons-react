@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/s/sh54a7btv.css';
+import '../../css/p/pfuc8x-4y.css';
+import '../../css/y/ybdv5pk5z.css';
+import '../../css/x/xv_prcb9p.css';
 
 const viewBox = {"width":512,"height":512};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="sh54a7btv"/>`,
+		"content": `<path class="pfuc8x-4y"/><path class="ybdv5pk5z"/><path class="xv_prcb9p"/>`,
 		"fallback": "selfhst:gluetun-dark",
 	});
 }

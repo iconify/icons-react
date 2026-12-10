@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/selfhst",
   "type": "module",
-  "version": "1.0.38",
+  "version": "1.0.39",
   "homepage": "https://icon-sets.iconify.design/selfhst/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC-BY-4.0",
@@ -2494,6 +2494,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bitcoin-light.jsx"
     },
+    "./bitgauge": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bitgauge.jsx"
+    },
+    "./bitgauge-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bitgauge-dark.jsx"
+    },
+    "./bitgauge-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bitgauge-light.jsx"
+    },
     "./bitify": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bitify.jsx"
@@ -3705,6 +3717,10 @@
     "./clean-slate-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clean-slate-light.jsx"
+    },
+    "./clearml": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clearml.jsx"
     },
     "./clickhouse": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5538,6 +5554,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dockge-light.jsx"
     },
+    "./dockhand": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dockhand.jsx"
+    },
+    "./dockhand-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dockhand-dark.jsx"
+    },
+    "./dockhand-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dockhand-light.jsx"
+    },
     "./docking-station": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/docking-station.jsx"
@@ -6925,6 +6953,18 @@
     "./faridoon-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/faridoon-light.jsx"
+    },
+    "./farna-control": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/farna-control.jsx"
+    },
+    "./farna-control-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/farna-control-dark.jsx"
+    },
+    "./farna-control-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/farna-control-light.jsx"
     },
     "./fasten-health": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12050,6 +12090,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kinto.jsx"
     },
+    "./kiosk-satellite": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kiosk-satellite.jsx"
+    },
+    "./kiosk-satellite-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kiosk-satellite-dark.jsx"
+    },
+    "./kiosk-satellite-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kiosk-satellite-light.jsx"
+    },
     "./kiroshi": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kiroshi.jsx"
@@ -12133,6 +12185,18 @@
     "./klipper-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/klipper-light.jsx"
+    },
+    "./klique": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/klique.jsx"
+    },
+    "./klique-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/klique-dark.jsx"
+    },
+    "./klique-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/klique-light.jsx"
     },
     "./ko-fi": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13837,6 +13901,18 @@
     "./magicmirror2-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/magicmirror2-light.jsx"
+    },
+    "./maglane": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/maglane.jsx"
+    },
+    "./maglane-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/maglane-dark.jsx"
+    },
+    "./maglane-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/maglane-light.jsx"
     },
     "./mail-archiver": {
       "types": "./types/hqrkovbr.d.ts",
@@ -15677,6 +15753,18 @@
     "./modrinth-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/modrinth-light.jsx"
+    },
+    "./molcajete": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/molcajete.jsx"
+    },
+    "./molcajete-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/molcajete-dark.jsx"
+    },
+    "./molcajete-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/molcajete-light.jsx"
     },
     "./monero": {
       "types": "./types/hqrkovbr.d.ts",
@@ -17817,6 +17905,18 @@
     "./odysee-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/odysee-light.jsx"
+    },
+    "./oh-my-cpa": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/oh-my-cpa.jsx"
+    },
+    "./oh-my-cpa-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/oh-my-cpa-dark.jsx"
+    },
+    "./oh-my-cpa-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/oh-my-cpa-light.jsx"
     },
     "./oikos": {
       "types": "./types/hqrkovbr.d.ts",
@@ -27046,6 +27146,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trilium-notes-light.jsx"
     },
+    "./trivy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trivy.jsx"
+    },
+    "./trivy-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trivy-dark.jsx"
+    },
+    "./trivy-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trivy-light.jsx"
+    },
     "./trmnl": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trmnl.jsx"
@@ -29589,6 +29701,18 @@
     "./yarr-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yarr-light.jsx"
+    },
+    "./yata": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/yata.jsx"
+    },
+    "./yata-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/yata-dark.jsx"
+    },
+    "./yata-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/yata-light.jsx"
     },
     "./yeetfile": {
       "types": "./types/hqrkovbr.d.ts",

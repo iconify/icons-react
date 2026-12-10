@@ -1,0 +1,41 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.f8sszmb4q {
+  d: path("M18 9V2M14.5 5.5L18 2L21.5 5.5");
+}
+
+.f9o_3pb4g {
+  stroke-opacity: 0.4;
+  d: path("M2 22H22");
+}
+
+.jrrfz7brg {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M12.9497 16.9497C11.6841 18.2154 9.9327 19 8 19C4.134 19 1 15.866 1 12C1 8.134 4.134 5 8 5C8.5523 5 9 5.4477 9 6C9 6.2271 8.9227 6.4474 8.7809 6.6247C7.7404 7.9253 7.8442 9.8003 9.022 10.978C10.1997 12.1558 12.0747 12.2596 13.3753 11.2191C13.5526 11.0773 13.7729 11 14 11C14.5523 11 15 11.4477 15 12C15 13.9327 14.2154 15.6841 12.9497 16.9497Z");
+  stroke: none;
+}
+
+.nrj6p8qat {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+</style><g class="nrj6p8qat"><path class="jrrfz7brg"/><path class="f9o_3pb4g"/><path class="f8sszmb4q"/></g>`,
+		"fallback": "keyline-icons:moonrise-duotone",
+	});
+}
+
+export default Component;

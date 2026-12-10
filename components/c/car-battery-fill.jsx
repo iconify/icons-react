@@ -1,0 +1,36 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.nrj6p8qat {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.v7q3srbxt {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M12 7L19 7C21.2092 7 23 8.7908 23 11L23 17C23 19.2092 21.2092 21 19 21L5 21C2.7908 21 1 19.2092 1 17L1 11C1 8.7908 2.7908 7 5 7ZM9 15L10 15C10.5523 15 11 14.5523 11 14C11 13.4477 10.5523 13 10 13L9 13L9 12C9 11.4477 8.5523 11 8 11C7.4477 11 7 11.4477 7 12L7 13L6 13C5.4477 13 5 13.4477 5 14C5 14.5523 5.4477 15 6 15L7 15L7 16C7 16.5523 7.4477 17 8 17C8.5523 17 9 16.5523 9 16ZM14 13C13.4477 13 13 13.4477 13 14C13 14.5523 13.4477 15 14 15L18 15C18.5523 15 19 14.5523 19 14C19 13.4477 18.5523 13 18 13Z");
+  stroke: none;
+}
+
+.vnlqa7brq {
+  d: path("M6 8V5C6 4.4477 6.4477 4 7 4H9C9.5523 4 10 4.4477 10 5V8M14 8V5C14 4.4477 14.4477 4 15 4H17C17.5523 4 18 4.4477 18 5V8");
+}
+</style><g class="nrj6p8qat"><path clip-rule="evenodd" class="v7q3srbxt"/><path class="vnlqa7brq"/></g>`,
+		"fallback": "keyline-icons:car-battery-fill",
+	});
+}
+
+export default Component;

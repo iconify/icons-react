@@ -1,0 +1,34 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.gp_8x1bzb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.i0_mn-2_u {
+  d: path("M1 9L5 9M10 9L14 9M19 9L23 9M1 15L5 15M10 15L14 15M19 15L23 15");
+}
+
+.pyhv7mbne {
+  fill: currentColor;
+  d: path("M4 13.5696L4 7.1392C4 6.9129 4.0768 6.6933 4.2178 6.5162L6.7178 3.377C6.9075 3.1388 7.1954 3 7.5 3C7.8046 3 8.0925 3.1388 8.2822 3.377L10.7822 6.5162C10.9232 6.6933 11 6.9129 11 7.1392L11 20C11 20.5523 10.5523 21 10 21L5 21C4.4477 21 4 20.5523 4 20ZM13 13.5696L13 7.1392C13 6.9129 13.0768 6.6933 13.2178 6.5162L15.7178 3.377C15.9075 3.1388 16.1954 3 16.5 3C16.8046 3 17.0925 3.1388 17.2822 3.377L19.7822 6.5162C19.9232 6.6933 20 6.9129 20 7.1392L20 20C20 20.5523 19.5523 21 19 21L14 21C13.4477 21 13 20.5523 13 20Z");
+  stroke: none;
+}
+</style><g class="gp_8x1bzb"><path class="pyhv7mbne"/><path class="i0_mn-2_u"/></g>`,
+		"fallback": "keyline-icons:fence-sharp-fill",
+	});
+}
+
+export default Component;

@@ -1,0 +1,42 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.gp_8x1bzb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.m1r__lbyd {
+  d: path("M14 2L4 2L4 22L11 22M14 2L20 8L20 11M14 2L14 8L20 8M15.4 16.6L15.4 15.6C15.4 14.7164 16.1164 14 17 14C17.8836 14 18.6 14.7164 18.6 15.6C18.6 16.2459 18.2116 16.8285 17.6154 17.0769C17.2427 17.2322 17 17.5963 17 18L17 19");
+}
+
+.mc5vgnbtv {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M18 22C18 22.5523 17.5523 23 17 23C16.4477 23 16 22.5523 16 22C16 21.4477 16.4477 21 17 21C17.5523 21 18 21.4477 18 22Z");
+  stroke: none;
+}
+
+.zzu3p74jt {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M14.707 1.293L20.7071 7.2929C20.8946 7.4805 21 7.7348 21 8.0001L21 10C21 10.5523 20.5523 11 20 11L11 11L11 22C11 22.5523 10.5523 23 10 23L4 23C3.4477 23 3 22.5523 3 22L3 2C3 1.4477 3.4477 1 4 1L14 1C14.2652 1 14.5195 1.1054 14.707 1.293Z");
+  stroke: none;
+}
+</style><g class="gp_8x1bzb"><path class="zzu3p74jt"/><path class="m1r__lbyd"/><path clip-rule="evenodd" class="mc5vgnbtv"/></g>`,
+		"fallback": "keyline-icons:file-question-sharp-two-tone",
+	});
+}
+
+export default Component;

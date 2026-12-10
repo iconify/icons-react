@@ -1,0 +1,8 @@
+.mtzm61bpp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13.5 6.5C12.5 5.4 10.6 4 8 4C5 4 3 5.5 3 8c0 2.2 1.6 3.3 4.2 3.9l1.6.4c2.6.6 4.2 1.7 4.2 3.9c0 2.5-2 4-5 4c-2.6 0-4.5-1.4-5.5-2.5m16 .3a1 1 0 1 0 2 0a1 1 0 1 0-2 0");
+}

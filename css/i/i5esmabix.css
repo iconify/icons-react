@@ -1,0 +1,8 @@
+.i5esmabix {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 17v2a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-2M4 13h2a1 1 0 0 0 1-1V8a1 1 0 0 1 1-1h4a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v7a1 1 0 0 0 1 1");
+}

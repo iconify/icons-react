@@ -1,0 +1,8 @@
+.hybva0bra {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 9V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3m-8-5v5m-8 6v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3m-8 0v5");
+}

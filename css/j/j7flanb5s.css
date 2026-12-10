@@ -1,0 +1,8 @@
+.j7flanb5s {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 19L9.5 5L15 19m-9.4-4h7.8M14 5l5.5 14");
+}

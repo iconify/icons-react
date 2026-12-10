@@ -1,0 +1,8 @@
+.quk7shb_e {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.5 4.5L5 3v7m3.5-5v3a2 2 0 1 0 4 0V5a2 2 0 1 0-4 0m8 0v3a2 2 0 1 0 4 0V5a2 2 0 1 0-4 0M3 14v.01M6.6 14v.01m3.6-.01v.01m3.6-.01v.01m3.6-.01v.01M21 14v.01M3 17.5v.01m3.6-.01v.01m3.6-.01v.01m3.6-.01v.01m3.6-.01v.01m3.6-.01v.01M3 21v.01M6.6 21v.01m3.6-.01v.01m3.6-.01v.01m3.6-.01v.01M21 21v.01");
+}

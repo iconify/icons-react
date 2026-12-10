@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon-plain",
   "type": "module",
-  "version": "1.0.29",
+  "version": "1.0.30",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -993,6 +993,10 @@
     "./frankenphp-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/frankenphp-wordmark.jsx"
+    },
+    "./freebsd-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/freebsd-wordmark.jsx"
     },
     "./fsharp": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2146,6 +2150,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nomad-wordmark.jsx"
     },
+    "./nomi": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nomi.jsx"
+    },
+    "./nomi-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nomi-wordmark.jsx"
+    },
     "./norg": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/norg.jsx"
@@ -2913,6 +2925,10 @@
     "./sonarqube-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sonarqube-wordmark.jsx"
+    },
+    "./sonarqubecloud-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sonarqubecloud-wordmark.jsx"
     },
     "./sourceengine": {
       "types": "./types/hqrkovbr.d.ts",

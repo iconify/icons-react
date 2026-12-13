@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/material-symbols-light",
   "type": "module",
-  "version": "1.0.45",
+  "version": "1.0.46",
   "homepage": "https://icon-sets.iconify.design/material-symbols-light/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "Apache-2.0",
@@ -2417,6 +2417,34 @@
     "./agriculture-sharp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/agriculture-sharp.jsx"
+    },
+    "./ai-glasses": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ai-glasses.jsx"
+    },
+    "./ai-glasses-outline-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ai-glasses-outline-sharp.jsx"
+    },
+    "./ai-glasses-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ai-glasses-sharp.jsx"
+    },
+    "./ai-glasses-sound": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ai-glasses-sound.jsx"
+    },
+    "./ai-glasses-sound-outline-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ai-glasses-sound-outline-sharp.jsx"
+    },
+    "./ai-glasses-sound-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ai-glasses-sound-rounded.jsx"
+    },
+    "./ai-glasses-sound-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ai-glasses-sound-sharp.jsx"
     },
     "./air": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6985,6 +7013,54 @@
     "./beach-access-rounded": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/beach-access-rounded.jsx"
+    },
+    "./beam-high": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-high.jsx"
+    },
+    "./beam-high-outline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-high-outline.jsx"
+    },
+    "./beam-high-outline-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-high-outline-rounded.jsx"
+    },
+    "./beam-high-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-high-rounded.jsx"
+    },
+    "./beam-low": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-low.jsx"
+    },
+    "./beam-low-outline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-low-outline.jsx"
+    },
+    "./beam-low-outline-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-low-outline-rounded.jsx"
+    },
+    "./beam-low-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-low-rounded.jsx"
+    },
+    "./beam-mid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-mid.jsx"
+    },
+    "./beam-mid-outline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-mid-outline.jsx"
+    },
+    "./beam-mid-outline-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-mid-outline-rounded.jsx"
+    },
+    "./beam-mid-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-mid-rounded.jsx"
     },
     "./bed": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21149,34 +21225,6 @@
     "./eyeglasses": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eyeglasses.jsx"
-    },
-    "./eyeglasses-2": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/e/eyeglasses-2.jsx"
-    },
-    "./eyeglasses-2-outline-sharp": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/e/eyeglasses-2-outline-sharp.jsx"
-    },
-    "./eyeglasses-2-sharp": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/e/eyeglasses-2-sharp.jsx"
-    },
-    "./eyeglasses-2-sound": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/e/eyeglasses-2-sound.jsx"
-    },
-    "./eyeglasses-2-sound-outline-sharp": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/e/eyeglasses-2-sound-outline-sharp.jsx"
-    },
-    "./eyeglasses-2-sound-rounded": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/e/eyeglasses-2-sound-rounded.jsx"
-    },
-    "./eyeglasses-2-sound-sharp": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/e/eyeglasses-2-sound-sharp.jsx"
     },
     "./eyeglasses-3": {
       "types": "./types/hqrkovbr.d.ts",
@@ -65510,6 +65558,26 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/agriculture-outline-rounded.jsx"
     },
+    "./ai-glasses-outline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ai-glasses-outline.jsx"
+    },
+    "./ai-glasses-outline-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ai-glasses-outline-rounded.jsx"
+    },
+    "./ai-glasses-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ai-glasses-rounded.jsx"
+    },
+    "./ai-glasses-sound-outline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ai-glasses-sound-outline.jsx"
+    },
+    "./ai-glasses-sound-outline-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ai-glasses-sound-outline-rounded.jsx"
+    },
     "./air-freshener-outline-rounded": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/air-freshener-outline-rounded.jsx"
@@ -68841,6 +68909,30 @@
     "./beach-access-sharp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/beach-access-sharp.jsx"
+    },
+    "./beam-high-outline-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-high-outline-sharp.jsx"
+    },
+    "./beam-high-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-high-sharp.jsx"
+    },
+    "./beam-low-outline-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-low-outline-sharp.jsx"
+    },
+    "./beam-low-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-low-sharp.jsx"
+    },
+    "./beam-mid-outline-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-mid-outline-sharp.jsx"
+    },
+    "./beam-mid-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beam-mid-sharp.jsx"
     },
     "./bedtime-off-outline-sharp": {
       "types": "./types/hqrkovbr.d.ts",
@@ -74734,6 +74826,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eyebrow-rounded.jsx"
     },
+    "./eyeglasses-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eyeglasses-2.jsx"
+    },
     "./eyeglasses-2-outline": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eyeglasses-2-outline.jsx"
@@ -74742,9 +74838,21 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eyeglasses-2-outline-rounded.jsx"
     },
+    "./eyeglasses-2-outline-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eyeglasses-2-outline-sharp.jsx"
+    },
     "./eyeglasses-2-rounded": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eyeglasses-2-rounded.jsx"
+    },
+    "./eyeglasses-2-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eyeglasses-2-sharp.jsx"
+    },
+    "./eyeglasses-2-sound": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eyeglasses-2-sound.jsx"
     },
     "./eyeglasses-2-sound-outline": {
       "types": "./types/hqrkovbr.d.ts",
@@ -74753,6 +74861,18 @@
     "./eyeglasses-2-sound-outline-rounded": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eyeglasses-2-sound-outline-rounded.jsx"
+    },
+    "./eyeglasses-2-sound-outline-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eyeglasses-2-sound-outline-sharp.jsx"
+    },
+    "./eyeglasses-2-sound-rounded": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eyeglasses-2-sound-rounded.jsx"
+    },
+    "./eyeglasses-2-sound-sharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eyeglasses-2-sound-sharp.jsx"
     },
     "./eyeglasses-3-outline": {
       "types": "./types/hqrkovbr.d.ts",

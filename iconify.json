@@ -2,7 +2,7 @@
 	"prefix": "material-symbols-light",
 	"info": {
 		"name": "Material Symbols Light",
-		"total": 15881,
+		"total": 15893,
 		"author": {
 			"name": "Google",
 			"url": "https://github.com/google/material-design-icons"
@@ -28,5 +28,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1796365613
+	"lastModified": 1797145340
 }

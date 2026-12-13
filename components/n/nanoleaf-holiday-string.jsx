@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/a/akziijbwd.css';
+import '../../css/b/b6qpjq3kr.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="akziijbwd"/>`,
+		"content": `<path class="b6qpjq3kr"/>`,
 		"fallback": "cbi:nanoleaf-holiday-string",
 	});
 }

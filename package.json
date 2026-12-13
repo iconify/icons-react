@@ -1,10 +1,10 @@
 {
   "name": "@iconify-react/cbi",
   "type": "module",
-  "version": "1.0.56",
+  "version": "1.0.57",
   "homepage": "https://icon-sets.iconify.design/cbi/",
   "bugs": "https://github.com/iconify/icons-react/issues",
-  "license": "CC-BY-NC-SA-4.0",
+  "license": "MIT",
   "exports": {
     "./02tv": {
       "types": "./types/hqrkovbr.d.ts",
@@ -329,6 +329,10 @@
     "./appletv-sim": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/appletv-sim.jsx"
+    },
+    "./aqara": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aqara.jsx"
     },
     "./aqara-a100": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1826,6 +1830,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dreame.jsx"
     },
+    "./dreame-logo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dreame-logo.jsx"
+    },
     "./driveway": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/driveway.jsx"
@@ -1926,6 +1934,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/echo-dot-gen-4-clock.jsx"
     },
+    "./echo-dot-max": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/echo-dot-max.jsx"
+    },
     "./echo-flex": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/echo-flex.jsx"
@@ -1946,6 +1958,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/echo-show-10.jsx"
     },
+    "./echo-show-11": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/echo-show-11.jsx"
+    },
     "./echo-show-15": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/echo-show-15.jsx"
@@ -1962,6 +1978,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/echo-show-8-gen-2.jsx"
     },
+    "./echo-show-8-gen-4": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/echo-show-8-gen-4.jsx"
+    },
     "./echo-show-8-group": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/echo-show-8-group.jsx"
@@ -1973,6 +1993,10 @@
     "./echo-studio-2nd": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/echo-studio-2nd.jsx"
+    },
+    "./echo-studio-gen-3": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/echo-studio-gen-3.jsx"
     },
     "./econt": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2890,9 +2914,41 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/icloud.jsx"
     },
+    "./ikea": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea.jsx"
+    },
     "./ikea-5-spot": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ikea-5-spot.jsx"
+    },
+    "./ikea-alpstuga-air-quality": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-alpstuga-air-quality.jsx"
+    },
+    "./ikea-alpstuga-co2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-alpstuga-co2.jsx"
+    },
+    "./ikea-alpstuga-humidity": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-alpstuga-humidity.jsx"
+    },
+    "./ikea-alpstuga-pm25": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-alpstuga-pm25.jsx"
+    },
+    "./ikea-alpstuga-temperature": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-alpstuga-temperature.jsx"
+    },
+    "./ikea-bilresa-dual-button": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-bilresa-dual-button.jsx"
+    },
+    "./ikea-bilresa-scroll-wheel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-bilresa-scroll-wheel.jsx"
     },
     "./ikea-blind-closed": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2934,6 +2990,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ikea-fornuftig.jsx"
     },
+    "./ikea-grillplats": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-grillplats.jsx"
+    },
     "./ikea-gunnarp-panel": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ikea-gunnarp-panel.jsx"
@@ -2965,6 +3025,14 @@
     "./ikea-jakobsbyn": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ikea-jakobsbyn.jsx"
+    },
+    "./ikea-kajplats-e14-clear": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-kajplats-e14-clear.jsx"
+    },
+    "./ikea-kajplats-gu10": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-kajplats-gu10.jsx"
     },
     "./ikea-kallax1": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2998,9 +3066,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ikea-musik-vertical.jsx"
     },
+    "./ikea-myggbett": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-myggbett.jsx"
+    },
     "./ikea-paparlamp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ikea-paparlamp.jsx"
+    },
+    "./ikea-parasoll": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-parasoll.jsx"
     },
     "./ikea-pilskott": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5086,6 +5162,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/raspberry-pi.jsx"
     },
+    "./raychem": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/raychem.jsx"
+    },
     "./rbb1": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rbb1.jsx"
@@ -5926,6 +6006,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sonoff-0p1.jsx"
     },
+    "./sonoff-logo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sonoff-logo.jsx"
+    },
     "./sonos": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sonos.jsx"
@@ -6313,6 +6397,10 @@
     "./tap-dial": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tap-dial.jsx"
+    },
+    "./tapo-logo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tapo-logo.jsx"
     },
     "./target": {
       "types": "./types/hqrkovbr.d.ts",

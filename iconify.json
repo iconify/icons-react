@@ -2,14 +2,14 @@
 	"prefix": "cbi",
 	"info": {
 		"name": "Custom Brand Icons",
-		"total": 1862,
+		"total": 1884,
 		"author": {
-			"name": "Emanuele & rchiileea",
+			"name": "Emanuele",
 			"url": "https://github.com/elax46/custom-brand-icons"
 		},
 		"license": {
-			"title": "CC BY-NC-SA 4.0",
-			"spdx": "CC-BY-NC-SA-4.0",
+			"title": "MIT",
+			"spdx": "MIT",
 			"url": "https://github.com/elax46/custom-brand-icons/blob/main/LICENSE"
 		},
 		"samples": [
@@ -27,5 +27,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1796365341
+	"lastModified": 1797144634
 }

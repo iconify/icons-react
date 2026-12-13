@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/i/iul5815ev.css';
+import '../../css/h/h-6lm1bnj.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="iul5815ev"/>`,
+		"content": `<path class="h-6lm1bnj"/>`,
 		"fallback": "cbi:outdoor-motion",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/j/jy20zpgai.css';
+import '../../css/y/yye_0ub3n.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="jy20zpgai"/>`,
+		"content": `<path class="yye_0ub3n"/>`,
 		"fallback": "cbi:nextcloud",
 	});
 }

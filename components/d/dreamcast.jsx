@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/z/zriwjwb-a.css';
+import '../../css/t/ty0vtptsm.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="zriwjwb-a"/>`,
+		"content": `<path class="ty0vtptsm"/>`,
 		"fallback": "cbi:dreamcast",
 	});
 }

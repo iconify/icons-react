@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/selfhst",
   "type": "module",
-  "version": "1.0.39",
+  "version": "1.0.40",
   "homepage": "https://icon-sets.iconify.design/selfhst/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC-BY-4.0",
@@ -11545,6 +11545,126 @@
     "./jfa-go-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jfa-go-light.jsx"
+    },
+    "./jfrog-advanced-security": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-advanced-security.jsx"
+    },
+    "./jfrog-advanced-security-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-advanced-security-dark.jsx"
+    },
+    "./jfrog-advanced-security-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-advanced-security-light.jsx"
+    },
+    "./jfrog-ai-security": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-ai-security.jsx"
+    },
+    "./jfrog-ai-security-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-ai-security-dark.jsx"
+    },
+    "./jfrog-ai-security-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-ai-security-light.jsx"
+    },
+    "./jfrog-apptrust": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-apptrust.jsx"
+    },
+    "./jfrog-apptrust-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-apptrust-dark.jsx"
+    },
+    "./jfrog-apptrust-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-apptrust-light.jsx"
+    },
+    "./jfrog-artifactory": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-artifactory.jsx"
+    },
+    "./jfrog-artifactory-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-artifactory-dark.jsx"
+    },
+    "./jfrog-artifactory-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-artifactory-light.jsx"
+    },
+    "./jfrog-connect": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-connect.jsx"
+    },
+    "./jfrog-connect-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-connect-dark.jsx"
+    },
+    "./jfrog-connect-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-connect-light.jsx"
+    },
+    "./jfrog-curation": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-curation.jsx"
+    },
+    "./jfrog-curation-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-curation-dark.jsx"
+    },
+    "./jfrog-curation-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-curation-light.jsx"
+    },
+    "./jfrog-distribution": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-distribution.jsx"
+    },
+    "./jfrog-distribution-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-distribution-dark.jsx"
+    },
+    "./jfrog-distribution-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-distribution-light.jsx"
+    },
+    "./jfrog-ml": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-ml.jsx"
+    },
+    "./jfrog-ml-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-ml-dark.jsx"
+    },
+    "./jfrog-ml-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-ml-light.jsx"
+    },
+    "./jfrog-runtime": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-runtime.jsx"
+    },
+    "./jfrog-runtime-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-runtime-dark.jsx"
+    },
+    "./jfrog-runtime-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-runtime-light.jsx"
+    },
+    "./jfrog-xray": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-xray.jsx"
+    },
+    "./jfrog-xray-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-xray-dark.jsx"
+    },
+    "./jfrog-xray-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jfrog-xray-light.jsx"
     },
     "./jinear": {
       "types": "./types/hqrkovbr.d.ts",
@@ -23361,6 +23481,18 @@
     "./rudder-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rudder-light.jsx"
+    },
+    "./run-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/run-ai.jsx"
+    },
+    "./run-ai-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/run-ai-dark.jsx"
+    },
+    "./run-ai-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/run-ai-light.jsx"
     },
     "./rundeck": {
       "types": "./types/hqrkovbr.d.ts",

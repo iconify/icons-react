@@ -1,0 +1,27 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":32,"height":32};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.ccbie5bww {
+  fill: var(--svg-color--1c1c24, #1c1c24);
+  d: path("M20.02 11.85a2.03 2.03 0 0 1 2.1 2.03q0 .48-.17 1.2h3.54a1.994 1.994 0 0 1 1.98 1.98v2.78l2.49 2.58c.05.06.05.16 0 .22l-2.49 2.59V28a1.994 1.994 0 0 1-1.98 1.98H14.56A2 2 0 0 1 12.57 28v-2.77l-2.48-2.59a.163.163 0 0 1 0-.22l2.48-2.58v-2.78a2 2 0 0 1 1.99-1.98h3.54a5.7 5.7 0 0 1-.18-1.2a2.03 2.03 0 0 1 2.1-2.03m-3.06 7.77c-.57 0-1.04.47-1.04 1.05v3.73a1.054 1.054 0 1 0 2.1 0v-3.73c0-.58-.47-1.05-1.06-1.05m6 0c-.58 0-1.06.47-1.06 1.05v3.73a1.055 1.055 0 0 0 2.11 0v-3.73c0-.58-.47-1.05-1.05-1.05");
+}
+
+.lft_3v9nz {
+  fill: var(--svg-color--6e6e6e, #6e6e6e);
+  d: path("M27.5 5.5h-9.3l-2.1 4.2H4.4v16.8h25.2v-21zm0 4.2h-8.2l1.1-2.1h7.1z");
+}
+</style><path class="lft_3v9nz"/><path class="ccbie5bww"/>`,
+		"fallback": "vscode-icons:folder-type-light-cline",
+	});
+}
+
+export default Component;

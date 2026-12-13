@@ -10,25 +10,13 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.c43ertb8i {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M8.82 24.05a1.23 1.23 0 0 1-.7-2.24c2.77-1.9 6.94-4.78 8.8-6.11a415 415 0 0 0-5.66-6.05a1.23 1.23 0 1 1 1.78-1.69c.02.02 1.68 1.76 3.3 3.5l2.27 2.44l.76.86a1.5 1.5 0 0 1 .5 1.54c-.17.49-.17.49-5.43 4.14l-4.93 3.4a1.2 1.2 0 0 1-.7.21");
+		"content": `<style>.a7jape-aq {
+  fill: var(--svg-color--2a80c9, #2a80c9);
 }
 
-.e03nvxb4v {
-  d: path("M8.5 5.6a2.6 2.6 0 0 0-2.46 1.95l-3.92 16.9a1.5 1.5 0 0 0 1.54 1.95h19.85a2.6 2.6 0 0 0 2.45-1.95l3.92-16.9a1.5 1.5 0 0 0-1.55-1.95z");
-}
-
-.emzhxebyp {
-  d: path("M28.6 13.04c-10.07.43-19.22 2.53-25.17 5.78l-1.31 5.63a1.5 1.5 0 0 0 1.54 1.95h19.85a2.6 2.6 0 0 0 2.45-1.95z");
+.bqpa21b2l {
+  d: path("M28.6 13c-10 .5-19.2 2.6-25.2 5.8l-1.3 5.65a1.5 1.5 0 0 0 1.56 1.95h19.8a2.6 2.6 0 0 0 2.5-1.95z");
   opacity: var(--svg-opacity--0-1, 0.1);
-}
-
-.ex3c_r7pv {
-  fill: var(--svg-color--2aa7c9, #2aa7c9);
-  stroke-linecap: round;
-  stroke-width: var(--svg-stroke-width--76-72px, 76.72px);
-  d: path("M8.56 22.84s9.94-6.83 10-7");
 }
 
 .fgho7vbll {
@@ -37,26 +25,12 @@ function Component({width, height, ...props}) {
   opacity: var(--svg-opacity--0-94, 0.94);
 }
 
-.iwk_a-b2x {
-  fill: none;
-  stroke-linecap: round;
-  stroke-width: var(--svg-stroke-width--76-72px, 76.72px);
-  d: path("M18.56 15.82c.06-.19-7-7.56-7-7.56");
+.m2w372bis {
+  fill: var(--svg-color--17466f, #17466f);
 }
 
-.o5tfh3bca {
-  stop-color: var(--svg-color--7ce1ff, #7ce1ff);
-}
-
-.p8r_kpbde {
-  fill: var(--svg-color--2a80c9, #2a80c9);
-  d: path("M8.5 5.6h19.84a1.52 1.52 0 0 1 1.54 1.95l-3.92 16.9a2.6 2.6 0 0 1-2.45 1.95H3.66a1.52 1.52 0 0 1-1.54-1.95l3.92-16.9A2.6 2.6 0 0 1 8.5 5.6");
-}
-
-.s-b5cbozh {
-  fill: var(--svg-color--1f5e93, #1f5e93);
-  d: path("M23.5 26.47H3.68a1.7 1.7 0 0 1-1.34-.6a1.7 1.7 0 0 1-.28-1.44l3.93-16.9a2.7 2.7 0 0 1 2.51-2h19.85a1.58 1.58 0 0 1 1.6 2.03l-3.92 16.91a2.7 2.7 0 0 1-2.51 2M8.49 5.67a2.6 2.6 0 0 0-2.38 1.9l-3.92 16.9a1.5 1.5 0 0 0 .25 1.32a1.5 1.5 0 0 0 1.23.55H23.5a2.6 2.6 0 0 0 2.38-1.9l3.93-16.91a1.45 1.45 0 0 0-1.48-1.87Z");
-  opacity: var(--svg-opacity--0-94, 0.94);
+.n1mjunbsu {
+  fill: var(--svg-color--fff, #fff);
 }
 
 .stui2mbih {
@@ -64,33 +38,24 @@ function Component({width, height, ...props}) {
   stop-opacity: 0;
 }
 
-.t4zq6nwhj {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M19.93 23.93h-4.89a1.23 1.23 0 0 1 0-2.45h4.89a1.23 1.23 0 1 1 0 2.45");
-  opacity: var(--svg-opacity--0-75, 0.75);
-}
-
-.us7-fvb-i {
-  stop-color: var(--svg-color--7ce1ff, #7ce1ff);
-  stop-opacity: 0;
-}
-
 .vc--wpv5i {
   stop-color: var(--svg-color--fff, #fff);
 }
 
-.y6fssjfyp {
-  stop-color: var(--svg-color--7ce1ff, #7ce1ff);
-  stop-opacity: 0.8;
+.w261akbmn {
+  d: path("M8.5 5.6h19.84a1.52 1.52 0 0 1 1.54 1.95l-3.92 16.9a2.6 2.6 0 0 1-2.45 1.95H3.66a1.52 1.52 0 0 1-1.54-1.95l3.92-16.9A2.6 2.6 0 0 1 8.5 5.6");
 }
 
-.y77wp8f2i {
-  fill: none;
-  stroke-linecap: round;
-  stroke-width: var(--svg-stroke-width--100px, 100px);
-  d: path("M8.73 23.12h1.12");
+.xr5d1hdsk {
+  fill: var(--svg-color--1f5e93, #1f5e93);
+  d: path("M23.5 26.47H3.7a1.7 1.7 0 0 1-1.36-.6a1.7 1.7 0 0 1-.28-1.44l3.93-16.9a2.7 2.7 0 0 1 2.5-2h19.86a1.58 1.58 0 0 1 1.6 2.03l-3.92 16.9a2.7 2.7 0 0 1-2.5 2M8.5 5.67a2.6 2.6 0 0 0-2.4 1.9l-3.9 16.9a1.5 1.5 0 0 0 .24 1.3a1.5 1.5 0 0 0 1.23.57H23.5a2.6 2.6 0 0 0 2.4-1.9l3.9-16.9a1.45 1.45 0 0 0-1.47-1.88Z");
+  opacity: var(--svg-opacity--0-94, 0.94);
 }
-</style><g transform="translate(.15)scale(.98886)"><defs><radialGradient id="SVGrPvPztpU" cx="-2.18" cy="-852.91" r="48.27" gradientTransform="matrix(.36 .402 .222 -.163 205.36 -126.01)" gradientUnits="userSpaceOnUse"><stop offset="0" class="o5tfh3bca"/><stop offset=".3" class="us7-fvb-i"/></radialGradient><radialGradient id="SVGYz2gidji" cx="4199.97" cy="-1221.76" r="83.24" gradientTransform="matrix(.031 .03 .075 -.062 -25.79 -180.88)" gradientUnits="userSpaceOnUse"><stop offset="0" class="o5tfh3bca"/><stop offset="1" class="us7-fvb-i"/></radialGradient><radialGradient id="SVGwk7QUbXZ" cx="-264.94" cy="-543.94" r="27.89" gradientTransform="matrix(-1.048 -.5 -1.117 .527 -867.6 176.63)" gradientUnits="userSpaceOnUse"><stop offset="0" class="y6fssjfyp"/><stop offset=".15" class="us7-fvb-i"/></radialGradient><linearGradient id="SVGJGkhObVt" x1="-113.5" x2="-113.5" y1="-375.46" y2="-404.61" gradientTransform="matrix(1 0 0 -1 129.5 -387.5)" gradientUnits="userSpaceOnUse"><stop offset="0" class="vc--wpv5i"/><stop offset="1" class="stui2mbih"/></linearGradient></defs><path class="p8r_kpbde"/><path class="s-b5cbozh"/><path class="fgho7vbll"/><path stroke="url(#SVGrPvPztpU)" class="iwk_a-b2x"/><path stroke="url(#SVGYz2gidji)" class="ex3c_r7pv"/><path stroke="url(#SVGwk7QUbXZ)" class="y77wp8f2i"/><path class="c43ertb8i"/><path class="t4zq6nwhj"/><path class="emzhxebyp"/><path fill="url(#SVGJGkhObVt)" class="e03nvxb4v"/></g>`,
+
+.y3ckv2bho {
+  d: path("M8.8 24.05a1.23 1.23 0 0 1-.68-2.24c2.77-1.9 6.94-4.78 8.8-6.11a415 415 0 0 0-5.66-6.05a1.23 1.23 0 1 1 1.78-1.69c.02.02 1.68 1.76 3.3 3.5l2.27 2.44l.76.86a1.5 1.5 0 0 1 .5 1.54c-.17.49-.17.49-5.43 4.14l-4.93 3.4a1.2 1.2 0 0 1-.7.21m11.12-.12h-4.89a1 1 0 0 1 0-2.45h4.89a1 1 0 0 1 0 2.45");
+}
+</style><defs><linearGradient id="SVGgWy5KbFZ" x1="16" x2="16" y1="-12.04" y2="17.11" gradientUnits="userSpaceOnUse"><stop class="vc--wpv5i"/><stop offset="1" class="stui2mbih"/></linearGradient></defs><g transform="translate(.15)scale(.98886)"><g class="a7jape-aq"><path id="SVGUomoOSAy" class="w261akbmn"/></g><path class="xr5d1hdsk"/><path class="fgho7vbll"/><path class="bqpa21b2l"/><use fill="url(#SVGgWy5KbFZ)" href="#SVGUomoOSAy"/><use x=".24" y=".24" href="#SVGIPzdTxxP" class="m2w372bis"/><g class="n1mjunbsu"><path id="SVGIPzdTxxP" class="y3ckv2bho"/></g></g>`,
 		"fallback": "vscode-icons:file-type-powershell2",
 	});
 }

@@ -1,0 +1,6 @@
+.bec2habfs {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-25, 0.25);
+  fill-rule: evenodd;
+  d: path("M5.06 7.19 Q3.06 7.19 4.79 6.19 L10.27 3.05 Q12 2.05 13.73 3.05 L19.21 6.19 Q20.94 7.19 18.94 7.19 L14 7.19 Q12 7.19 10 7.19 Z");
+}

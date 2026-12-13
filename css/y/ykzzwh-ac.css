@@ -1,0 +1,8 @@
+.ykzzwh-ac {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M12.42 2.77 C14.32 7.84 16.16 9.68 21.23 11.58 Q22.42 12 21.23 12.42 C16.16 14.32 14.32 16.16 12.42 21.23 Q12 22.42 11.58 21.23 C9.68 16.16 7.84 14.32 2.77 12.42 Q1.58 12 2.77 11.58 C7.84 9.68 9.68 7.84 11.58 2.77 Q12 1.58 12.42 2.77 Z");
+}

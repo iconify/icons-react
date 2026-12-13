@@ -1,0 +1,6 @@
+.desd4_bre {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-25, 0.25);
+  fill-rule: evenodd;
+  d: path("M4.05 9.45 Q2.05 9.45 3.3 7.89 L5 5.74 Q6.25 4.18 8.23 3.89 L10.02 3.62 Q12 3.33 13.98 3.62 L15.82 3.89 Q17.8 4.18 19.04 5.75 L20.71 7.88 Q21.95 9.45 19.95 9.45 Z");
+}

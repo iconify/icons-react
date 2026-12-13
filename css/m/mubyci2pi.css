@@ -1,0 +1,6 @@
+.mubyci2pi {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-25, 0.25);
+  fill-rule: evenodd;
+  d: path("M6.83 13.99 L3.15 15.28 Q0.81 16.29 3.45 17.13 L6.79 17.98 Q8.73 18.48 8.73 16.48 L8.72 15.33 Q8.72 13.33 6.83 13.99 Z");
+}

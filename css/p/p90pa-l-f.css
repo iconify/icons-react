@@ -1,0 +1,6 @@
+.p90pa-l-f {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-25, 0.25);
+  fill-rule: evenodd;
+  d: path("M6.28 15.08 Q4.28 15.08 5.04 13.23 L8.3 5.38 Q8.44 5.03 8.82 5.03 L8.82 5.03 Q9.19 5.03 9.33 5.38 L12.59 13.23 Q13.35 15.08 11.35 15.08 Z");
+}

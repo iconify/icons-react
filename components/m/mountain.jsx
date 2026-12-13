@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/x8et9mopb.css';
+import '../../css/t/tqqfmpbuf.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="x8et9mopb"/>`,
+		"content": `<path class="tqqfmpbuf"/>`,
 		"fallback": "lucide:mountain",
 	});
 }

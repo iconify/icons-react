@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide",
   "type": "module",
-  "version": "1.0.72",
+  "version": "1.0.73",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -845,6 +845,10 @@
     "./biceps-flexed": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/biceps-flexed.jsx"
+    },
+    "./big-wave": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/big-wave.jsx"
     },
     "./bike": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4285,6 +4289,10 @@
     "./house-cog": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/house-cog.jsx"
+    },
+    "./house-crack-ground": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/house-crack-ground.jsx"
     },
     "./house-heart": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8813,6 +8821,10 @@
     "./voicemail": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/voicemail.jsx"
+    },
+    "./volcano": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/volcano.jsx"
     },
     "./volleyball": {
       "types": "./types/hqrkovbr.d.ts",

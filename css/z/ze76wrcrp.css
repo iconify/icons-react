@@ -1,0 +1,8 @@
+.ze76wrcrp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 9V8l-6-6H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h6m2-20v6h6m1 5v2m-1-1h2m-7 6h4m-2-2v4");
+}

@@ -1,0 +1,8 @@
+.fl-woob8r {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 4v6a1 1 0 0 0 12 0V4m2 16H4");
+}

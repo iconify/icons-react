@@ -1,0 +1,8 @@
+.llnspqmgz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19 2H5m2 0v3q0 4 5 7t5 7v3m2 0H5m2 0v-3q0-4 5-7t5-7V2");
+}

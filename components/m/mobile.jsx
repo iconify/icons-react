@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/j/j54a0sjre.css';
-import '../../css/o/o7rg23b-x.css';
+import '../../css/k/kk6vprbmx.css';
+import '../../css/d/d_zw_fy9l.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><rect class="j54a0sjre"/><path class="o7rg23b-x"/></g>`,
+		"content": `<g class="nrj6p8qat"><rect class="kk6vprbmx"/><path class="d_zw_fy9l"/></g>`,
 		"fallback": "meteor-icons:mobile",
 	});
 }

@@ -1,0 +1,8 @@
+.cnpa5sdvw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18.4 14A8 8 0 1 1 9.2 3.2m7.5 13.5L21 21M15 3h-2m1 1V2m3 6h4m-2-2v4");
+}

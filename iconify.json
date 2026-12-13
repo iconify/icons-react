@@ -2,7 +2,7 @@
 	"prefix": "meteor-icons",
 	"info": {
 		"name": "Meteor Icons",
-		"total": 409,
+		"total": 510,
 		"author": {
 			"name": "zkreations",
 			"url": "https://github.com/zkreations/icons"
@@ -29,5 +29,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1790830911
+	"lastModified": 1797145428
 }

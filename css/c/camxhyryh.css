@@ -1,0 +1,8 @@
+.camxhyryh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M22 9V5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v17l4-3h6m10-6v2m-1-1h2m-7 6h4m-2-2v4");
+}

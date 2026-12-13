@@ -1,0 +1,8 @@
+.xo_parbjk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m17 1l4 4l-4 4m4-4H7a4 4 0 0 0-4 4v2m18 2v2a4 4 0 0 1-4 4H3m4-4l-4 4l4 4");
+}

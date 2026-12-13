@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/xl-uq5pno.css';
+import '../../css/s/soys9o5nv.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="xl-uq5pno"/>`,
+		"content": `<path class="soys9o5nv"/>`,
 		"fallback": "meteor-icons:whale",
 	});
 }

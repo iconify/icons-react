@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/pinhead",
   "type": "module",
-  "version": "1.0.47",
+  "version": "1.0.48",
   "homepage": "https://icon-sets.iconify.design/pinhead/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC0-1.0",
@@ -1458,6 +1458,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/book-with-greek-cross.jsx"
     },
+    "./book-with-heart": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-with-heart.jsx"
+    },
     "./book-with-heavy-six-point-asterisk": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/book-with-heavy-six-point-asterisk.jsx"
@@ -1465,6 +1469,10 @@
     "./book-with-info-i": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/book-with-info-i.jsx"
+    },
+    "./book-with-map-pin-with-dot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-with-map-pin-with-dot.jsx"
     },
     "./book-with-molar-tooth": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2698,6 +2706,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/club-chair.jsx"
     },
+    "./club-chair-and-tag": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/club-chair-and-tag.jsx"
+    },
     "./cocktail": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cocktail.jsx"
@@ -3698,13 +3710,29 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eaved-gabled-building-with-chimney-and-door.jsx"
     },
+    "./eaved-gabled-building-with-chimney-and-door-in-water": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eaved-gabled-building-with-chimney-and-door-in-water.jsx"
+    },
     "./eaved-gabled-building-with-chimney-and-window": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eaved-gabled-building-with-chimney-and-window.jsx"
     },
+    "./eaved-gabled-building-with-chimney-in-waters": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eaved-gabled-building-with-chimney-in-waters.jsx"
+    },
     "./eaved-gabled-building-with-door": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eaved-gabled-building-with-door.jsx"
+    },
+    "./eaved-gabled-building-with-door-above-water": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eaved-gabled-building-with-door-above-water.jsx"
+    },
+    "./eaved-gabled-building-with-door-above-waters": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eaved-gabled-building-with-door-above-waters.jsx"
     },
     "./eaved-gabled-building-with-fireplace-and-chimney": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8354,9 +8382,9 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pixel-taxi.jsx"
     },
-    "./pixel-three-inch-floppy-disk": {
+    "./pixel-three-point-five-inch-floppy-disk": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/p/pixel-three-inch-floppy-disk.jsx"
+      "default": "./components/p/pixel-three-point-five-inch-floppy-disk.jsx"
     },
     "./pixel-transit-vehicle-on-railway-track": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10026,6 +10054,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/square-with-square-dot.jsx"
     },
+    "./squash-ball": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/squash-ball.jsx"
+    },
     "./squat-rock": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/squat-rock.jsx"
@@ -10694,10 +10726,6 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/three-dots-up-down-in-tall-rounded-rectangle.jsx"
     },
-    "./three-inch-floppy-disk": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/t/three-inch-floppy-disk.jsx"
-    },
     "./three-people-standing-in-rectangle-outline-under-arrow-up-beside-arrow-down": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/three-people-standing-in-rectangle-outline-under-arrow-up-beside-arrow-down.jsx"
@@ -10709,6 +10737,10 @@
     "./three-pips": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/three-pips.jsx"
+    },
+    "./three-point-five-inch-floppy-disk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/three-point-five-inch-floppy-disk.jsx"
     },
     "./three-stacked-banknotes": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11329,6 +11361,10 @@
     "./unicycle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/unicycle.jsx"
+    },
+    "./unicycle-and-tag": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unicycle-and-tag.jsx"
     },
     "./utah": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13110,6 +13146,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pixel-house-with-flag.jsx"
     },
+    "./pixel-three-inch-floppy-disk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-three-inch-floppy-disk.jsx"
+    },
     "./plane-takeoff": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/plane-takeoff.jsx"
@@ -13401,6 +13441,10 @@
     "./three-dots-vertical-in-rectangle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/three-dots-vertical-in-rectangle.jsx"
+    },
+    "./three-inch-floppy-disk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/three-inch-floppy-disk.jsx"
     },
     "./three-minus": {
       "types": "./types/hqrkovbr.d.ts",

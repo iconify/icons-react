@@ -1,0 +1,8 @@
+.fzdfaehss {
+  fill: none;
+  stroke: var(--svg-color--191c1a, #191c1a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--40px, 40px);
+  d: path("M52 400L222 84l248 316");
+}

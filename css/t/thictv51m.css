@@ -1,0 +1,9 @@
+.thictv51m {
+  cx: 190px;
+  cy: 190px;
+  r: 172px;
+  fill: none;
+  stroke: var(--svg-color--ff2654, #ff2654);
+  stroke-dasharray: 2 11.5;
+  stroke-width: var(--svg-stroke-width--10px, 10px);
+}

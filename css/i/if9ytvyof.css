@@ -1,0 +1,7 @@
+.if9ytvyof {
+  fill: var(--svg-color--ff2654, #ff2654);
+  stroke: var(--svg-color--ff2654, #ff2654);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--10px, 10px);
+  d: path("m165 140l67 50l-67 50Z");
+}

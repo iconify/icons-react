@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg-color",
   "type": "module",
-  "version": "1.0.36",
+  "version": "1.0.37",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -533,6 +533,10 @@
     "./aircall": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/aircall.jsx"
+    },
+    "./airchat": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/airchat.jsx"
     },
     "./airplay-audio": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1469,6 +1473,10 @@
     "./astro-dark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/astro-dark.jsx"
+    },
+    "./astro-engine": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/astro-engine.jsx"
     },
     "./astro-light": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2942,6 +2950,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cathay-pacific.jsx"
     },
+    "./catia": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/catia.jsx"
+    },
     "./cbc": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cbc.jsx"
@@ -3213,6 +3225,10 @@
     "./chupa-chups": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chupa-chups.jsx"
+    },
+    "./cider": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cider.jsx"
     },
     "./cilium": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4377,6 +4393,10 @@
     "./darty": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/darty.jsx"
+    },
+    "./darwinbox": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/darwinbox.jsx"
     },
     "./das-erste": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10582,6 +10602,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/llava.jsx"
     },
+    "./lleve-cargas": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lleve-cargas.jsx"
+    },
     "./llvm": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/llvm.jsx"
@@ -13701,6 +13725,14 @@
     "./orcid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/orcid.jsx"
+    },
+    "./ordertracker-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/ordertracker-dark.jsx"
+    },
+    "./ordertracker-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/ordertracker-light.jsx"
     },
     "./org": {
       "types": "./types/hqrkovbr.d.ts",

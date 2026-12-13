@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/o/o3bji0brm.css';
+import '../../css/o/o1e-bgb5k.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="o3bji0brm"/>`,
+		"content": `<path class="o1e-bgb5k"/>`,
 		"fallback": "simple-icons:apache",
 	});
 }

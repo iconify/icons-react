@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/simple-icons",
   "type": "module",
-  "version": "1.0.37",
+  "version": "1.0.38",
   "homepage": "https://icon-sets.iconify.design/simple-icons/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC0-1.0",
@@ -13453,6 +13453,10 @@
     "./turbo": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/turbo.jsx"
+    },
+    "./turbopack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/turbopack.jsx"
     },
     "./turborepo": {
       "types": "./types/hqrkovbr.d.ts",

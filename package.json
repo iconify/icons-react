@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg",
   "type": "module",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "homepage": "https://icon-sets.iconify.design/thesvg/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -3533,6 +3533,10 @@
     "./docker": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/docker.jsx"
+    },
+    "./docker-new": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/docker-new.jsx"
     },
     "./docsdotrs": {
       "types": "./types/hqrkovbr.d.ts",

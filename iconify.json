@@ -2,7 +2,7 @@
 	"prefix": "thesvg",
 	"info": {
 		"name": "theSVG",
-		"total": 3848,
+		"total": 3849,
 		"author": {
 			"name": "thesvg.org",
 			"url": "https://github.com/glincker/thesvg"
@@ -23,5 +23,5 @@
 		"category": "Logos",
 		"palette": false
 	},
-	"lastModified": 1796632416
+	"lastModified": 1797145815
 }

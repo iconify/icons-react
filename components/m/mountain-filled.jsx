@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/ba8-88ads.css';
+import '../../css/x/xyy-i_bgx.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ba8-88ads"/>`,
+		"content": `<path class="xyy-i_bgx"/>`,
 		"fallback": "lucide-extended:mountain-filled",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/t/tg2ulzb4o.css';
+import '../../css/n/nxyzy6kgh.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="tg2ulzb4o"/>`,
+		"content": `<path clip-rule="evenodd" class="nxyzy6kgh"/>`,
 		"fallback": "lucide-extended:mountain-snow-filled",
 	});
 }

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide-extended",
   "type": "module",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "homepage": "https://icon-sets.iconify.design/lucide-extended/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -1786,6 +1786,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-range-filled.jsx"
     },
+    "./calendar-rss-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-rss-duotone.jsx"
+    },
+    "./calendar-rss-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-rss-filled.jsx"
+    },
     "./calendar-search-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-search-duotone.jsx"
@@ -1821,6 +1829,18 @@
     "./calendars-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendars-filled.jsx"
+    },
+    "./camcorder-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/camcorder-duotone.jsx"
+    },
+    "./camcorder-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/camcorder-filled.jsx"
+    },
+    "./camcorder-off-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/camcorder-off-filled.jsx"
     },
     "./camera-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6014,6 +6034,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/house-cog-filled.jsx"
     },
+    "./house-crack-ground-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/house-crack-ground-duotone.jsx"
+    },
+    "./house-crack-ground-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/house-crack-ground-filled.jsx"
+    },
     "./house-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/house-duotone.jsx"
@@ -6117,6 +6145,14 @@
     "./image-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/image-duotone.jsx"
+    },
+    "./image-exclamation-point-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-exclamation-point-duotone.jsx"
+    },
+    "./image-exclamation-point-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/image-exclamation-point-filled.jsx"
     },
     "./image-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12197,6 +12233,14 @@
     "./voicemail-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/voicemail-filled.jsx"
+    },
+    "./volcano-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/volcano-duotone.jsx"
+    },
+    "./volcano-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/volcano-filled.jsx"
     },
     "./volleyball-duotone": {
       "types": "./types/hqrkovbr.d.ts",

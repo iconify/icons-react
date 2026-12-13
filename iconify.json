@@ -2,7 +2,7 @@
 	"prefix": "material-symbols",
 	"info": {
 		"name": "Material Symbols",
-		"total": 15816,
+		"total": 15828,
 		"author": {
 			"name": "Google",
 			"url": "https://github.com/google/material-design-icons"
@@ -27,5 +27,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1796365671
+	"lastModified": 1797145396
 }

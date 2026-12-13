@@ -10,16 +10,23 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.gdz0xobll {
-  d: path("M3 9L3 20C3 21.1046 3.8954 22 5 22L21 22M7 16L13 10L16 13L21 8L21 17C21 17.5523 20.5523 18 20 18L8 18C7.4477 18 7 17.5523 7 17L7 16Z");
-}
-
-.nrj6p8qat {
+		"content": `<style>.nrj6p8qat {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.t5ypvry0c {
+  d: path("M7 16L13 10L16 13L21 8L21 17C21 17.5523 20.5523 18 20 18L8 18C7.4477 18 7 17.5523 7 17L7 16Z");
+}
+
+.t7-6w8blw {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M6.2929 15.2929L12.2929 9.2929C12.4804 9.1054 12.7348 9 13 9C13.2652 9 13.5196 9.1054 13.7071 9.2929L16 11.5858L20.2929 7.2929C20.4804 7.1054 20.7348 7 21 7C21.5523 7 22 7.4477 22 8L22 17C22 18.1046 21.1046 19 20 19L8 19C6.8954 19 6 18.1046 6 17L6 16C6 15.7348 6.1054 15.4804 6.2929 15.2929Z");
+  stroke: none;
 }
 
 .tv7polb_o {
@@ -28,13 +35,18 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
+.wkzrmibkf {
+  stroke-opacity: 0.4;
+  d: path("M3 9L3 20C3 21.1046 3.8954 22 5 22L21 22");
+}
+
 .yfmf3s9ul {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
   d: path("M16.8433 1.2337L17.2108 2.1655C17.3233 2.4508 17.5492 2.6767 17.8345 2.7892L18.7663 3.1567C18.9074 3.2123 19 3.3485 19 3.5C19 3.6515 18.9074 3.7877 18.7663 3.8433L17.8345 4.2108C17.5492 4.3233 17.3233 4.5492 17.2108 4.8345L16.8433 5.7663C16.7877 5.9074 16.6515 6 16.5 6C16.3485 6 16.2123 5.9074 16.1567 5.7663L15.7892 4.8345C15.6767 4.5492 15.4508 4.3233 15.1655 4.2108L14.2337 3.8433C14.0926 3.7877 14 3.6515 14 3.5C14 3.3485 14.0926 3.2123 14.2337 3.1567L15.1655 2.7892C15.4508 2.6767 15.6767 2.4508 15.7892 2.1655L16.1567 1.2337C16.2123 1.0926 16.3485 1 16.5 1C16.6515 1 16.7877 1.0926 16.8433 1.2337Z");
   stroke: none;
 }
-</style><g class="nrj6p8qat"><path class="gdz0xobll"/><path class="tv7polb_o"/><path class="yfmf3s9ul"/></g>`,
+</style><g class="nrj6p8qat"><path class="t7-6w8blw"/><path class="wkzrmibkf"/><path class="t5ypvry0c"/><path class="tv7polb_o"/><path class="yfmf3s9ul"/></g>`,
 		"fallback": "keyline-icons:chart-area-sparkles-two-tone",
 	});
 }

@@ -35,7 +35,14 @@ function Component({width, height, ...props}) {
   d: path("M5.549 1.374L6.137 2.865C6.317 3.321 6.679 3.683 7.135 3.863L8.626 4.451C8.852 4.54 9 4.758 9 5C9 5.242 8.852 5.46 8.626 5.549L7.135 6.137C6.679 6.317 6.317 6.679 6.137 7.135L5.549 8.626C5.46 8.852 5.242 9 5 9C4.758 9 4.54 8.852 4.451 8.626L3.863 7.135C3.683 6.679 3.321 6.317 2.865 6.137L1.374 5.549C1.148 5.46 1 5.242 1 5C1 4.758 1.148 4.54 1.374 4.451L2.865 3.863C3.321 3.683 3.683 3.321 3.863 2.865L4.451 1.374C4.54 1.148 4.758 1 5 1C5.242 1 5.46 1.148 5.549 1.374Z");
   stroke: none;
 }
-</style><g class="nrj6p8qat"><path class="h2avube4v"/><path clip-rule="evenodd" class="w881pjbwu"/><path class="gw-sy8hro"/></g>`,
+
+.z08szolyc {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M16 4H19C20.657 4 22 5.343 22 7V19C22 20.657 20.657 22 19 22H16Z");
+  stroke: none;
+}
+</style><g class="nrj6p8qat"><path class="z08szolyc"/><path class="h2avube4v"/><path clip-rule="evenodd" class="w881pjbwu"/><path class="gw-sy8hro"/></g>`,
 		"fallback": "keyline-icons:panel-right-sparkles-two-tone",
 	});
 }

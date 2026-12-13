@@ -27,7 +27,13 @@ function Component({width, height, ...props}) {
 .u_8pz596c {
   d: path("M16 20V22H2V20C2 16.686 4.686 14 8 14H10C10.701 14 11.374 14.12 12 14.341L12.667 14.577M9 4C10.657 4 12 5.343 12 7C12 8.657 10.657 10 9 10C7.343 10 6 8.657 6 7C6 5.343 7.343 4 9 4Z");
 }
-</style><g class="gp_8x1bzb"><path class="u_8pz596c"/><path clip-rule="evenodd" class="lu9jb95cp"/></g>`,
+
+.xfk9t67rb {
+  fill: currentColor;
+  d: path("M9 4C10.657 4 12 5.343 12 7C12 8.657 10.657 10 9 10C7.343 10 6 8.657 6 7C6 5.343 7.343 4 9 4Z");
+  stroke: none;
+}
+</style><g class="gp_8x1bzb"><path class="xfk9t67rb"/><path class="u_8pz596c"/><path clip-rule="evenodd" class="lu9jb95cp"/></g>`,
 		"fallback": "keyline-icons:user-sparkles-sharp-fill",
 	});
 }

@@ -31,10 +31,17 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
+.w9xxcobgo {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M8 4H2V22H8Z");
+  stroke: none;
+}
+
 .wokz6rbki {
   d: path("M20 11V22H2V4H13M8 4V22");
 }
-</style><g class="gp_8x1bzb"><path class="wokz6rbki"/><path clip-rule="evenodd" class="m4i325btt"/><path class="s4j1aybvj"/></g>`,
+</style><g class="gp_8x1bzb"><path class="w9xxcobgo"/><path class="wokz6rbki"/><path clip-rule="evenodd" class="m4i325btt"/><path class="s4j1aybvj"/></g>`,
 		"fallback": "keyline-icons:panel-left-sparkles-sharp-two-tone",
 	});
 }

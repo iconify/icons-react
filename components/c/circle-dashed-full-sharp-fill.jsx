@@ -21,10 +21,16 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
+.guwqggb_n {
+  fill: currentColor;
+  d: path("M12 6C15.3138 6 18 8.6862 18 12C18 15.3138 15.3138 18 12 18C8.6862 18 6 15.3138 6 12C6 8.6862 8.6862 6 12 6Z");
+  stroke: none;
+}
+
 .r_9ly7e1o {
   d: path("M12 6C15.3138 6 18 8.6862 18 12C18 15.3138 15.3138 18 12 18C8.6862 18 6 15.3138 6 12C6 8.6862 8.6862 6 12 6Z");
 }
-</style><g class="gp_8x1bzb"><path class="fbkrm7bgj"/><path class="r_9ly7e1o"/></g>`,
+</style><g class="gp_8x1bzb"><path class="guwqggb_n"/><path class="fbkrm7bgj"/><path class="r_9ly7e1o"/></g>`,
 		"fallback": "keyline-icons:circle-dashed-full-sharp-fill",
 	});
 }

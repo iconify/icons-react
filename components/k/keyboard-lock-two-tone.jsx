@@ -17,6 +17,13 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
+.j5_tpgbmb {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M16 15H21C21.552 15 22 15.4477 22 16V19C22 19.5523 21.552 20 21 20H16C15.448 20 15 19.5523 15 19V16C15 15.4477 15.448 15 16 15Z");
+  stroke: none;
+}
+
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
@@ -28,7 +35,7 @@ function Component({width, height, ...props}) {
 .zf83f6bbo {
   d: path("M11 20H5C3.343 20 2 18.6569 2 17V7C2 5.3431 3.343 4 5 4H19C20.657 4 22 5.3431 22 7M8 16H11M16.5 15V13C16.5 11.8954 17.395 11 18.5 11C19.605 11 20.5 11.8954 20.5 13V15M16 15H21C21.552 15 22 15.4477 22 16V19C22 19.5523 21.552 20 21 20H16C15.448 20 15 19.5523 15 19V16C15 15.4477 15.448 15 16 15Z");
 }
-</style><g class="nrj6p8qat"><path class="zf83f6bbo"/><path clip-rule="evenodd" class="d_484ib8v"/></g>`,
+</style><g class="nrj6p8qat"><path class="j5_tpgbmb"/><path class="zf83f6bbo"/><path clip-rule="evenodd" class="d_484ib8v"/></g>`,
 		"fallback": "keyline-icons:keyboard-lock-two-tone",
 	});
 }

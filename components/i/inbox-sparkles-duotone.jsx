@@ -10,7 +10,13 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.fumgbtb-p {
+		"content": `<style>.fs25c622d {
+  fill: currentColor;
+  d: path("M2 15L8 15L10 18L14 18L16 15L22 15L22 19C22 20.6569 20.6569 22 19 22L5 22C3.3431 22 2 20.6569 2 19Z");
+  stroke: none;
+}
+
+.fumgbtb-p {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
   d: path("M12.8433 9.2337L13.2108 10.1655C13.3233 10.4508 13.5492 10.6767 13.8345 10.7892L14.7663 11.1567C14.9074 11.2123 15 11.3485 15 11.5C15 11.6515 14.9074 11.7877 14.7663 11.8433L13.8345 12.2108C13.5492 12.3233 13.3233 12.5492 13.2108 12.8345L12.8433 13.7663C12.7877 13.9074 12.6515 14 12.5 14C12.3485 14 12.2123 13.9074 12.1567 13.7663L11.7892 12.8345C11.6767 12.5492 11.4508 12.3233 11.1655 12.2108L10.2337 11.8433C10.0926 11.7877 10 11.6515 10 11.5C10 11.3485 10.0926 11.2123 10.2337 11.1567L11.1655 10.7892C11.4508 10.6767 11.6767 10.4508 11.7892 10.1655L12.1567 9.2337C12.2123 9.0926 12.3485 9 12.5 9C12.6515 9 12.7877 9.0926 12.8433 9.2337Z");
@@ -34,7 +40,7 @@ function Component({width, height, ...props}) {
 .xuavuhbkk {
   d: path("M20.6794 12L21.5574 13.4317C21.8468 13.9036 22 14.4464 22 15L22 19C22 20.6569 20.6569 22 19 22L5 22C3.3431 22 2 20.6569 2 19L2 15C2 14.4464 2.1532 13.9036 2.4426 13.4317L6.122 7.4317C6.6675 6.5422 7.636 6 8.6794 6L12 6M2 15L8 15L10 18L14 18L16 15L22 15");
 }
-</style><g class="nrj6p8qat"><path class="xuavuhbkk"/><path class="lxr-c948j"/><path class="fumgbtb-p"/></g>`,
+</style><g class="nrj6p8qat"><path class="fs25c622d"/><path class="xuavuhbkk"/><path class="lxr-c948j"/><path class="fumgbtb-p"/></g>`,
 		"fallback": "keyline-icons:inbox-sparkles-duotone",
 	});
 }

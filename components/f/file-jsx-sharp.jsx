@@ -1,0 +1,33 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.gp_8x1bzb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.hsc0id5ie {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.5823 14.5L6.5823 20.3333C6.5823 21.3919 5.7245 22.25 4.6662 22.25C3.608 22.25 2.7501 21.3919 2.7501 20.3333L2.75 19.5833M13.9603 16.668L13.9128 16.533C13.6259 15.717 12.8591 15.25 11.9974 15.25C10.9437 15.25 10.081 16.067 10.081 17.117C10.081 19.567 13.9128 17.933 13.9128 20.383C13.9128 21.433 13.0511 22.25 11.9974 22.25C11.1346 22.25 10.3679 21.783 10.081 20.967L10.0335 20.832M17.3157 15.0726L21.3421 22.4274M21.3421 15.0726L17.3157 22.4274");
+}
+
+.zn02t1n3o {
+  d: path("M4 12L4 2L14 2L20 8L20 12M14 2L14 8L20 8");
+}
+</style><g class="gp_8x1bzb"><path class="zn02t1n3o"/><path class="hsc0id5ie"/></g>`,
+		"fallback": "keyline-icons:file-jsx-sharp",
+	});
+}
+
+export default Component;

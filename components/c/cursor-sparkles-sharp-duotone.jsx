@@ -10,7 +10,13 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.gp_8x1bzb {
+		"content": `<style>.e8iebwbrd {
+  fill: currentColor;
+  d: path("M8.9737 8.9553L13.4001 22L16.4918 16.2705L22 13.6016L8.9737 8.9553Z");
+  stroke: none;
+}
+
+.gp_8x1bzb {
   fill: none;
   stroke: currentColor;
   stroke-linejoin: round;
@@ -33,7 +39,7 @@ function Component({width, height, ...props}) {
   d: path("M5.5492 1.3739L6.4196 3.5804L8.6261 4.4508C8.8518 4.5397 9 4.7576 9 5C9 5.2424 8.8518 5.4603 8.6261 5.5492L6.4196 6.4196L5.5492 8.6261C5.4603 8.8518 5.2424 9 5 9C4.7576 9 4.5397 8.8518 4.4508 8.6261L3.5804 6.4196L1.3739 5.5492C1.1482 5.4603 1 5.2424 1 5C1 4.7576 1.1482 4.5397 1.3739 4.4508L3.5804 3.5804L4.4508 1.3739C4.5397 1.1482 4.7576 1 5 1C5.2424 1 5.4603 1.1482 5.5492 1.3739Z");
   stroke: none;
 }
-</style><g class="gp_8x1bzb"><path class="sf41u5dyp"/><path class="zr5m9kbwl"/><path class="z3w9o1b2x"/></g>`,
+</style><g class="gp_8x1bzb"><path class="e8iebwbrd"/><path class="sf41u5dyp"/><path class="zr5m9kbwl"/><path class="z3w9o1b2x"/></g>`,
 		"fallback": "keyline-icons:cursor-sparkles-sharp-duotone",
 	});
 }

@@ -21,11 +21,17 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
+.hzhlfdbcb {
+  fill: currentColor;
+  d: path("M18 12L12 12L12 6C15.3138 6 18 8.6862 18 12Z");
+  stroke: none;
+}
+
 .lwqo_abwf {
   stroke-linejoin: miter;
   d: path("M18 12L12 12L12 6C15.3138 6 18 8.6862 18 12Z");
 }
-</style><g class="gp_8x1bzb"><path class="fbkrm7bgj"/><path class="lwqo_abwf"/></g>`,
+</style><g class="gp_8x1bzb"><path class="hzhlfdbcb"/><path class="fbkrm7bgj"/><path class="lwqo_abwf"/></g>`,
 		"fallback": "keyline-icons:circle-dashed-quarter-sharp-fill",
 	});
 }

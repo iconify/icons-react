@@ -16,6 +16,12 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
+.lseiqdm3x {
+  fill: currentColor;
+  d: path("M2 5C2 3.3431 3.3432 2 5 2L19 2C20.6569 2 22 3.3431 22 5L12.7071 9C12.2846 9.2817 11.7154 9.2817 11.2929 9Z");
+  stroke: none;
+}
+
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
@@ -34,7 +40,7 @@ function Component({width, height, ...props}) {
 .xyxvqjafy {
   d: path("M7 18L5 18C3.3432 18 2 16.6569 2 15L2 5C2 3.3431 3.3432 2 5 2L19 2C20.6569 2 22 3.3431 22 5L22 12M2 5L11.2929 9C11.7154 9.2817 12.2846 9.2817 12.7071 9L22 5");
 }
-</style><g class="nrj6p8qat"><path class="xyxvqjafy"/><path class="evefg0bda"/><path class="phj2k4p3m"/></g>`,
+</style><g class="nrj6p8qat"><path class="lseiqdm3x"/><path class="xyxvqjafy"/><path class="evefg0bda"/><path class="phj2k4p3m"/></g>`,
 		"fallback": "keyline-icons:mail-sparkles-duotone",
 	});
 }

@@ -25,7 +25,13 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="gp_8x1bzb"><path class="fbkrm7bgj"/><path class="fpol88mud"/></g>`,
+
+.kqbye5b8x {
+  fill: currentColor;
+  d: path("M6 12L12 12L12 6C15.3138 6 18 8.6862 18 12C18 15.3138 15.3138 18 12 18C8.6862 18 6 15.3138 6 12Z");
+  stroke: none;
+}
+</style><g class="gp_8x1bzb"><path class="kqbye5b8x"/><path class="fbkrm7bgj"/><path class="fpol88mud"/></g>`,
 		"fallback": "keyline-icons:circle-dashed-three-quarter-sharp-fill",
 	});
 }

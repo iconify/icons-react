@@ -35,7 +35,14 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="dviz9ccka"/><path clip-rule="evenodd" class="b9ex53bhz"/><path class="lbgdrwa1h"/></g>`,
+
+.yt5g4ncgn {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M9 4C10.6569 4 12 5.343 12 7C12 8.657 10.6569 10 9 10C7.3431 10 6 8.657 6 7C6 5.343 7.3431 4 9 4Z");
+  stroke: none;
+}
+</style><g class="nrj6p8qat"><path class="yt5g4ncgn"/><path class="dviz9ccka"/><path clip-rule="evenodd" class="b9ex53bhz"/><path class="lbgdrwa1h"/></g>`,
 		"fallback": "keyline-icons:user-sparkles-two-tone",
 	});
 }

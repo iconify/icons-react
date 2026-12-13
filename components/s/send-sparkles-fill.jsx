@@ -27,7 +27,13 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="l-kaefbbs"/><path class="dogd1_e5f"/></g>`,
+
+.u6ss4il4k {
+  fill: currentColor;
+  d: path("M22 2L2.7164 7.7054C1.9082 7.9446 1.7402 9.015 2.4363 9.4902L9.1441 14.0697C9.2985 14.1751 9.4424 14.2945 9.574 14.426Z");
+  stroke: none;
+}
+</style><g class="nrj6p8qat"><path class="u6ss4il4k"/><path class="l-kaefbbs"/><path class="dogd1_e5f"/></g>`,
 		"fallback": "keyline-icons:send-sparkles-fill",
 	});
 }

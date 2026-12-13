@@ -27,11 +27,13 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
-.pubfbmb7r {
-  stroke-opacity: 0.4;
-  d: path("M8.9168 13.0295C6.7265 11.1171 5 9.12 5 6.6C5 4.0594 7.149 2 9.8 2C11 2 12.0741 2.4367 13 3.2C13.9259 2.4367 15 2 16.2 2C18.851 2 21 4.0594 21 6.6C21 8.94 19.5113 10.8292 17.5449 12.6183");
+.qvv_looob {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M16.2002 1C19.3617 1.0001 21.9998 3.4678 22 6.5996C22 9.239 20.4065 11.2998 18.5449 13.0518C18.6885 12.1364 18.412 11.168 17.707 10.4629C16.5354 9.2912 14.6345 9.2912 13.4629 10.4629L11.2285 12.6963C10.7794 12.2657 10.1713 12 9.5 12L6.7139 12C6.6204 12 6.528 12.0086 6.4365 12.0215C5.0449 10.494 4 8.7342 4 6.5996C4.0002 3.4678 6.6383 1.0001 9.7998 1C10.9879 1 12.06 1.3577 13 1.9648C13.94 1.3577 15.0121 1 16.2002 1Z");
+  stroke: none;
 }
-</style><g class="gp_8x1bzb"><path class="pubfbmb7r"/><path class="p_8skf9pq"/><path class="f_qs10cpx"/></g>`,
+</style><g class="gp_8x1bzb"><path class="qvv_looob"/><path class="p_8skf9pq"/><path class="f_qs10cpx"/></g>`,
 		"fallback": "keyline-icons:hand-heart-sharp-duotone",
 	});
 }

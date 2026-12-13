@@ -16,6 +16,13 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
+.g1qgxwbwg {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M15 11C15 12.6569 13.6569 14 12 14C10.3431 14 9 12.6569 9 11C9 9.3431 10.3431 8 12 8C13.6569 8 15 9.3431 15 11Z");
+  stroke: none;
+}
+
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;
@@ -33,7 +40,7 @@ function Component({width, height, ...props}) {
   d: path("M7.8433 16.2337L8.3873 17.6127L9.7663 18.1567C9.9074 18.2123 10 18.3485 10 18.5C10 18.6515 9.9074 18.7877 9.7663 18.8433L8.3873 19.3873L7.8433 20.7663C7.7877 20.9074 7.6515 21 7.5 21C7.3485 21 7.2123 20.9074 7.1567 20.7663L6.6127 19.3873L5.2337 18.8433C5.0926 18.7877 5 18.6515 5 18.5C5 18.3485 5.0926 18.2123 5.2337 18.1567L6.6127 17.6127L7.1567 16.2337C7.2123 16.0926 7.3485 16 7.5 16C7.6515 16 7.7877 16.0926 7.8433 16.2337Z");
   stroke: none;
 }
-</style><g class="gp_8x1bzb"><path class="od9q1ob6d"/><path class="flz8mqbuo"/><path class="uuef9bbcj"/></g>`,
+</style><g class="gp_8x1bzb"><path class="g1qgxwbwg"/><path class="od9q1ob6d"/><path class="flz8mqbuo"/><path class="uuef9bbcj"/></g>`,
 		"fallback": "keyline-icons:camera-sparkles-sharp-two-tone",
 	});
 }

@@ -17,6 +17,12 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
+.c2dazqb7c {
+  fill: currentColor;
+  d: path("M11 12C11 13.105 10.1046 14 9 14C7.8954 14 7 13.105 7 12C7 10.895 7.8954 10 9 10C10.1046 10 11 10.895 11 12ZM13 22C13 19.791 11.2091 18 9 18C6.7909 18 5 19.791 5 22Z");
+  stroke: none;
+}
+
 .j8t4qvb4d {
   d: path("M22 12V19C22 20.657 20.6569 22 19 22H13M13 22H5M13 22C13 19.791 11.2091 18 9 18C6.7909 18 5 19.791 5 22M5 22C3.3431 22 2 20.657 2 19V9C2 7.343 3.3431 6 5 6H12M11 12C11 13.105 10.1046 14 9 14C7.8954 14 7 13.105 7 12C7 10.895 7.8954 10 9 10C10.1046 10 11 10.895 11 12Z");
 }
@@ -28,7 +34,7 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="j8t4qvb4d"/><path clip-rule="evenodd" class="bryx17-ng"/></g>`,
+</style><g class="nrj6p8qat"><path class="c2dazqb7c"/><path class="j8t4qvb4d"/><path clip-rule="evenodd" class="bryx17-ng"/></g>`,
 		"fallback": "keyline-icons:id-card-sparkles-fill",
 	});
 }

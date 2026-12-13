@@ -16,8 +16,14 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
-.gdz0xobll {
-  d: path("M3 9L3 20C3 21.1046 3.8954 22 5 22L21 22M7 16L13 10L16 13L21 8L21 17C21 17.5523 20.5523 18 20 18L8 18C7.4477 18 7 17.5523 7 17L7 16Z");
+.j2-w70brg {
+  fill: currentColor;
+  d: path("M6.2929 15.2929L12.2929 9.2929C12.4804 9.1054 12.7348 9 13 9C13.2652 9 13.5196 9.1054 13.7071 9.2929L16 11.5858L20.2929 7.2929C20.4804 7.1054 20.7348 7 21 7C21.5523 7 22 7.4477 22 8L22 17C22 18.1046 21.1046 19 20 19L8 19C6.8954 19 6 18.1046 6 17L6 16C6 15.7348 6.1054 15.4804 6.2929 15.2929Z");
+  stroke: none;
+}
+
+.m-_o54bad {
+  d: path("M3 9L3 20C3 21.1046 3.8954 22 5 22L21 22");
 }
 
 .nrj6p8qat {
@@ -27,7 +33,7 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="gdz0xobll"/><path class="gdd9cvbpu"/></g>`,
+</style><g class="nrj6p8qat"><path class="j2-w70brg"/><path class="m-_o54bad"/><path class="gdd9cvbpu"/></g>`,
 		"fallback": "keyline-icons:chart-area-sparkles-fill",
 	});
 }

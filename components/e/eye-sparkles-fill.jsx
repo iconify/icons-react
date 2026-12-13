@@ -10,7 +10,13 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.nrj6p8qat {
+		"content": `<style>.d5e-818lj {
+  fill: currentColor;
+  d: path("M16 13C16 15.2091 14.2091 17 12 17C9.7909 17 8 15.2091 8 13C8 10.7909 9.7909 9 12 9C14.2091 9 16 10.7909 16 13Z");
+  stroke: none;
+}
+
+.nrj6p8qat {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
@@ -27,7 +33,7 @@ function Component({width, height, ...props}) {
 .s85zem2-k {
   d: path("M18.0828 19C16.3675 20.2651 14.2546 21 12 21C7.206 21 3.0523 17.6771 2 13C3.0523 8.3229 7.206 5 12 5M15 13C15 14.6569 13.6569 16 12 16C10.3431 16 9 14.6569 9 13C9 11.3431 10.3431 10 12 10C13.6569 10 15 11.3431 15 13Z");
 }
-</style><g class="nrj6p8qat"><path class="s85zem2-k"/><path class="oa7ebtbgy"/></g>`,
+</style><g class="nrj6p8qat"><path class="d5e-818lj"/><path class="s85zem2-k"/><path class="oa7ebtbgy"/></g>`,
 		"fallback": "keyline-icons:eye-sparkles-fill",
 	});
 }

@@ -24,10 +24,16 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
-.vtu8g2bbu {
-  d: path("M2.707 2.707L10.293 10.293M10.293 2.707L2.707 10.293M10 17.5C10 19.433 8.433 21 6.5 21C4.567 21 3 19.433 3 17.5C3 15.567 4.567 14 6.5 14C8.433 14 10 15.567 10 17.5ZM14 14H21V21H14V14Z");
+.t_3j7e08c {
+  d: path("M2.7071 2.7071L10.2929 10.2929M10.2929 2.7071L2.7071 10.2929");
 }
-</style><g class="gp_8x1bzb"><path class="vtu8g2bbu"/><path clip-rule="evenodd" class="senbzjbhm"/></g>`,
+
+.v00thqfyz {
+  fill: currentColor;
+  d: path("M11 17.5C11 19.8472 8.8472 22 6.5 22C4.1528 22 2 19.8472 2 17.5C2 15.1528 4.1528 13 6.5 13C8.8472 13 11 15.1528 11 17.5ZM14 13L21 13C21.5523 13 22 13.4477 22 14L22 21C22 21.5523 21.5523 22 21 22L14 22C13.4477 22 13 21.5523 13 21L13 14C13 13.4477 13.4477 13 14 13Z");
+  stroke: none;
+}
+</style><g class="gp_8x1bzb"><path class="v00thqfyz"/><path class="t_3j7e08c"/><path clip-rule="evenodd" class="senbzjbhm"/></g>`,
 		"fallback": "keyline-icons:shapes-sparkles-sharp-fill",
 	});
 }

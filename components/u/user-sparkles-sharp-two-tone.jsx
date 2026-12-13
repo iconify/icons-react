@@ -24,6 +24,13 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
+.hqye-8vxl {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M9 4C10.657 4 12 5.343 12 7C12 8.657 10.657 10 9 10C7.343 10 6 8.657 6 7C6 5.343 7.343 4 9 4Z");
+  stroke: none;
+}
+
 .u_8pz596c {
   d: path("M16 20V22H2V20C2 16.686 4.686 14 8 14H10C10.701 14 11.374 14.12 12 14.341L12.667 14.577M9 4C10.657 4 12 5.343 12 7C12 8.657 10.657 10 9 10C7.343 10 6 8.657 6 7C6 5.343 7.343 4 9 4Z");
 }
@@ -34,7 +41,7 @@ function Component({width, height, ...props}) {
   d: path("M20.843 1.234L21.387 2.613L22.766 3.157C22.907 3.212 23 3.349 23 3.5C23 3.651 22.907 3.788 22.766 3.843L21.387 4.387L20.843 5.766C20.788 5.907 20.651 6 20.5 6C20.349 6 20.212 5.907 20.157 5.766L19.613 4.387L18.234 3.843C18.093 3.788 18 3.651 18 3.5C18 3.349 18.093 3.212 18.234 3.157L19.613 2.613L20.157 1.234C20.212 1.093 20.349 1 20.5 1C20.651 1 20.788 1.093 20.843 1.234Z");
   stroke: none;
 }
-</style><g class="gp_8x1bzb"><path class="u_8pz596c"/><path clip-rule="evenodd" class="bvlas33zs"/><path class="ysdwszfdo"/></g>`,
+</style><g class="gp_8x1bzb"><path class="hqye-8vxl"/><path class="u_8pz596c"/><path clip-rule="evenodd" class="bvlas33zs"/><path class="ysdwszfdo"/></g>`,
 		"fallback": "keyline-icons:user-sparkles-sharp-two-tone",
 	});
 }

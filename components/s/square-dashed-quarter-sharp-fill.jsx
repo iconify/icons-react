@@ -21,11 +21,12 @@ function Component({width, height, ...props}) {
   d: path("M3 7L3 3L7 3M9.5 3L14.5 3M17 3L21 3L21 7M21 9.5L21 14.5M21 17L21 21L17 21M14.5 21L9.5 21M7 21L3 21L3 17M3 14.5L3 9.5");
 }
 
-.ljt96p77g {
-  stroke-linejoin: miter;
-  d: path("M12 7L17 7L17 12L12 12L12 7Z");
+.qs1hchb_k {
+  fill: currentColor;
+  d: path("M18 6L12 6L12 12L18 12L18 6Z");
+  stroke: none;
 }
-</style><g class="gp_8x1bzb"><path class="kyw3f2bpx"/><path class="ljt96p77g"/></g>`,
+</style><g class="gp_8x1bzb"><path class="kyw3f2bpx"/><path class="qs1hchb_k"/></g>`,
 		"fallback": "keyline-icons:square-dashed-quarter-sharp-fill",
 	});
 }

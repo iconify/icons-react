@@ -10,11 +10,26 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.gp_8x1bzb {
+		"content": `<style>.ff2054ner {
+  stroke-opacity: 0.4;
+  d: path("M22 11V22H2V6H13");
+}
+
+.gp_8x1bzb {
   fill: none;
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.h7wle-b_s {
+  fill: currentColor;
+  d: path("M11 12C11 13.105 10.105 14 9 14C7.895 14 7 13.105 7 12C7 10.895 7.895 10 9 10C10.105 10 11 10.895 11 12ZM4.101 21L13.899 21C13.4238 18.672 11.376 17 9 17C6.624 17 4.5762 18.672 4.101 21Z");
+  stroke: none;
+}
+
+.hp9ygrbnj {
+  d: path("M11 12C11 13.105 10.105 14 9 14C7.895 14 7 13.105 7 12C7 10.895 7.895 10 9 10C10.105 10 11 10.895 11 12Z");
 }
 
 .m4i325btt {
@@ -30,11 +45,7 @@ function Component({width, height, ...props}) {
   d: path("M16.843 12.234L17.387 13.613L18.766 14.157C18.907 14.212 19 14.349 19 14.5C19 14.651 18.907 14.788 18.766 14.843L17.387 15.387L16.843 16.766C16.788 16.907 16.651 17 16.5 17C16.349 17 16.212 16.907 16.157 16.766L15.613 15.387L14.234 14.843C14.093 14.788 14 14.651 14 14.5C14 14.349 14.093 14.212 14.234 14.157L15.613 13.613L16.157 12.234C16.212 12.093 16.349 12 16.5 12C16.651 12 16.788 12.093 16.843 12.234Z");
   stroke: none;
 }
-
-.qutcm6znd {
-  d: path("M22 11V22H2V6H13M5 22C5 19.791 6.791 18 9 18C11.209 18 13 19.791 13 22M11 12C11 13.105 10.105 14 9 14C7.895 14 7 13.105 7 12C7 10.895 7.895 10 9 10C10.105 10 11 10.895 11 12Z");
-}
-</style><g class="gp_8x1bzb"><path class="qutcm6znd"/><path clip-rule="evenodd" class="m4i325btt"/><path class="o5enn-bir"/></g>`,
+</style><g class="gp_8x1bzb"><path class="ff2054ner"/><path class="h7wle-b_s"/><path class="hp9ygrbnj"/><path clip-rule="evenodd" class="m4i325btt"/><path class="o5enn-bir"/></g>`,
 		"fallback": "keyline-icons:id-card-sparkles-sharp-duotone",
 	});
 }

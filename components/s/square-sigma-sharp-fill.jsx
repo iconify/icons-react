@@ -10,14 +10,12 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.l059a06bb {
-  fill: none;
-  stroke: currentColor;
-  stroke-linejoin: round;
-  stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 3L21 3L21 21L3 21L3 3ZM15.6836 7.2639L8.8426 7.2639L12 12L8.8426 16.7361L15.6836 16.7361");
+		"content": `<style>.p403ocpgf {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M21 2C21.5523 2 22 2.4477 22 3L22 21C22 21.5523 21.5523 22 21 22L3 22C2.4477 22 2 21.5523 2 21L2 3C2 2.4477 2.4477 2 3 2L21 2ZM8.84375 6.26562C8.47496 6.26563 8.13593 6.46879 7.96191 6.79395C7.78802 7.11906 7.8072 7.51353 8.01172 7.82031L10.7988 12.002L8.01172 16.1836C7.80735 16.4904 7.78796 16.8849 7.96191 17.21C8.13595 17.535 8.47502 17.7383 8.84375 17.7383L15.6846 17.7383L15.6846 15.7383L10.7119 15.7383L12.833 12.5566C13.0569 12.2208 13.0569 11.7832 12.833 11.4473L10.7119 8.26562L15.6846 8.26562L15.6846 6.26562L8.84375 6.26562Z");
 }
-</style><path class="l059a06bb"/>`,
+</style><path clip-rule="evenodd" class="p403ocpgf"/>`,
 		"fallback": "keyline-icons:square-sigma-sharp-fill",
 	});
 }

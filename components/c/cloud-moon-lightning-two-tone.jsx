@@ -19,6 +19,13 @@ function Component({width, height, ...props}) {
   d: path("M3.7192 12.904C2.6137 11.704 2 10.132 2 8.5C2 4.91 4.9101 2 8.5 2C7.844 2.82 7.4866 3.839 7.4866 4.889C7.4866 5.747 7.7253 6.588 8.1761 7.318M15.5 16L12.5 19H16.5L13.5 22");
 }
 
+.mkif9xbqq {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M3.7192 12.904C2.6137 11.704 2 10.132 2 8.5C2 4.91 4.9101 2 8.5 2C7.844 2.82 7.4866 3.839 7.4866 4.889C7.4866 5.747 7.7253 6.588 8.1761 7.318L8.8327 7.8419L4.3758 13.4279Z");
+  stroke: none;
+}
+
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
@@ -26,7 +33,7 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="d_rx15b9h"/><path class="jl-9he-7m"/></g>`,
+</style><g class="nrj6p8qat"><path class="mkif9xbqq"/><path class="d_rx15b9h"/><path class="jl-9he-7m"/></g>`,
 		"fallback": "keyline-icons:cloud-moon-lightning-two-tone",
 	});
 }

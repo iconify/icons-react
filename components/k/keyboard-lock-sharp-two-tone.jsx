@@ -21,13 +21,20 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
+.pgi3om03s {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M15 15H22V20H15V15Z");
+  stroke: none;
+}
+
 .zfkxj3qxu {
   fill: currentColor;
   fill-rule: evenodd;
   d: path("M5 7H7V9H5V7ZM9 7H11V9H9V7ZM13 7H15V9H13V7ZM5 11H7V13H5V11ZM9 11H11V13H9V11Z");
   stroke: none;
 }
-</style><g class="gp_8x1bzb"><path class="a-vre4c1x"/><path clip-rule="evenodd" class="zfkxj3qxu"/></g>`,
+</style><g class="gp_8x1bzb"><path class="pgi3om03s"/><path class="a-vre4c1x"/><path clip-rule="evenodd" class="zfkxj3qxu"/></g>`,
 		"fallback": "keyline-icons:keyboard-lock-sharp-two-tone",
 	});
 }

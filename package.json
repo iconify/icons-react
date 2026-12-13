@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon",
   "type": "module",
-  "version": "1.0.34",
+  "version": "1.0.35",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -841,6 +841,14 @@
     "./css3-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/css3-wordmark.jsx"
+    },
+    "./cubase": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cubase.jsx"
+    },
+    "./cubase-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cubase-wordmark.jsx"
     },
     "./cursor": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2018,6 +2026,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jekyll-wordmark.jsx"
     },
+    "./jellyfin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jellyfin.jsx"
+    },
+    "./jellyfin-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jellyfin-wordmark.jsx"
+    },
     "./jenkins": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jenkins.jsx"
@@ -2542,6 +2558,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/microsoftsqlserver-wordmark.jsx"
     },
+    "./mikrotik": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mikrotik.jsx"
+    },
+    "./mikrotik-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mikrotik-wordmark.jsx"
+    },
     "./minitab": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/minitab.jsx"
@@ -3010,6 +3034,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/oracle-wordmark.jsx"
     },
+    "./oraclecloudintegrator": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/oraclecloudintegrator.jsx"
+    },
     "./ory": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/ory.jsx"
@@ -3121,6 +3149,14 @@
     "./pixijs-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pixijs-wordmark.jsx"
+    },
+    "./plausible": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/plausible.jsx"
+    },
+    "./plausible-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/plausible-wordmark.jsx"
     },
     "./playwright": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3886,6 +3922,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sonarqubecloud-wordmark.jsx"
     },
+    "./sonarqubecommunitybuild": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sonarqubecommunitybuild.jsx"
+    },
+    "./sonarqubecommunitybuild-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sonarqubecommunitybuild-wordmark.jsx"
+    },
+    "./sonarqubeforide": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sonarqubeforide.jsx"
+    },
+    "./sonarqubeforide-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sonarqubeforide-wordmark.jsx"
+    },
     "./sourceengine": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sourceengine.jsx"
@@ -4006,6 +4058,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/stata-wordmark.jsx"
     },
+    "./statamic": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/statamic.jsx"
+    },
+    "./statamic-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/statamic-wordmark.jsx"
+    },
     "./statuspage": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/statuspage.jsx"
@@ -4109,6 +4169,14 @@
     "./svelte-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/svelte-wordmark.jsx"
+    },
+    "./svg": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/svg.jsx"
+    },
+    "./svg-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/svg-wordmark.jsx"
     },
     "./svgo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4797,6 +4865,14 @@
     "./xampp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/x/xampp.jsx"
+    },
+    "./xarray": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/x/xarray.jsx"
+    },
+    "./xarray-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/x/xarray-wordmark.jsx"
     },
     "./xcode": {
       "types": "./types/hqrkovbr.d.ts",

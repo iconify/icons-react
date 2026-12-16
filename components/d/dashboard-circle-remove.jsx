@@ -1,8 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/j/jx0p4fbya.css';
-import '../../css/c/cwobmmbvu.css';
-import '../../css/e/e90-k_qvj.css';
+import '../../css/m/ml1bmbb3h.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="jx0p4fbya"><path class="cwobmmbvu"/><path class="e90-k_qvj"/></g>`,
+		"content": `<path class="ml1bmbb3h"/>`,
 		"fallback": "hugeicons:dashboard-circle-remove",
 	});
 }

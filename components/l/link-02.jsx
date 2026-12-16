@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/m5-cm9x3a.css';
+import '../../css/h/hlxxpwbjf.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="m5-cm9x3a"/>`,
+		"content": `<path class="hlxxpwbjf"/>`,
 		"fallback": "hugeicons:link-02",
 	});
 }

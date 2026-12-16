@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/j/jx0p4fbya.css';
-import '../../css/p/poft66hgr.css';
+import '../../css/i/i1pfy69wc.css';
 import '../../css/p/p-r-ng-lg.css';
-import '../../css/g/gz_3a5b5x.css';
+import '../../css/d/dutifs6nw.css';
 import '../../css/z/z544yj0jp.css';
 
 const viewBox = {"width":24,"height":24};
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="jx0p4fbya"><rect transform="matrix(0 -1 -1 0 21 22)" class="poft66hgr"/><path class="p-r-ng-lg"/><path class="gz_3a5b5x"/><path class="z544yj0jp"/></g>`,
+		"content": `<g class="jx0p4fbya"><path class="i1pfy69wc"/><path class="p-r-ng-lg"/><path class="dutifs6nw"/><path class="z544yj0jp"/></g>`,
 		"fallback": "hugeicons:x-ray",
 	});
 }

@@ -1,8 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/h/hntgybcog.css';
-import '../../css/o/o_mtbsbkj.css';
-import '../../css/q/qnbygmbln.css';
+import '../../css/u/upcvlui1k.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="hntgybcog"><path clip-rule="evenodd" class="o_mtbsbkj"/><path class="qnbygmbln"/></g>`,
+		"content": `<path class="upcvlui1k"/>`,
 		"fallback": "hugeicons:plane-landing",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/o/o332-_lfk.css';
+import '../../css/b/bf4icqf2c.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="o332-_lfk"/>`,
+		"content": `<path class="bf4icqf2c"/>`,
 		"fallback": "hugeicons:decimals-arrow-right",
 	});
 }

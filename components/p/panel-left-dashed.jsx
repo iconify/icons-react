@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/o/otbfd4iee.css';
+import '../../css/w/wwdfb5xwk.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="otbfd4iee"/>`,
+		"content": `<path class="wwdfb5xwk"/>`,
 		"fallback": "hugeicons:panel-left-dashed",
 	});
 }

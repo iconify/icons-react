@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/e0d8nnbxp.css';
+import '../../css/n/nrrz7bb5j.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="e0d8nnbxp"/>`,
+		"content": `<path class="nrrz7bb5j"/>`,
 		"fallback": "hugeicons:comment-remove-02",
 	});
 }

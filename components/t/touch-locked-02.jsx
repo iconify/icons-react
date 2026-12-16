@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/f/ft5dv1b6b.css';
-import '../../css/k/kuhijdwnq.css';
-import '../../css/q/qxaconbsk.css';
+import '../../css/j/jx0p4fbya.css';
+import '../../css/c/c_fv5d2kk.css';
+import '../../css/p/pg1i_usvg.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="kuhijdwnq"/><path class="qxaconbsk"/></g>`,
+		"content": `<g class="jx0p4fbya"><path class="c_fv5d2kk"/><path class="pg1i_usvg"/></g>`,
 		"fallback": "hugeicons:touch-locked-02",
 	});
 }

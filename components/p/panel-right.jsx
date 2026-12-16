@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d3sjgcc9d.css';
+import '../../css/n/naijyp_2j.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="d3sjgcc9d"/>`,
+		"content": `<path class="naijyp_2j"/>`,
 		"fallback": "hugeicons:panel-right",
 	});
 }

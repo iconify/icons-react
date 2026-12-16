@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/k/kv9a28bxj.css';
+import '../../css/o/or19hix0o.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="kv9a28bxj"/>`,
+		"content": `<path class="or19hix0o"/>`,
 		"fallback": "hugeicons:worm",
 	});
 }

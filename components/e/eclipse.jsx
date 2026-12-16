@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/muu7-ibcm.css';
+import '../../css/h/hntgybcog.css';
+import '../../css/f/fohz--jxx.css';
+import '../../css/s/s4sbqyblw.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="muu7-ibcm"/>`,
+		"content": `<g class="hntgybcog"><circle class="fohz--jxx"/><path class="s4sbqyblw"/></g>`,
 		"fallback": "hugeicons:eclipse",
 	});
 }

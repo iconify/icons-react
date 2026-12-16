@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/b5_s5-uqn.css';
+import '../../css/u/u1ehsabln.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="b5_s5-uqn"/>`,
+		"content": `<path class="u1ehsabln"/>`,
 		"fallback": "hugeicons:dashboard-square-02",
 	});
 }

@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/ddvgu8bvv.css';
-import '../../css/r/rttu3wbcx.css';
-import '../../css/o/os6-oj5lh.css';
-import '../../css/i/irg7-9mxx.css';
+import '../../css/h/hntgybcog.css';
+import '../../css/w/wo2mc-qtj.css';
+import '../../css/c/cjlvoybai.css';
+import '../../css/z/z-ue6ubak.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ddvgu8bvv"><path class="rttu3wbcx"/><path class="os6-oj5lh"/><path class="irg7-9mxx"/></g>`,
+		"content": `<g class="hntgybcog"><path class="wo2mc-qtj"/><path class="cjlvoybai"/><path class="z-ue6ubak"/></g>`,
 		"fallback": "hugeicons:mail-lock-01",
 	});
 }

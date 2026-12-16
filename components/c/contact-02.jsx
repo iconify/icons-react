@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/j/jx0p4fbya.css';
-import '../../css/v/vzmo0wbuc.css';
-import '../../css/c/cene_fbuj.css';
-import '../../css/j/j9d1q1wok.css';
+import '../../css/j/jzc90qbcb.css';
+import '../../css/o/o4wyljb_a.css';
+import '../../css/z/zzl9ite2s.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="jx0p4fbya"><path class="vzmo0wbuc"/><path class="cene_fbuj"/><path class="j9d1q1wok"/></g>`,
+		"content": `<g class="jx0p4fbya"><path class="jzc90qbcb"/><path class="o4wyljb_a"/><path class="zzl9ite2s"/></g>`,
 		"fallback": "hugeicons:contact-02",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/z/z13w5zg4c.css';
+import '../../css/h/hgj9bpbaj.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="z13w5zg4c"/>`,
+		"content": `<path class="hgj9bpbaj"/>`,
 		"fallback": "hugeicons:dashboard-circle-add",
 	});
 }

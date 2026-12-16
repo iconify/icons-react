@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/k/k44ryia2k.css';
+import '../../css/w/wj41i2poh.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="k44ryia2k"/>`,
+		"content": `<path class="wj41i2poh"/>`,
 		"fallback": "hugeicons:3d-printer",
 	});
 }

@@ -1,10 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/f/ft5dv1b6b.css';
-import '../../css/x/x33_jggdd.css';
-import '../../css/o/oyv5vuy7b.css';
-import '../../css/i/ikhka-bqf.css';
-import '../../css/d/dt76iff7e.css';
+import '../../css/h/hntgybcog.css';
+import '../../css/t/trl6e2b2d.css';
+import '../../css/c/casbshb-u.css';
+import '../../css/r/rmywdhy2q.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="x33_jggdd"/><path class="oyv5vuy7b"/><path class="ikhka-bqf"/><path class="dt76iff7e"/></g>`,
+		"content": `<g class="hntgybcog"><path class="trl6e2b2d"/><path class="casbshb-u"/><path class="rmywdhy2q"/></g>`,
 		"fallback": "hugeicons:credit-card-validation",
 	});
 }

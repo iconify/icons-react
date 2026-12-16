@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/s/skc7v0blp.css';
+import '../../css/t/tiw44op1q.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="skc7v0blp"/>`,
+		"content": `<path class="tiw44op1q"/>`,
 		"fallback": "hugeicons:view-sidebar-right",
 	});
 }

@@ -2,7 +2,7 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/ddvgu8bvv.css';
 import '../../css/a/a48zonvkd.css';
-import '../../css/f/fito8g2ad.css';
+import '../../css/d/djev-gpnl.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ddvgu8bvv"><path class="a48zonvkd"/><path class="fito8g2ad"/></g>`,
+		"content": `<g class="ddvgu8bvv"><path class="a48zonvkd"/><path class="djev-gpnl"/></g>`,
 		"fallback": "hugeicons:grid2x2-plus",
 	});
 }

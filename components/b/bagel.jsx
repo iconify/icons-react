@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/q/qib8-s6ft.css';
+import '../../css/v/vehwf_nyc.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="qib8-s6ft"/>`,
+		"content": `<path class="vehwf_nyc"/>`,
 		"fallback": "pinhead:bagel",
 	});
 }

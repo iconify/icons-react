@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/c/cyc6aqbed.css';
+import '../../css/e/e6cfsh4cn.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="cyc6aqbed"/>`,
+		"content": `<path class="e6cfsh4cn"/>`,
 		"fallback": "pinhead:palette-with-quarter-note",
 	});
 }

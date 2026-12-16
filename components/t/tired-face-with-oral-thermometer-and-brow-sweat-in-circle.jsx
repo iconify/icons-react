@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/p/p7ndmlpoh.css';
+import '../../css/q/qyag2pcjl.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="p7ndmlpoh"/>`,
+		"content": `<path class="qyag2pcjl"/>`,
 		"fallback": "pinhead:tired-face-with-oral-thermometer-and-brow-sweat-in-circle",
 	});
 }

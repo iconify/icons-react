@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/milj044hn.css';
+import '../../css/l/lidtm5bjt.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="milj044hn"/>`,
+		"content": `<path class="lidtm5bjt"/>`,
 		"fallback": "pinhead:peace-sign",
 	});
 }

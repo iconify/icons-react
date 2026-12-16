@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/w/wdb2gpbvj.css';
+import '../../css/z/ztwxz2bas.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="wdb2gpbvj"/>`,
+		"content": `<path class="ztwxz2bas"/>`,
 		"fallback": "pinhead:smiling-face-with-eyeglasses-in-circle-outline",
 	});
 }

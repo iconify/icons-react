@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/t/tk9-heb8s.css';
+import '../../css/d/d2r5wi0py.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="tk9-heb8s"/>`,
+		"content": `<path class="d2r5wi0py"/>`,
 		"fallback": "pinhead:target",
 	});
 }

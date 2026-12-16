@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/r/r_pecsbnu.css';
+import '../../css/q/qto8wwrwa.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="r_pecsbnu"/>`,
+		"content": `<path class="qto8wwrwa"/>`,
 		"fallback": "pinhead:nervous-face-in-circle-outline",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/xaurnylhv.css';
+import '../../css/n/nxf7ol1-y.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="xaurnylhv"/>`,
+		"content": `<path class="nxf7ol1-y"/>`,
 		"fallback": "pinhead:vinyl-record",
 	});
 }

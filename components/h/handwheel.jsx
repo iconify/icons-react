@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/q/qxcj_78hx.css';
+import '../../css/p/p54v12bco.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="qxcj_78hx"/>`,
+		"content": `<path class="p54v12bco"/>`,
 		"fallback": "pinhead:handwheel",
 	});
 }

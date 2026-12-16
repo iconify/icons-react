@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/i/i4p_t1bdl.css';
+import '../../css/s/szuwiizzu.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="i4p_t1bdl"/>`,
+		"content": `<path class="szuwiizzu"/>`,
 		"fallback": "pinhead:coughing-face-in-circle",
 	});
 }

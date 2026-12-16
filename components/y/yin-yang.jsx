@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/k/k8htv1bid.css';
+import '../../css/p/pvur016yx.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="k8htv1bid"/>`,
+		"content": `<path class="pvur016yx"/>`,
 		"fallback": "pinhead:yin-yang",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/l/la31dzc5o.css';
+import '../../css/m/m7od_cb6l.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="la31dzc5o"/>`,
+		"content": `<path class="m7od_cb6l"/>`,
 		"fallback": "pinhead:coughing-face-with-spittle-in-circle",
 	});
 }

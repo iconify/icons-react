@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/r/r3368wbsw.css';
+import '../../css/k/k32biibmx.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="r3368wbsw"/>`,
+		"content": `<path class="k32biibmx"/>`,
 		"fallback": "pinhead:frowning-face-with-head-bandage-in-circle",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/g/gyvic_bhl.css';
+import '../../css/n/nz3obpq_e.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="gyvic_bhl"/>`,
+		"content": `<path class="nz3obpq_e"/>`,
 		"fallback": "pinhead:tired-face-with-z-in-circle",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/y/yuuh15blj.css';
+import '../../css/p/p_hqy8b-a.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="yuuh15blj"/>`,
+		"content": `<path class="p_hqy8b-a"/>`,
 		"fallback": "pinhead:smiling-face-with-eyeglasses-in-circle",
 	});
 }

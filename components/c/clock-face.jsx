@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/q/qdtm8jb-y.css';
+import '../../css/k/kbmq0kbgj.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="qdtm8jb-y"/>`,
+		"content": `<path class="kbmq0kbgj"/>`,
 		"fallback": "pinhead:clock-face",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/mnppzgb9o.css';
+import '../../css/p/ppc96k5yb.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="mnppzgb9o"/>`,
+		"content": `<path class="ppc96k5yb"/>`,
 		"fallback": "pinhead:frowning-face-with-head-bandage-in-circle-outline",
 	});
 }

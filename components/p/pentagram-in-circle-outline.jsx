@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/m2nzhhb7j.css';
+import '../../css/k/ktng84buq.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="m2nzhhb7j"/>`,
+		"content": `<path class="ktng84buq"/>`,
 		"fallback": "pinhead:pentagram-in-circle-outline",
 	});
 }

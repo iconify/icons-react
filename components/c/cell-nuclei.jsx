@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/i/i6oz_hz0v.css';
+import '../../css/b/bkwiiubbi.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="i6oz_hz0v"/>`,
+		"content": `<path class="bkwiiubbi"/>`,
 		"fallback": "pinhead:cell-nuclei",
 	});
 }

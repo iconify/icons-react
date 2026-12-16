@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/h/h1wohmrfu.css';
+import '../../css/w/whiy_7dxn.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="h1wohmrfu"/>`,
+		"content": `<path class="whiy_7dxn"/>`,
 		"fallback": "pinhead:car-wheel-with-tire",
 	});
 }

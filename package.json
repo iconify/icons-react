@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/pinhead",
   "type": "module",
-  "version": "1.0.48",
+  "version": "1.0.49",
   "homepage": "https://icon-sets.iconify.design/pinhead/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC0-1.0",
@@ -2873,6 +2873,10 @@
     "./compass-rose": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/compass-rose.jsx"
+    },
+    "./compass-rose-in-circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/compass-rose-in-circle.jsx"
     },
     "./compass-rose-in-circle-outline": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6846,6 +6850,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pennsylvania-with-capital-star.jsx"
     },
+    "./pentagram": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pentagram.jsx"
+    },
+    "./pentagram-in-circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pentagram-in-circle.jsx"
+    },
     "./pentagram-in-circle-outline": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pentagram-in-circle-outline.jsx"
@@ -8242,10 +8254,6 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pixel-circle-with-dot.jsx"
     },
-    "./pixel-circle-with-star": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/p/pixel-circle-with-star.jsx"
-    },
     "./pixel-classical-building": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pixel-classical-building.jsx"
@@ -8377,6 +8385,10 @@
     "./pixel-star": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pixel-star.jsx"
+    },
+    "./pixel-star-in-circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-star-in-circle.jsx"
     },
     "./pixel-taxi": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10086,6 +10098,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/star-and-crescent-on-square.jsx"
     },
+    "./star-in-circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/star-in-circle.jsx"
+    },
+    "./star-in-circle-outline": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/star-in-circle-outline.jsx"
+    },
     "./star-of-david": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/star-of-david.jsx"
@@ -11230,9 +11250,9 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tube.jsx"
     },
-    "./tube-and-toothbrush": {
+    "./tube-beside-toothbrush": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/t/tube-and-toothbrush.jsx"
+      "default": "./components/t/tube-beside-toothbrush.jsx"
     },
     "./tulip": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13130,6 +13150,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pixel-canoe-on-water.jsx"
     },
+    "./pixel-circle-with-star": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixel-circle-with-star.jsx"
+    },
     "./pixel-fork-and-knife": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pixel-fork-and-knife.jsx"
@@ -13529,6 +13553,10 @@
     "./triangles-up-down-in-rectangle-outline": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/triangles-up-down-in-rectangle-outline.jsx"
+    },
+    "./tube-and-toothbrush": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tube-and-toothbrush.jsx"
     },
     "./twelve": {
       "types": "./types/hqrkovbr.d.ts",

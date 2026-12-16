@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/c/cx-ngb3xz.css';
+import '../../css/f/fcqkhubco.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="cx-ngb3xz"/>`,
+		"content": `<path class="fcqkhubco"/>`,
 		"fallback": "pinhead:coughing-face-with-phlegm-in-circle",
 	});
 }

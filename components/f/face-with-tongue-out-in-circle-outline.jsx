@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/q/qip7rlb8a.css';
+import '../../css/y/yy-pfwi4m.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="qip7rlb8a"/>`,
+		"content": `<path class="yy-pfwi4m"/>`,
 		"fallback": "pinhead:face-with-tongue-out-in-circle-outline",
 	});
 }

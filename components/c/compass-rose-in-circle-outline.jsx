@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/s/soayfe2qc.css';
+import '../../css/u/uu3r9fbhe.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="soayfe2qc"/>`,
+		"content": `<path class="uu3r9fbhe"/>`,
 		"fallback": "pinhead:compass-rose-in-circle-outline",
 	});
 }

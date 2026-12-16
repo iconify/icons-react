@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/l/lich9zb3k.css';
+import '../../css/p/pat-5abko.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="lich9zb3k"/>`,
+		"content": `<path class="pat-5abko"/>`,
 		"fallback": "pinhead:smiling-face-in-circle-outline",
 	});
 }

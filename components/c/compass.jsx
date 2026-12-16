@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/h/h4g-ks7by.css';
+import '../../css/e/enrbgyy1c.css';
 
 const viewBox = {"width":15,"height":15};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="h4g-ks7by"/>`,
+		"content": `<path class="enrbgyy1c"/>`,
 		"fallback": "pinhead:compass",
 	});
 }

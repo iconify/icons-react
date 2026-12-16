@@ -1,0 +1,7 @@
+.aeb21_0ti {
+  stroke: var(--svg-color--c8203a, #c8203a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M19.3 6.4h1.6l1-.9m-1 .9l1 .9");
+}

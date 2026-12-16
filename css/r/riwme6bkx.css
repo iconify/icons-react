@@ -1,0 +1,7 @@
+.riwme6bkx {
+  stroke: var(--svg-color--1f6e46, #1f6e46);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M6.5 6q.25-2.25 2.25-3.75");
+}

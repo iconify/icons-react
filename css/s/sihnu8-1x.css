@@ -1,0 +1,6 @@
+.sihnu8-1x {
+  stroke: var(--svg-color--c9daec, #c9daec);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M9 19.6h.01m2.39-.2h.01m2.39.3h.01");
+}

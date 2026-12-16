@@ -1,0 +1,7 @@
+.cg4i-gg9z {
+  stroke: var(--svg-color--1f6e46, #1f6e46);
+  stroke-dasharray: 1.6 1.6;
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8.1 17.2c2.9-2 1.5-5.4 4.3-5.8c2.2-.3 3.2 1.6 4.6 2.2");
+}

@@ -1,0 +1,8 @@
+.ra_ftulud {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M16.3 7.6V11m1.2-3.15v2.9");
+}

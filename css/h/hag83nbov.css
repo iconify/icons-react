@@ -1,0 +1,6 @@
+.hag83nbov {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m18.8 13.43l.78-.78l1.77 1.77l-.78.78Zm-5.9 7.67l1.17-2.93l1.76 1.76Z");
+}

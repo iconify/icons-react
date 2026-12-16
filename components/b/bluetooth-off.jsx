@@ -5,13 +5,11 @@ import '../../css/p/p5_fqnb0s.css';
 import '../../css/s/stui2mbih.css';
 import '../../css/z/z4y60jbap.css';
 import '../../css/k/k4z5qfbck.css';
-import '../../css/v/vc--wpv5i.css';
-import '../../css/a/ackqa5buo.css';
-import '../../css/u/ua2aq9f3f.css';
-import '../../css/g/g770-fb5y.css';
-import '../../css/r/r8lljdb-g.css';
-import '../../css/g/gsp38gb7r.css';
-import '../../css/y/y9ze4yjhq.css';
+import '../../css/l/l8_r5-nsm.css';
+import '../../css/r/rtj4murfm.css';
+import '../../css/j/j3am_9s0k.css';
+import '../../css/m/mt1dqn_yh.css';
+import '../../css/u/uz81oqbot.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -22,7 +20,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGZfihhbQF" x1="2" x2="13" y1="2" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" class="p5_fqnb0s"/><stop offset=".42" class="stui2mbih"/><stop offset=".58" class="z4y60jbap"/><stop offset="1" class="k4z5qfbck"/></linearGradient><linearGradient id="SVGZju2gv5P" x1="0" x2="0" y1=".63" y2="9.31" gradientUnits="userSpaceOnUse"><stop offset=".25" class="vc--wpv5i"/><stop offset="1" class="ackqa5buo"/></linearGradient></defs><path class="ua2aq9f3f"/><path class="g770-fb5y wm-s"/><path fill="url(#SVGZfihhbQF)" class="r8lljdb-g wm-shine"/><path class="gsp38gb7r wm-deco"/><path fill="url(#SVGZju2gv5P)" class="wm-deco y9ze4yjhq"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVG3qUP0Vbs" x1="3" x2="13" y1="3" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" class="p5_fqnb0s"/><stop offset=".42" class="stui2mbih"/><stop offset=".58" class="z4y60jbap"/><stop offset="1" class="k4z5qfbck"/></linearGradient></defs><path class="l8_r5-nsm wm-k"/><path fill="url(#SVG3qUP0Vbs)" class="rtj4murfm wm-shine"/><path class="j3am_9s0k wm-s"/><path fill="url(#SVG3qUP0Vbs)" class="mt1dqn_yh wm-s"/><path class="uz81oqbot wm-deco"/></g>`,
 		"fallback": "withicons-christmas:bluetooth-off",
 	});
 }

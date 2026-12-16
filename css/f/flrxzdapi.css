@@ -1,0 +1,7 @@
+.flrxzdapi {
+  fill: var(--svg-color--e2a93b, #e2a93b);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M7.49 6.3h9.02a4.6 4.6 0 0 1 0 1.8H7.49a4.6 4.6 0 0 1 0-1.8Z");
+}

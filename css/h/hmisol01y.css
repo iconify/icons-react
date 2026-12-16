@@ -1,0 +1,6 @@
+.hmisol01y {
+  fill: var(--svg-color--c8203a, #c8203a);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-width: var(--svg-stroke-width--0-28px, 0.28px);
+  d: path("M10.75 3.28a.47.47 0 1 0 .94 0a.47.47 0 1 0-.93 0zm.77 0a.47.47 0 1 0 .94 0a.47.47 0 1 0-.93 0zm-.39-.6a.47.47 0 1 0 .94 0a.47.47 0 1 0-.93 0z");
+}

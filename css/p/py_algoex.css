@@ -1,0 +1,7 @@
+.py_algoex {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M13.2 7.6v2.8m1.4-2.8v2.8");
+}

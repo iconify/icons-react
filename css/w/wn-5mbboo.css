@@ -1,0 +1,7 @@
+.wn-5mbboo {
+  stroke: var(--svg-color--e2a93b, #e2a93b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M18.6 5.6v12.8");
+}

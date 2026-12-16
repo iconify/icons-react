@@ -1,0 +1,7 @@
+.pgjcy2cso {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--3-8px, 3.8px);
+  d: path("M5.71 13.31a8.9 8.9 0 0 1 12.58 0M2.67 10.27a13.2 13.2 0 0 1 18.66 0");
+}

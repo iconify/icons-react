@@ -1,0 +1,7 @@
+.m_12806-f {
+  fill: var(--svg-color--1f6e46, #1f6e46);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M2.25 14.75h1.5l-.25 2h-1Z");
+}

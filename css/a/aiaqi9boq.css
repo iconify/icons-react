@@ -1,0 +1,7 @@
+.aiaqi9boq {
+  fill: var(--svg-color--e2a93b, #e2a93b);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M10.1 1.25h3.8a.6.6 0 0 1 .6.6v.3a.6.6 0 0 1-.6.6h-3.8a.6.6 0 0 1-.6-.6v-.3a.6.6 0 0 1 .6-.6Z");
+}

@@ -7,16 +7,15 @@ import '../../css/z/z4y60jbap.css';
 import '../../css/k/k4z5qfbck.css';
 import '../../css/v/vc--wpv5i.css';
 import '../../css/a/ackqa5buo.css';
-import '../../css/l/lxuv_3boz.css';
-import '../../css/l/lfcwlkilg.css';
-import '../../css/q/qg9zmh-bs.css';
-import '../../css/m/mnls8pyjx.css';
-import '../../css/q/qwu874p_a.css';
-import '../../css/g/g3pmzzb_h.css';
-import '../../css/q/qv0fzlbml.css';
-import '../../css/h/h-gibi2oa.css';
-import '../../css/b/bh3svbocv.css';
-import '../../css/x/xalodbclr.css';
+import '../../css/j/jod6yzb4h.css';
+import '../../css/c/cd67xxbzj.css';
+import '../../css/l/le08t8vbu.css';
+import '../../css/m/mptippb0q.css';
+import '../../css/y/ycgohy4vl.css';
+import '../../css/v/vrsm1kb5c.css';
+import '../../css/m/m770y0u1s.css';
+import '../../css/i/ibi3hpv8e.css';
+import '../../css/r/reuqj9bre.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -27,7 +26,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGylRj0dIm" x1="1.5" x2="13.05" y1="2.5" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" class="p5_fqnb0s"/><stop offset=".42" class="stui2mbih"/><stop offset=".58" class="z4y60jbap"/><stop offset="1" class="k4z5qfbck"/></linearGradient><linearGradient id="SVGWEIEm4rV" x1="0" x2="0" y1=".91" y2="4.51" gradientUnits="userSpaceOnUse"><stop offset=".25" class="vc--wpv5i"/><stop offset="1" class="ackqa5buo"/></linearGradient></defs><path class="lxuv_3boz"/><path class="lfcwlkilg wm-a"/><path class="qg9zmh-bs wm-a"/><path fill="url(#SVGylRj0dIm)" class="mnls8pyjx wm-shine"/><path class="qwu874p_a wm-deco"/><path fill="url(#SVGWEIEm4rV)" class="g3pmzzb_h wm-deco"/><path class="qv0fzlbml wm-deco"/><path class="h-gibi2oa wm-deco"/><path class="bh3svbocv wm-deco"/><path class="wm-deco xalodbclr"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGdT0OJdYX" x1="2.5" x2="10" y1="3.5" y2="14" gradientUnits="userSpaceOnUse"><stop offset="0" class="p5_fqnb0s"/><stop offset=".42" class="stui2mbih"/><stop offset=".58" class="z4y60jbap"/><stop offset="1" class="k4z5qfbck"/></linearGradient><linearGradient id="SVGnjlN0cdL" x1="0" x2="0" y1="2" y2="4.4" gradientUnits="userSpaceOnUse"><stop offset=".25" class="vc--wpv5i"/><stop offset="1" class="ackqa5buo"/></linearGradient></defs><path class="jod6yzb4h wm-k"/><path class="cd67xxbzj wm-k"/><path class="le08t8vbu wm-k"/><path fill="url(#SVGdT0OJdYX)" class="mptippb0q wm-shine"/><path class="wm-a ycgohy4vl"/><path class="vrsm1kb5c wm-a"/><path class="m770y0u1s wm-deco"/><path fill="url(#SVGnjlN0cdL)" class="ibi3hpv8e wm-deco"/><path class="reuqj9bre wm-deco"/></g>`,
 		"fallback": "withicons-christmas:air-vent",
 	});
 }

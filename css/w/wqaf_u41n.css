@@ -1,0 +1,7 @@
+.wqaf_u41n {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-7px, 3.7px);
+  d: path("M11.25 6H18v6.75M18 6L6 18m0-6.75V18h6.75");
+}

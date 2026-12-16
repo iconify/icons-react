@@ -1,0 +1,6 @@
+.jax-a26vr {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M7.25 16.25h10.5q.75 0 .75.75v3.75q0 .75-.75.75h-10q-.75 0-.75-.75V17q0-.75.75-.75Z");
+}

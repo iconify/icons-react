@@ -1,0 +1,6 @@
+.envomybjj {
+  fill: var(--svg-color--c8203a, #c8203a);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M5 15.75a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0z");
+}

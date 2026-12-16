@@ -1,0 +1,7 @@
+.tlcv1ob7b {
+  fill: var(--svg-color--f4c24d, #f4c24d);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-28px, 0.28px);
+  d: path("M12.75 1.45Q13.09 2.66 14.3 3q-1.21.34-1.55 1.55Q12.41 3.34 11.2 3q1.21-.34 1.55-1.55z");
+}

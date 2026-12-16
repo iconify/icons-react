@@ -1,0 +1,7 @@
+.eif4rojvi {
+  fill: var(--svg-color--e2a93b, #e2a93b);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M9.25 3h1.5a.75.75 0 0 1 .75.75v2a.75.75 0 0 1-.75.75h-1.5a.75.75 0 0 1-.75-.75v-2A.75.75 0 0 1 9.25 3Z");
+}

@@ -1,0 +1,7 @@
+.sijkc-bdu {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m12.2 2.8l-.9 9.8");
+}

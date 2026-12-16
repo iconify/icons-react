@@ -1,0 +1,7 @@
+.mebueobxk {
+  fill: var(--svg-color--fff5e6, #fff5e6);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M5.9 15.6q.1-1.2 1.3-1.2h2.4q1 0 1 1v2.4q0 1-1 1H6.4q-1.1 0-1-1Zm7.5-.2q0-1 1-1h2.4q1.2 0 1.3 1.2l.5 2.2q.1 1-1 1h-3.2q-1 0-1-1Z");
+}

@@ -1,0 +1,7 @@
+.rk4hipbwt {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("m11.4 8.6l-1.8 2.8l-1.5 1.9");
+}

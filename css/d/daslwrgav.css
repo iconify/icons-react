@@ -1,0 +1,5 @@
+.daslwrgav {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M7 18.25h11.5M7 19.45h11.5");
+}

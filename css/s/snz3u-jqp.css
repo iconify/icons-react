@@ -1,0 +1,7 @@
+.snz3u-jqp {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.75 11.75q-2 .5-1.75 3.25");
+}

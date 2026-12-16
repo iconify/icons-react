@@ -1,0 +1,7 @@
+.ggrtane6c {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("m14.2 14.6l2.6 3l2.8-.7");
+}

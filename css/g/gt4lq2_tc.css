@@ -1,0 +1,6 @@
+.gt4lq2_tc {
+  fill: var(--svg-color--e2a93b, #e2a93b);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M5.95 13.4a.8.8 0 1 0 1.6 0a.8.8 0 1 0-1.6 0z");
+}

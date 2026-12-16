@@ -1,0 +1,7 @@
+.f5hrr-blj {
+  stroke: var(--svg-color--c8203a, #c8203a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.75 11.75q-2 .5-1.75 3.25");
+}

@@ -1,0 +1,7 @@
+.azviw-t2g {
+  stroke: var(--svg-color--e2a93b, #e2a93b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m1.75 5.6l20.5-3.2");
+}

@@ -1,0 +1,7 @@
+.f1k603krq {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M6.35 6.5a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0");
+}

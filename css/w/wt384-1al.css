@@ -1,0 +1,7 @@
+.wt384-1al {
+  stroke: var(--svg-color--1f6e46, #1f6e46);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M8 11.2h6.2l1 6.6");
+}

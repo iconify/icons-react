@@ -1,0 +1,7 @@
+.v3j43jbhq {
+  fill: var(--svg-color--c8203a, #c8203a);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("M12 12V2.2c3.8 0 7 2.2 8 5.4c-2.8-.2-6 1.6-8 4.4Z");
+}

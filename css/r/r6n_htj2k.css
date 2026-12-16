@@ -1,0 +1,6 @@
+.r6n_htj2k {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M8.6 7.4v3.8m3.2-4.8v4.8M15 6.6v4.6");
+}

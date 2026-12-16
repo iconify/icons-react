@@ -1,0 +1,7 @@
+.m8d7pk2_x {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M19.6 15.1v3.6a1.35 1.35 0 0 1-2.7 0v-.8");
+}

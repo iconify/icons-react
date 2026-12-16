@@ -1,0 +1,7 @@
+.hpaoavhiz {
+  stroke: var(--svg-color--fff5e6, #fff5e6);
+  stroke-dasharray: 1.4 1.2;
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m5.4 18.6l2.8-2.8m7.6-7.6l2.8-2.8");
+}

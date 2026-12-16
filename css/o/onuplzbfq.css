@@ -1,0 +1,7 @@
+.onuplzbfq {
+  fill: var(--svg-color--c8203a, #c8203a);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M11.8 11.8H19V17h-6.4q-.8 0-.8-.8Z");
+}

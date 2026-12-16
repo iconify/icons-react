@@ -1,0 +1,7 @@
+.ric2ci6wc {
+  stroke: var(--svg-color--e2a93b, #e2a93b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("M3.2 20.8q1.26-2.68 2.67-4.98");
+}

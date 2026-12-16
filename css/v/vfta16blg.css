@@ -1,0 +1,8 @@
+.vfta16blg {
+  fill: var(--svg-color--fff5e6, #fff5e6);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m11.76 1.03l-.32.14l-.24.23l-.15.28L11 2v20l.08.4l.2.29l.32.23l.4.08l.4-.08l.29-.2l.23-.32l.08-.32V2l-.03-.24l-.09-.23l-.28-.33l-.44-.19z");
+}

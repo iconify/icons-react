@@ -1,0 +1,6 @@
+.xxbf36bay {
+  stroke: var(--svg-color--c8203a, #c8203a);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M9.2 13.4q1.4.8 1.4 2.2");
+}

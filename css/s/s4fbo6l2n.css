@@ -1,0 +1,7 @@
+.s4fbo6l2n {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M3.5 3.5v15a2 2 0 0 0 2 2h15");
+}

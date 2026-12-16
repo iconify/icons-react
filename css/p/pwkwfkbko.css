@@ -1,0 +1,7 @@
+.pwkwfkbko {
+  fill: var(--svg-color--e2a93b, #e2a93b);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M3.25 9a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0-3.5 0z");
+}

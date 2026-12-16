@@ -1,0 +1,7 @@
+.jdi68_qrl {
+  fill: var(--svg-color--c8203a, #c8203a);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M7.75 2.5h8.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 16.25 5h-8.5A1.25 1.25 0 0 1 6.5 3.75A1.25 1.25 0 0 1 7.75 2.5Z");
+}

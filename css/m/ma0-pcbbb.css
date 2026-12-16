@@ -1,0 +1,7 @@
+.ma0-pcbbb {
+  fill: var(--svg-color--f4c24d, #f4c24d);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-28px, 0.28px);
+  d: path("M4 2.6Q4.31 3.69 5.4 4Q4.31 4.31 4 5.4Q3.69 4.31 2.6 4Q3.69 3.69 4 2.6z");
+}

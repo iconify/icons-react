@@ -1,0 +1,6 @@
+.nvpms-bfe {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("m10.8 6.5l.24-.4l.24-.12l.24-.07l.24-.04l.24-.02l.24.01l.24.04l.24.06l.24.13l.24.41l-.24.28l-.24.12l-.24.07l-.24.04L12 7l-.24-.04l-.24-.07l-.24-.07l-.24-.09Z");
+}

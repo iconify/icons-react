@@ -1,0 +1,7 @@
+.fvtx9k96o {
+  fill: var(--svg-color--fff5e6, #fff5e6);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M10 11h1a1 1 0 0 1 1 1v2.5a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1V12a1 1 0 0 1 1-1Z");
+}

@@ -1,0 +1,6 @@
+.p-r008bam {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9.2 13.4q1.4.8 1.4 2.2");
+}

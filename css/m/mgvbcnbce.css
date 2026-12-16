@@ -1,0 +1,7 @@
+.mgvbcnbce {
+  fill: var(--svg-color--f4c24d, #f4c24d);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-28px, 0.28px);
+  d: path("M4.4 3.5Q4.73 4.67 5.9 5q-1.17.33-1.5 1.5Q4.07 5.33 2.9 5q1.17-.33 1.5-1.5z");
+}

@@ -1,0 +1,6 @@
+.vtexpxbuy {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
+  d: path("M14.25 6h6.25m-6.25 6h6.25m-6.25 6h6.25");
+}

@@ -1,0 +1,7 @@
+.kl5sadyfu {
+  fill: var(--svg-color--c8203a, #c8203a);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M4.6 9.4c4.8-1.7 10-1.7 14.8 0a2 5.2 0 0 1 0 10.4c-4.8 1.7-10 1.7-14.8 0a2 5.2 0 0 1 0-10.4Z");
+}

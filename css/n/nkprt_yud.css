@@ -1,0 +1,7 @@
+.nkprt_yud {
+  stroke: var(--svg-color--1f6e46, #1f6e46);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
+  d: path("m13.3 13.6l1.7 3.6l1.4 3.6");
+}

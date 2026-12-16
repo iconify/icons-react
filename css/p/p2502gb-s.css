@@ -1,0 +1,7 @@
+.p2502gb-s {
+  stroke: var(--svg-color--f4c24d, #f4c24d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m5.4 11.75l1.32-1.15l1.32 1.15l1.32-1.15l1.32 1.15L12 10.6l1.32 1.15l1.32-1.15l1.32 1.15l1.32-1.15l1.32 1.15");
+}

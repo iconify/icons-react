@@ -1,0 +1,6 @@
+.hq_h79wot {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M15.6 16.5h4.6m-4.8 1.9H20m-5.4 1.4l4 .2");
+}

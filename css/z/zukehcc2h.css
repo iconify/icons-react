@@ -1,0 +1,7 @@
+.zukehcc2h {
+  fill: var(--svg-color--e2a93b, #e2a93b);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M13.6 20.4c4 .2 7-2.4 7-6.2c0-2.6-1.6-4.2-2-6s.6-3.2 2-3c-.4-1.8-2.2-2.8-4-2.4c-2.2.6-3 3-2.4 5.4s2.2 3.8 2 6.2c-.2 2.2-1.6 3.6-3.6 4Z");
+}

@@ -1,0 +1,6 @@
+.v2uusysbr {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
+  d: path("M11.25 6H18v6.75M18 6L6 18m0-6.75V18h6.75");
+}

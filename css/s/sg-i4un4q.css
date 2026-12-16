@@ -1,0 +1,7 @@
+.sg-i4un4q {
+  fill: var(--svg-color--1f6e46, #1f6e46);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M10.6 7.3q-.85-.93-1.87-.42q.43 1.02 1.87.43zm0 0q.85-.93 1.87-.42q-.42 1.02-1.87.43z");
+}

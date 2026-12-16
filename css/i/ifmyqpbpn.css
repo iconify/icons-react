@@ -1,0 +1,6 @@
+.ifmyqpbpn {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("m15.05 12.5l.14-.41l.14-.13l.14-.08l.14-.04h.14l.14.02l.14.05l.14.08l.14.13l.14.38l-.14.25l-.14.1l-.14.07l-.14.05l-.14.03h-.14l-.14-.03l-.14-.06l-.14-.11Z");
+}

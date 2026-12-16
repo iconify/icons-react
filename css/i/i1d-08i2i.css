@@ -1,0 +1,7 @@
+.i1d-08i2i {
+  fill: var(--svg-color--c8203a, #c8203a);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M5.6 21.5V5.2a.6.6 0 0 1 .6-.6h8.6a.6.6 0 0 1 .6.6v16.3Z");
+}

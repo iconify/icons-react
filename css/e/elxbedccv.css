@@ -1,0 +1,7 @@
+.elxbedccv {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-6px, 3.6px);
+  d: path("M3.2 20.8q1.26-2.68 2.67-4.98");
+}

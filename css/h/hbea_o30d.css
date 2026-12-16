@@ -1,0 +1,7 @@
+.hbea_o30d {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("m14.3 8.6l2.8 1.6l2.7-1.4");
+}

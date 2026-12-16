@@ -1,0 +1,7 @@
+.l0ukpldqk {
+  fill: var(--svg-color--e2a93b, #e2a93b);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M10 21.25v-3.5a2 2 0 0 1 4 0v3.5Z");
+}

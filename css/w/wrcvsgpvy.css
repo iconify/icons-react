@@ -1,0 +1,7 @@
+.wrcvsgpvy {
+  stroke: var(--svg-color--c8203a, #c8203a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M10.9 7.6h3.7");
+}

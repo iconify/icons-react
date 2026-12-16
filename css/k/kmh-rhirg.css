@@ -1,0 +1,7 @@
+.kmh-rhirg {
+  fill: var(--svg-color--e2a93b, #e2a93b);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m18.9 14.3l-2.7 4.1h2l-.8 3.2l3-4.3h-2Z");
+}

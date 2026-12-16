@@ -1,0 +1,7 @@
+.eduh-z9bn {
+  stroke: var(--svg-color--fff5e6, #fff5e6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M10.7 14h3.8");
+}

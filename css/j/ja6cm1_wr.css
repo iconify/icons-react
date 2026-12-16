@@ -1,0 +1,7 @@
+.ja6cm1_wr {
+  stroke: var(--svg-color--c8203a, #c8203a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("m10.5 9.8l1.1 2.6");
+}

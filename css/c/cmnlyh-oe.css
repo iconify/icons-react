@@ -1,0 +1,6 @@
+.cmnlyh-oe {
+  stroke: var(--svg-color--c9daec, #c9daec);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m15.7 14.6l2.3-2.3");
+}

@@ -1,0 +1,7 @@
+.msuco4cux {
+  stroke: var(--svg-color--fff5e6, #fff5e6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M4.5 9.25q-.75-1 0-2t0-2M7 8.5q-.75-1 0-2t0-2");
+}

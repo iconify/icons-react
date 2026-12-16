@@ -1,0 +1,7 @@
+.kw9s_1bpi {
+  fill: var(--svg-color--e2a93b, #e2a93b);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m18.08 6.32l.29-1.83a1.35 1.35 0 1 1 1.54 1.54Z");
+}

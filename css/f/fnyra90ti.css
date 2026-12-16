@@ -1,0 +1,6 @@
+.fnyra90ti {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("m14.9 9.3l2.85-2.85l1 1l-2.85 2.85Zm1.65-3.95a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0-2.2 0zm2.2 2.2a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0-2.2 0z");
+}

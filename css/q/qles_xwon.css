@@ -1,0 +1,7 @@
+.qles_xwon {
+  fill: var(--svg-color--c8203a, #c8203a);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M10.05 19.7a1.95 1.95 0 1 0 3.9 0a1.95 1.95 0 1 0-3.9 0z");
+}

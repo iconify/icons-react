@@ -1,0 +1,7 @@
+.p3b378_xt {
+  stroke: var(--svg-color--fff5e6, #fff5e6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M12 2.3v14M5.1 8.8h13.8");
+}

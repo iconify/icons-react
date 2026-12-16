@@ -1,0 +1,7 @@
+.rxb-74bis {
+  fill: var(--svg-color--c8203a, #c8203a);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M3.4 4h.95a.9.9 0 0 1 .9.9v5.85h4.9V4.9a.9.9 0 0 1 .9-.9H12a.9.9 0 0 1 .9.9v14.45a.9.9 0 0 1-.9.9h-.95a.9.9 0 0 1-.9-.9v-5.9h-4.9v5.9a.9.9 0 0 1-.9.9H3.4a.9.9 0 0 1-.9-.9V4.9a.9.9 0 0 1 .9-.9Z");
+}

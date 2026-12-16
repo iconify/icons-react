@@ -1,0 +1,7 @@
+.uavggbzaf {
+  fill: var(--svg-color--c8203a, #c8203a);
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M2.6 21.4C5.1 11.1 11.1 5.1 21.4 2.6c-2.5 10.3-8.5 16.3-18.8 18.8Z");
+}

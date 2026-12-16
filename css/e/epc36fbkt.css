@@ -1,0 +1,7 @@
+.epc36fbkt {
+  stroke: var(--svg-color--3a0f17, #3a0f17);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M11.2 8.3L8.6 6.4L7.3 3");
+}

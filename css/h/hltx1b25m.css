@@ -1,0 +1,6 @@
+.hltx1b25m {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-25, 0.25);
+  fill-rule: evenodd;
+  d: path("M12.93 6.64 A4.43 4.43 0 1 0 21.79 6.64 A4.43 4.43 0 1 0 12.93 6.64 Z");
+}

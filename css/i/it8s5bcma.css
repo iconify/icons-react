@@ -1,0 +1,5 @@
+.it8s5bcma {
+  fill: var(--svg-color--ffe8f0, #ffe8f0);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("m5.7 8.5l-.5.4l-.8.2l-.3.3v.4l.2.6v.9l.1.2h.1l.5-.1l.6-.5H6l.4.2l.4.6l.2-.8l.5-.6v-.4l-.2-.3l-.5-.3l-.4-.6l-.4-.2z");
+}

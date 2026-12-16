@@ -1,0 +1,5 @@
+.rp16t_j5g {
+  fill: var(--svg-color--6ec8a4, #6ec8a4);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("M11.5 7.2v.4h-.1l-.3.4l-.4.3H8.6L8.1 8l-.3-.5v.9l.1.5l.2.3l.5.3h1.8l.5-.1l.3-.3l.3-.4z");
+}

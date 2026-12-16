@@ -1,0 +1,7 @@
+.iosncelht {
+  fill: var(--svg-color--ffe29c, #ffe29c);
+  stroke: var(--svg-color--edbd52, #edbd52);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M13.45 9a1.3 1.3 0 0 1 2.6 0a1.3 1.3 0 0 1-2.6 0Z");
+}

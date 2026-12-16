@@ -1,0 +1,7 @@
+.ol-v20j_u {
+  fill: var(--svg-color--ffe29c, #ffe29c);
+  stroke: var(--svg-color--f0c35d, #f0c35d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M14.65 4.05a3.75 4.4 45 0 1 5.3 5.3a3.75 4.4 45 0 1-5.3-5.3Z");
+}

@@ -1,0 +1,7 @@
+.p2at9_buj {
+  fill: var(--svg-color--ffe29c, #ffe29c);
+  stroke: var(--svg-color--f0c35d, #f0c35d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M7.3 16a1.2 1.2 0 0 1 2.4 0a1.2 1.2 0 0 1-2.4 0Zm7 0a1.2 1.2 0 0 1 2.4 0a1.2 1.2 0 0 1-2.4 0Z");
+}

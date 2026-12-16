@@ -1,18 +1,22 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/y/yzach_bwt.css';
-import '../../css/z/zu10cgbid.css';
-import '../../css/j/jyui8tddd.css';
-import '../../css/n/nlya2ibtm.css';
-import '../../css/n/nwld3ccww.css';
-import '../../css/n/nhagqk3lw.css';
-import '../../css/e/e_byqz82g.css';
-import '../../css/l/lwyd-gbhv.css';
-import '../../css/q/qhasb4btw.css';
-import '../../css/r/r6naa7v8v.css';
-import '../../css/n/nljgc4b7a.css';
-import '../../css/p/ppnoekjox.css';
-import '../../css/l/l7jxsc3st.css';
+import '../../css/b/bcr7ah_8y.css';
+import '../../css/a/aq-kxcycj.css';
+import '../../css/z/z8pqwvb2z.css';
+import '../../css/h/hoot9kblo.css';
+import '../../css/g/gwir1sp3y.css';
+import '../../css/j/jo4uoybim.css';
+import '../../css/q/qkt-akb2m.css';
+import '../../css/i/ijvmojv0f.css';
+import '../../css/u/uj3ckkboe.css';
+import '../../css/e/ewjtecbwt.css';
+import '../../css/f/f5r2853qk.css';
+import '../../css/b/b0wm1qb6h.css';
+import '../../css/m/mc-32mb0f.css';
+import '../../css/b/bsigqibhw.css';
+import '../../css/y/ygvgbfbrp.css';
+import '../../css/l/l1r6sioqw.css';
+import '../../css/n/n8azezl4t.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -23,7 +27,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="wm-shadow yzach_bwt"/><path class="wm-k zu10cgbid"/><path class="jyui8tddd wm-k"/><path class="nlya2ibtm wm-k"/><path class="nwld3ccww wm-k"/><path class="nhagqk3lw wm-k"/><path class="e_byqz82g wm-shine"/><path class="lwyd-gbhv wm-k"/><path class="qhasb4btw wm-a"/><path class="r6naa7v8v wm-s"/><path class="nljgc4b7a wm-s"/><path class="ppnoekjox wm-s"/><path class="l7jxsc3st wm-s"/>`,
+		"content": `<path class="bcr7ah_8y wm-shadow"/><path class="aq-kxcycj wm-k"/><path class="wm-k z8pqwvb2z"/><path class="hoot9kblo wm-k"/><path class="gwir1sp3y wm-k"/><path class="jo4uoybim wm-k"/><path class="qkt-akb2m wm-shine"/><path class="ijvmojv0f wm-k"/><path class="uj3ckkboe wm-k"/><path class="ewjtecbwt wm-k"/><path class="f5r2853qk wm-k"/><path class="b0wm1qb6h wm-s"/><path class="mc-32mb0f wm-s"/><path class="bsigqibhw wm-s"/><path class="wm-s ygvgbfbrp"/><path class="l1r6sioqw wm-s"/><path class="n8azezl4t wm-s"/>`,
 		"fallback": "withicons-pastel:database-backup",
 	});
 }

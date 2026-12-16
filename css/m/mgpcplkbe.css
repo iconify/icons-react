@@ -1,0 +1,5 @@
+.mgpcplkbe {
+  fill: var(--svg-color--cfc4ec, #cfc4ec);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("M3.8 4.1v1.1l.2.4l.3.1h3.3l.4-.1l.2-.4V4.1l-.3.3l-.5.2l-3-.1l-.4-.1z");
+}

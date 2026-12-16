@@ -1,0 +1,5 @@
+.m4v_hucpn {
+  fill: var(--svg-color--fff4d9, #fff4d9);
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("m3.5 12.1l-.3.2l-.1.2l-.1.5l.1.3l.3-.3l.3-.1h.8l.4.2l.1-.1l.1-.2l-.1-.3l-.3-.4l-.3-.1zm4.3 0l-.2.2l-.2.3l.1.3l.1.2l.5-.2h5.6l.3.2l.7 1v-.8l-.6-1l-.3-.3H8.1z");
+}

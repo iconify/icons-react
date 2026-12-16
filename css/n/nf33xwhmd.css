@@ -1,0 +1,7 @@
+.nf33xwhmd {
+  fill: var(--svg-color--b7d6fa, #b7d6fa);
+  stroke: var(--svg-color--86b4ec, #86b4ec);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M3.5 13A.75.75 0 0 1 5 13v8a.75.75 0 0 1-1.5 0zm4.25-5a.75.75 0 0 1 1.5 0v13a.75.75 0 0 1-1.5 0zm3.75 5.5a.75.75 0 0 1 1.5 0V21a.75.75 0 0 1-1.5 0zm5.25 4.5a.75.75 0 0 1 1.5 0v3a.75.75 0 0 1-1.5 0zm4 0a.75.75 0 0 1 1.5 0v3a.75.75 0 0 1-1.5 0z");
+}

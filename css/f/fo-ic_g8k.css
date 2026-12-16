@@ -1,0 +1,5 @@
+.fo-ic_g8k {
+  fill: var(--svg-color--ffebe1, #ffebe1);
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("m4.6 14.8l-.5.2l-.3.4v1.1l.1-.2l.3-.3l.3-.2h15.1l.3.2l.2.3l.1.2v-.8l-.1-.4l-.3-.4l-.4-.1z");
+}

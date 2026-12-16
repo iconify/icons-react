@@ -1,0 +1,7 @@
+.ofk--2bgn {
+  fill: var(--svg-color--ffe29c, #ffe29c);
+  stroke: var(--svg-color--f0c35d, #f0c35d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M12.75 10.75a3.5 3.5 0 0 1 7 0a3.5 3.5 0 0 1-7 0Z");
+}

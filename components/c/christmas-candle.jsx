@@ -1,22 +1,26 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d_ipd4blq.css';
-import '../../css/n/n557oo71v.css';
-import '../../css/r/r2717-zgp.css';
-import '../../css/c/cwqt0uifu.css';
-import '../../css/j/jzbnniy9d.css';
-import '../../css/b/bfjydbcnd.css';
-import '../../css/e/e7fh5fb9e.css';
-import '../../css/h/heie_2b5j.css';
-import '../../css/r/rofbbk9cz.css';
-import '../../css/c/c9jj0nbqm.css';
-import '../../css/d/dt_gszrdo.css';
-import '../../css/s/s0er3pbqt.css';
-import '../../css/z/z_z_9xs9f.css';
-import '../../css/a/a629_qbsq.css';
-import '../../css/d/dojqznfmk.css';
-import '../../css/d/dj-2xek6e.css';
-import '../../css/p/ppdmgpcbs.css';
+import '../../css/b/bxig4obzu.css';
+import '../../css/n/n8r0bjoil.css';
+import '../../css/n/nrdwu9wnc.css';
+import '../../css/f/fl-0g-bvb.css';
+import '../../css/y/y993h9bca.css';
+import '../../css/k/knzs2pr1c.css';
+import '../../css/t/ta729u6lg.css';
+import '../../css/e/e3xzz2btz.css';
+import '../../css/f/fysss25hy.css';
+import '../../css/w/w2a8y9bxv.css';
+import '../../css/t/tm7_p3cbh.css';
+import '../../css/d/djjok5bvk.css';
+import '../../css/o/ob746xd3n.css';
+import '../../css/l/l7ejo_y9l.css';
+import '../../css/i/in0gwjyky.css';
+import '../../css/o/okhd6h1on.css';
+import '../../css/s/s47362b0g.css';
+import '../../css/z/zgzvd6pgn.css';
+import '../../css/o/opfj5y9wm.css';
+import '../../css/j/jqcgt5gag.css';
+import '../../css/v/v0a4gmb_i.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -27,7 +31,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="d_ipd4blq wm-shadow"/><path class="n557oo71v wm-k"/><path class="r2717-zgp wm-k"/><path class="cwqt0uifu wm-k"/><path class="jzbnniy9d wm-k"/><path class="bfjydbcnd wm-k"/><path class="e7fh5fb9e wm-shine"/><path class="heie_2b5j wm-a"/><path class="rofbbk9cz wm-a"/><path class="c9jj0nbqm wm-a"/><path class="dt_gszrdo wm-a"/><path class="s0er3pbqt wm-a"/><path class="wm-s z_z_9xs9f"/><path class="a629_qbsq wm-s"/><path class="dojqznfmk wm-s"/><path class="dj-2xek6e wm-s"/><path class="ppdmgpcbs wm-s"/>`,
+		"content": `<path class="bxig4obzu wm-shadow"/><path class="n8r0bjoil wm-k"/><path class="nrdwu9wnc wm-k"/><path class="fl-0g-bvb wm-k"/><path class="wm-k y993h9bca"/><path class="knzs2pr1c wm-k"/><path class="ta729u6lg wm-shine"/><path class="e3xzz2btz wm-k"/><path class="fysss25hy wm-k"/><path class="w2a8y9bxv wm-k"/><path class="tm7_p3cbh wm-a"/><path class="djjok5bvk wm-a"/><path class="ob746xd3n wm-a"/><path class="l7ejo_y9l wm-a"/><path class="in0gwjyky wm-a"/><path class="okhd6h1on wm-a"/><path class="s47362b0g wm-k"/><path class="wm-k zgzvd6pgn"/><path class="opfj5y9wm wm-k"/><path class="jqcgt5gag wm-k"/><path class="v0a4gmb_i wm-k"/>`,
 		"fallback": "withicons-pastel:christmas-candle",
 	});
 }

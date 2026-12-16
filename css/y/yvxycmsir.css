@@ -1,0 +1,7 @@
+.yvxycmsir {
+  fill: var(--svg-color--cdbbf7, #cdbbf7);
+  stroke: var(--svg-color--a58fe9, #a58fe9);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5.25 19h1a.75.75 0 0 1 .75.75v1a.75.75 0 0 1-.75.75h-1a.75.75 0 0 1-.75-.75v-1a.75.75 0 0 1 .75-.75Zm10.5 0h1a.75.75 0 0 1 .75.75v1a.75.75 0 0 1-.75.75h-1a.75.75 0 0 1-.75-.75v-1a.75.75 0 0 1 .75-.75Z");
+}

@@ -1,0 +1,7 @@
+.ws540tnmd {
+  fill: var(--svg-color--ffe29c, #ffe29c);
+  stroke: var(--svg-color--f0c35d, #f0c35d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M2.63 8.75a.88.88 0 0 1 .87.88v2.75a.88.88 0 0 1-.87.87a.88.88 0 0 1-.88-.87V9.63a.88.88 0 0 1 .88-.88Z");
+}

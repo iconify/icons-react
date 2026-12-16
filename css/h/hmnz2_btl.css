@@ -1,0 +1,7 @@
+.hmnz2_btl {
+  fill: var(--svg-color--ffe29c, #ffe29c);
+  stroke: var(--svg-color--f0c35d, #f0c35d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M7.5 16.25h9a.5.5 0 0 1 .5.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5a.5.5 0 0 1 .5-.5Z");
+}

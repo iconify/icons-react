@@ -1,0 +1,7 @@
+.lcknvoy_w {
+  fill: var(--svg-color--ffc3d7, #ffc3d7);
+  stroke: var(--svg-color--f297b8, #f297b8);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M13.6 3.5h1.55a1.1 1.1 0 0 1 1.1 1.1v7.3a1.1 1.1 0 0 1-1.1 1.1H13.6a1.1 1.1 0 0 1-1.1-1.1V4.6a1.1 1.1 0 0 1 1.1-1.1Z");
+}

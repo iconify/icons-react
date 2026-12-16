@@ -1,0 +1,7 @@
+.zuweoeazo {
+  fill: var(--svg-color--cdbbf7, #cdbbf7);
+  stroke: var(--svg-color--a58fe9, #a58fe9);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M1.4 17a3.85 3.85 0 0 1 7.7 0a3.85 3.85 0 0 1-7.7 0Zm13.5 0a3.85 3.85 0 0 1 7.7 0a3.85 3.85 0 0 1-7.7 0Z");
+}

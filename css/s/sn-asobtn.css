@@ -1,0 +1,7 @@
+.sn-asobtn {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--cfc4ec, #cfc4ec);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M6.15 17a2.85 2.85 0 0 1 5.7 0a2.85 2.85 0 0 1-5.7 0Z");
+}

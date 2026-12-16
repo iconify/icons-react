@@ -1,0 +1,7 @@
+.nawv5-5ph {
+  fill: var(--svg-color--ff9fae, #ff9fae);
+  stroke: var(--svg-color--e87488, #e87488);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M14.5 18.25a3.25 3.25 0 0 1 6.5 0a3.25 3.25 0 0 1-6.5 0Z");
+}

@@ -1,20 +1,17 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/u/uqcn4qrnn.css';
-import '../../css/j/jy9j9cbai.css';
-import '../../css/e/edoriabtu.css';
-import '../../css/t/tcum87zbf.css';
-import '../../css/u/uf1zqinzx.css';
-import '../../css/c/c_m9h9msp.css';
-import '../../css/i/ir58ffy1i.css';
-import '../../css/g/g8rveb1cc.css';
-import '../../css/q/qmqzbkdmp.css';
-import '../../css/g/gd-sr589l.css';
-import '../../css/b/b4t5vxbht.css';
-import '../../css/y/y3o1nve0v.css';
-import '../../css/w/wa0q6yb0z.css';
-import '../../css/n/nfl6pkb4e.css';
-import '../../css/e/ekyn1ob0r.css';
+import '../../css/d/dboat_bgm.css';
+import '../../css/w/wqlkw9jlh.css';
+import '../../css/b/bn54rom8g.css';
+import '../../css/z/ze545tbxj.css';
+import '../../css/g/guugqt5lw.css';
+import '../../css/h/hor6ariqp.css';
+import '../../css/k/kaa32_bqh.css';
+import '../../css/n/nleb38bif.css';
+import '../../css/z/z43sugerf.css';
+import '../../css/p/p929ibhna.css';
+import '../../css/y/y5g5qx0bb.css';
+import '../../css/o/o1a1ylr2l.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -25,7 +22,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="uqcn4qrnn wm-shadow"/><path class="jy9j9cbai wm-k"/><path class="edoriabtu wm-k"/><path class="tcum87zbf wm-k"/><path class="uf1zqinzx wm-k"/><path class="c_m9h9msp wm-k"/><path class="ir58ffy1i wm-shine"/><path class="g8rveb1cc wm-a"/><path class="qmqzbkdmp wm-a"/><path class="gd-sr589l wm-k"/><path class="b4t5vxbht wm-s"/><path class="wm-s y3o1nve0v"/><path class="wa0q6yb0z wm-s"/><path class="nfl6pkb4e wm-s"/><path class="ekyn1ob0r wm-s"/>`,
+		"content": `<path class="dboat_bgm wm-shadow"/><path class="wm-k wqlkw9jlh"/><path class="bn54rom8g wm-k"/><path class="wm-k ze545tbxj"/><path class="guugqt5lw wm-k"/><path class="hor6ariqp wm-k"/><path class="kaa32_bqh wm-k"/><path class="nleb38bif wm-k"/><path class="wm-shine z43sugerf"/><path class="p929ibhna wm-k"/><path class="wm-k y5g5qx0bb"/><path class="o1a1ylr2l wm-s"/>`,
 		"fallback": "withicons-pastel:reindeer",
 	});
 }

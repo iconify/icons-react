@@ -1,0 +1,7 @@
+.ggoaaabow {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--8fb6e6, #8fb6e6);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.03 7a3 3 0 0 1 5.7 1.85A3 3 0 0 1 4.03 7Z");
+}

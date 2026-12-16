@@ -1,0 +1,7 @@
+.uhttctbez {
+  fill: var(--svg-color--ffcbaf, #ffcbaf);
+  stroke: var(--svg-color--f2a684, #f2a684);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M8.75 7.5h6.5a1 1 0 0 1 1 1v4.75A2.25 2.25 0 0 1 14 15.5h-4a2.25 2.25 0 0 1-2.25-2.25V8.5a1 1 0 0 1 1-1Z");
+}

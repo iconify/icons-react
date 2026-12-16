@@ -1,0 +1,7 @@
+.mqbzv_bar {
+  fill: var(--svg-color--b7d6fa, #b7d6fa);
+  stroke: var(--svg-color--86b4ec, #86b4ec);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M7.25 9.5h9.5a2.5 2.5 0 0 1 2.5 2.5v.25a2.5 2.5 0 0 1-2.5 2.5h-9.5a2.5 2.5 0 0 1-2.5-2.5V12a2.5 2.5 0 0 1 2.5-2.5Z");
+}

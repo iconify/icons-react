@@ -1,0 +1,7 @@
+.b1glbtboq {
+  fill: var(--svg-color--b7d6fa, #b7d6fa);
+  stroke: var(--svg-color--86b4ec, #86b4ec);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.25 9.5H5.5a1.25 1.25 0 0 1 1.25 1.25v8.35a.4.4 0 0 1-.4.4H3.4a.4.4 0 0 1-.4-.4v-8.35A1.25 1.25 0 0 1 4.25 9.5ZM18.5 13h1.25A1.25 1.25 0 0 1 21 14.25v4.85a.4.4 0 0 1-.4.4h-2.95a.4.4 0 0 1-.4-.4v-4.85A1.25 1.25 0 0 1 18.5 13Z");
+}

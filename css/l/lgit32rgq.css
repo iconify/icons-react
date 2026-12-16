@@ -1,0 +1,7 @@
+.lgit32rgq {
+  fill: var(--svg-color--cdbbf7, #cdbbf7);
+  stroke: var(--svg-color--a58fe9, #a58fe9);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M14.75 20.42a5.85 5.85 0 0 1-5.5 0a.6.6 0 0 1 .57-1.06a4.65 4.65 0 0 0 4.36 0a.6.6 0 0 1 .57 1.06Zm.44 2a7.85 7.85 0 0 1-6.38 0a.6.6 0 0 1 .49-1.09a6.65 6.65 0 0 0 5.4 0a.6.6 0 0 1 .49 1.09Z");
+}

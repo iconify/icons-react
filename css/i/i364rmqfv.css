@@ -1,0 +1,7 @@
+.i364rmqfv {
+  fill: var(--svg-color--ffc3d7, #ffc3d7);
+  stroke: var(--svg-color--f297b8, #f297b8);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M10.4 19.25a1.6 1.6 0 0 1 3.2 0a1.6 1.6 0 0 1-3.2 0Z");
+}

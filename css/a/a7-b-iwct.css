@@ -1,0 +1,7 @@
+.a7-b-iwct {
+  fill: var(--svg-color--cdbbf7, #cdbbf7);
+  stroke: var(--svg-color--a58fe9, #a58fe9);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m13.65 7.93l4.24-4.24a1 1 0 0 1 1.42 0a1 1 0 0 1 0 1.42l-4.24 4.24a1 1 0 0 1-1.42 0a1 1 0 0 1 0-1.42Z");
+}

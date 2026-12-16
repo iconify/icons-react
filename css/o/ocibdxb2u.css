@@ -1,0 +1,7 @@
+.ocibdxb2u {
+  fill: var(--svg-color--abe6cd, #abe6cd);
+  stroke: var(--svg-color--77cdaa, #77cdaa);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M15.01 15.5H4.49a.59.59 0 0 1-.45-.23l-.14-.25l-.05-.17a.53.53 0 0 1 .51-.6h10.78a.53.53 0 0 1 .51.6l-.05.17l-.14.25a.59.59 0 0 1-.45.23Z");
+}

@@ -1,17 +1,18 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/boi22k6pv.css';
-import '../../css/n/noxwkb1ah.css';
-import '../../css/o/o4va3fbft.css';
-import '../../css/f/ft5t8cuex.css';
-import '../../css/k/kpgdkuvag.css';
-import '../../css/t/t5bzmxbcz.css';
-import '../../css/m/mkusglbdh.css';
-import '../../css/g/g1l53bb_j.css';
-import '../../css/b/boa4p9bdf.css';
-import '../../css/g/goaozxbgq.css';
-import '../../css/g/gholwlb0b.css';
-import '../../css/v/vji20cccz.css';
+import '../../css/n/nee9787mo.css';
+import '../../css/c/c70vx6b5y.css';
+import '../../css/m/mv749_b1s.css';
+import '../../css/v/vcyohacug.css';
+import '../../css/v/v2ex2g41d.css';
+import '../../css/r/rwq3gab-s.css';
+import '../../css/u/ulrgm7brz.css';
+import '../../css/e/e272yh69s.css';
+import '../../css/y/yljm5v9ox.css';
+import '../../css/w/wp-etvbps.css';
+import '../../css/s/s0z-am8dd.css';
+import '../../css/g/guljhz5fl.css';
+import '../../css/n/nd0f83xzx.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -22,7 +23,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="boi22k6pv wm-shadow"/><path class="noxwkb1ah wm-k"/><path class="o4va3fbft wm-k"/><path class="ft5t8cuex wm-k"/><path class="kpgdkuvag wm-k"/><path class="t5bzmxbcz wm-k"/><path class="mkusglbdh wm-shine"/><path class="g1l53bb_j wm-k"/><path class="boa4p9bdf wm-k"/><path class="goaozxbgq wm-k"/><path class="gholwlb0b wm-k"/><path class="vji20cccz wm-a"/>`,
+		"content": `<path class="nee9787mo wm-shadow"/><path class="c70vx6b5y wm-a"/><path class="mv749_b1s wm-a"/><path class="vcyohacug wm-a"/><path class="v2ex2g41d wm-a"/><path class="rwq3gab-s wm-k"/><path class="ulrgm7brz wm-k"/><path class="e272yh69s wm-k"/><path class="wm-k yljm5v9ox"/><path class="wm-k wp-etvbps"/><path class="s0z-am8dd wm-shine"/><path class="guljhz5fl wm-k"/><path class="nd0f83xzx wm-a"/>`,
 		"fallback": "withicons-pastel:citrus",
 	});
 }

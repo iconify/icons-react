@@ -1,0 +1,7 @@
+.hl2_jcmaa {
+  fill: var(--svg-color--ffc3d7, #ffc3d7);
+  stroke: var(--svg-color--f297b8, #f297b8);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M2.97 4.03a.75.75 0 0 1 1.06-1.06l17 17a.75.75 0 0 1-1.06 1.06z");
+}

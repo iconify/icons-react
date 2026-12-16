@@ -1,0 +1,7 @@
+.be-evcbjd {
+  fill: var(--svg-color--cdbbf7, #cdbbf7);
+  stroke: var(--svg-color--a58fe9, #a58fe9);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m6.79 19.2l.75-2.1a.9.9 0 0 1 .84-.6h7.24a.9.9 0 0 1 .84.6l.75 2.1a.6.6 0 0 1-.56.8h-9.3a.6.6 0 0 1-.56-.8Z");
+}

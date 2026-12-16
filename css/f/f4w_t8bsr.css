@@ -1,0 +1,5 @@
+.f4w_t8bsr {
+  fill: var(--svg-color--ffe8f0, #ffe8f0);
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("m14.6 8.1l-.4.4v.3l.1.3l.1.1l.4-.3l.5.1l.4.2l.4.4h.1l.1-.2v-.3l-.2-.4l-.3-.3l-.4-.3L15 8z");
+}

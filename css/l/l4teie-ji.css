@@ -1,0 +1,7 @@
+.l4teie-ji {
+  fill: var(--svg-color--ffcbaf, #ffcbaf);
+  stroke: var(--svg-color--f2a684, #f2a684);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m16.33 2.64l4.03 4.03a1.4 1.4 0 0 1 0 1.98l-1.2 1.2a1.4 1.4 0 0 1-1.98 0l-4.03-4.03a1.4 1.4 0 0 1 0-1.98l1.2-1.2a1.4 1.4 0 0 1 1.98 0Z");
+}

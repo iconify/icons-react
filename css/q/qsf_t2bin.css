@@ -1,0 +1,5 @@
+.qsf_t2bin {
+  fill: var(--svg-color--edbd52, #edbd52);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("M14.3 19v.8l.1.5l.3.3l.4.1h6.6l.3-.2l.1-.2l.1-.4V19l-.4.5l-.5.2l-6.2-.1l-.4-.1z");
+}

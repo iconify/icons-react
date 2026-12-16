@@ -1,0 +1,7 @@
+.xvw1o-f_n {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--cfc4ec, #cfc4ec);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M3 11h18a1.25 1.25 0 0 1 1.25 1.25V13a.5.5 0 0 1-.5.5H2.25a.5.5 0 0 1-.5-.5v-.75A1.25 1.25 0 0 1 3 11Z");
+}

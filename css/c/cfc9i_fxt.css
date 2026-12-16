@@ -1,0 +1,5 @@
+.cfc9i_fxt {
+  fill: var(--svg-color--ffebe1, #ffebe1);
+  fill-opacity: var(--svg-fill-opacity--0-18, 0.18);
+  d: path("m5.9 3.3l-.5.2l-.3.2l-.4.6l-.2.6v1.3l.1.3l.3-.6l.5-.4l.5-.2H14l.4.1l.4.2l.4.4l.2.5l.1-.1V5.1l-.1-.6l-.2-.4l-.3-.4l-.5-.3l-.8-.1z");
+}

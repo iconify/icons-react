@@ -1,0 +1,7 @@
+.k9_zt8cvt {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--cfc4ec, #cfc4ec);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M15.75 5h1.5a1.5 1.5 0 0 1 1.5 1.5v2.25a1.5 1.5 0 0 1-1.5 1.5h-1.5A.75.75 0 0 1 15 9.5V5.75a.75.75 0 0 1 .75-.75Z");
+}

@@ -1,0 +1,7 @@
+.nyuitq-6a {
+  fill: var(--svg-color--ffc3d7, #ffc3d7);
+  stroke: var(--svg-color--f297b8, #f297b8);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M10.52 13.48a2.1 1-45 0 1 2.96-2.96a2.1 1-45 0 1-2.96 2.96Z");
+}

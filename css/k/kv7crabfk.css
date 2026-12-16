@@ -1,0 +1,7 @@
+.kv7crabfk {
+  fill: var(--svg-color--abe6cd, #abe6cd);
+  stroke: var(--svg-color--77cdaa, #77cdaa);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.99 11.37a3.97 3.97 0 0 1 0 7.01a.6.6 0 0 1-.48 0a3.97 3.97 0 0 1 0-7.01a.6.6 0 0 1 .48 0Zm7.39.23a6.76 6.76 0 0 1 0 9.55a.58.58 0 0 1-.76 0a6.76 6.76 0 0 1 0-9.55a.58.58 0 0 1 .76 0Zm7.11-.23a3.97 3.97 0 0 1 0 7.01a.6.6 0 0 1-.48 0a3.97 3.97 0 0 1 0-7.01a.6.6 0 0 1 .48 0Z");
+}

@@ -1,0 +1,7 @@
+.hh742drtq {
+  fill: var(--svg-color--ffc3d7, #ffc3d7);
+  stroke: var(--svg-color--f294b7, #f294b7);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5.25 1.5h13.5a1.75 1.75 0 0 1 1.75 1.75V6a1.75 1.75 0 0 1-1.75 1.75H5.25A1.75 1.75 0 0 1 3.5 6V3.25A1.75 1.75 0 0 1 5.25 1.5Z");
+}

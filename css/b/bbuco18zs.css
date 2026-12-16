@@ -1,0 +1,7 @@
+.bbuco18zs {
+  fill: var(--svg-color--cdbbf7, #cdbbf7);
+  stroke: var(--svg-color--a58fe9, #a58fe9);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M18.5 7.5a.9.9 0 0 1 .9-.9h1.58a.9.9 0 0 1 .5.15l.17.12a.9.9 0 0 1 .02 1.49l-.19.13a.9.9 0 0 1-.51.16H19.4a.9.9 0 0 1-.9-.9Z");
+}

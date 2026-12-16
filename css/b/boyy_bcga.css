@@ -1,0 +1,7 @@
+.boyy_bcga {
+  fill: var(--svg-color--f2c49e, #f2c49e);
+  stroke: var(--svg-color--d19a6e, #d19a6e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M13.27 8.53a1.69 1.69 0 0 1 2.83-.94a.58.58 0 0 1 .13.38a1.69 1.69 0 0 1-2.83.94a.58.58 0 0 1-.13-.38Z");
+}

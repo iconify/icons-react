@@ -1,0 +1,7 @@
+.ru9ekhrwa {
+  fill: var(--svg-color--abe6cd, #abe6cd);
+  stroke: var(--svg-color--77cdaa, #77cdaa);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m12.48 9.3l-.33.23l-.15.15l-.15-.15l-.32-.23l-.28-.13V5l.1-.37l.28-.28l.37-.1l.38.1l.27.28l.1.37v4.17Z");
+}

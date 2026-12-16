@@ -1,0 +1,5 @@
+.ab5nm-bau {
+  fill: var(--svg-color--f08fb3, #f08fb3);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("m4.3 9.2l-.1.8l.1.5l.3.4l.5.1h14.1l.3-.2l.2-.3l.1-.3l-.1-1l-.3.3l-.5.1H5.1l-.5-.1z");
+}

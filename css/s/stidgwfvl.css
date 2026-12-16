@@ -1,0 +1,7 @@
+.stidgwfvl {
+  fill: var(--svg-color--ffcbaf, #ffcbaf);
+  stroke: var(--svg-color--f2a684, #f2a684);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M17 18h2.5a1 1 0 0 1 1 1v2.5a1 1 0 0 1-1 1H17a1 1 0 0 1-1-1V19a1 1 0 0 1 1-1Z");
+}

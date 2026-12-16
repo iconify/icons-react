@@ -1,0 +1,5 @@
+.o3_iaobbi {
+  fill: var(--svg-color--ece5fc, #ece5fc);
+  fill-opacity: var(--svg-fill-opacity--0-18, 0.18);
+  d: path("m4.2 5l-.7.1l-.3.2l-.3.4l-.1.7V8l.2-.4l.3-.4l.3-.1l.6-.1h15.6l.7.1l.5.4l.2.5V6.4l-.1-.6l-.3-.5l-.5-.3z");
+}

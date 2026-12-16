@@ -1,0 +1,7 @@
+.aq470ibbq {
+  fill: var(--svg-color--ffcbaf, #ffcbaf);
+  stroke: var(--svg-color--f2a684, #f2a684);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M7.5 8.5h9a2.75 2.75 0 0 1 2.75 2.75v7A2.75 2.75 0 0 1 16.5 21h-9a2.75 2.75 0 0 1-2.75-2.75v-7A2.75 2.75 0 0 1 7.5 8.5Z");
+}

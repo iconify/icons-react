@@ -1,0 +1,7 @@
+.srqcfabid {
+  fill: var(--svg-color--ffe29c, #ffe29c);
+  stroke: var(--svg-color--f0c35d, #f0c35d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5 8.25c5-1 10-.75 14.25.5c2.25 1.75 2.25 8.75 0 10.5C15 20.5 10 20.75 5 19.75Z");
+}

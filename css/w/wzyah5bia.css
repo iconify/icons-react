@@ -1,0 +1,7 @@
+.wzyah5bia {
+  fill: var(--svg-color--ff9aa6, #ff9aa6);
+  stroke: var(--svg-color--ec7787, #ec7787);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.5 7.5h1.25c.85 0 1.5.65 1.5 1.5v3h6.5c1.75 0 2.5-1.25 2.75-3c.35-2.5 1.75-4.25 3.75-4.25c1.5 0 2.5 1 2.5 2.5s-1.25 2.25-2.25 2c-.75 3.25-2 7-6 7h-9c-1.65 0-2.5-1-2.5-2.5V9c0-.85.65-1.5 1.5-1.5Z");
+}

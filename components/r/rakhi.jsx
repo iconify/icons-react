@@ -1,21 +1,18 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/v/ve2q91p3a.css';
-import '../../css/o/o7hbpvsas.css';
-import '../../css/k/kuqh5kbwb.css';
-import '../../css/c/c-1f2r6vp.css';
-import '../../css/g/gqxdigbyr.css';
-import '../../css/h/h9b93c2qh.css';
-import '../../css/y/ywz-gib4s.css';
-import '../../css/e/ecijzlbgh.css';
-import '../../css/b/bkjftwmlf.css';
-import '../../css/a/aniqq94rr.css';
-import '../../css/m/mc85yabgk.css';
-import '../../css/z/ztuapbb6p.css';
-import '../../css/j/j5tplcbqb.css';
-import '../../css/i/icmhou6eo.css';
-import '../../css/i/ixlcdvlpe.css';
-import '../../css/c/cy615yv-c.css';
+import '../../css/w/wqiq89fcp.css';
+import '../../css/k/kdqfhgbut.css';
+import '../../css/s/soj9czyae.css';
+import '../../css/b/btyldueir.css';
+import '../../css/h/h8r7pjb7n.css';
+import '../../css/m/mlz3rejeu.css';
+import '../../css/b/bxrgkxb5g.css';
+import '../../css/l/la3ntebzg.css';
+import '../../css/q/qin5iobam.css';
+import '../../css/p/pp80_-bem.css';
+import '../../css/q/q2wrlbccm.css';
+import '../../css/q/qplqzhsxb.css';
+import '../../css/b/bed7q6bua.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -26,7 +23,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ve2q91p3a wm-shadow"/><path class="o7hbpvsas wm-k"/><path class="kuqh5kbwb wm-k"/><path class="c-1f2r6vp wm-k"/><path class="gqxdigbyr wm-k"/><path class="h9b93c2qh wm-k"/><path class="wm-shine ywz-gib4s"/><path class="ecijzlbgh wm-a"/><path class="bkjftwmlf wm-a"/><path class="aniqq94rr wm-a"/><path class="mc85yabgk wm-a"/><path class="wm-k ztuapbb6p"/><path class="j5tplcbqb wm-s"/><path class="icmhou6eo wm-s"/><path class="ixlcdvlpe wm-s"/><path class="cy615yv-c wm-s"/>`,
+		"content": `<path class="wm-shadow wqiq89fcp"/><path class="kdqfhgbut wm-a"/><path class="soj9czyae wm-a"/><path class="btyldueir wm-k"/><path class="h8r7pjb7n wm-k"/><path class="mlz3rejeu wm-k"/><path class="bxrgkxb5g wm-k"/><path class="la3ntebzg wm-k"/><path class="qin5iobam wm-k"/><path class="pp80_-bem wm-k"/><path class="q2wrlbccm wm-k"/><path class="qplqzhsxb wm-k"/><path class="bed7q6bua wm-s"/>`,
 		"fallback": "withicons-pastel:rakhi",
 	});
 }

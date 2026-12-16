@@ -1,0 +1,7 @@
+.a5mldjbus {
+  fill: var(--svg-color--ffcbaf, #ffcbaf);
+  stroke: var(--svg-color--f2a684, #f2a684);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.75 13.75h14.5a2 2 0 0 1 2 2v3.75a2 2 0 0 1-2 2H4.75a2 2 0 0 1-2-2v-3.75a2 2 0 0 1 2-2Z");
+}

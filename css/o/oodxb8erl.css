@@ -1,0 +1,7 @@
+.oodxb8erl {
+  fill: var(--svg-color--fff0e4, #fff0e4);
+  stroke: var(--svg-color--ebbda6, #ebbda6);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.95 13.95a3.6 4.9 45 0 1 5.1 5.1a3.6 4.9 45 0 1-5.1-5.1Z");
+}

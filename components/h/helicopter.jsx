@@ -1,18 +1,19 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/q/qn3_hnbiq.css';
-import '../../css/u/ua1eb3bgt.css';
-import '../../css/r/rtjp8nbgx.css';
-import '../../css/a/a3m3ylbss.css';
-import '../../css/w/w9w0t9biv.css';
-import '../../css/z/zt1kb796z.css';
-import '../../css/z/zqgmmyemk.css';
-import '../../css/u/u0rzyqhip.css';
-import '../../css/m/msonv-dyw.css';
-import '../../css/w/wabxdabcy.css';
-import '../../css/i/iq-9_3b2p.css';
-import '../../css/j/jiyxqebmj.css';
-import '../../css/q/q2y3oyb5g.css';
+import '../../css/l/lm9urw-9g.css';
+import '../../css/i/ivr3ki7cm.css';
+import '../../css/l/lkt2sr9sj.css';
+import '../../css/j/jnb10hbdi.css';
+import '../../css/g/g2pjj_baw.css';
+import '../../css/w/w6wrzucmb.css';
+import '../../css/i/ihbop0bee.css';
+import '../../css/g/gyuxq4t2y.css';
+import '../../css/h/hi6ksbbdu.css';
+import '../../css/z/zqd2ulcls.css';
+import '../../css/z/zh_v8qbys.css';
+import '../../css/k/kz5l7ur3i.css';
+import '../../css/b/brb0s301v.css';
+import '../../css/x/xjrprt4pe.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -23,7 +24,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="qn3_hnbiq wm-shadow"/><path class="ua1eb3bgt wm-k"/><path class="rtjp8nbgx wm-k"/><path class="a3m3ylbss wm-k"/><path class="w9w0t9biv wm-k"/><path class="wm-k zt1kb796z"/><path class="wm-shine zqgmmyemk"/><path class="u0rzyqhip wm-a"/><path class="msonv-dyw wm-a"/><path class="wabxdabcy wm-k"/><path class="iq-9_3b2p wm-k"/><path class="jiyxqebmj wm-k"/><path class="q2y3oyb5g wm-a"/>`,
+		"content": `<path class="lm9urw-9g wm-shadow"/><path class="ivr3ki7cm wm-k"/><path class="lkt2sr9sj wm-a"/><path class="jnb10hbdi wm-k"/><path class="g2pjj_baw wm-k"/><path class="w6wrzucmb wm-k"/><path class="ihbop0bee wm-k"/><path class="gyuxq4t2y wm-k"/><path class="hi6ksbbdu wm-shine"/><path class="wm-k zqd2ulcls"/><path class="wm-k zh_v8qbys"/><path class="kz5l7ur3i wm-k"/><path class="brb0s301v wm-a"/><path class="wm-k xjrprt4pe"/>`,
 		"fallback": "withicons-pastel:helicopter",
 	});
 }

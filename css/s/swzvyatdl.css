@@ -1,0 +1,7 @@
+.swzvyatdl {
+  fill: var(--svg-color--b7d6fa, #b7d6fa);
+  stroke: var(--svg-color--86b4ec, #86b4ec);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M3.4 19.5a2.6 2.6 0 0 1 5.2 0a2.6 2.6 0 0 1-5.2 0Zm8 0a2.6 2.6 0 0 1 5.2 0a2.6 2.6 0 0 1-5.2 0Z");
+}

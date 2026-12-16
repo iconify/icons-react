@@ -1,0 +1,7 @@
+.gc3cylc_o {
+  fill: var(--svg-color--fff0e4, #fff0e4);
+  stroke: var(--svg-color--ebbda6, #ebbda6);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M6.55 16.4a1.05 1.05 0 0 1 2.1 0a1.05 1.05 0 0 1-2.1 0Z");
+}

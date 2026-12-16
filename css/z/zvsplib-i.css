@@ -1,0 +1,5 @@
+.zvsplib-i {
+  fill: var(--svg-color--dff6ec, #dff6ec);
+  fill-opacity: var(--svg-fill-opacity--0-18, 0.18);
+  d: path("m8.6 6.8l-.8.3l-.5.4L7 8l-.2.8v1.8L7 10l.4-.6l.5-.3l.7-.3h11l.7.4l.3.3l.4.5l.2.6V8.9l-.2-.8l-.4-.6l-.3-.3l-.7-.4H19z");
+}

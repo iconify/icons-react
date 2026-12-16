@@ -1,0 +1,7 @@
+.ztnvoacvi {
+  fill: var(--svg-color--cdbbf7, #cdbbf7);
+  stroke: var(--svg-color--a38ce8, #a38ce8);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.25 17a4.75 4.75 0 0 1 9.5 0a4.75 4.75 0 0 1-9.5 0Z");
+}

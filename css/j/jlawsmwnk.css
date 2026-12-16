@@ -1,0 +1,7 @@
+.jlawsmwnk {
+  fill: var(--svg-color--abe6cd, #abe6cd);
+  stroke: var(--svg-color--74cba8, #74cba8);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5 22.5c0-3.6 3-5.5 7-5.5s7 1.9 7 5.5Z");
+}

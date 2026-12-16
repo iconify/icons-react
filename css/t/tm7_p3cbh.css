@@ -1,0 +1,7 @@
+.tm7_p3cbh {
+  fill: var(--svg-color--ffe29c, #ffe29c);
+  stroke: var(--svg-color--f0c35d, #f0c35d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M14.3 4.24a2.75 2.75 0 1 1-4.6 0l1.88-2.86a.5.5 0 0 1 .84 0z");
+}

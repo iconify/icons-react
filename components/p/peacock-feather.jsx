@@ -1,19 +1,21 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/l/lobfpln9q.css';
-import '../../css/x/xjwopwbla.css';
-import '../../css/a/avp9pib1a.css';
-import '../../css/y/y2s26_-qt.css';
-import '../../css/e/eqk3yp78a.css';
-import '../../css/w/whurt5b5p.css';
-import '../../css/h/hrhhhdtsh.css';
-import '../../css/r/razcbrbrp.css';
-import '../../css/a/aop1pwbry.css';
-import '../../css/j/j_z70ibxp.css';
-import '../../css/n/n1ucynbzq.css';
-import '../../css/k/k0615zbbl.css';
-import '../../css/p/p6krmfbop.css';
-import '../../css/c/cwzua-vgx.css';
+import '../../css/z/z8cnotmrg.css';
+import '../../css/y/yvomjrb7s.css';
+import '../../css/h/hywj4ybns.css';
+import '../../css/t/tdm_lub0d.css';
+import '../../css/z/zruh469cw.css';
+import '../../css/c/clzoxcbsu.css';
+import '../../css/o/o-wf95bpk.css';
+import '../../css/l/lsxl50bzq.css';
+import '../../css/o/o_zpd2uaa.css';
+import '../../css/o/ol-v20j_u.css';
+import '../../css/e/enk-2_f7l.css';
+import '../../css/n/nf8wh3b_g.css';
+import '../../css/c/ck4m43bxa.css';
+import '../../css/a/axj0vtxgb.css';
+import '../../css/d/dd5lygh7n.css';
+import '../../css/z/z18cl7b0i.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -24,7 +26,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="lobfpln9q wm-shadow"/><path class="wm-k xjwopwbla"/><path class="avp9pib1a wm-k"/><path class="wm-k y2s26_-qt"/><path class="eqk3yp78a wm-k"/><path class="whurt5b5p wm-k"/><path class="hrhhhdtsh wm-shine"/><path class="razcbrbrp wm-a"/><path class="aop1pwbry wm-a"/><path class="j_z70ibxp wm-k"/><path class="n1ucynbzq wm-k"/><path class="k0615zbbl wm-k"/><path class="p6krmfbop wm-k"/><path class="cwzua-vgx wm-a"/>`,
+		"content": `<path class="wm-shadow z8cnotmrg"/><path class="wm-k yvomjrb7s"/><path class="hywj4ybns wm-k"/><path class="tdm_lub0d wm-k"/><path class="wm-k zruh469cw"/><path class="clzoxcbsu wm-k"/><path class="o-wf95bpk wm-k"/><path class="lsxl50bzq wm-shine"/><path class="o_zpd2uaa wm-k"/><path class="ol-v20j_u wm-a"/><path class="enk-2_f7l wm-a"/><path class="nf8wh3b_g wm-a"/><path class="ck4m43bxa wm-a"/><path class="axj0vtxgb wm-a"/><path class="dd5lygh7n wm-a"/><path class="wm-a z18cl7b0i"/>`,
 		"fallback": "withicons-pastel:peacock-feather",
 	});
 }

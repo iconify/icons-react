@@ -1,0 +1,7 @@
+.vgd62gggv {
+  fill: var(--svg-color--ffe29c, #ffe29c);
+  stroke: var(--svg-color--f0c35d, #f0c35d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M9.75 6H13a1 1 0 0 1 1 1v4.5a1 1 0 0 1-1 1H9.75a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z");
+}

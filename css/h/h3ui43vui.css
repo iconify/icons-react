@@ -1,0 +1,7 @@
+.h3ui43vui {
+  fill: var(--svg-color--ffe29c, #ffe29c);
+  stroke: var(--svg-color--efc159, #efc159);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M9.21 9.41a.55.55 0 0 1-.42-1.02l.61-.22l.63-.15l.62-.07l.62.01l.6.1l.59.17l.56.25l.53.31a.55.55 0 0 1-.6.92l-.43-.26l-.44-.19l-.45-.13l-.46-.07l-.47-.01l-.49.05l-.49.12z");
+}

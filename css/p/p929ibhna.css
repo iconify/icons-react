@@ -1,0 +1,7 @@
+.p929ibhna {
+  fill: var(--svg-color--fff8ee, #fff8ee);
+  stroke: var(--svg-color--e5bf9f, #e5bf9f);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M8.75 17.5a3.25 2.75 0 0 1 6.5 0a3.25 2.75 0 0 1-6.5 0Z");
+}

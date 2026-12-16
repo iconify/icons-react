@@ -1,0 +1,7 @@
+.uyvkidbea {
+  fill: var(--svg-color--ffd3da, #ffd3da);
+  stroke: var(--svg-color--f2a0af, #f2a0af);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5.73 14.73a2.5 3.7 45 0 1 3.54 3.54a2.5 3.7 45 0 1-3.54-3.54Z");
+}

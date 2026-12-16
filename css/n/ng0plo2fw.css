@@ -1,0 +1,7 @@
+.ng0plo2fw {
+  fill: var(--svg-color--abe6cd, #abe6cd);
+  stroke: var(--svg-color--77cdaa, #77cdaa);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M8.85 3.5h1.55a1.1 1.1 0 0 1 1.1 1.1v3.8a1.1 1.1 0 0 1-1.1 1.1H8.85a1.1 1.1 0 0 1-1.1-1.1V4.6a1.1 1.1 0 0 1 1.1-1.1Z");
+}

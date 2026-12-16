@@ -1,0 +1,7 @@
+.dwhitxbla {
+  fill: var(--svg-color--5cd07a, #5cd07a);
+  stroke: var(--svg-color--299f52, #299f52);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M18.1 12.36a.9.9 0 0 1-.64 1.34l-5.56.87a.9.9 0 0 1-1.04-.97l.87-9.04a.9.9 0 0 1 1.68-.36Z");
+}

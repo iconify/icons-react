@@ -1,0 +1,7 @@
+.f43clkb5m {
+  fill: var(--svg-color--ffe29c, #ffe29c);
+  stroke: var(--svg-color--f0c35d, #f0c35d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M17.15 15.75a2.1 2.6 0 0 1 4.2 0a2.1 2.6 0 0 1-4.2 0Z");
+}

@@ -1,0 +1,7 @@
+.zhxopjbnq {
+  fill: var(--svg-color--b7d6fa, #b7d6fa);
+  stroke: var(--svg-color--86b4ec, #86b4ec);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.75 10h12.5a3 3 0 0 1 3 3v4.25a3 3 0 0 1-3 3H4.75a3 3 0 0 1-3-3V13a3 3 0 0 1 3-3Z");
+}

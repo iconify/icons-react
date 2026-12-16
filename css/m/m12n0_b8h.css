@@ -1,0 +1,7 @@
+.m12n0_b8h {
+  fill: var(--svg-color--cdbbf7, #cdbbf7);
+  stroke: var(--svg-color--a58fe9, #a58fe9);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.5 7.75q7.75.8 15.5 0l-1.25 3.5q-6.12.8-12.25 0Zm2.75 4.75q5.63.8 11.25 0L17 15.75q-3.87.8-7.75 0Zm2 4.5q3.38.8 6.75 0l-1.5 2.5q-1.75.8-3.5 0Zm1.5 3.75q1.38.5 2.75 0L13 22q-.87.5-1.75 0Z");
+}

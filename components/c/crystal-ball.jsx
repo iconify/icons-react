@@ -1,19 +1,18 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/v/v-zu715ll.css';
-import '../../css/j/jozp4x86y.css';
-import '../../css/a/agm6kuf_j.css';
-import '../../css/h/hs-2f288f.css';
-import '../../css/h/hcvr-hbzv.css';
-import '../../css/p/pm-fd773q.css';
-import '../../css/y/yd3t5b1cv.css';
-import '../../css/h/h3duxrb_h.css';
-import '../../css/e/ey0f7qb3j.css';
-import '../../css/c/cl715flzn.css';
-import '../../css/q/qvevmtbbj.css';
-import '../../css/x/xy67sybkh.css';
-import '../../css/u/uasnrgb7c.css';
-import '../../css/r/roaxuxbyc.css';
+import '../../css/m/m7xi_b87h.css';
+import '../../css/z/zsfpcqobo.css';
+import '../../css/t/tamxyyauq.css';
+import '../../css/d/d04yh0ban.css';
+import '../../css/f/fb0badx1r.css';
+import '../../css/y/y-a5zxbuy.css';
+import '../../css/q/qy-y392dx.css';
+import '../../css/v/vxrit41jt.css';
+import '../../css/h/hbp9guayy.css';
+import '../../css/x/xuugzub_e.css';
+import '../../css/h/h-yd-mbun.css';
+import '../../css/w/w8-32c5zf.css';
+import '../../css/l/lpzlj287l.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -24,7 +23,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="v-zu715ll wm-shadow"/><path class="jozp4x86y wm-k"/><path class="agm6kuf_j wm-k"/><path class="hs-2f288f wm-k"/><path class="hcvr-hbzv wm-k"/><path class="pm-fd773q wm-k"/><path class="wm-shine yd3t5b1cv"/><path class="h3duxrb_h wm-a"/><path class="ey0f7qb3j wm-a"/><path class="cl715flzn wm-s"/><path class="qvevmtbbj wm-s"/><path class="wm-s xy67sybkh"/><path class="uasnrgb7c wm-s"/><path class="roaxuxbyc wm-s"/>`,
+		"content": `<path class="m7xi_b87h wm-shadow"/><path class="wm-k zsfpcqobo"/><path class="tamxyyauq wm-k"/><path class="d04yh0ban wm-k"/><path class="fb0badx1r wm-k"/><path class="wm-k y-a5zxbuy"/><path class="qy-y392dx wm-k"/><path class="vxrit41jt wm-k"/><path class="hbp9guayy wm-k"/><path class="wm-k xuugzub_e"/><path class="h-yd-mbun wm-k"/><path class="w8-32c5zf wm-s"/><path class="lpzlj287l wm-shine"/>`,
 		"fallback": "withicons-pastel:crystal-ball",
 	});
 }

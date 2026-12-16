@@ -1,0 +1,7 @@
+.zheeolblh {
+  fill: var(--svg-color--cdbbf7, #cdbbf7);
+  stroke: var(--svg-color--a58fe9, #a58fe9);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m10.6 1.68l-.2.07l-.2.18l-.21.37v.4l.13.3l.28.26l.4.12l3.05.02l.03 10.1l.12.34l.23.26l.37.17l.4-.03l.28-.14l.19-.2l.16-.4V2.6l-.1-.4l-.43-.45l-.4-.12h-3.9z");
+}

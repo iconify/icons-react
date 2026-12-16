@@ -1,0 +1,7 @@
+.xemc7rkub {
+  fill: var(--svg-color--ffe29c, #ffe29c);
+  stroke: var(--svg-color--f6d077, #f6d077);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m11.8 11.1l-3.2 1.6l-.1.1v3.9l.1.1l3.4 1.7l3.4-1.7l.1-.1v-3.9l-.1-.1L12 11z");
+}

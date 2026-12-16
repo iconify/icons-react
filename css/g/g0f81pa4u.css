@@ -1,0 +1,7 @@
+.g0f81pa4u {
+  fill: var(--svg-color--ffe29c, #ffe29c);
+  stroke: var(--svg-color--f0c35d, #f0c35d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M9 12a3 3 0 0 1 6 0a3 3 0 0 1-6 0Z");
+}

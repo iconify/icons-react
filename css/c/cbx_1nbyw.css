@@ -1,0 +1,7 @@
+.cbx_1nbyw {
+  fill: var(--svg-color--b7d6fa, #b7d6fa);
+  stroke: var(--svg-color--86b4ec, #86b4ec);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M7.75 6.25h3a1 1 0 0 1 1 1V9a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1V7.25a1 1 0 0 1 1-1Z");
+}

@@ -1,0 +1,7 @@
+.pidtr9buh {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--cfc4ec, #cfc4ec);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M9.1 11.25a1.9 1.75 0 0 1 3.8 0a1.9 1.75 0 0 1-3.8 0Z");
+}

@@ -1,0 +1,7 @@
+.nb0eigbiz {
+  fill: var(--svg-color--cdbbf7, #cdbbf7);
+  stroke: var(--svg-color--a58fe9, #a58fe9);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M2.55 16a5.2 5.2 0 0 1 10.4 0a5.2 5.2 0 0 1-10.4 0Zm12.5 2.5a3.2 3.2 0 0 1 6.4 0a3.2 3.2 0 0 1-6.4 0Z");
+}

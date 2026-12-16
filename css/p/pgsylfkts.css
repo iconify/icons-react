@@ -1,0 +1,5 @@
+.pgsylfkts {
+  fill: var(--svg-color--9e87e6, #9e87e6);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("m2.3 16.3l-.1.4l.1.8l.2.6l.3.6l.5.5l.5.4l.6.2l.7.2h15.7l.7-.2l.3-.2l.3-.4l.1-.7v-.8l-.2.4l-.5.5l-.4.2h-16l-1-.3l-.8-.5l-.7-.8z");
+}

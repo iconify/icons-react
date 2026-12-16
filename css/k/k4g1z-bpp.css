@@ -1,0 +1,7 @@
+.k4g1z-bpp {
+  fill: var(--svg-color--b7d6fa, #b7d6fa);
+  stroke: var(--svg-color--86b4ec, #86b4ec);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M3.76 5.74a1.4 2.75-45 0 1 1.98-1.98a1.4 2.75-45 0 1-1.98 1.98Zm14.5 14.5a1.4 2.75-45 0 1 1.98-1.98a1.4 2.75-45 0 1-1.98 1.98Z");
+}

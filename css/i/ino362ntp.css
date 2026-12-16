@@ -1,0 +1,8 @@
+.ino362ntp {
+  fill: var(--svg-color--bfc7d0, #bfc7d0);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m6.6 19.98l-.3.18l-.22.24l-.13.3l-.04.4l.09.34l.2.3l.3.23l.4.12h10.2l.4-.12l.24-.17l.23-.3l.12-.4l-.04-.4l-.21-.4l-.34-.27l-.4-.12l-10-.01z");
+}

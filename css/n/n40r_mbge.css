@@ -1,0 +1,8 @@
+.n40r_mbge {
+  fill: var(--svg-color--8457e6, #8457e6);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m6.2 1.99l-.3.15l-.26.26l-.15.3l-.04.3v18l.08.4l.19.3l.38.27l.4.08l.4-.08l.3-.19l.22-.28l.12-.4L7.55 3l-.13-.5l-.32-.36l-.4-.17z");
+}

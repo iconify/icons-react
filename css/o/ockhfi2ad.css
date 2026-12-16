@@ -1,0 +1,8 @@
+.ockhfi2ad {
+  fill: var(--svg-color--f5d8d8, #f5d8d8);
+  stroke: var(--svg-color--15110d, #15110d);
+  stroke-linejoin: round;
+  stroke-opacity: 0.46;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5.9 4.8h-.4l-.58 6l-.01.1l.09.1h14l.09-.1l-.59-6.1z");
+}

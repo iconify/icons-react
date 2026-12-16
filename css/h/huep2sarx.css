@@ -1,0 +1,7 @@
+.huep2sarx {
+  stroke: var(--svg-color--245a12, #245a12);
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("m7.4 13.6l4.64-3.52");
+}

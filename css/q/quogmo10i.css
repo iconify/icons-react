@@ -1,0 +1,5 @@
+.quogmo10i {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-16, 0.16);
+  d: path("M9.9 1.9v3.5h.2V2.2L9.9 2zm9 6V19l-.1.8l-.2.5l-.6.9l-.9.6l-.7.2l-.6.1H7.6l-.7-.1l-.6-.3l-.7-.5l-.4-.4v-.1v.1l.2.3l.4.6l.8.6l.5.2l.7.1H16l.6-.1l.7-.2l.9-.6l.6-.9l.2-.5l.1-.8V9l-.1-.6z");
+}

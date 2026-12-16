@@ -1,0 +1,8 @@
+.p4_mro-bq {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M3.6 10.4H6l2 2v2.2M20.4 13h-2l-1.8 1.8v.1m-8-11.3v1.8l2 2h3m-3.9 9.2h4.7");
+}

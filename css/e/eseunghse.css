@@ -1,0 +1,8 @@
+.eseunghse {
+  fill: var(--svg-color--f7c531, #f7c531);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m13.2 8.27l-6.9 4.14l-.23.19l.01.2l.12.13l.1.02h3.2l.12.05l-1.45 2.4l.01.2l.12.13l.1.02l.2-.08l6.8-4.08l.23-.19l-.01-.2l-.12-.13l-.1-.02h-3.2l-.12-.05l1.45-2.4l-.03-.24l-.1-.08z");
+}

@@ -1,0 +1,7 @@
+.pdygtn4nm {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M13.78 15.45v4.2h1.7c1.8 0 1.8-2.2-.1-2.2h-1.6m1.5 0c1.6 0 1.6-2 0-2h-1.5");
+}

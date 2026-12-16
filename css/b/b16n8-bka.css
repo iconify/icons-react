@@ -1,0 +1,5 @@
+.b16n8-bka {
+  fill: var(--svg-color--6fd08c, #6fd08c);
+  fill-opacity: var(--svg-fill-opacity--0-95, 0.95);
+  d: path("m17.6 6.9l-.1.2v.4l.2.2h2.6l.2-.2v-.4l-.2-.2z");
+}

@@ -1,0 +1,8 @@
+.zcdewdbiw {
+  stroke: var(--svg-color--15110d, #15110d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--1-35px, 1.35px);
+  d: path("m5.1 19.7l1.7-4.1l1.7 4.1m-2.7-1.4h2");
+}

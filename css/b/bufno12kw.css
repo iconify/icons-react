@@ -1,0 +1,5 @@
+.bufno12kw {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-07, 0.07);
+  d: path("M6.2 18.7v.1l.2.3l4 1.1l.5-.3l-4.2-1.2z");
+}

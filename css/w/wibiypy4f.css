@@ -1,0 +1,7 @@
+.wibiypy4f {
+  fill: var(--svg-color--d9b98a, #d9b98a);
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m8.8.4l-.4.3l-.1.3v.3l.3.4l.3.1h.3l.4-.3l.1-.3V.9L9.4.5L9.1.4z");
+}

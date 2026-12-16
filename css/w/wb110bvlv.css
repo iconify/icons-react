@@ -1,0 +1,5 @@
+.wb110bvlv {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-32, 0.32);
+  d: path("M15.2 11.4v2.1l.1.1l.1-.1v-2l-.1-.1zM4.8 16.2l-.8.5l-.1.1v.1h4.2v-.1l-.4-.4l-.5-.2zm6 0l-.8.5l-.1.1v.1h4.2v-.1l-.4-.4l-.5-.2z");
+}

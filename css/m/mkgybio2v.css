@@ -1,0 +1,5 @@
+.mkgybio2v {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-11, 0.11);
+  d: path("m15.1 7.4l-.4.5l-.6.4V9l-.1.1l-.5-.1H9.6l-.6.1l-.1-.1v-.7l-.4-.2l-.1.6l.3.5l.7.5v.7l.1.1l.6-.1H14l.5.1l.1-.1v-.7l.6-.4l.4-.6l-.1-.6z");
+}

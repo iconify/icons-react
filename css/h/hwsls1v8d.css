@@ -1,0 +1,6 @@
+.hwsls1v8d {
+  stroke: var(--svg-color--6e0f18, #6e0f18);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M12 18.6c-1.4-1.4-4.4-2.2-4.6-.2s3 2 4.6 1c1.6 1 4.8 1 4.6-1s-3.2-1.2-4.6.2Z");
+}

@@ -1,0 +1,7 @@
+.met1hgs1w {
+  stroke: var(--svg-color--6e3f18, #6e3f18);
+  stroke-linecap: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m10.9 4.3l1.2.4");
+}

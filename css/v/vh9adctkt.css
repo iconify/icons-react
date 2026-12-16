@@ -1,0 +1,8 @@
+.vh9adctkt {
+  fill: var(--svg-color--eceff1, #eceff1);
+  stroke: var(--svg-color--15110d, #15110d);
+  stroke-linejoin: round;
+  stroke-opacity: 0.46;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("m15.1 8l-1.9 2.4l1.9 2.4l1.9-2.4zM8.9 8L7 10.4l1.9 2.4l1.9-2.4z");
+}

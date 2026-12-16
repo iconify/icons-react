@@ -1,0 +1,5 @@
+.embts8b_d {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-1, 0.1);
+  d: path("M21.1 12v4.7l-.5.9l-.9.6l-.6.1h-15l-.9-.2l-.6-.5l-.1.2l.1.4l.7.9l.6.3l.6.1h15l.6-.1l.9-.6l.5-.9v-4.4l-.1-.6z");
+}

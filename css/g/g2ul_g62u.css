@@ -1,0 +1,6 @@
+.g2ul_g62u {
+  stroke: var(--svg-color--0f3d17, #0f3d17);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M12.8 10.8q.59.8.07 3.14q1.48.34 1.85 2.21q1.86-.1 2.61 1.34q2.91-.76 4.69.01q-1.28-1.46-1.45-4.46q-1.6-.26-2.09-2.07q-1.89.23-2.68-1.07q-2.06 1.22-3 .9Z");
+}

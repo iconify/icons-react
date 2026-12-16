@@ -1,0 +1,5 @@
+.h31extr_u {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-35, 0.35);
+  d: path("M20.1 10.4H20v1.2h.3v-1.2zm0 6.6H20v1.2h.3V17z");
+}

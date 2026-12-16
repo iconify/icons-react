@@ -1,0 +1,8 @@
+.brk-j3byr {
+  fill: var(--svg-color--a5c98e, #a5c98e);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m11.8 4.89l-.26.21l-.09.3V12l.04.2l.11.17l.2.14l.2.04l.2-.04l.17-.11l.14-.2l.04-.2V5.4l-.05-.22l-.2-.24l-.2-.08z");
+}

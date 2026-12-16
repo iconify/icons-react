@@ -1,0 +1,6 @@
+.cg3ziacfy {
+  stroke: var(--svg-color--7a5a30, #7a5a30);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M19.4 7.15a2 5.35 0 0 1 0 10.7a2 5.35 0 0 1 0-10.7Z");
+}

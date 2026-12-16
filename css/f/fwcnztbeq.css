@@ -1,0 +1,6 @@
+.fwcnztbeq {
+  stroke: var(--svg-color--0b0f16, #0b0f16);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M17.9 9.6c1.9 1.4 3.1 4.3 3 7.4c-1.6-.6-2.8-2.2-3.4-4.1Z");
+}

@@ -1,0 +1,5 @@
+.efaxzactl {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  d: path("m17.8 17.2l-.1.1l-.1.3l.1.2l.2.1h2.2v.7l.1.1l.7-.2v-.6h.7l.2-.1l.1-.3l-.1-.3l-.3-.1H18z");
+}

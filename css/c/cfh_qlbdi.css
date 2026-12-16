@@ -1,0 +1,8 @@
+.cfh_qlbdi {
+  fill: var(--svg-color--1c1c28, #1c1c28);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m10 17.09l-.5.29l-.18.22l-.13.3l-.04 1.8l-.05.1h-.4l-.1.1v1.8l.1.1h3.1l.1-.1v-1.8l-.1-.1h-.3l-.05-.1v-1.6l-.07-.3l-.26-.4l-.32-.23l-.4-.12zm3.4 0l-.5.29l-.18.22l-.13.3l-.04 1.8l-.05.1h-.3l-.1.1v1.8l.1.1h3.1l.1-.1v-1.8l-.1-.1h-.4l-.05-.1v-1.6l-.07-.3l-.26-.4l-.32-.23l-.4-.12z");
+}

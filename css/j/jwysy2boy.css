@@ -1,0 +1,5 @@
+.jwysy2boy {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-35, 0.35);
+  d: path("m11.4 4.3l.1.4l.2.4l.4.4l.5.2h.4l.6-.1l.4-.2l.3-.3l-.3-.3l-.4.3l-.4.1h-.6l-.7-.3z");
+}

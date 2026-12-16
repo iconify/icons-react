@@ -1,0 +1,5 @@
+.qslt_zrkr {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-16, 0.16);
+  d: path("m4.5 3.9l-.5.3l-.3.7l-.9 7.5l.2.2h.4l.2.6h-1l-.2.2v7.1l.1.5l.4.6l.6.4l.7.1H20l.8-.2l.5-.3l.4-.6l.1-.7v-7l-.1-.1h-1.2l.2-.4l.5-.2l.2-.2l-.9-7.5l-.3-.7l-.4-.3l-.5-.1z");
+}

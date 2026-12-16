@@ -1,0 +1,7 @@
+.o_1-l80nk {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--0-22px, 0.22px);
+  d: path("m2.4 12.3l3.3.9m12.6 3.6l2.4.6M2.4 13l3.3.9m11.7 3.3l2.1.6");
+}

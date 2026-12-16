@@ -1,0 +1,8 @@
+.siee48bnm {
+  fill: var(--svg-color--9bd3f5, #9bd3f5);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("M6.6 5.2h-.5l-.3.06l-.3.22l-.17.32l-.03 2.8l.06.3l.12.2l.32.24l.3.06h3.2l.3-.06l.2-.12l.24-.32l.06-.3V6l-.06-.3l-.12-.2l-.32-.24l-.3-.06z");
+}

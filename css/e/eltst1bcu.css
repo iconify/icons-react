@@ -1,0 +1,8 @@
+.eltst1bcu {
+  fill: var(--svg-color--e0483a, #e0483a);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m10.4 5.69l-.5.17l-.46.34l-.3.4l-.19.5l-.05.4v5l.07.5l.12.3l.35.5l.36.28l.4.18l.6.09l.5-.09l.4-.17l3.8-2.73l.41-.56l.14-.4l.04-.5l-.06-.4l-.17-.4l-.26-.36l-.3-.26l-3.6-2.57l-.6-.22l-.3-.04z");
+}

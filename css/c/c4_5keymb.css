@@ -1,0 +1,6 @@
+.c4_5keymb {
+  stroke: var(--svg-color--6e140c, #6e140c);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m3 13.9l1.8-1.8h7.6v7.6l-1.8 1.8H3Zm0 0h7.6l1.8-1.8m-1.8 1.8v7.6");
+}

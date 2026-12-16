@@ -1,0 +1,6 @@
+.sg1e_5bcn {
+  stroke: var(--svg-color--5e3412, #5e3412);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M4.8 6.6c-1.5 3.8-1.5 9.2 0 13a6.6 1.9 0 0 0 13.2 0c1.5-3.8 1.5-9.2 0-13a6.6 1.9 0 0 0-13.2 0Z");
+}

@@ -1,0 +1,6 @@
+.mp8gtkbga {
+  stroke: var(--svg-color--b5482a, #b5482a);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M19.4 7.15a2 5.35 0 0 1 0 10.7a2 5.35 0 0 1 0-10.7Z");
+}

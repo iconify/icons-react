@@ -1,0 +1,8 @@
+.tnqprqueq {
+  fill: var(--svg-color--e03131, #e03131);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("M21.1 12.6H21v2l.1.1l1.6-.01l.3-.1l.22-.19l.15-.3l.03-.7l-.06-.3l-.24-.32l-.2-.12l-.3-.06z");
+}

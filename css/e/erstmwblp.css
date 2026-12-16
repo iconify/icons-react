@@ -1,0 +1,8 @@
+.erstmwblp {
+  fill: var(--svg-color--f2d2b6, #f2d2b6);
+  stroke: var(--svg-color--15110d, #15110d);
+  stroke-linejoin: round;
+  stroke-opacity: 0.46;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M10.4 8H9.1l.01 3.4l.09.31l.2.3l.2.17l.3.14l.5.08l3.4-.01l.35-.09l.45-.29l.2-.31l.11-.5L14.9 8z");
+}

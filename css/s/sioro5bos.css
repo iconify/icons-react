@@ -1,0 +1,5 @@
+.sioro5bos {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
+  d: path("m4.5 1.9l-1 .2l-.7.4l-.6.8l-.3.9v11.3H2V4.6l.2-.7l.2-.4l.7-.7l.8-.4l.7-.1h11l.7.1l.6.3l.6.4l.4.6v-.1l-.4-.7l-.4-.4l-.6-.4l-.7-.2zm.6 10.6v.3h.3l.4.3l.1-.1l-.1-.2l-.2-.2l-.4-.2z");
+}

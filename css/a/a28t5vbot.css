@@ -1,0 +1,8 @@
+.a28t5vbot {
+  fill: var(--svg-color--bfc7d0, #bfc7d0);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m18.7 9.78l-.54.22l-.42.4l-.26.6v.6l.22.54l.4.42l.6.26h.6l.54-.22l.42-.4l.26-.6V11l-.22-.54l-.4-.42l-.6-.26z");
+}

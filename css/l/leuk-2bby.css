@@ -1,0 +1,5 @@
+.leuk-2bby {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-25, 0.25);
+  d: path("M18.4 7.4v2.5l2.1.6l.1-.1V8l-.1-.1l-2-.6z");
+}

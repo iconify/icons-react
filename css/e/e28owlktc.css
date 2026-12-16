@@ -1,0 +1,8 @@
+.e28owlktc {
+  stroke: var(--svg-color--5e3412, #5e3412);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--1-05px, 1.05px);
+  d: path("m5.6 8.81l1.45 10.52L8.5 9.61l1.45 10.14L11.4 9.8l1.45 9.95L14.3 9.61l1.45 9.72L17.2 8.81");
+}

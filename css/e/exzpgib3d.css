@@ -1,0 +1,7 @@
+.exzpgib3d {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--7a2018, #7a2018);
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m8.7 8.2l-.7.4l-.4.6l-.2.7l.1.7l.4.7l.6.4l.7.2l.7-.1l.7-.4l.4-.6l.2-.7l-.1-.7l-.4-.7l-.6-.4l-.7-.2z");
+}

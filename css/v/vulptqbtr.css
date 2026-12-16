@@ -1,0 +1,6 @@
+.vulptqbtr {
+  stroke: var(--svg-color--6e0f18, #6e0f18);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M14.15 5.5a2.15 2.15 0 1 1-4.3 0a2.15 2.15 0 1 1 4.3 0Z");
+}

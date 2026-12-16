@@ -1,0 +1,5 @@
+.p1d1--bcq {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-08, 0.08);
+  d: path("m21.6 6.1l-.7 2.4l-.7-.5l-.5-.3l-.2 1.1l1.2.6l.7.6l.7-2.9l-.1-.6zm-3.7.3l.1 1.1l-1.2.5l-.6.5l.4 1.5l.7-.6l1.2-.6z");
+}

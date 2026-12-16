@@ -1,0 +1,6 @@
+.ifzkk-vmc {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-26, 0.26);
+  fill-rule: evenodd;
+  d: path("m17.42 8.3l-.13-.7l-.38-.59l.23.73l-.06.73l-.29.72l-.64.74l-.86.45l-.72.1l-.69-.14l-.66-.47l.5.58l.6.32l.7.09l.73-.17l.67-.39l.54-.57l.35-.7Z");
+}

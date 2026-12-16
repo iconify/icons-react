@@ -1,0 +1,8 @@
+.fuymurbih {
+  fill: var(--svg-color--17847e, #17847e);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m10.7 8.59l-3.1 1.43l-2.6-1l-.3-.07l-.4.04l-.44.21l-.36.4l-.13.4l.02.5l.25.5l.46.34l3.1 1.24l.3.07l.4-.04l3.69-1.71l.44-.4l.15-.3l.07-.4l-.07-.4l-.15-.3l-.29-.3l-.34-.18l-.3-.07z");
+}

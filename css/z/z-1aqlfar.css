@@ -1,0 +1,8 @@
+.z-1aqlfar {
+  fill: var(--svg-color--d32f2f, #d32f2f);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m4.9 15.2l-.32.7l-.14.6l.06.1h15l.06-.1l-.25-.9l-.21-.4z");
+}

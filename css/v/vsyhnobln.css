@@ -1,0 +1,5 @@
+.vsyhnobln {
+  fill: var(--svg-color--ffd3c8, #ffd3c8);
+  fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
+  d: path("m3.6 16.2l-.3.2v.3l.2.3h.3l.3-.2v-.3l-.2-.3zm16.6 0l-.3.2v.3l.2.3h.3l.3-.2v-.3l-.2-.3zM3.8 18l-.3.2v.3l.2.3H4l.3-.2v-.3l-.2-.3zm2.8 0l-.3.2v.3l.2.3h.3l.3-.2v-.3l-.2-.3zm10.6 0l-.3.2v.3l.2.3h.3l.3-.2v-.3l-.2-.3zm2.8 0l-.3.2v.3l.2.3h.3l.3-.2v-.3l-.2-.3zM7.3 20.2l-.3.2v.3l.2.3h.3l.3-.2v-.3l-.2-.3zm9.2 0l-.3.2v.3l.2.3h.3l.3-.2v-.3l-.2-.3z");
+}

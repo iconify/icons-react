@@ -1,0 +1,8 @@
+.t5u3o1tvt {
+  fill: var(--svg-color--e7b33f, #e7b33f);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m19.6 3.68l-.1.22v1.4l.1.22l.2.08l.2-.08l.1-.22V3.9l-.09-.2l-.11-.08h-.2z");
+}

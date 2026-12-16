@@ -1,17 +1,21 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/h/hwapu5-yv.css';
-import '../../css/s/svsngi-gb.css';
-import '../../css/a/az185d_bc.css';
-import '../../css/h/h01otbcic.css';
-import '../../css/v/vas5uzi-e.css';
-import '../../css/j/jdfxlpbqe.css';
-import '../../css/s/shx3mhb4m.css';
-import '../../css/a/aj_rde2uu.css';
-import '../../css/v/v5c8u1exv.css';
-import '../../css/g/gx9ymkbsg.css';
-import '../../css/m/mmf9dhbbd.css';
+import '../../css/s/srv1_cc9w.css';
+import '../../css/m/mxq9v7r_p.css';
+import '../../css/x/x3a9hfbxr.css';
+import '../../css/h/hmt6o_l3b.css';
+import '../../css/o/orjqzlblk.css';
+import '../../css/f/fgcz9ac2r.css';
+import '../../css/t/ta1mnlbox.css';
+import '../../css/j/jan5mytjq.css';
+import '../../css/b/b6btc82ff.css';
+import '../../css/h/h2q3kfbqg.css';
+import '../../css/o/o0j4yvvgu.css';
+import '../../css/w/w_hde0i8b.css';
+import '../../css/u/u844upbcs.css';
+import '../../css/r/r9e7stllg.css';
+import '../../css/y/y2m9ueb4v.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -22,7 +26,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="hwapu5-yv wm-shadow"/><path class="svsngi-gb wm-shadow"/><path class="az185d_bc"/><path class="h01otbcic"/><path class="vas5uzi-e"/><path class="jdfxlpbqe"/><path class="shx3mhb4m wm-shine"/><path class="aj_rde2uu wm-shine"/><path class="v5c8u1exv"/><path class="gx9ymkbsg"/><path class="mmf9dhbbd"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="srv1_cc9w wm-shadow"/><path class="mxq9v7r_p wm-shadow"/><path class="wm-k x3a9hfbxr"/><path class="hmt6o_l3b wm-k"/><path class="orjqzlblk wm-k"/><path class="fgcz9ac2r wm-k"/><path class="ta1mnlbox wm-shine"/><path class="jan5mytjq wm-k"/><path class="b6btc82ff wm-k"/><path class="h2q3kfbqg wm-k"/><path class="o0j4yvvgu wm-k"/><path class="w_hde0i8b wm-shine"/><path class="u844upbcs wm-k"/><path class="r9e7stllg wm-shine"/><path class="wm-shine y2m9ueb4v"/></g>`,
 		"fallback": "withicons-skeuo:jalebi",
 	});
 }

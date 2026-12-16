@@ -1,0 +1,8 @@
+.hua-g-bca {
+  fill: var(--svg-color--3b414c, #3b414c);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m12.1 10.19l-.8.29l-.64.42l-.6.6l-.46.7l-.25.7l-.03.7l.17.5l.41.41l.5.17l.4.01l.5-.1l.5-.19l.49-.3l.51-.43l.33-.37l.39-.6l.18-.4l.15-.7l-.08-.6l-.14-.3l-.29-.3l-.34-.17l-.3-.07z");
+}

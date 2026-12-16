@@ -1,0 +1,6 @@
+.fu-p8lh-t {
+  stroke: var(--svg-color--5e120c, #5e120c);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M4.8 6.6a6.6 1.9 0 0 0 13.2 0v1.3a6.6 1.9 0 0 1-13.2 0Z");
+}

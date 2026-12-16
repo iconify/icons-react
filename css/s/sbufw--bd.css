@@ -1,0 +1,8 @@
+.sbufw--bd {
+  fill: var(--svg-color--fff1c9, #fff1c9);
+  stroke: var(--svg-color--15110d, #15110d);
+  stroke-linejoin: round;
+  stroke-opacity: 0.46;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M7.5 11.4H5v8.9l.1.1h13.8l.1-.1v-8.9z");
+}

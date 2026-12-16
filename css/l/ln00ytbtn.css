@@ -1,0 +1,6 @@
+.ln00ytbtn {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-45, 0.45);
+  fill-rule: evenodd;
+  d: path("m16.98 6.36l-.84-.24l-.9.02l-.9.28l-.82.52l-.67.71l-.46.85l-.23.92l.06.97l-.23-.92l.1-1.03l.45-1l.74-.83l.95-.57l1.02-.23l.99.13l.85.48Z");
+}

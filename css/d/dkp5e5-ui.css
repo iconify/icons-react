@@ -1,0 +1,5 @@
+.dkp5e5-ui {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-5, 0.5);
+  d: path("m20 7.6l-.1.1l-.3.9H4.4l-.1-.3v.2l.1.4l.2.1h15l.2-.1l.4-1.1v-.1z");
+}

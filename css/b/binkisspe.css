@@ -1,0 +1,5 @@
+.binkisspe {
+  fill: var(--svg-color--3a2a1a, #3a2a1a);
+  fill-opacity: var(--svg-fill-opacity--0-8, 0.8);
+  d: path("m8.2 17l-.1.2l.1.2l3.8 2l3.8-2l.1-.2l-.1-.2h-.2L12 18.9L8.4 17z");
+}

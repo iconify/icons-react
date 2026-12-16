@@ -1,0 +1,5 @@
+.numebfxat {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  d: path("m10.6 13.9l1.8-1.8v7.6l-1.8 1.8Z");
+}

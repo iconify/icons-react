@@ -1,0 +1,7 @@
+.xfhsipmvh {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("m4.98 19.55l1.7-4.1l1.7 4.1m-2.7-1.4h2");
+}

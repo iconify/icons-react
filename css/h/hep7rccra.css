@@ -1,0 +1,5 @@
+.hep7rccra {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-7, 0.7);
+  d: path("m6.8 10.3l-.6.3l-.5.5l-.2.6v.7l.2-.7l.3-.5l.4-.3l.5-.2h.5l.6.1l.5.3l.3.4v-.1l-.2-.4l-.5-.5l-.6-.2z");
+}

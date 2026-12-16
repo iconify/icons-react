@@ -1,0 +1,5 @@
+.ch6tambow {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-02, 0.02);
+  d: path("M1.5 13.1h-.1v2.4l.1.4l5.6 1.5l.1-.7l-.2-.2l-.4-.1l-.1-.1v-1.8zm15 4.2l-.1.2l.1.5l.3.3l.4.3h2.5l.8-.2z");
+}

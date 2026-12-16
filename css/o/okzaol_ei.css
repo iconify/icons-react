@@ -1,0 +1,6 @@
+.okzaol_ei {
+  fill: var(--svg-color--e93b8a, #e93b8a);
+  stroke: var(--svg-color--7a0f44, #7a0f44);
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M3.5 17.9a.9.9 0 1 1-1.8 0a.9.9 0 1 1 1.8 0Z");
+}

@@ -1,0 +1,5 @@
+.p82f2p_hn {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-42, 0.42);
+  d: path("m12 7l-3.5 3.4v.2l.7-.1L12 7.7l2.8 2.8l.2.1l.6-.1zm-2.2 4.4h-.1v2.1h.1zm4.4 0v2.1h.1v-2.1z");
+}

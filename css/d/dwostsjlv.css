@@ -1,0 +1,8 @@
+.dwostsjlv {
+  fill: var(--svg-color--17847e, #17847e);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m11.1 13.19l-.3.11l-.26.2l-.32.5l-1.03 3.7l-.29 2.2l-.1.05H7.7l-.3.07l-.46.28l-.28.4l-.11.5l.11.5l.28.4l.36.24l.5.11l2.4-.02l.3-.09l.24-.14l.22-.2l.18-.3l.09-.3l.41-3.2l.97-3.5l.04-.3l-.04-.3l-.11-.29l-.3-.37l-.5-.25z");
+}

@@ -1,0 +1,5 @@
+.hw7fadbub {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  d: path("M6.9 12.3h-.1V20l.2.1l.1-.1v-7.3l-.1-.4z");
+}

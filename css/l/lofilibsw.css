@@ -1,0 +1,5 @@
+.lofilibsw {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-11, 0.11);
+  d: path("M4 5.7v.4l.3.7l.6.7l.5.4l1.1.5H7l.4-.3l.1-.3v-.5l-.4-1l-.4.6L6 7l-1.1-.5zm11.6 11.6l.3 1l.5.7l.6.5l1.1.5h.5l.4-.3l.1-.8l-.4-1l-.4.6l-.7.1l-1.1-.5z");
+}

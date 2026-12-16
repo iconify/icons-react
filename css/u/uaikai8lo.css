@@ -1,0 +1,5 @@
+.uaikai8lo {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  d: path("m12 2l-.4.6l-.3.8l-.2.9V5l1.7-.3l.1-.1v-.8l-.2-.6l-.3-.6z");
+}

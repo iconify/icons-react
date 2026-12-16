@@ -1,0 +1,5 @@
+.lmens7rgb {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-16, 0.16);
+  d: path("M13.3 4.6v9.9l-.3.6l-.3.2l-.4.2h-1l-.3-.1l-.4-.3v.2l.2.3l.4.3l.3.1h.8l.5-.1l.4-.3l.3-.6V4.7z");
+}

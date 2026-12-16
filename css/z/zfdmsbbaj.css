@@ -1,0 +1,8 @@
+.zfdmsbbaj {
+  fill: var(--svg-color--eebf98, #eebf98);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m6.1 6.5l-.4.2l-.3.28l-.22.32l-.14.4l-.04.4l.02 3.9l.22.6l.46.5l.6.26l.8.02l.5-.16l.4-.29l.3-.4l.16-.43l.04-.4l-.02-3.9l-.08-.31l-.2-.39l-.3-.32l-.3-.2l-.6-.17h-.5z");
+}

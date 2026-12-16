@@ -1,0 +1,8 @@
+.sb75jab_z {
+  fill: var(--svg-color--c62828, #c62828);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m4.8 3.4l-.4.07l-.3.18l-.27.35l-.13.4l-.88 7.4v.1l.08.1h18.2l.08-.1l-.88-7.5l-.2-.52l-.2-.23l-.2-.14l-.5-.11z");
+}

@@ -1,0 +1,5 @@
+.u3bld-tgf {
+  fill: var(--svg-color--15110d, #15110d);
+  fill-opacity: var(--svg-fill-opacity--0-14, 0.14);
+  d: path("M8.7 5.4h-.1v12.4l-.1.4l-.3.4l-.3.2l-.5.2l-1.4-.1l-.3-.1l-.4-.3v.2l.3.4l.4.3l.4.1h1.2l.5-.2l.5-.5l.2-.5V5.9z");
+}

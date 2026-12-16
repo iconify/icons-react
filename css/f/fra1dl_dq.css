@@ -1,0 +1,5 @@
+.fra1dl_dq {
+  fill: var(--svg-color--8a6224, #8a6224);
+  fill-opacity: var(--svg-fill-opacity--0-78, 0.78);
+  d: path("M11.8 13v1h2.6l.1.1v1.5l.1.2l.3.2h.3l.3-.3v-1.6l.1-.1h1.1l.2-.2l.1-.2l-.1-.4l-.3-.2z");
+}

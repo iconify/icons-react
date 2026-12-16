@@ -1,0 +1,8 @@
+.lree8dfcp {
+  stroke: var(--svg-color--f1cf98, #f1cf98);
+  stroke-dasharray: 0.85 .6;
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-38px, 0.38px);
+  d: path("m4.6 5.5l-.7.3l-.5.4l-.2.4l-.2.7v11.6l.1.4l.2.3l.3.4l.6.4l.4.1h14.8l.4-.1l.3-.2l.4-.3l.4-.6l.1-.4V7.1l-.1-.4l-.2-.3l-.3-.4l-.6-.4l-.4-.1H5.1z");
+}

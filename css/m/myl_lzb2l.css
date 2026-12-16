@@ -1,0 +1,8 @@
+.myl_lzb2l {
+  fill: var(--svg-color--c9c4c0, #c9c4c0);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m12 .87l-.7.3l-.5.4l-.39.53l-.31.74l-.5-.13l-.7.06l-.6.28l-.4.39l-.3.56l-.09.4v.4l.09.4l.13.3l.39.5l.67.4l.61.1l.4-.04l.5-.16h5.5l.9-.23l.3-.19l.3-.27l.35-.61l.08-.3l.02-.4l-.04-.3l-.14-.4l-.19-.3l-.27-.3l-.51-.31l-.4-.12l-.7.02l-.4.14l-.5-.93l-.3-.33l-.4-.3l-.4-.2l-.5-.14l-.5-.03z");
+}

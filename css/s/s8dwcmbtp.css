@@ -1,0 +1,5 @@
+.s8dwcmbtp {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-13, 0.13);
+  d: path("m1.1 4.6l-.2.6v1.7l.1.2l5.8 1.6l.6-.5l.5-.2l.6-.1l.6.1l.6.3l1.2 1l.3-.2l1.2-1.3l-.1-.1zm15.8 4.5L15.2 11l7.9 2.2v-2.4l-.1-.1L17 9z");
+}

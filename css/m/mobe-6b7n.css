@@ -1,0 +1,8 @@
+.mobe-6b7n {
+  fill: var(--svg-color--8457e6, #8457e6);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m5.8 2.79l-.5.18l-.5.31l-.4.37l-.32.45l-.23.5l-.12.5l-.02.6l.08.5l.18.5l.31.5l.37.4l.45.32l.5.23l.5.12l.6.02l.5-.08l.5-.18l.5-.31l.4-.37l.32-.45l.23-.5l.12-.5l.02-.6l-.08-.5l-.18-.5l-.31-.5l-.37-.4l-.45-.32l-.5-.23l-.5-.12l-.6-.02z");
+}

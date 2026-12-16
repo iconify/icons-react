@@ -1,0 +1,8 @@
+.mrdoomb6c {
+  fill: var(--svg-color--f3eee1, #f3eee1);
+  stroke: var(--svg-color--15110d, #15110d);
+  stroke-linejoin: round;
+  stroke-opacity: 0.46;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m7.4 3l-.4.02l-.3.09l-.4.24l-.24.25l-.16.26l-.14.54l-.01 15.1l.09.5l.26.45l.3.28l.3.16l.6.11h13.4l.6-.11l.4-.23l.25-.26l.17-.3l.13-.6v-15l-.09-.5l-.26-.45l-.4-.35l-.4-.16l-.3-.04z");
+}

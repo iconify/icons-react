@@ -1,0 +1,6 @@
+.hfdxneb6n {
+  stroke: var(--svg-color--0f2f6e, #0f2f6e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m11.4 13.9l1.8-1.8h7.6v7.6L19 21.5h-7.6Zm0 0H19l1.8-1.8M19 13.9v7.6");
+}

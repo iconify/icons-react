@@ -1,18 +1,21 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/r/rwuzhgbxx.css';
-import '../../css/s/s3u805b7l.css';
-import '../../css/p/pun3o0heh.css';
-import '../../css/h/hhpfp5bgi.css';
-import '../../css/v/vnz-rbcwq.css';
-import '../../css/o/o1pzbrboz.css';
-import '../../css/a/aydik0enx.css';
-import '../../css/m/mpf3c1b6k.css';
-import '../../css/g/g2yz9_bfd.css';
-import '../../css/k/ksa7f81sh.css';
-import '../../css/u/uj-or1c6l.css';
-import '../../css/k/kqd3-4yhm.css';
+import '../../css/k/k0-3g3euv.css';
+import '../../css/g/gl7q2tbxf.css';
+import '../../css/k/kntz-3yzb.css';
+import '../../css/w/w8585tbba.css';
+import '../../css/g/g92tbicwz.css';
+import '../../css/i/iwarvpbgx.css';
+import '../../css/d/d3k5jonhk.css';
+import '../../css/d/drf7p9bfg.css';
+import '../../css/p/p939fh9sc.css';
+import '../../css/f/f8xa6qwbk.css';
+import '../../css/l/ltzbrfb8f.css';
+import '../../css/u/u1t9c-b8k.css';
+import '../../css/u/uquy-1h7m.css';
+import '../../css/l/lmhhouxec.css';
+import '../../css/q/qfye1zbls.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -23,7 +26,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="rwuzhgbxx wm-shadow"/><path class="s3u805b7l wm-shadow"/><path class="pun3o0heh"/><path class="hhpfp5bgi"/><path class="vnz-rbcwq"/><path class="o1pzbrboz"/><path class="aydik0enx wm-shine"/><path class="mpf3c1b6k wm-shine"/><path class="g2yz9_bfd"/><path class="ksa7f81sh"/><path class="uj-or1c6l"/><path class="kqd3-4yhm"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="k0-3g3euv wm-shadow"/><path class="gl7q2tbxf wm-k"/><path class="kntz-3yzb wm-k"/><path class="w8585tbba wm-k"/><path class="g92tbicwz wm-k"/><circle class="iwarvpbgx wm-a"/><circle class="d3k5jonhk wm-a"/><circle class="drf7p9bfg wm-a"/><circle class="p939fh9sc wm-a"/><circle class="f8xa6qwbk wm-a"/><circle class="ltzbrfb8f wm-a"/><path class="u1t9c-b8k wm-k"/><path class="uquy-1h7m wm-k"/><path class="lmhhouxec wm-k"/><path class="qfye1zbls wm-shine"/></g>`,
 		"fallback": "withicons-skeuo:avatar-monster-fluffy",
 	});
 }

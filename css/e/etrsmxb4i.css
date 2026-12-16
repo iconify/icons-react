@@ -1,0 +1,8 @@
+.etrsmxb4i {
+  fill: var(--svg-color--6fb4ea, #6fb4ea);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m10.6 4.5l-2.3.02l-.2.07l-.3.2l-.2.29l-.08.22l-.02 13.2l.09.4l.32.4l.29.15l.3.05h7l.4-.09l.4-.32l.15-.29l.05-.3v-13l-.09-.4l-.32-.4l-.29-.15l-.3-.05z");
+}

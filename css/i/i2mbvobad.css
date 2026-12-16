@@ -1,0 +1,5 @@
+.i2mbvobad {
+  fill: var(--svg-color--2a0806, #2a0806);
+  fill-opacity: var(--svg-fill-opacity--0-5, 0.5);
+  d: path("M9.9 15.2h-.1l-.1.2v.1l.2.1h.1l.1-.2v-.1zm4.2 0H14l-.1.2l.1.2h.2l.1-.2l-.1-.2zm-3.2.5h-.1l-.1.2v.1l.2.1h.1l.1-.2v-.1zm2.2 0H13l-.1.2l.1.2h.2l.1-.2l-.1-.2z");
+}

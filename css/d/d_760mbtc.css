@@ -1,0 +1,5 @@
+.d_760mbtc {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-6, 0.6);
+  d: path("m3.3 9.7l-.2.1v9l.1.3h.4l.1-.3V10l-.1-.3z");
+}

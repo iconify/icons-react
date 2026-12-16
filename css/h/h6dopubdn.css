@@ -1,0 +1,8 @@
+.h6dopubdn {
+  fill: var(--svg-color--bfc7d0, #bfc7d0);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("M5.9 13.6h-.2l-.06.1l.96 2.7h1.8l1-2.8zm9 0h-.2l-.06.1l.96 2.7h1.8l.96-2.7l-.06-.1z");
+}

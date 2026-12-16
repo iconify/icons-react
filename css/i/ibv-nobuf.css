@@ -1,0 +1,5 @@
+.ibv-nobuf {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-15, 0.15);
+  d: path("m11 3l-.1.2v.3h.1l1-.2z");
+}

@@ -1,0 +1,8 @@
+.y985msa_r {
+  fill: var(--svg-color--f6b90f, #f6b90f);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m3.4 15.4l-.8.02l-.5.17l-.5.42l-.19.29l-.11.31l-.05.39l.01 1l.15.5l.2.3l.29.28l.4.22l.3.08l18.7.01l.4-.09l.51-.3l.38-.5l.15-.5v-1.2l-.15-.5l-.2-.3l-.29-.28l-.4-.22l-.3-.08z");
+}

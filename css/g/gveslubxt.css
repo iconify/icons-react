@@ -1,0 +1,8 @@
+.gveslubxt {
+  fill: var(--svg-color--e0483a, #e0483a);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m6.8 1.4l-.8.12l-.6.31l-.57.57l-.31.6l-.12.8l.01.6l.08.5l.34.7l.47.5l.6.34l.6.14l3.8.02l.6-.09l.4-.16l.4-.25l.4-.4l.25-.4l.2-.6l.05-.4l-.03-.9l-.09-.4l-.18-.4l-.29-.4l-.31-.3l-.5-.3l-.6-.17z");
+}

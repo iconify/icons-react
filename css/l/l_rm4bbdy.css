@@ -1,0 +1,8 @@
+.l_rm4bbdy {
+  fill: var(--svg-color--9bd3f5, #9bd3f5);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m14.9 13.07l-.32.23l-.15.3l-.03.2v2.6l.1.36l.3.32l.4.12h1.6l.36-.1l.26-.2l.12-.2l.06-.3v-2.6l-.1-.36l-.2-.26l-.4-.17l-1.7-.01z");
+}

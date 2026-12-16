@@ -1,0 +1,6 @@
+.nwyj3pbtn {
+  stroke: var(--svg-color--6e0f18, #6e0f18);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M10.9 18.6a1.1 1.1 0 1 1 2.2 0a1.1 1.1 0 1 1-2.2 0Z");
+}

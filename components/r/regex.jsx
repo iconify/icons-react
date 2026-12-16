@@ -1,18 +1,23 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/e/e1ran300x.css';
-import '../../css/v/v70yyfbbv.css';
-import '../../css/l/l9del01ip.css';
-import '../../css/e/evduwacjs.css';
-import '../../css/l/lmub9nb2b.css';
-import '../../css/r/r_-7jr-co.css';
-import '../../css/d/d_3x_gyuu.css';
-import '../../css/w/wb2r_lbqp.css';
-import '../../css/y/yadc64pcj.css';
-import '../../css/q/qeqc9mbxt.css';
-import '../../css/q/qhav34pua.css';
-import '../../css/n/nxvslmbbi.css';
+import '../../css/a/ay6s0vprb.css';
+import '../../css/n/nf2wrxnvo.css';
+import '../../css/o/os0txxj6d.css';
+import '../../css/p/p4lcbwp_r.css';
+import '../../css/o/oim9so3qt.css';
+import '../../css/p/ph8vfacpl.css';
+import '../../css/l/lfg997f5h.css';
+import '../../css/n/n2zl99bkq.css';
+import '../../css/l/lkrs-jb7v.css';
+import '../../css/j/jc7frpuqo.css';
+import '../../css/i/i079e1kik.css';
+import '../../css/h/huxpnzvdw.css';
+import '../../css/l/l49b33y8s.css';
+import '../../css/u/u5v-8p9bb.css';
+import '../../css/f/fvw76tbdp.css';
+import '../../css/k/kcgon6bwt.css';
+import '../../css/z/z-4xrylqo.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -23,7 +28,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="e1ran300x wm-shadow"/><path class="v70yyfbbv wm-shadow"/><path class="l9del01ip"/><path class="evduwacjs"/><path class="lmub9nb2b"/><path class="r_-7jr-co"/><path class="d_3x_gyuu"/><path class="wb2r_lbqp wm-shine"/><path class="wm-shine yadc64pcj"/><path class="qeqc9mbxt"/><path class="qhav34pua"/><path class="nxvslmbbi"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="ay6s0vprb wm-shadow"/><path class="nf2wrxnvo wm-shadow"/><path class="os0txxj6d wm-k"/><path class="p4lcbwp_r wm-k"/><path class="oim9so3qt wm-k"/><path class="ph8vfacpl wm-k"/><path class="lfg997f5h wm-shine"/><path class="n2zl99bkq wm-shine"/><path class="lkrs-jb7v wm-k"/><path class="jc7frpuqo wm-k"/><path class="i079e1kik wm-a"/><path class="huxpnzvdw wm-a"/><path class="l49b33y8s wm-a"/><path class="u5v-8p9bb wm-a"/><path class="fvw76tbdp wm-a"/><path class="kcgon6bwt wm-a"/><path class="wm-a z-4xrylqo"/></g>`,
 		"fallback": "withicons-skeuo:regex",
 	});
 }

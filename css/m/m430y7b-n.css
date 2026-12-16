@@ -1,0 +1,7 @@
+.m430y7b-n {
+  stroke: var(--svg-color--4e160a, #4e160a);
+  stroke-linecap: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--1-05px, 1.05px);
+  d: path("m6.1 9.4l11.5-.8m-11.5.8l11.5 1.8M6.1 12.5l11.5-1.3M6.1 12.5l11.5 1.3M6.1 15.6l11.5-1.8M6.1 15.6l11.5.8");
+}

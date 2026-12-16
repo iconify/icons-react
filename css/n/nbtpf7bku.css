@@ -1,0 +1,8 @@
+.nbtpf7bku {
+  fill: var(--svg-color--f1e6d0, #f1e6d0);
+  stroke: var(--svg-color--15110d, #15110d);
+  stroke-linejoin: round;
+  stroke-opacity: 0.46;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M18.7 9.6h-.1v11.8l.1.1h2.2l.1-.1V9.6z");
+}

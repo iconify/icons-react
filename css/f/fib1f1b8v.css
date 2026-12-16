@@ -1,0 +1,5 @@
+.fib1f1b8v {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-55, 0.55);
+  d: path("m8.1 13.9l.2.3l.3.1h7.3l.1-.1l-.1-.2H8.5z");
+}

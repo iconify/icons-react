@@ -1,0 +1,8 @@
+.mojmvj-uc {
+  fill: var(--svg-color--9be84a, #9be84a);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m19.6 3l.45 1.35l1.35.45l-1.35.45l-.45 1.35l-.45-1.35l-1.35-.45l1.35-.45Z");
+}

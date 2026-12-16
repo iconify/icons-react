@@ -1,0 +1,7 @@
+.u5ptyqbil {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M6.25 11.75h2.5a4 4 0 0 1 4 4v1A2.25 2.25 0 0 1 10.5 19h-6a2.25 2.25 0 0 1-2.25-2.25v-1a4 4 0 0 1 4-4");
+}

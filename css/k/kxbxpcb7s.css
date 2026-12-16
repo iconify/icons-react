@@ -1,0 +1,7 @@
+.kxbxpcb7s {
+  stroke: var(--svg-color--8b4a36, #8b4a36);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-58px, 0.58px);
+  d: path("M16.25 9V5");
+}

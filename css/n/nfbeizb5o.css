@@ -1,0 +1,7 @@
+.nfbeizb5o {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-02px, 3.02px);
+  d: path("M5.5 19.5v2m13-2v2");
+}

@@ -1,0 +1,7 @@
+.tly6xs_yp {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M19.1 10.75v2.5m-1.5-2.5v2.5");
+}

@@ -1,0 +1,7 @@
+.e3cf3cbfu {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M16 21.5v-13h5v13Z");
+}

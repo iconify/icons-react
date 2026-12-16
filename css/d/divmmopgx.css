@@ -1,0 +1,8 @@
+.divmmopgx {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m4.64 3.15l-.4.05l-.4.13l-.32.26l-.25.41l-.1.4m5.47 2.8l-.56.21l-.4.31l-.31.44l-.18.56");
+}

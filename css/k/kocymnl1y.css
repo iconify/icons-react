@@ -1,0 +1,6 @@
+.kocymnl1y {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M2.25 12a4.25 3.6 0 1 0 8.5 0a4.25 3.6 0 1 0-8.5 0Z");
+}

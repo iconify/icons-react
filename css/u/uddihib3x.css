@@ -1,0 +1,7 @@
+.uddihib3x {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M14.64 7.98a3 3 0 1 0 6 0a3 3 0 1 0-6 0");
+}

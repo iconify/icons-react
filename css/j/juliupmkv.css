@@ -1,0 +1,8 @@
+.juliupmkv {
+  fill: var(--svg-color--f5c451, #f5c451);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M9.75 9.3h2.85a.6.6 0 0 1 0 1.2H9.75Zm0 4.2h2.85a.6.6 0 0 1 0 1.2H9.75Z");
+}

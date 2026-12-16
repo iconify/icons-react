@@ -1,0 +1,7 @@
+.x08dqubzj {
+  fill: var(--svg-color--8b4a36, #8b4a36);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M10.25 17.5h3.5v4h-3.5Z");
+}

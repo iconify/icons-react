@@ -1,0 +1,5 @@
+.i400x2bfu {
+  fill: var(--svg-color--a3163f, #a3163f);
+  fill-opacity: var(--svg-fill-opacity--0-45, 0.45);
+  d: path("M19.2 8.85a3.49 3.49 0 0 1-4.97 2.76a3.83 3.83 0 0 0 4.97-2.76");
+}

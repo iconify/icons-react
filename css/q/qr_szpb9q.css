@@ -1,0 +1,6 @@
+.qr_szpb9q {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M6.6 6.7c-.6 3.5-.6 7.1 0 10.6M17.4 6.7c.6 3.5.6 7.1 0 10.6");
+}

@@ -1,0 +1,7 @@
+.cercvs_9s {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m1.5 5.3l21-3");
+}

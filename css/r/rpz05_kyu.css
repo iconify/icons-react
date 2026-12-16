@@ -1,0 +1,7 @@
+.rpz05_kyu {
+  stroke: var(--svg-color--ff6b8e, #ff6b8e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M4.5 9.5c-1-1 1-2 0-3.25m3 2c-1-1 1-2 0-3.25");
+}

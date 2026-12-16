@@ -1,0 +1,7 @@
+.q2w2tvb_t {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-02px, 2.02px);
+  d: path("M13.25 2.5c0-2 3-2 3 0");
+}

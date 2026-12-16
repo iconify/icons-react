@@ -1,0 +1,7 @@
+.frgds1byk {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-92px, 2.92px);
+  d: path("M7.3 17.1c-.8-1.7-1.1-3.4-.8-4.9m4.2 2.3c1.9.4 3.7 1.3 5 2.7");
+}

@@ -1,0 +1,7 @@
+.ub_wpbxpw {
+  stroke: var(--svg-color--a3163f, #a3163f);
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M18.5 13.8c-.2 1.2-.6 2.1-1.2 2.5");
+}

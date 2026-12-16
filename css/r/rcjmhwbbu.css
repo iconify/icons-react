@@ -1,0 +1,7 @@
+.rcjmhwbbu {
+  fill: var(--svg-color--e8304f, #e8304f);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M2.97 3.7c-.65-.27-1.2-.56-1.31-1.01c-.09-.4.17-.71.43-.77c.23-.05.41.04.51.24c0-.22.12-.39.34-.44c.26-.06.63.09.73.49c.11.45-.25.96-.7 1.49z");
+}

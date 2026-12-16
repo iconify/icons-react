@@ -2,7 +2,7 @@
 	"prefix": "withicons-valentine",
 	"info": {
 		"name": "with icons Valentine",
-		"total": 1000,
+		"total": 1200,
 		"author": {
 			"name": "Evergrow",
 			"url": "https://github.com/withevergrow/withicons"
@@ -28,5 +28,5 @@
 		],
 		"palette": true
 	},
-	"lastModified": 1793295098
+	"lastModified": 1797407262
 }

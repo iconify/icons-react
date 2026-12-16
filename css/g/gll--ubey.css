@@ -1,0 +1,6 @@
+.gll--ubey {
+  stroke: var(--svg-color--e8304f, #e8304f);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("M13.35 4.2v1.5m-1.95-.5l.7 1m3.2-1l-.7 1m-1.25 12.1v1.5m-1.95-1l.7-1m3.2 1l-.7-1");
+}

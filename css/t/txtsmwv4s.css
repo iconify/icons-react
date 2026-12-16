@@ -1,0 +1,8 @@
+.txtsmwv4s {
+  fill: var(--svg-color--8b4a36, #8b4a36);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("m21.25 18.25l-4.14-.67l3.47-3.47Z");
+}

@@ -1,0 +1,8 @@
+.e3-x5-aga {
+  fill: var(--svg-color--8b4a36, #8b4a36);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M8.25 9.25h7.5v1.5h-7.5Z");
+}

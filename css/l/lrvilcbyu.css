@@ -1,0 +1,7 @@
+.lrvilcbyu {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M9.5 9.25v1.5m1.5-1.5v1.5m2-1.5v1.5m1.5-1.5v1.5");
+}

@@ -1,0 +1,6 @@
+.auo0h-brg {
+  stroke: var(--svg-color--e8304f, #e8304f);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M4.75 16.25v1.5m9.5-1.5v1.5");
+}

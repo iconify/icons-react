@@ -1,0 +1,8 @@
+.b80sg_b5c {
+  fill: var(--svg-color--e8304f, #e8304f);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M6.8 12.2c1.6 3.4 8.8 3.4 10.4 0c-.8 4.2-2.8 5.4-5.2 5.4s-4.4-1.2-5.2-5.4");
+}

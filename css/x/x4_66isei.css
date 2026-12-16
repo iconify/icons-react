@@ -1,0 +1,7 @@
+.x4_66isei {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M5 7c4.6-1 9.4-1 14 0c1.4 2.8 1.4 7.2 0 10c-4.6 1-9.4 1-14 0c-1.4-2.8-1.4-7.2 0-10");
+}

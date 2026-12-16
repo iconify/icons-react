@@ -1,0 +1,10 @@
+.g3men4_xw {
+  width: 14px;
+  height: 1.75px;
+  x: 4px;
+  y: 14.5px;
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  rx: 0.875px;
+}

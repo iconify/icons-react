@@ -1,0 +1,7 @@
+.f1xok3-oc {
+  stroke: var(--svg-color--e8304f, #e8304f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-58px, 0.58px);
+  d: path("M13.25 2.5c0-2 3-2 3 0");
+}

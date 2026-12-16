@@ -1,0 +1,7 @@
+.muya-bl9i {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5.75 10.75h5m1.5 0h5");
+}

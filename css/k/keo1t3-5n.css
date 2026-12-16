@@ -1,0 +1,7 @@
+.keo1t3-5n {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M5 11h13.8v5.6a4.9 4.9 0 0 1-4.9 4.9h-4A4.9 4.9 0 0 1 5 16.6Z");
+}

@@ -1,0 +1,6 @@
+.kz-srkbzt {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M14.1 11.4c1.8 1.2 4.3 1.2 5.9-.1");
+}

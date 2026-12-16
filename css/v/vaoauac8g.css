@@ -1,0 +1,8 @@
+.vaoauac8g {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m11.92 3.16l-1.36.22l-.8.33l-.72.47l-.66.62l-.58.8l-.24.48l-.29.88");
+}

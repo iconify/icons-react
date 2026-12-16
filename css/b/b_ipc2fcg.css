@@ -1,0 +1,7 @@
+.b_ipc2fcg {
+  stroke: var(--svg-color--a3163f, #a3163f);
+  stroke-linecap: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M2.6 15.4v2.9m.8-2.9v2.9m17.2-2.9v2.9m.8-2.9v2.9");
+}

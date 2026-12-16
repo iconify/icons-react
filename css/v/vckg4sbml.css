@@ -1,0 +1,5 @@
+.vckg4sbml {
+  fill: var(--svg-color--6a1b3a, #6a1b3a);
+  fill-opacity: var(--svg-fill-opacity--0-18, 0.18);
+  d: path("m10.9 14.1l1.1 8.4l5.25-9.25Z");
+}

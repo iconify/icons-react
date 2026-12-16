@@ -1,0 +1,7 @@
+.xspfquebv {
+  stroke: var(--svg-color--8b4a36, #8b4a36);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-78px, 0.78px);
+  d: path("m7 18.6l-2 3.15m12-3.15l2 3.15M6.6 20.3h10.8");
+}

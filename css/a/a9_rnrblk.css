@@ -1,0 +1,7 @@
+.a9_rnrblk {
+  fill: var(--svg-color--f5c451, #f5c451);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M6.15 15.1a2.75 2.75 0 1 0 5.5 0a2.75 2.75 0 1 0-5.5 0Z");
+}

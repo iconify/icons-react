@@ -1,0 +1,7 @@
+.i64by1bwy {
+  stroke: var(--svg-color--8b4a36, #8b4a36);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M2.5 4q9.5 2 19 0");
+}

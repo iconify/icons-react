@@ -1,0 +1,7 @@
+.do7nuibmc {
+  stroke: var(--svg-color--5db86a, #5db86a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-58px, 0.58px);
+  d: path("M7.6 5.6c0-1.4.6-2.6 2-3");
+}

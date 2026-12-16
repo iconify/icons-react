@@ -1,0 +1,7 @@
+.u44n-e_ic {
+  fill: var(--svg-color--e8304f, #e8304f);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M12.12 4.64c-.63-.82-1.12-1.59-.93-2.24c.17-.59.73-.79 1.11-.68c.32.09.48.34.47.67c.16-.28.43-.41.75-.32c.38.11.75.58.59 1.16c-.19.66-1.02 1.06-1.99 1.41z");
+}

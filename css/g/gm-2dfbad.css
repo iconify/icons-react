@@ -1,0 +1,7 @@
+.gm-2dfbad {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-92px, 1.92px);
+  d: path("M12 7V4.5");
+}

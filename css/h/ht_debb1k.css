@@ -1,0 +1,8 @@
+.ht_debb1k {
+  cx: 12px;
+  cy: 5px;
+  r: 1.95px;
+  fill: var(--svg-color--e8304f, #e8304f);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-width: var(--svg-stroke-width--0-65px, 0.65px);
+}

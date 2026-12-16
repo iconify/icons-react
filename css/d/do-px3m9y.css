@@ -1,0 +1,7 @@
+.do-px3m9y {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.9 11.3A4.9 4.9 0 0 1 7.6 8m7.9-.25H18");
+}

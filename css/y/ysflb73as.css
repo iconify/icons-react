@@ -1,0 +1,7 @@
+.ysflb73as {
+  stroke: var(--svg-color--8b4a36, #8b4a36);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-48px, 0.48px);
+  d: path("M5.5 19.5v2m13-2v2");
+}

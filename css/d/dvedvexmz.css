@@ -1,0 +1,7 @@
+.dvedvexmz {
+  stroke: var(--svg-color--8b4a36, #8b4a36);
+  stroke-linecap: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M6.25 12.4v6.8m12.2-6.8v6.8");
+}

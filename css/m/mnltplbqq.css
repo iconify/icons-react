@@ -1,0 +1,7 @@
+.mnltplbqq {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M8.6 12q-3.4 3.4-5.85 9.25");
+}

@@ -1,0 +1,7 @@
+.kdp78_bhd {
+  fill: var(--svg-color--f5c451, #f5c451);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m5.51 13.67l.94-.58l3.28 5.26l-.93.58Zm4.84-3.02l.93-.58l3.28 5.26l-.93.58Z");
+}

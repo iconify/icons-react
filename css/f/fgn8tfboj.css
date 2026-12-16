@@ -1,0 +1,7 @@
+.fgn8tfboj {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-12px, 3.12px);
+  d: path("M10 7.5V5.75a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1V7.5");
+}

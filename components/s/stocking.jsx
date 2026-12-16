@@ -3,14 +3,20 @@ import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/s/sv0c39bkq.css';
 import '../../css/o/ot_1jemuk.css';
-import '../../css/u/u1qcgnbtw.css';
-import '../../css/r/ro7004e9e.css';
-import '../../css/l/l5jx0xbms.css';
-import '../../css/t/tssix7bbh.css';
-import '../../css/g/g2nbjibct.css';
-import '../../css/v/vse68vq0j.css';
-import '../../css/h/hdb5s330z.css';
-import '../../css/y/yodhbw0qy.css';
+import '../../css/s/szm7fccgq.css';
+import '../../css/f/fal5iqbhp.css';
+import '../../css/o/o0x4fcbuo.css';
+import '../../css/k/k-km09b-h.css';
+import '../../css/q/q2w2tvb_t.css';
+import '../../css/f/f1xok3-oc.css';
+import '../../css/o/offgk0brr.css';
+import '../../css/n/n6wa7lb_m.css';
+import '../../css/s/s4qwnobeh.css';
+import '../../css/z/zoq3afp7m.css';
+import '../../css/q/qk-x61bfy.css';
+import '../../css/k/k6z65l45f.css';
+import '../../css/y/yb-hgybjc.css';
+import '../../css/y/yam860bxo.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -21,7 +27,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGUtz0wbXS" x1="11" x2="15" y1="2.5" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" class="sv0c39bkq"/><stop offset=".4" class="sv0c39bkq"/><stop offset="1" class="ot_1jemuk"/></linearGradient></defs><path class="u1qcgnbtw wm-k"/><path class="ro7004e9e wm-a"/><path class="l5jx0xbms wm-deco"/><path fill="url(#SVGUtz0wbXS)" class="tssix7bbh wm-k"/><path class="g2nbjibct wm-a"/><path class="vse68vq0j wm-shadow"/><path class="hdb5s330z wm-shine"/><path class="wm-shine yodhbw0qy"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGIqU1LeIR" x1="10" x2="15" y1="6" y2="21.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="sv0c39bkq"/><stop offset=".4" class="sv0c39bkq"/><stop offset="1" class="ot_1jemuk"/></linearGradient></defs><path class="szm7fccgq wm-k"/><path class="fal5iqbhp wm-k"/><path class="o0x4fcbuo wm-k"/><path class="k-km09b-h wm-deco"/><path class="q2w2tvb_t wm-k"/><path class="f1xok3-oc wm-k"/><path fill="url(#SVGIqU1LeIR)" class="offgk0brr wm-k"/><path class="n6wa7lb_m wm-shadow"/><path class="s4qwnobeh wm-k"/><path class="wm-shine zoq3afp7m"/><path class="qk-x61bfy wm-k"/><path class="k6z65l45f wm-shadow"/><path class="wm-deco yb-hgybjc"/><circle class="wm-deco yam860bxo"/></g>`,
 		"fallback": "withicons-valentine:stocking",
 	});
 }

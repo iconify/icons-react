@@ -1,0 +1,7 @@
+.moe26rbpe {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M20 10.5h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1M5 8h10.75a1.75 1.75 0 0 1 1.75 1.75v3.75a1.75 1.75 0 0 1-1.75 1.75H5a1.75 1.75 0 0 1-1.75-1.75V9.75A1.75 1.75 0 0 1 5 8M3 5.25h13.75a1.38 1.38 0 0 1 1.38 1.38A1.38 1.38 0 0 1 16.75 8H3a1.38 1.38 0 0 1 0-2.75");
+}

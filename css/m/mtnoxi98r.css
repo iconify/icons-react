@@ -1,0 +1,7 @@
+.mtnoxi98r {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5.3 14.2c.3-1.6 1.3-2.7 2.7-3.4m6.2-7.2c.7-.5 1.4-.6 2.1-.5");
+}

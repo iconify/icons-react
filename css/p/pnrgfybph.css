@@ -1,0 +1,5 @@
+.pnrgfybph {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  d: path("M9 10.1c.6 3.2.6 7.6 0 10.8m7.6-10.8c.6 3.2.6 7.6 0 10.8");
+}

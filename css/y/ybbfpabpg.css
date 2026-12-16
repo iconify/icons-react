@@ -1,0 +1,6 @@
+.ybbfpabpg {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M19.78 4.22c-3.75.5-7.11 2.51-10.08 5.48c-3.68 3.68-6.96 7.74-5.05 9.65s5.97-1.37 9.65-5.05c2.97-2.97 4.98-6.33 5.48-10.08Z");
+}

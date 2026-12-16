@@ -1,0 +1,7 @@
+.f7zzjzbey {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M6.3 10c.3 3 2.1 5.6 4.3 7.1");
+}

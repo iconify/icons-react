@@ -1,0 +1,7 @@
+.exht37bks {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M11.46 2.56q.54-.96 1.08 0L16.6 9.8q.65 1.2-.7 1.2H8.1q-1.35 0-.7-1.2Z");
+}

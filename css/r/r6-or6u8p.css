@@ -1,0 +1,7 @@
+.r6-or6u8p {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-72px, 2.72px);
+  d: path("M18.75 16.25v2.5a1.6 1.6 0 0 1-3.2 0V18");
+}

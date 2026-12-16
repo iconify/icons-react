@@ -1,0 +1,7 @@
+.vuekynsgt {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M2.4 10.1q-.1-.8.65-.85q.6-.05.85.6q.6 1.9 2.1 1.9h12q1.5 0 2.1-1.9q.25-.65.85-.6q.75.05.65.85q-.6 4.15-3.6 4.15H6q-3 0-3.6-4.15");
+}

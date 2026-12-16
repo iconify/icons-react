@@ -1,0 +1,6 @@
+.pl93kabri {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-28px, 1.28px);
+  d: path("m2.75 18.5l4.75-5l3 2.5l7.75-7.75");
+}

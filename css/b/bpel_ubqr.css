@@ -1,0 +1,5 @@
+.bpel_ubqr {
+  fill: var(--svg-color--a3163f, #a3163f);
+  fill-opacity: var(--svg-fill-opacity--0-5, 0.5);
+  d: path("M18.4 11.8v4.8a4.5 4.5 0 0 1-4.5 4.5h-2.4v-.5h2.3a4.1 4.1 0 0 0 4.1-4.1v-4.7Z");
+}

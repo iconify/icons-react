@@ -1,0 +1,8 @@
+.kaz7u9b_v {
+  fill: var(--svg-color--8b4a36, #8b4a36);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M3 19.6h18a.6.6 0 0 1 .6.6v1.3H2.4v-1.3a.6.6 0 0 1 .6-.6");
+}

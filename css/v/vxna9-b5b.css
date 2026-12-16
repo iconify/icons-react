@@ -1,0 +1,7 @@
+.vxna9-b5b {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M19.65 9.6v5c0 .8-.45 1.35-1.15 1.4");
+}

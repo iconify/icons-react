@@ -1,0 +1,7 @@
+.mrkua3bsa {
+  stroke: var(--svg-color--8b4a36, #8b4a36);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-88px, 0.88px);
+  d: path("M7.5 21.5h10");
+}

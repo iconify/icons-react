@@ -1,0 +1,7 @@
+.ey--mz5rz {
+  fill: var(--svg-color--fff3e3, #fff3e3);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M6.75 6.2H9.3a.6.6 0 0 1 .58.45l1.12 4.1H6.2v-4a.55.55 0 0 1 .55-.55Z");
+}

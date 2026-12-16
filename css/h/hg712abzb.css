@@ -1,0 +1,7 @@
+.hg712abzb {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m7.62 13.65l2.63-1.64");
+}

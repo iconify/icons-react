@@ -1,0 +1,8 @@
+.omwan_bzz {
+  cx: 17.6px;
+  cy: 15px;
+  fill: var(--svg-color--ff8fb0, #ff8fb0);
+  fill-opacity: var(--svg-fill-opacity--0-85, 0.85);
+  rx: 0.8px;
+  ry: 0.5px;
+}

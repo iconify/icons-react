@@ -1,0 +1,7 @@
+.xncycsboy {
+  stroke: var(--svg-color--8b4a36, #8b4a36);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-23px, 0.23px);
+  d: path("m19.6 10l.5-2.6l2.1-1.3M19.6 14l.5 2.6l2.1 1.3");
+}

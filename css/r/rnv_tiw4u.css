@@ -1,0 +1,7 @@
+.rnv_tiw4u {
+  fill: var(--svg-color--e8304f, #e8304f);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M17.5 6.3v8.2l-7 3.8v-8.2Z");
+}

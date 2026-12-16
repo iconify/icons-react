@@ -1,0 +1,6 @@
+.lrsxe-bhr {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M6.61 2.83a5 5 0 1 0 5.68 6.34a4.3 4.3 0 0 1-5.68-6.34Z");
+}

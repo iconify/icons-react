@@ -1,0 +1,7 @@
+.cgk3imbra {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M3 5.25h13.75a1.38 1.38 0 0 1 1.38 1.38A1.38 1.38 0 0 1 16.75 8H3a1.38 1.38 0 0 1 0-2.75");
+}

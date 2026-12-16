@@ -1,0 +1,7 @@
+.sks1_mbrd {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M17.75 9.5h3v12h-3Z");
+}

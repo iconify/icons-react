@@ -1,0 +1,7 @@
+.teeqs8kyw {
+  fill: var(--svg-color--f5c451, #f5c451);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M12 11V7.1c-.9-.5-.75-3.1 1.5-3.1H15c2.25 0 2.4 2.6 1.5 3.1V11Z");
+}

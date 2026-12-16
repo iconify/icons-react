@@ -1,0 +1,8 @@
+.xvmef3bva {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m6.14 6.08l-.07.32l-.18.32");
+}

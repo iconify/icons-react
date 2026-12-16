@@ -1,0 +1,8 @@
+.nzwbelp2h {
+  fill: var(--svg-color--ff6b8e, #ff6b8e);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M16.78 9.41a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0");
+}

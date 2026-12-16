@@ -1,0 +1,8 @@
+.cingmybgg {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m5.84 6.57l-.64.52l-.72.81l-.39.58l-.4.8l-.34 1.04l-.18 1.2M16.33 8l-.12.32l-.29.44l-.4.34l-1.12.46l-.24.15l-.37.37l-.27.56");
+}

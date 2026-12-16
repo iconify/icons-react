@@ -1,0 +1,6 @@
+.bg-qorbzi {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M7 11.5c0 6 2 9.75 5 9.75s5-3.75 5-9.75Zm-.25-1l.75-4.75c.25-1.5 1.25-2.25 2.5-2l2 .75l2-.75c1.25-.25 2.25.5 2.5 2l.75 4.75Z");
+}

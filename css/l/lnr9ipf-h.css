@@ -1,0 +1,7 @@
+.lnr9ipf-h {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M9.4 11.6c.7-2.5 1.9-4.7 3.7-6.3");
+}

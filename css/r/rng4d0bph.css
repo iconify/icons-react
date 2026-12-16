@@ -1,0 +1,7 @@
+.rng4d0bph {
+  fill: var(--svg-color--e8304f, #e8304f);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M7.59 22.15c-.96-.38-1.77-.8-1.94-1.46c-.15-.59.23-1.05.62-1.15c.32-.08.59.05.74.34c0-.32.17-.57.49-.65c.38-.1.94.12 1.09.71c.17.66-.34 1.42-1 2.21z");
+}

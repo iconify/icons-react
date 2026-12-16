@@ -1,0 +1,7 @@
+.poscjrj3v {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M3.5 17.4h17c-.4 2.2-3.3 3.35-8.5 3.35S3.9 19.6 3.5 17.4");
+}

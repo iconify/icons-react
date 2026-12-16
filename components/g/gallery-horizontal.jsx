@@ -1,15 +1,23 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/w/w53yvdbgo.css';
-import '../../css/x/xx14gxblq.css';
-import '../../css/a/a2z21xx9e.css';
-import '../../css/d/dma6ykbwv.css';
-import '../../css/m/mbxiop_yc.css';
-import '../../css/w/wriks9y5b.css';
-import '../../css/i/ie8mkswgs.css';
-import '../../css/m/mzay9bcwb.css';
-import '../../css/p/psvbub4mi.css';
+import '../../css/s/sv0c39bkq.css';
+import '../../css/o/ot_1jemuk.css';
+import '../../css/e/e0rl59b6l.css';
+import '../../css/j/j-1n575wa.css';
+import '../../css/g/gyt_n7b0o.css';
+import '../../css/o/odwmzum-x.css';
+import '../../css/u/uoao4senf.css';
+import '../../css/s/s60vfcb3n.css';
+import '../../css/b/btr13-bsz.css';
+import '../../css/u/u-m58lb9q.css';
+import '../../css/t/tf4sw8bue.css';
+import '../../css/z/zgv6zbjcf.css';
+import '../../css/x/xv60rbb4x.css';
+import '../../css/g/gfn-fgaxn.css';
+import '../../css/x/x90g0nwaq.css';
+import '../../css/r/r7lbv1bel.css';
+import '../../css/f/f30bb1cin.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -20,7 +28,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="w53yvdbgo wm-k"/><path class="wm-a xx14gxblq"/><path class="a2z21xx9e wm-deco"/><path class="dma6ykbwv wm-k"/><path class="mbxiop_yc wm-a"/><path class="wm-shadow wriks9y5b"/><path class="ie8mkswgs wm-shine"/><path class="mzay9bcwb wm-shine"/><path class="psvbub4mi wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGNZQcBc1f" x1="10" x2="13" y1="3" y2="17" gradientUnits="userSpaceOnUse"><stop offset="0" class="sv0c39bkq"/><stop offset=".4" class="sv0c39bkq"/><stop offset="1" class="ot_1jemuk"/></linearGradient></defs><path class="e0rl59b6l wm-a"/><circle class="j-1n575wa wm-k"/><circle class="gyt_n7b0o wm-k"/><circle class="odwmzum-x wm-k"/><path class="uoao4senf wm-a"/><path class="s60vfcb3n wm-a"/><path class="btr13-bsz wm-a"/><path class="u-m58lb9q wm-k"/><path fill="url(#SVGNZQcBc1f)" class="tf4sw8bue wm-k"/><path class="wm-k zgv6zbjcf"/><circle class="wm-k xv60rbb4x"/><path class="gfn-fgaxn wm-shine"/><circle class="wm-k x90g0nwaq"/><circle class="r7lbv1bel wm-k"/><circle class="f30bb1cin wm-k"/></g>`,
 		"fallback": "withicons-valentine:gallery-horizontal",
 	});
 }

@@ -1,0 +1,8 @@
+.pl_-r3ofl {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m3.68 5.2l-.48.14l-.4.27l-.43.55l-.13.32m16.01 10l-.16.32l-.25.29l-.67.43l-.69.13M2.24 14.64l-.07.08");
+}

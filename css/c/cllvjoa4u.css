@@ -1,0 +1,7 @@
+.cllvjoa4u {
+  stroke: var(--svg-color--8b4a36, #8b4a36);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-78px, 0.78px);
+  d: path("M12 9.5L7 20.25M12 9.5l5 10.75");
+}

@@ -1,0 +1,8 @@
+.kfgfy2gho {
+  fill: var(--svg-color--e8304f, #e8304f);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M4.75 6.75q0-1 1-1h2.5q1.5 0 1.5 1.5v.5q0 .75-.75.75H5.5q-.75 0-.75-.75Z");
+}

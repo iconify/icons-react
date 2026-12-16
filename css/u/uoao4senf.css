@@ -1,0 +1,8 @@
+.uoao4senf {
+  fill: var(--svg-color--ff8fb0, #ff8fb0);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M2 6.5a1.75 1.75 0 0 1 1.75-1.75H7v10.5H3.75A1.75 1.75 0 0 1 2 13.5Zm20 0a1.75 1.75 0 0 0-1.75-1.75H17v10.5h3.25A1.75 1.75 0 0 0 22 13.5Z");
+}

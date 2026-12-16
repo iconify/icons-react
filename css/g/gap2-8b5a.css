@@ -1,0 +1,7 @@
+.gap2-8b5a {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M4.75 9h7.5V5.5c0-1.4 1.1-2.25 2.5-2.25H19c1.35 0 2.25 1 2.25 2.25s-.9 2.25-2.25 2.25h-2.5v5c0 1.25-.75 2.25-2.25 2.25h-9.5c-1.25 0-2-1-2-2.25V11c0-1.25.75-2 2-2");
+}

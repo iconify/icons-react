@@ -1,0 +1,7 @@
+.y21aeufae {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-92px, 2.92px);
+  d: path("M10.5 2.5h5L18 6");
+}

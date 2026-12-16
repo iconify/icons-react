@@ -1,0 +1,7 @@
+.leyz_769a {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M4.5 10.5c-.9 2.1-.9 4.9 0 7c1.1 1.4 4.1 2 7.5 2s6.4-.6 7.5-2c.9-2.1.9-4.9 0-7Z");
+}

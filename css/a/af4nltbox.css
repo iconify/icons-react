@@ -1,0 +1,7 @@
+.af4nltbox {
+  stroke: var(--svg-color--8b4a36, #8b4a36);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-18px, 0.18px);
+  d: path("m17.4 11.3l-.8-4.7m3 4.7l1-4.7");
+}

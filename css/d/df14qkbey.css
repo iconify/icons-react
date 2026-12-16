@@ -1,0 +1,8 @@
+.df14qkbey {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m15.6 3.15l-.4.05l-.32.12l-.37.28l-.22.32l-.12.4m.95 9.9l-.32.15l-.37.35l-.19.32l-.07.4");
+}

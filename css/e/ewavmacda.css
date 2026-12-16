@@ -1,0 +1,7 @@
+.ewavmacda {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5.6 15.5V8.2a.6.6 0 0 1 .5-.6");
+}

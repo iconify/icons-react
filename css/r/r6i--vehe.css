@@ -1,0 +1,7 @@
+.r6i--vehe {
+  stroke: var(--svg-color--f5c451, #f5c451);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-18px, 0.18px);
+  d: path("M9.5 5.75V4.6");
+}

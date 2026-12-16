@@ -1,0 +1,7 @@
+.woo4kci_t {
+  fill: var(--svg-color--5db86a, #5db86a);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M10.25 8.25h3.25v3h-3.25Z");
+}

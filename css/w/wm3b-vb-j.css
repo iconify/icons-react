@@ -1,0 +1,7 @@
+.wm3b-vb-j {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--4-22px, 4.22px);
+  d: path("M8.75 10.5H13");
+}

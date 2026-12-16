@@ -1,0 +1,7 @@
+.k853pkbvi {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M18.75 2.75v8.35m0 3.5v1.9");
+}

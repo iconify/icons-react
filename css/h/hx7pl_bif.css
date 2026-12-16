@@ -1,0 +1,8 @@
+.hx7pl_bif {
+  fill: var(--svg-color--e8304f, #e8304f);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M2.45 14.2h1.1l.7 4.4c-.65.5-1.85.5-2.5 0Zm18 0h1.1l.7 4.4c-.65.5-1.85.5-2.5 0Z");
+}

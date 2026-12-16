@@ -1,15 +1,21 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
+import '../../css/l/l01a9ab-k.css';
 import '../../css/s/sv0c39bkq.css';
-import '../../css/o/ot_1jemuk.css';
-import '../../css/j/jwe7unb-a.css';
-import '../../css/k/ky7hwwbsb.css';
-import '../../css/y/ybw46abku.css';
-import '../../css/z/zue4qabvv.css';
-import '../../css/o/o7y6sy0xx.css';
-import '../../css/y/y_pruj8si.css';
-import '../../css/w/wu1hk0b2w.css';
+import '../../css/l/le18y5b7f.css';
+import '../../css/t/thrr9feoo.css';
+import '../../css/d/dd0-fz2fo.css';
+import '../../css/g/gtt4hpb7a.css';
+import '../../css/q/qumaahbsc.css';
+import '../../css/j/jema5q7bw.css';
+import '../../css/c/cyria4t7p.css';
+import '../../css/u/ufbxv8b4y.css';
+import '../../css/f/f_1tcfbee.css';
+import '../../css/z/zs0xmh9eq.css';
+import '../../css/s/sxli4nl-j.css';
+import '../../css/l/l-0w8bcal.css';
+import '../../css/o/og_ui6w-x.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -20,7 +26,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVG8LMNZbcm" x1="10.75" x2="14.75" y1="1.25" y2="22.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="sv0c39bkq"/><stop offset=".4" class="sv0c39bkq"/><stop offset="1" class="ot_1jemuk"/></linearGradient></defs><path class="jwe7unb-a wm-k"/><path class="ky7hwwbsb wm-deco"/><path class="wm-k ybw46abku"/><path fill="url(#SVG8LMNZbcm)" class="wm-k zue4qabvv"/><path class="o7y6sy0xx wm-shadow"/><path class="wm-shine y_pruj8si"/><path class="wm-shine wu1hk0b2w"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGgffmydIM" x1="10" x2="13" y1="9.5" y2="20.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="l01a9ab-k"/><stop offset=".4" class="l01a9ab-k"/><stop offset="1" class="sv0c39bkq"/></linearGradient></defs><path class="le18y5b7f wm-k"/><path class="thrr9feoo wm-k"/><path class="dd0-fz2fo wm-deco"/><path class="gtt4hpb7a wm-k"/><path class="qumaahbsc wm-k"/><path class="jema5q7bw wm-k"/><path fill="url(#SVGgffmydIM)" class="cyria4t7p wm-k"/><path class="ufbxv8b4y wm-k"/><path class="f_1tcfbee wm-shadow"/><path class="wm-shine zs0xmh9eq"/><ellipse class="sxli4nl-j wm-a"/><ellipse class="l-0w8bcal wm-a"/><path class="og_ui6w-x wm-a"/></g>`,
 		"fallback": "withicons-valentine:thandai",
 	});
 }

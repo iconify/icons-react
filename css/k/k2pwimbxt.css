@@ -1,0 +1,7 @@
+.k2pwimbxt {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M4 5.5h5a1 1 0 0 1 1 1V9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6.5a1 1 0 0 1 1-1m11.5 7.25h4a1 1 0 0 1 1 1v3.75h-6v-3.75a1 1 0 0 1 1-1m-.25 4.75h4.5v4h-4.5Z");
+}

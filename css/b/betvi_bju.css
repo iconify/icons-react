@@ -1,0 +1,7 @@
+.betvi_bju {
+  stroke: var(--svg-color--8b4a36, #8b4a36);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-28px, 1.28px);
+  d: path("M12.5 15.5V21");
+}

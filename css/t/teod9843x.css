@@ -1,0 +1,7 @@
+.teod9843x {
+  stroke: var(--svg-color--e8304f, #e8304f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M16.5 16.25v3.25m.75-1.2l-.75.55l-.75-.55m.75-2.05l-2.81 1.63m1.41.04l-.85-.37l.1-.92m2.15-.38l-2.81-1.62m.66 1.24l-.1-.92l.85-.37m1.4 1.67V13m-.75 1.2l.75-.55l.75.55m-.75 2.05l2.81-1.63m-1.41-.04l.85.37l-.1.92m-2.15.38l2.81 1.63m-.66-1.25l.1.92l-.85.37");
+}

@@ -1,0 +1,7 @@
+.u8ophpbii {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M3.9 10v2.5m13-2.5v2.5");
+}

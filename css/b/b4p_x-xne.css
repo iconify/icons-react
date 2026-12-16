@@ -1,0 +1,6 @@
+.b4p_x-xne {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("m6.9 16.6l1.7 1.3");
+}

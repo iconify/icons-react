@@ -1,0 +1,7 @@
+.w8cgftfix {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-62px, 1.62px);
+  d: path("m17.4 11.3l-.8-4.7m3 4.7l1-4.7");
+}

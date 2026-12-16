@@ -1,0 +1,7 @@
+.nmz_agbmd {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M20.45 19.05a2.15 2.15 0 0 1-2.5 1.9");
+}

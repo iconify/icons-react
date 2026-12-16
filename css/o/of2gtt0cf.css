@@ -1,0 +1,7 @@
+.of2gtt0cf {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M14.3 6.65q1.5-.7 2.9-.6");
+}

@@ -1,0 +1,7 @@
+.nkhpc1bpk {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M2.55 9.9c-.1.9-.1 1.8 0 2.6");
+}

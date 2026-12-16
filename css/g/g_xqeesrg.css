@@ -1,0 +1,6 @@
+.g_xqeesrg {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--4-1px, 4.1px);
+  d: path("m3 3l18 18");
+}

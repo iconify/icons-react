@@ -1,0 +1,7 @@
+.dk_3oknur {
+  stroke: var(--svg-color--ff8fb0, #ff8fb0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m7.6 15.3l2-2.3m3.9 2.3l2-2.3");
+}

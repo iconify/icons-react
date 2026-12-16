@@ -1,0 +1,7 @@
+.sv_kv2q1l {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M4.75 6.75q0-1 1-1h2.5q1.5 0 1.5 1.5v.5q0 .75-.75.75H5.5q-.75 0-.75-.75Z");
+}

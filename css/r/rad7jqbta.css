@@ -1,0 +1,7 @@
+.rad7jqbta {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5 10.6c1.2-1.4 2.7-2.1 4.4-2.3");
+}

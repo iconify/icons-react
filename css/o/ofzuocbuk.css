@@ -1,0 +1,7 @@
+.ofzuocbuk {
+  fill: var(--svg-color--e8304f, #e8304f);
+  stroke: var(--svg-color--8b4a36, #8b4a36);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M11.45 16.3c-.58-.42-1.05-.84-1.05-1.32c0-.42.34-.66.61-.66c.23 0 .39.14.44.36c.05-.22.21-.36.44-.36c.27 0 .61.24.61.66c0 .48-.47.9-1.05 1.32z");
+}

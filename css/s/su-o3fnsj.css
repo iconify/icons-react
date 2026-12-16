@@ -1,0 +1,7 @@
+.su-o3fnsj {
+  fill: var(--svg-color--e8304f, #e8304f);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M15.2 10h6.3v6.5h-6.3a2 2 0 0 1-2-2V12a2 2 0 0 1 2-2Z");
+}

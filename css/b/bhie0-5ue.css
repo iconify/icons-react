@@ -1,0 +1,8 @@
+.bhie0-5ue {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m3.33 6.24l-.15.48l-.03.4m8.05-1.97l-.05.05m7.98 2.08l-.24.96m-2.97 6.69l-.76.51l-.44.12l-.08.08l.08.44l-.06.88");
+}

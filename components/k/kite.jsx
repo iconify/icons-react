@@ -3,14 +3,21 @@ import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/s/sv0c39bkq.css';
 import '../../css/o/ot_1jemuk.css';
-import '../../css/m/m2t0pab0c.css';
-import '../../css/h/h3kk9bbbv.css';
-import '../../css/f/f-2b93b3u.css';
-import '../../css/m/myh58xhge.css';
-import '../../css/h/hekh-tbot.css';
-import '../../css/s/sd6jx0bey.css';
-import '../../css/k/kp9nrdcpw.css';
-import '../../css/l/l2ruszbhb.css';
+import '../../css/b/b8vhoub7b.css';
+import '../../css/s/s9w2ssqzm.css';
+import '../../css/j/jhg9hw_sn.css';
+import '../../css/s/so6nedb5j.css';
+import '../../css/t/tnx6urbqa.css';
+import '../../css/m/mnltplbqq.css';
+import '../../css/j/jbpgl1_1l.css';
+import '../../css/d/dzfa5v08l.css';
+import '../../css/d/dov14wdlc.css';
+import '../../css/s/s2w0_dbzv.css';
+import '../../css/v/v3siqhbwr.css';
+import '../../css/a/acg_7l4jz.css';
+import '../../css/c/c0_zcrgfv.css';
+import '../../css/x/xvrr18bjr.css';
+import '../../css/h/hz5qdlpgz.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -21,7 +28,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGQrY7ecXz" x1="10" x2="14" y1="2.16" y2="22.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="sv0c39bkq"/><stop offset=".4" class="sv0c39bkq"/><stop offset="1" class="ot_1jemuk"/></linearGradient></defs><path class="m2t0pab0c wm-k"/><path class="h3kk9bbbv wm-s"/><path class="f-2b93b3u wm-deco"/><path fill="url(#SVGQrY7ecXz)" class="myh58xhge wm-k"/><path class="hekh-tbot wm-s"/><path class="sd6jx0bey wm-shadow"/><path class="kp9nrdcpw wm-shine"/><path class="l2ruszbhb wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGvPdT4caU" x1="9" x2="13" y1="2" y2="16" gradientUnits="userSpaceOnUse"><stop offset="0" class="sv0c39bkq"/><stop offset=".4" class="sv0c39bkq"/><stop offset="1" class="ot_1jemuk"/></linearGradient></defs><path class="b8vhoub7b wm-k"/><path class="s9w2ssqzm wm-k"/><path class="jhg9hw_sn wm-s"/><path class="so6nedb5j wm-s"/><path class="tnx6urbqa wm-deco"/><path class="mnltplbqq wm-k"/><path fill="url(#SVGvPdT4caU)" class="jbpgl1_1l wm-k"/><path class="dzfa5v08l wm-k"/><path class="dov14wdlc wm-a"/><path class="jbpgl1_1l wm-k"/><path class="s2w0_dbzv wm-shadow"/><path class="v3siqhbwr wm-shine"/><path class="acg_7l4jz wm-s"/><path class="c0_zcrgfv wm-s"/><circle class="wm-s xvrr18bjr"/><circle class="hz5qdlpgz wm-s"/></g>`,
 		"fallback": "withicons-valentine:kite",
 	});
 }

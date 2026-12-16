@@ -1,0 +1,6 @@
+.fmmbtnbzp {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("m10.5 2.5l7 3.8v8.2l-7 3.8l-7-3.8V6.3Z");
+}

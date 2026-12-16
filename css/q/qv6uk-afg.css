@@ -1,0 +1,7 @@
+.qv6uk-afg {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M4.05 18.5a.8.8 0 0 1 .55-.55");
+}

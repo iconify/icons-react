@@ -1,0 +1,8 @@
+.yr65anqme {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m11.84 3.67l-.64.09l-.72.21l-.69-.05l-.17.64m.06 9.15l-.48.36l-.56.24l-.64.09l-.64-.08M18.4 12l-.08.64l-.2.48l-.36.5l-.48.4l-.4.21l-.88.17m-6.48 4.32l-.64.32m6.96.11l-.72-.11");
+}

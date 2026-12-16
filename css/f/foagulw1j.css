@@ -1,0 +1,7 @@
+.foagulw1j {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M14.1 7.25h4.3a2 2 0 0 1 2 2v5.5a2 2 0 0 1-2 2h-4.3Z");
+}

@@ -1,0 +1,8 @@
+.pmy_5nbcf {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m10.48 5.57l-.24.21l-.32.15m6.72 9.15l-.88.57l-.88.43l-.8.28l-1.04.22l-.88.06l-.43.56");
+}

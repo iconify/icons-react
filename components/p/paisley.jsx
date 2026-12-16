@@ -3,15 +3,17 @@ import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/s/sv0c39bkq.css';
 import '../../css/o/ot_1jemuk.css';
-import '../../css/x/xc6koibmj.css';
-import '../../css/k/ktjrtac8b.css';
-import '../../css/m/m7n6-hbaq.css';
-import '../../css/z/zk8dnob0n.css';
-import '../../css/i/iyp5260po.css';
-import '../../css/l/lpqbwgo0f.css';
-import '../../css/u/umnwrep4v.css';
-import '../../css/l/l8vfv1b5n.css';
-import '../../css/l/licm58bwu.css';
+import '../../css/q/qralvubjd.css';
+import '../../css/m/mjqhcdb6q.css';
+import '../../css/y/ytrkasbdr.css';
+import '../../css/i/ijnwcqnpt.css';
+import '../../css/h/h6fc7oows.css';
+import '../../css/i/i36pxibdp.css';
+import '../../css/o/o6wtoac3j.css';
+import '../../css/c/c0tbjpblx.css';
+import '../../css/r/r19dlacfo.css';
+import '../../css/z/zd-u-8bzi.css';
+import '../../css/m/mtnoxi98r.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -22,7 +24,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVG9ieILemt" x1="9.35" x2="13.35" y1="1.51" y2="22.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="sv0c39bkq"/><stop offset=".4" class="sv0c39bkq"/><stop offset="1" class="ot_1jemuk"/></linearGradient></defs><path class="wm-k xc6koibmj"/><path class="ktjrtac8b wm-s"/><path class="m7n6-hbaq wm-deco"/><path class="wm-k zk8dnob0n"/><path fill="url(#SVG9ieILemt)" class="iyp5260po wm-k"/><path class="lpqbwgo0f wm-s"/><path class="umnwrep4v wm-shadow"/><path class="l8vfv1b5n wm-shine"/><path class="licm58bwu wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGv6QcOdBd" x1="9" x2="14" y1="2" y2="21.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="sv0c39bkq"/><stop offset=".4" class="sv0c39bkq"/><stop offset="1" class="ot_1jemuk"/></linearGradient></defs><path class="qralvubjd wm-k"/><path class="mjqhcdb6q wm-deco"/><path fill="url(#SVGv6QcOdBd)" class="wm-k ytrkasbdr"/><path class="ijnwcqnpt wm-shadow"/><path class="h6fc7oows wm-k"/><path class="i36pxibdp wm-k"/><path class="o6wtoac3j wm-a"/><circle class="c0tbjpblx wm-k"/><circle class="r19dlacfo wm-k"/><circle class="wm-k zd-u-8bzi"/><path class="mtnoxi98r wm-shine"/></g>`,
 		"fallback": "withicons-valentine:paisley",
 	});
 }

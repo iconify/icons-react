@@ -1,0 +1,7 @@
+.od_4vbbmf {
+  stroke: var(--svg-color--8b4a36, #8b4a36);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-08px, 1.08px);
+  d: path("M7.4 18.5v1.4m9.2-1.4v1.4");
+}

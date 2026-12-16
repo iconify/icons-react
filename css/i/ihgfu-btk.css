@@ -1,0 +1,7 @@
+.ihgfu-btk {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m6.75 13.25l4.15.85l6.35-.85");
+}

@@ -1,0 +1,7 @@
+.qvlexbbfw {
+  fill: var(--svg-color--e8304f, #e8304f);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M12.09 4.63c-.61-.83-1.08-1.61-.88-2.27c.18-.58.75-.76 1.13-.64c.32.1.47.35.45.68c.17-.28.45-.4.76-.3c.38.12.74.6.56 1.17c-.21.66-1.04 1.03-2.02 1.36z");
+}

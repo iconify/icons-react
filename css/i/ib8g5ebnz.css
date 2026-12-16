@@ -1,0 +1,7 @@
+.ib8g5ebnz {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M3.6 16.5v-3.3a2 2 0 0 1 2-2");
+}

@@ -1,0 +1,8 @@
+.eazj-0kxt {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m18.15 11.6l-.16.96l-.26.64M16 19.83l-.72.23l-.88.09l-.96-.16l-.64-.26l-.8-.56l-.8.56l-.56.24");
+}

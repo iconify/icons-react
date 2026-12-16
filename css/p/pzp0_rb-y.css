@@ -1,0 +1,7 @@
+.pzp0_rb-y {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5 11.6c2.5-1.2 5.5-1.4 7.5-1.35");
+}

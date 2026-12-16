@@ -1,0 +1,7 @@
+.qpz_d3b7i {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M1.5 1.6h21");
+}

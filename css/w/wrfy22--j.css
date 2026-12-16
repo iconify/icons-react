@@ -1,0 +1,7 @@
+.wrfy22--j {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M16.78 9.41a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0m.93-3.25a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0-2.3 0m2.5 3.63a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0-2.3 0");
+}

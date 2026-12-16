@@ -1,0 +1,7 @@
+.jzvfsmsdv {
+  fill: var(--svg-color--e8304f, #e8304f);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M8.75 16.5h6.5v.75a.81.81 0 0 1-1.62 0a.81.81 0 0 1-1.63 0a.81.81 0 0 1-1.62 0a.81.81 0 0 1-1.63 0Z");
+}

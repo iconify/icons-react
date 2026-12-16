@@ -1,0 +1,6 @@
+.p8amekkxx {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-28px, 1.28px);
+  d: path("M8.66 13.09a8.4 5.2 0 0 1 7.88-9.18a8.4 5.2 0 0 1-7.88 9.18");
+}

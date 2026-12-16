@@ -1,0 +1,7 @@
+.kgtk8ybwn {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M10.35 1.4a1.75 1.75 0 1 0 .4 3.2a1.4 1.4 0 1 1-.4-3.2");
+}

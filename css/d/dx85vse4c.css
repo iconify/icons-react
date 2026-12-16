@@ -1,0 +1,7 @@
+.dx85vse4c {
+  fill: var(--svg-color--fff3e3, #fff3e3);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M17.5 18.88c-.69-.5-1.25-1-1.25-1.57c0-.5.4-.79.73-.79c.27 0 .46.17.52.43c.06-.26.25-.43.52-.43c.33 0 .73.29.73.79c0 .57-.56 1.07-1.25 1.57z");
+}

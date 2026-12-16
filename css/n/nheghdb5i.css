@@ -1,0 +1,7 @@
+.nheghdb5i {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-82px, 1.82px);
+  d: path("M15.2 10h6.3v6.5h-6.3a2 2 0 0 1-2-2V12a2 2 0 0 1 2-2");
+}

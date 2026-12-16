@@ -1,0 +1,6 @@
+.ci32mfb2y {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M5 3h5.5a1.25 1.25 0 0 1 1.25 1.25V9h7.75a1.5 1.5 0 0 1 1.5 1.5v4a1.25 1.25 0 0 1-1.25 1.25H4.5a1.5 1.5 0 0 1-1.5-1.5V5a2 2 0 0 1 2-2Z");
+}

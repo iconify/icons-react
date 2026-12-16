@@ -1,0 +1,6 @@
+.sm3igibtm {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m10 3.25l-5.1 5.1m5.1-5.1v7");
+}

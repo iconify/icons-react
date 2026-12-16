@@ -1,0 +1,6 @@
+.xkyaaqbal {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M5.05 11.6a1.15 1.15 0 0 1 1.15-1.15a1.15 1.15 0 0 1 1.15 1.15v1.7a1.6 1.6 0 0 1-1.6 1.6h.9a1.6 1.6 0 0 1-1.6-1.6Z");
+}

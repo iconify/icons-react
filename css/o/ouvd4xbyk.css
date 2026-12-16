@@ -1,0 +1,7 @@
+.ouvd4xbyk {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M13.85 16.2v-1.3a1.05 1.05 0 0 1 1.05-1.05h1.3");
+}

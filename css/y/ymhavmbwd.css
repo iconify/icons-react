@@ -1,0 +1,7 @@
+.ymhavmbwd {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-72px, 3.72px);
+  d: path("M1.75 19.5c3 0 1.5-9 5.5-9s2.5 7.75 5.75 7.75h9.25");
+}

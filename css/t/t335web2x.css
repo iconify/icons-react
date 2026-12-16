@@ -1,0 +1,6 @@
+.t335web2x {
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M15.95 12a2.45 2.45 0 1 0 4.9 0a2.45 2.45 0 1 0-4.9 0Z");
+}

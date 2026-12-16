@@ -1,0 +1,7 @@
+.cq5n_xbei {
+  stroke: var(--svg-color--8b4a36, #8b4a36);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-58px, 0.58px);
+  d: path("M16.25 11.75L19 5.25h2.25");
+}

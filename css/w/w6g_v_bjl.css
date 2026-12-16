@@ -1,0 +1,7 @@
+.w6g_v_bjl {
+  fill: var(--svg-color--e8304f, #e8304f);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M20.9 3.69c-.38-.61-.67-1.17-.5-1.62c.15-.39.56-.49.81-.39c.22.08.32.27.29.49c.13-.19.32-.26.54-.17c.26.1.48.45.33.84c-.17.45-.77.67-1.47.85z");
+}

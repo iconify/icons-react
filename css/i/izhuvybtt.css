@@ -1,0 +1,6 @@
+.izhuvybtt {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-18px, 1.18px);
+  d: path("M1.75 19.5c3 0 1.5-9 5.5-9s2.5 7.75 5.75 7.75h9.25");
+}

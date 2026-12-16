@@ -1,0 +1,7 @@
+.vzapsdbbl {
+  fill: var(--svg-color--fff3e3, #fff3e3);
+  stroke: var(--svg-color--6a1b3a, #6a1b3a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M10.2 7.4h5a2.3 2.3 0 0 1 2.2 2.2v.8a.6.6 0 0 1-.6.6h-6.6a.6.6 0 0 1-.6-.6V8a.6.6 0 0 1 .6-.6Z");
+}

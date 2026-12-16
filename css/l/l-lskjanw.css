@@ -1,0 +1,7 @@
+.l-lskjanw {
+  stroke: var(--svg-color--fff3e3, #fff3e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-77px, 2.77px);
+  d: path("m19.6 10l.5-2.6l2.1-1.3M19.6 14l.5 2.6l2.1 1.3");
+}

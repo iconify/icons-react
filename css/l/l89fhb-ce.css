@@ -1,0 +1,8 @@
+.l89fhb-ce {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 9h5l8-4m2 4h5M2 19h5l8-4m2 4h5M11 7v10");
+}

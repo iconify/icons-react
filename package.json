@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/tabler",
   "type": "module",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "homepage": "https://icon-sets.iconify.design/tabler/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -8058,13 +8058,25 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-ammeter.jsx"
     },
+    "./circuit-antenna": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-antenna.jsx"
+    },
     "./circuit-battery": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-battery.jsx"
     },
+    "./circuit-breaker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-breaker.jsx"
+    },
     "./circuit-bulb": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-bulb.jsx"
+    },
+    "./circuit-buzzer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-buzzer.jsx"
     },
     "./circuit-capacitor": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8073,6 +8085,10 @@
     "./circuit-capacitor-polarized": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-capacitor-polarized.jsx"
+    },
+    "./circuit-capacitor-variable": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-capacitor-variable.jsx"
     },
     "./circuit-cell": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8086,33 +8102,117 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-changeover.jsx"
     },
+    "./circuit-crystal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-crystal.jsx"
+    },
     "./circuit-diode": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-diode.jsx"
+    },
+    "./circuit-diode-schottky": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-diode-schottky.jsx"
     },
     "./circuit-diode-zener": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-diode-zener.jsx"
     },
+    "./circuit-fuse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-fuse.jsx"
+    },
+    "./circuit-galvanometer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-galvanometer.jsx"
+    },
+    "./circuit-generator": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-generator.jsx"
+    },
     "./circuit-ground": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-ground.jsx"
+    },
+    "./circuit-ground-chassis": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-ground-chassis.jsx"
     },
     "./circuit-ground-digital": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-ground-digital.jsx"
     },
+    "./circuit-heater": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-heater.jsx"
+    },
     "./circuit-inductor": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-inductor.jsx"
+    },
+    "./circuit-inductor-core": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-inductor-core.jsx"
+    },
+    "./circuit-junction": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-junction.jsx"
+    },
+    "./circuit-led": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-led.jsx"
+    },
+    "./circuit-microphone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-microphone.jsx"
+    },
+    "./circuit-mosfet-n": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-mosfet-n.jsx"
+    },
+    "./circuit-mosfet-p": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-mosfet-p.jsx"
     },
     "./circuit-motor": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-motor.jsx"
     },
+    "./circuit-ohmmeter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-ohmmeter.jsx"
+    },
+    "./circuit-opamp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-opamp.jsx"
+    },
+    "./circuit-oscilloscope": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-oscilloscope.jsx"
+    },
+    "./circuit-photodiode": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-photodiode.jsx"
+    },
+    "./circuit-photoresistor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-photoresistor.jsx"
+    },
+    "./circuit-potentiometer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-potentiometer.jsx"
+    },
     "./circuit-pushbutton": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-pushbutton.jsx"
+    },
+    "./circuit-pushbutton-nc": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-pushbutton-nc.jsx"
+    },
+    "./circuit-relay": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-relay.jsx"
     },
     "./circuit-resistor": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8122,17 +8222,77 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-resistor-iec.jsx"
     },
+    "./circuit-resistor-variable": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-resistor-variable.jsx"
+    },
+    "./circuit-source-ac": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-source-ac.jsx"
+    },
+    "./circuit-source-current": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-source-current.jsx"
+    },
+    "./circuit-source-dc": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-source-dc.jsx"
+    },
+    "./circuit-speaker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-speaker.jsx"
+    },
     "./circuit-switch-closed": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-switch-closed.jsx"
+    },
+    "./circuit-switch-dpst": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-switch-dpst.jsx"
     },
     "./circuit-switch-open": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-switch-open.jsx"
     },
+    "./circuit-terminal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-terminal.jsx"
+    },
+    "./circuit-thermistor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-thermistor.jsx"
+    },
+    "./circuit-thyristor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-thyristor.jsx"
+    },
+    "./circuit-transformer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-transformer.jsx"
+    },
+    "./circuit-transistor-npn": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-transistor-npn.jsx"
+    },
+    "./circuit-transistor-pnp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-transistor-pnp.jsx"
+    },
+    "./circuit-triac": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-triac.jsx"
+    },
     "./circuit-voltmeter": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-voltmeter.jsx"
+    },
+    "./circuit-wattmeter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-wattmeter.jsx"
+    },
+    "./circuit-wire-crossing": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circuit-wire-crossing.jsx"
     },
     "./clear-all": {
       "types": "./types/hqrkovbr.d.ts",

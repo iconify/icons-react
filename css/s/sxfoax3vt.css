@@ -1,0 +1,8 @@
+.sxfoax3vt {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m6 4l13 8l-13 8zM2 8h4m-4 8h4m13-4h3");
+}

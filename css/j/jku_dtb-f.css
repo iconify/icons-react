@@ -1,0 +1,8 @@
+.jku_dtb-f {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 15a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1zm-5 2h5m10 0h5M2 7h5l8-4m2 4h5m-10 7v-4");
+}

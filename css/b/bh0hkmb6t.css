@@ -1,0 +1,7 @@
+.bh0hkmb6t {
+  stroke: var(--svg-color--f2f7ff, #f2f7ff);
+  stroke-linecap: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M6 6h1.75M6 18.5h5.5");
+}

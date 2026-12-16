@@ -1,0 +1,7 @@
+.j_owmmbyl {
+  stroke: var(--svg-color--f2f7ff, #f2f7ff);
+  stroke-linecap: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M6.5 8.4h1.1m9.1 1h1");
+}

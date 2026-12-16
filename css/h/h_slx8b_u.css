@@ -1,0 +1,6 @@
+.h_slx8b_u {
+  stroke: var(--svg-color--0b1e5b, #0b1e5b);
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--4px, 4px);
+  d: path("M11.35 11.45c.2.4.4.7.65 1.05c.3.45.55.8.8 1.15");
+}

@@ -1,0 +1,5 @@
+.s-zumobhy {
+  stroke: var(--svg-color--ff7a3d, #ff7a3d);
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M8.4 6.4h7.2");
+}

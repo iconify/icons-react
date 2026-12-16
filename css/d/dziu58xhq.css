@@ -1,0 +1,8 @@
+.dziu58xhq {
+  stroke: var(--svg-color--f2f7ff, #f2f7ff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M5 12h3");
+}

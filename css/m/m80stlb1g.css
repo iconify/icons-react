@@ -1,0 +1,6 @@
+.m80stlb1g {
+  stroke: var(--svg-color--7b61f0, #7b61f0);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M5.6 16.6v2.8m9.2-2.8v2.8");
+}

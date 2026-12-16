@@ -1,0 +1,7 @@
+.fm6qw9bug {
+  stroke: var(--svg-color--f2f7ff, #f2f7ff);
+  stroke-linecap: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M21.6 5.6v9.3");
+}

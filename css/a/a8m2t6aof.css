@@ -1,0 +1,7 @@
+.a8m2t6aof {
+  stroke: var(--svg-color--f2f7ff, #f2f7ff);
+  stroke-linecap: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M12.25 5.25H13m2.5 13.5H18");
+}

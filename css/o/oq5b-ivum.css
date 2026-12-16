@@ -1,0 +1,6 @@
+.oq5b-ivum {
+  stroke: var(--svg-color--ff7a3d, #ff7a3d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M10.75 9.5c.25 1.25.5 1.9 1.25 3c1 1.5 2.5 3 4 5");
+}

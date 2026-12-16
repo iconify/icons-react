@@ -1,0 +1,8 @@
+.ywns0vbup {
+  stroke: var(--svg-color--0b1e5b, #0b1e5b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M12 16.3v.8m-2.1.1c.7.9 1.5.9 2.1.1c.6.8 1.4.8 2.1-.1");
+}

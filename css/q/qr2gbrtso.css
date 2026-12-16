@@ -1,0 +1,8 @@
+.qr2gbrtso {
+  stroke: var(--svg-color--f2f7ff, #f2f7ff);
+  stroke-dasharray: 0.01 1.6;
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("M10.65 7.5v2.25m2.9-1.5V10m-5.8-.75V11");
+}

@@ -1,0 +1,7 @@
+.gf_vg2tuj {
+  stroke: var(--svg-color--1f4fb8, #1f4fb8);
+  stroke-linecap: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M12 12.85v-7.2m0 7.2l6.85-2.22M12 12.85l4.23 5.82M12 12.85l-4.23 5.82M12 12.85l-6.85-2.22");
+}

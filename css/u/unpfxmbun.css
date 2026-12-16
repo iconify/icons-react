@@ -1,0 +1,7 @@
+.unpfxmbun {
+  cx: 18.5px;
+  cy: 18px;
+  r: 1.85px;
+  stroke: var(--svg-color--ff7a3d, #ff7a3d);
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+}

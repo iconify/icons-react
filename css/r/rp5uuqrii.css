@@ -1,0 +1,6 @@
+.rp5uuqrii {
+  stroke: var(--svg-color--ff7a3d, #ff7a3d);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M5 12.6h3.2m7.6 0H19");
+}

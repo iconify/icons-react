@@ -1,0 +1,7 @@
+.knne68bgk {
+  stroke: var(--svg-color--5c9dff, #5c9dff);
+  stroke-linecap: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M14 20.5h5.5m-3 1.5h4");
+}

@@ -1,0 +1,5 @@
+.tt0uzeuel {
+  fill: var(--svg-color--0b1e5b, #0b1e5b);
+  fill-opacity: var(--svg-fill-opacity--0-22, 0.22);
+  d: path("m9 14.75l6.03-3.48q.25.44.25 1.02v4.93q0 1.16-1.01 1.73L10 21.42q-.5.29-1 .29Z");
+}

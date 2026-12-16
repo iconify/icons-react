@@ -1,0 +1,7 @@
+.ck8tr1l8e {
+  stroke: var(--svg-color--0b1e5b, #0b1e5b);
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M9 8.25c.25-2.65 2.1-4.35 4.4-4.35c2.6 0 4.5 2 4.5 4.7c0 2.15-1.15 3.5-2.15 4.7c-.65.8-1.15 1.6-1.45 2.6");
+}

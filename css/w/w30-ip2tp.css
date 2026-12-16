@@ -1,0 +1,6 @@
+.w30-ip2tp {
+  stroke: var(--svg-color--0b1e5b, #0b1e5b);
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m19.5 6.9l.7 1.2m.5-1.2l.7 1.2");
+}

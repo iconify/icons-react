@@ -1,0 +1,6 @@
+.r2qmaolpf {
+  stroke: var(--svg-color--f2f7ff, #f2f7ff);
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M11.6 15.5v3.25m.8-3.25v3.25");
+}

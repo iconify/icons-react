@@ -1,0 +1,7 @@
+.bjvamge3x {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  d: path("M7.4 8.2a5 5 0 0 1 2.2-2.8");
+}

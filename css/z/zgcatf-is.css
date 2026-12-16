@@ -1,0 +1,7 @@
+.zgcatf-is {
+  fill: var(--svg-color--ff7a3d, #ff7a3d);
+  stroke: var(--svg-color--ff7a3d, #ff7a3d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M3.25 11.9h8.35V9.6l3.8 3.4l-3.8 3.4v-2.3H3.25a1.1 1.1 0 0 1 0-2.2Z");
+}

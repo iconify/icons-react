@@ -1,0 +1,7 @@
+.bj-1l1ckk {
+  fill: var(--svg-color--ff7a3d, #ff7a3d);
+  stroke: var(--svg-color--ff7a3d, #ff7a3d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m14.15 15.75l1.2-1.85h3.8l1.2 1.85Z");
+}

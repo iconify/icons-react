@@ -1,0 +1,5 @@
+.azhomslcl {
+  fill: var(--svg-color--5c9dff, #5c9dff);
+  fill-opacity: var(--svg-fill-opacity--0-5, 0.5);
+  d: path("M9.35 4.42q.6-.67 1.5-.67h2.3q.9 0 1.5.67l2.25 2.51q.6.67.38 1.54l-2.76 10.91q-.22.87-1.12.87h-2.8q-.9 0-1.12-.87L6.72 8.47q-.22-.87.38-1.54Z");
+}

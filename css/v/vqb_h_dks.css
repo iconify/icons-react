@@ -1,0 +1,5 @@
+.vqb_h_dks {
+  stroke: var(--svg-color--7b61f0, #7b61f0);
+  stroke-linecap: round;
+  d: path("M18.6 10.2c1-3.2 2-5.2 4-6.6m-5.2 6.3c-.2-3.3.4-5.9 2-7.7");
+}

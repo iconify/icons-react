@@ -1,0 +1,7 @@
+.issqezbot {
+  stroke: var(--svg-color--ff7a3d, #ff7a3d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M20.9 6.6h1.3l1-1.1m-1 1.1l1 1.1");
+}

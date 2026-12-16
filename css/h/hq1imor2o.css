@@ -1,0 +1,7 @@
+.hq1imor2o {
+  stroke: var(--svg-color--7b61f0, #7b61f0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("m18.4 8.2l1-3.4l3-1.4");
+}

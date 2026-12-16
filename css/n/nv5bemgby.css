@@ -1,0 +1,7 @@
+.nv5bemgby {
+  fill: var(--svg-color--ff7a3d, #ff7a3d);
+  stroke: var(--svg-color--ff7a3d, #ff7a3d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M14.75 8.75V4a2.38 2.38 0 0 1 4.75 0a2.38 2.38 0 0 1 0 4.75Z");
+}

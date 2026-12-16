@@ -1,0 +1,6 @@
+.uoba-vbcu {
+  stroke: var(--svg-color--ff7a3d, #ff7a3d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M5.75 11.5Q6.875 10 8 11.5t2.25 0t2.25 0t2.25 0t2.25 0c.5.65.9.8 1.25.75");
+}

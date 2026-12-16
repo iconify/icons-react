@@ -1,0 +1,7 @@
+.vht48rgbe {
+  stroke: var(--svg-color--f2f7ff, #f2f7ff);
+  stroke-linecap: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5.5 6.5v2m1.5-2v2");
+}

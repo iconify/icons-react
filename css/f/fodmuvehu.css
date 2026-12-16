@@ -1,0 +1,7 @@
+.fodmuvehu {
+  stroke: var(--svg-color--3478f6, #3478f6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M2.75 14.6h18.5");
+}

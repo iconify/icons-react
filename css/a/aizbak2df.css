@@ -1,0 +1,6 @@
+.aizbak2df {
+  stroke: var(--svg-color--1f4fb8, #1f4fb8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M10.4 19.2v2.2m3-2.2v2.2m-4.2.2h2m1 0h2");
+}

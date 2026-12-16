@@ -2,7 +2,7 @@
 	"prefix": "withicons-suite",
 	"info": {
 		"name": "with icons Suite",
-		"total": 1000,
+		"total": 1200,
 		"author": {
 			"name": "Evergrow",
 			"url": "https://github.com/withevergrow/withicons"
@@ -27,5 +27,5 @@
 		],
 		"palette": true
 	},
-	"lastModified": 1793211772
+	"lastModified": 1797407241
 }

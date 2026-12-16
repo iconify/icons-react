@@ -1,0 +1,6 @@
+.kiroiusuz {
+  stroke: var(--svg-color--3478f6, #3478f6);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15.25 12.25L17 13.5");
+}

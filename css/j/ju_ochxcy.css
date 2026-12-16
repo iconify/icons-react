@@ -1,0 +1,7 @@
+.ju_ochxcy {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.1 10.2a7.2 7.2 0 0 1 5.1-5.1");
+}

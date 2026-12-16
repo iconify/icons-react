@@ -1,0 +1,7 @@
+.ey4dgub_d {
+  stroke: var(--svg-color--f2f7ff, #f2f7ff);
+  stroke-linecap: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M12 8.76V5.12M14.24 11h3.64M12 13.24v3.64M9.76 11H6.12");
+}

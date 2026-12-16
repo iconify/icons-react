@@ -1,0 +1,6 @@
+.adopwcc1f {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+  d: path("M6 14.5c1.5 1.75 3.75 2.9 6 3.1");
+}

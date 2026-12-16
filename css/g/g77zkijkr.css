@@ -1,0 +1,6 @@
+.g77zkijkr {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m5 5.25l3 3m0-3l-3 3");
+}

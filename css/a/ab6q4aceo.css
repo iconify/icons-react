@@ -1,0 +1,7 @@
+.ab6q4aceo {
+  stroke: var(--svg-color--0b1e5b, #0b1e5b);
+  stroke-linecap: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("M10 14.25c-.75.25-.75 1-.25 1.5s.5 1.5-.25 1.75m4.5-3.25c.75.25.75 1 .25 1.5s-.5 1.5.25 1.75");
+}

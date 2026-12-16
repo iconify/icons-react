@@ -1,0 +1,6 @@
+.y--w-gbdb {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M10.25 13.1c4.25 0 2.75-8 6.75-8");
+}

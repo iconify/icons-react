@@ -1,0 +1,6 @@
+.aor_b5mhz {
+  stroke: var(--svg-color--3478f6, #3478f6);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("m11.02 12.33l.37 1.2");
+}

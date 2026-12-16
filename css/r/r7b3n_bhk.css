@@ -1,0 +1,7 @@
+.r7b3n_bhk {
+  stroke: var(--svg-color--7b61f0, #7b61f0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M12 19c.9.9.9 1.5 0 2.1s-.8 1.2.2 1.5");
+}

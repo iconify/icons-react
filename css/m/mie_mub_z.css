@@ -1,0 +1,7 @@
+.mie_mub_z {
+  stroke: var(--svg-color--3478f6, #3478f6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M9.75 15.3c1.15-.6 3.35-.6 4.5 0");
+}

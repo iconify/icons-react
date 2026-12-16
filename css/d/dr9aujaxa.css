@@ -1,0 +1,7 @@
+.dr9aujaxa {
+  stroke: var(--svg-color--f2f7ff, #f2f7ff);
+  stroke-linecap: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m15.4 3.6l-.7 1.5");
+}

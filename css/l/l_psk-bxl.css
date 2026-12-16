@@ -1,0 +1,7 @@
+.l_psk-bxl {
+  stroke: var(--svg-color--f2f7ff, #f2f7ff);
+  stroke-linecap: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m4.01 15.91l4.8-1.75m7.32-2.66l3.86-1.41");
+}

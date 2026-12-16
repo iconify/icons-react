@@ -1,0 +1,6 @@
+.ofcw_9b1p {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M17.75 17.7v1.9");
+}

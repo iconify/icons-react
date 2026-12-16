@@ -1,0 +1,7 @@
+.sq41udbuq {
+  stroke: var(--svg-color--f2f7ff, #f2f7ff);
+  stroke-linecap: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M5 13.8h11");
+}

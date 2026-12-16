@@ -1,0 +1,6 @@
+.tfwgb_hwc {
+  stroke: var(--svg-color--7b61f0, #7b61f0);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M11.34 16.14c2.83.55 5.5.92 7.98 1.19");
+}

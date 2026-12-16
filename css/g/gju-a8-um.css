@@ -1,0 +1,7 @@
+.gju-a8-um {
+  fill: var(--svg-color--1f4fb8, #1f4fb8);
+  stroke: var(--svg-color--1f4fb8, #1f4fb8);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M8.4 20.4h3.2v1.8H8.4Zm4 0h3.2v1.8h-3.2Z");
+}

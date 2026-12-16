@@ -1,0 +1,6 @@
+.s1g_r6blt {
+  stroke: var(--svg-color--7b61f0, #7b61f0);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M6 10.25c-2.25.25-2.5 5.5.25 5.5H15c2.25 0 2.75-3.5 1-5");
+}

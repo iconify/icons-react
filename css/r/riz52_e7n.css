@@ -1,0 +1,7 @@
+.riz52_e7n {
+  fill: var(--svg-color--7b61f0, #7b61f0);
+  stroke: var(--svg-color--7b61f0, #7b61f0);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("m8.01 5.28l7.74-3.73l-1.83 5.65Z");
+}

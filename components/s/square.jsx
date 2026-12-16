@@ -7,9 +7,11 @@ import '../../css/p/pnjr8_b7e.css';
 import '../../css/s/stui2mbih.css';
 import '../../css/v/vkghwac4g.css';
 import '../../css/a/a937s988w.css';
-import '../../css/v/vkx05nbit.css';
-import '../../css/i/io8opkvca.css';
-import '../../css/r/rtlgzfaqo.css';
+import '../../css/x/x6i16wbsv.css';
+import '../../css/q/qsuoptbpn.css';
+import '../../css/y/yqwllmqht.css';
+import '../../css/h/hidq1dbbi.css';
+import '../../css/o/ocpowpxbw.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -20,7 +22,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVG6CzWUbyE" x1="0" x2="0" y1="-38.85" y2="81.15" gradientUnits="userSpaceOnUse"><stop offset="0" class="t5mrk6mkb"/><stop offset="1" class="bmvlsf21d"/></linearGradient><linearGradient id="SVGnM0ewdKX" x1="2.1" x2="21.9" y1="2.1" y2="21.9" gradientUnits="userSpaceOnUse"><stop offset="0" class="pnjr8_b7e"/><stop offset=".5" class="stui2mbih"/><stop offset=".5" class="vkghwac4g"/><stop offset="1" class="a937s988w"/></linearGradient></defs><path fill="url(#SVG6CzWUbyE)" class="vkx05nbit wm-shadow"/><path class="io8opkvca wm-k"/><path fill="url(#SVGnM0ewdKX)" class="rtlgzfaqo wm-k"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGHDmqXcrS" x1="0" x2="0" y1="-40" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" class="t5mrk6mkb"/><stop offset="1" class="bmvlsf21d"/></linearGradient><linearGradient id="SVGhQkBrcDs" x1="2.5" x2="21.5" y1="2.5" y2="21.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="pnjr8_b7e"/><stop offset=".5" class="stui2mbih"/><stop offset=".5" class="vkghwac4g"/><stop offset="1" class="a937s988w"/></linearGradient></defs><path fill="url(#SVGHDmqXcrS)" class="wm-shadow x6i16wbsv"/><path class="qsuoptbpn wm-k"/><path fill="url(#SVGhQkBrcDs)" class="wm-k yqwllmqht"/><path class="hidq1dbbi wm-k"/><path class="ocpowpxbw wm-shine"/></g>`,
 		"fallback": "withicons-suite:square",
 	});
 }

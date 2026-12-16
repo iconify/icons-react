@@ -1,0 +1,7 @@
+.is7m3jbps {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M6.6 15.5c2-.8 4.2-1.4 6.2-1.5");
+}

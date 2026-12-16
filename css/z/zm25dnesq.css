@@ -1,0 +1,6 @@
+.zm25dnesq {
+  stroke: var(--svg-color--7b61f0, #7b61f0);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-25px, 1.25px);
+  d: path("M5.5 8.75C3 8.25 1.75 9.5 1.75 12q0 3.75 3.75 3m13-6.25c2.5-.5 3.75.75 3.75 3.25q0 3.75-3.75 3");
+}

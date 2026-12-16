@@ -1,0 +1,8 @@
+.d56d3-bih {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M10 4.4L8.6 2.2m4.2 2.2l1.4-2.2");
+}

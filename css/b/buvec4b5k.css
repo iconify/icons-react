@@ -1,0 +1,8 @@
+.buvec4b5k {
+  fill: var(--svg-color--4d7cfe, #4d7cfe);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M3 15h17a2 2 0 0 1 0 4H3a2 2 0 0 1 0-4");
+}

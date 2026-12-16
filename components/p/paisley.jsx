@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/f/fojojjb2w.css';
-import '../../css/e/eglri6m1j.css';
-import '../../css/j/j81d8w44a.css';
-import '../../css/w/wnuf0j6-g.css';
+import '../../css/z/zks_122fj.css';
+import '../../css/k/k06_o6u8a.css';
+import '../../css/g/gnag09bxp.css';
+import '../../css/v/v_6oumbep.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="fojojjb2w"><path class="eglri6m1j wm-shadow"/><path class="j81d8w44a wm-k"/><path class="wm-a wnuf0j6-g"/></g>`,
+		"content": `<g class="zks_122fj"><path class="k06_o6u8a wm-shadow"/><path class="gnag09bxp wm-k"/><path class="v_6oumbep wm-a"/></g>`,
 		"fallback": "withicons-brutal:paisley",
 	});
 }

@@ -1,0 +1,6 @@
+.zaibwac4a {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3-8px, 3.8px);
+  d: path("M3.65 6.65a3.75 3.75 0 1 1 7.5 0a3.75 3.75 0 1 1-7.5 0");
+}

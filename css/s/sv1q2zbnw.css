@@ -1,0 +1,8 @@
+.sv1q2zbnw {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M7.75 13.75L6.5 18.5m6.75-4.75L15 18.5m3-9L20.25 5h1.25");
+}

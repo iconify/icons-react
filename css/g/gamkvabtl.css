@@ -1,0 +1,6 @@
+.gamkvabtl {
+  fill: var(--svg-color--ff8a3d, #ff8a3d);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M3.3 11.4h5.6l-1 7.4c-.1.9-.7 1.5-1.6 1.5H4.2c-1 0-1.7-.8-1.5-1.7Z");
+}

@@ -1,0 +1,8 @@
+.ptpqs_qlj {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-9px, 2.9px);
+  d: path("M3.8 7C2.8 4.8 4 2.4 7 1.8");
+}

@@ -1,0 +1,6 @@
+.wzc-ompfx {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M14.05 5.05c1.75.25 2.75 1.5 2.75 3.25");
+}

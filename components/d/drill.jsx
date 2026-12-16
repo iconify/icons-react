@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/i/iv8ft6b8h.css';
-import '../../css/p/p8e5embvq.css';
-import '../../css/b/bwvgseb2w.css';
-import '../../css/j/jp579lbrs.css';
-import '../../css/a/af-bi763y.css';
+import '../../css/y/yckwxgbfk.css';
+import '../../css/c/cdh3bhbks.css';
+import '../../css/c/cdct05brh.css';
+import '../../css/o/oel--teir.css';
+import '../../css/w/wsm9oynpe.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="iv8ft6b8h wm-shadow"/><path class="p8e5embvq wm-shadow"/><path class="bwvgseb2w"/><path class="jp579lbrs"/><path class="af-bi763y"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="wm-shadow yckwxgbfk"/><path class="cdh3bhbks wm-shadow"/><path class="cdct05brh"/><path class="oel--teir"/><path class="wsm9oynpe"/></g>`,
 		"fallback": "withicons-brutal:drill",
 	});
 }

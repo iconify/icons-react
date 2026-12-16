@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/p/ps53hqopa.css';
-import '../../css/g/gme3y9biz.css';
-import '../../css/p/pyar3wb_o.css';
-import '../../css/t/th4c5pbhe.css';
+import '../../css/d/d4i6gyb8y.css';
+import '../../css/d/d-6oy8q3x.css';
+import '../../css/o/oa2epwsnu.css';
+import '../../css/m/m7qampo_m.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="ps53hqopa wm-shadow"/><path class="gme3y9biz wm-shadow"/><path class="pyar3wb_o"/><path class="th4c5pbhe"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="d4i6gyb8y wm-shadow"/><path class="d-6oy8q3x wm-shadow"/><path class="oa2epwsnu"/><path class="m7qampo_m"/></g>`,
 		"fallback": "withicons-brutal:fish",
 	});
 }

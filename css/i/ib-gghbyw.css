@@ -1,0 +1,8 @@
+.ib-gghbyw {
+  fill: var(--svg-color--4d7cfe, #4d7cfe);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M6.55 10.55c0-1.4 1.25-2.25 2.75-2.25s2.75.85 2.75 2.25h3.5c1 0 1.75.75 1.75 1.75v6.25h-3.5v-4.5h-5c-1.25 0-2.25-1-2.25-2.25Z");
+}

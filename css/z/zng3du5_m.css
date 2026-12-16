@@ -1,0 +1,8 @@
+.zng3du5_m {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M5.45 4.2h6.5v8h-7V4.7q0-.5.5-.5");
+}

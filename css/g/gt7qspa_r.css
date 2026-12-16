@@ -1,0 +1,8 @@
+.gt7qspa_r {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-95px, 0.95px);
+  d: path("m8.55 5.05l3.75 13l3.75-13m-7.5 13l3.75-13l3.75 13");
+}

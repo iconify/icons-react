@@ -1,0 +1,6 @@
+.m6tq07bey {
+  fill: var(--svg-color--ffd23f, #ffd23f);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M1 3.5h2.75V10h3.5V3.5H10v16H7.25v-6.75h-3.5v6.75H1Z");
+}

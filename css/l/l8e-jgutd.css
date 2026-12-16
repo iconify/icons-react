@@ -1,0 +1,6 @@
+.l8e-jgutd {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3-6px, 3.6px);
+  d: path("m8.9 13.9l3.75-.78l4.81-4.81l-2.97-2.97l-4.81 4.81Zm9.81-4.34l1.13-1.13a2.1 2.1 0 0 0-2.97-2.97l-1.13 1.13Z");
+}

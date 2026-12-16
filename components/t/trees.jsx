@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/a/ate8bpb7n.css';
-import '../../css/h/h4xik3hmv.css';
-import '../../css/s/si89vro1n.css';
-import '../../css/m/mkmgiffug.css';
-import '../../css/b/bcc55lb_f.css';
+import '../../css/d/dy59hto6j.css';
+import '../../css/c/c2ge0bcgw.css';
+import '../../css/a/a911aju8t.css';
+import '../../css/h/hx7svbbes.css';
+import '../../css/z/zs2vwub5v.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="ate8bpb7n wm-shadow"/><path class="h4xik3hmv wm-shadow"/><path class="si89vro1n"/><path class="mkmgiffug"/><path class="bcc55lb_f"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="dy59hto6j wm-shadow"/><path class="c2ge0bcgw wm-shadow"/><path class="a911aju8t"/><path class="hx7svbbes"/><path class="zs2vwub5v"/></g>`,
 		"fallback": "withicons-brutal:trees",
 	});
 }

@@ -1,0 +1,5 @@
+.ugbrhsibg {
+  fill: var(--svg-color--ff8a3d, #ff8a3d);
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M10.05 3.25a1.5 1.5 0 1 1 3 0a1.5 1.5 0 1 1-3 0");
+}

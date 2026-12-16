@@ -1,0 +1,6 @@
+.cd-x-bcbt {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M15.85 19.95v2.3m3.2-2.3v2.3");
+}

@@ -1,0 +1,8 @@
+.c118ywbmq {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("M12.15 5.15c-2.5 0-4 2-3.75 5c.25 2.75 2.25 4.25 4.25 3.5c1.25-.5 1.5-2.25 1.25-4.5s-.5-4-1.75-4");
+}

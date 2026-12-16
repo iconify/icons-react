@@ -1,0 +1,6 @@
+.n9-qosbin {
+  fill: var(--svg-color--3ddc97, #3ddc97);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("m11.05 18.55l-1.82-2.94l-2.15-.97l-2.39.42l-2.64 1.99l1.86 2.74l2.11 1.17l2.35-.22Zm1 0l2.68 2.19l2.35.22l2.11-1.17l1.86-2.74l-2.64-1.99l-2.39-.42l-2.15.97Z");
+}

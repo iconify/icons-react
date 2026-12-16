@@ -1,0 +1,8 @@
+.x19aylb_u {
+  fill: var(--svg-color--ffd23f, #ffd23f);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("m10.3 17.8l-.75 2c-.25.5-.75.75-1.25.75h-5c-1 0-1.5-.75-1.25-1.75l.25-.75c.25-.75.75-1 1.5-1l3.5-.25Z");
+}

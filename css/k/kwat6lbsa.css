@@ -1,0 +1,8 @@
+.kwat6lbsa {
+  fill: none;
+  stroke: var(--svg-color--ffd23f, #ffd23f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-4px, 3.4px);
+  d: path("M2.8 19C9.4 20.4 17 19 16 15S5.8 13.2 6.4 8.6c.4-3 3-3.6 5.2-3.3");
+}

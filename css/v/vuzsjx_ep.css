@@ -1,0 +1,6 @@
+.vuzsjx_ep {
+  fill: var(--svg-color--ffd23f, #ffd23f);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M10.05 16.15h3l2.3 4.9c.2.5-.1.9-.6.9h-6.4c-.5 0-.8-.4-.6-.9Z");
+}

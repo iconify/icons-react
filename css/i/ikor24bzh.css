@@ -1,0 +1,6 @@
+.ikor24bzh {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("M4.7 3.8h3.7c.77 0 1.4.63 1.4 1.4v3.2c0 .77-.63 1.4-1.4 1.4H4.7c-.77 0-1.4-.63-1.4-1.4V5.2c0-.77.63-1.4 1.4-1.4");
+}

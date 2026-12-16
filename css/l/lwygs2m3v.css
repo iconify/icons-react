@@ -1,0 +1,8 @@
+.lwygs2m3v {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("M2.85 11.15v3.4m.9-2.5v3.4m16.5-4.3v3.4m.9-2.5v3.4m-9.6-7.7v-3m.9 3.9v-3");
+}

@@ -1,0 +1,6 @@
+.qet12gbtv {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M2.7 8.05h-.9m2.54-3.96l-.64-.64m4.6-1v-.9m3.96 2.54l.64-.64");
+}

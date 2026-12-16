@@ -1,0 +1,8 @@
+.d3mjybkog {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("M2.15 10.65a6.25 6.25 0 1 1 12.5 0a6.25 6.25 0 1 1-12.5 0");
+}

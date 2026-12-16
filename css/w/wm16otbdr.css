@@ -1,0 +1,8 @@
+.wm16otbdr {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-4px, 3.4px);
+  d: path("M12.4 16.4a4.75 4.75 0 1 1 9.5 0a4.75 4.75 0 1 1-9.5 0");
+}

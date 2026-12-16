@@ -1,0 +1,7 @@
+.dv6hb5bwt {
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M5.25 16.05v4.2h2.2v-4.2m6.8 0v4.2h2.2v-4.2");
+}

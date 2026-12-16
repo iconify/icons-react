@@ -1,0 +1,8 @@
+.nh0-2rbfl {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--4-2px, 4.2px);
+  d: path("M10 12.8c-.4 3-2.2 4.6-2.2 6.4");
+}

@@ -1,0 +1,6 @@
+.kcgdtnb-f {
+  fill: var(--svg-color--ffd23f, #ffd23f);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M14.1 7.9h2.6c.66 0 1.2.54 1.2 1.2v1.1c0 .66-.54 1.2-1.2 1.2h-2.6c-.66 0-1.2-.54-1.2-1.2V9.1c0-.66.54-1.2 1.2-1.2");
+}

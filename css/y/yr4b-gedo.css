@@ -1,0 +1,6 @@
+.yr4b-gedo {
+  fill: var(--svg-color--ffd23f, #ffd23f);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M11.1 15.9a2.2 2.2 0 1 0 2.2 2.2a1.72 1.72 0 0 1-2.2-2.2");
+}

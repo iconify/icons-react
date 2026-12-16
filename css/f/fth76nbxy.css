@@ -1,0 +1,8 @@
+.fth76nbxy {
+  fill: var(--svg-color--ff6ba8, #ff6ba8);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M12.15 5.15c-2.5 0-4 2-3.75 5c.25 2.75 2.25 4.25 4.25 3.5c1.25-.5 1.5-2.25 1.25-4.5s-.5-4-1.75-4");
+}

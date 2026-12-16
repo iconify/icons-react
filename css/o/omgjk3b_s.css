@@ -1,0 +1,7 @@
+.omgjk3b_s {
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("m8.85 10.55l.3-4.25l1.5 1.75h1.8l1.5-1.75l.3 4.25c.3 3.25-.7 5.75-2.7 5.75s-3-2.5-2.7-5.75");
+}

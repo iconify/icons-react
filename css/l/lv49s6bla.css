@@ -1,0 +1,8 @@
+.lv49s6bla {
+  fill: var(--svg-color--ffd23f, #ffd23f);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M6.4 6.8c-2-.6-4.2 0-4.6 1.4c.8 1.6 3.2 2 4.8 1.2Zm10 0c2-.6 4.2 0 4.6 1.4c-.8 1.6-3.2 2-4.8 1.2Z");
+}

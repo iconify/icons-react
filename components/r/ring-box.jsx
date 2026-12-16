@@ -1,16 +1,16 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/e/ese1jtbnr.css';
-import '../../css/m/m8_e_bbgi.css';
-import '../../css/p/pehdguqrl.css';
-import '../../css/h/huikwgb0a.css';
-import '../../css/n/n5mlde2xa.css';
-import '../../css/x/xf9cg2mri.css';
-import '../../css/m/m4dv6o_bj.css';
-import '../../css/l/lxoqp-bmf.css';
-import '../../css/l/ly2gjaclt.css';
-import '../../css/f/f4ievfb8a.css';
+import '../../css/e/erdy-0zxi.css';
+import '../../css/p/ppz0qqa4c.css';
+import '../../css/h/hy86wvzjc.css';
+import '../../css/b/bbr3vl6il.css';
+import '../../css/o/ojboycc5c.css';
+import '../../css/r/rqwvwzbja.css';
+import '../../css/r/rkp19pb5r.css';
+import '../../css/p/pajj6sr9s.css';
+import '../../css/u/up6qf16lz.css';
+import '../../css/u/utb5cbcoc.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -21,7 +21,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="ese1jtbnr wm-shadow"/><path class="m8_e_bbgi wm-s"/><path class="pehdguqrl wm-shadow"/><path class="huikwgb0a"/><path class="n5mlde2xa"/><path class="xf9cg2mri"/><path class="m4dv6o_bj"/><path class="lxoqp-bmf wm-s"/><path class="ly2gjaclt wm-s"/><path class="f4ievfb8a wm-s"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="erdy-0zxi wm-shadow"/><path class="ppz0qqa4c wm-s"/><path class="hy86wvzjc wm-shadow"/><path class="bbr3vl6il"/><path class="ojboycc5c"/><path class="rqwvwzbja"/><path class="rkp19pb5r"/><path class="pajj6sr9s wm-s"/><path class="up6qf16lz wm-s"/><path class="utb5cbcoc wm-s"/></g>`,
 		"fallback": "withicons-brutal:ring-box",
 	});
 }

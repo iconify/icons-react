@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/g/gicwe6q8a.css';
-import '../../css/i/i693_jxsz.css';
-import '../../css/t/t46u6_y3c.css';
-import '../../css/c/cpy9cf_xf.css';
-import '../../css/c/ccfdzwb1f.css';
+import '../../css/q/q_xl4cv9o.css';
+import '../../css/s/s000cieiu.css';
+import '../../css/q/qxemtpr6f.css';
+import '../../css/w/w6brq4-ss.css';
+import '../../css/y/ywgot6btj.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="gicwe6q8a wm-shadow"/><path class="i693_jxsz wm-shadow"/><path class="t46u6_y3c"/><path class="cpy9cf_xf"/><path class="ccfdzwb1f"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="q_xl4cv9o wm-shadow"/><path class="s000cieiu wm-shadow"/><path class="qxemtpr6f"/><path class="w6brq4-ss"/><path class="ywgot6btj"/></g>`,
 		"fallback": "withicons-brutal:refrigerator",
 	});
 }

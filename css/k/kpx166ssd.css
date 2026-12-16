@@ -1,0 +1,6 @@
+.kpx166ssd {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M11.55 7.8h2.75m-2.75 3.75h3.75m-3.75 3.75h2.75");
+}

@@ -1,0 +1,7 @@
+.x85iourfa {
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M14.95 17.7c0-1 1.75-1.75 3.75-1.75s3.75.75 3.75 1.75v1.75c0 1-1.75 1.75-3.75 1.75s-3.75-.75-3.75-1.75Z");
+}

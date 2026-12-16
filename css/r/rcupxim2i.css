@@ -1,0 +1,11 @@
+.rcupxim2i {
+  cx: 17px;
+  cy: 15.6px;
+  fill: var(--svg-color--ffd23f, #ffd23f);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  rx: 1.4px;
+  ry: 1.6px;
+}

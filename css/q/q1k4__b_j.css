@@ -1,0 +1,8 @@
+.q1k4__b_j {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M3 9.5A6.5 6.5 0 0 1 9.5 3v6.5Z");
+}

@@ -1,11 +1,12 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/j/jmg13wbru.css';
-import '../../css/b/bem2mjb-b.css';
-import '../../css/v/valjopeza.css';
-import '../../css/b/bpz3ipbwd.css';
-import '../../css/p/pm7ea1b_q.css';
+import '../../css/j/j1k3iz_6w.css';
+import '../../css/c/cn-3c0hbw.css';
+import '../../css/w/w3f_qh89f.css';
+import '../../css/s/si8pqvb3z.css';
+import '../../css/v/vh-54hvsl.css';
+import '../../css/x/xijo6cb-d.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +17,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="jmg13wbru wm-shadow"/><path class="bem2mjb-b wm-shadow"/><path class="valjopeza"/><path class="bpz3ipbwd"/><path class="pm7ea1b_q wm-s"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="j1k3iz_6w wm-shadow"/><path class="cn-3c0hbw wm-shadow"/><path class="w3f_qh89f"/><path class="si8pqvb3z"/><path class="vh-54hvsl"/><path class="wm-s xijo6cb-d"/></g>`,
 		"fallback": "withicons-brutal:cloud-sun-rain",
 	});
 }

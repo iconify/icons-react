@@ -1,0 +1,8 @@
+.c1llgvbip {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("m21.4 11.9l-2.25-1.25C18.9 7.4 16.65 5.4 13.9 5.4c-4.5 0-8.25 3-10 7.5l1.5 2.75c2-1.75 4.75-2.5 7.5-2c2.5.5 4.75 0 6.25-1.25Z");
+}

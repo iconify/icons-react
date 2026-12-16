@@ -1,0 +1,8 @@
+.dbeicybvl {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("m18.4 2.6l.55 1.45l1.45.55l-1.45.55l-.55 1.45l-.55-1.45l-1.45-.55l1.45-.55Z");
+}

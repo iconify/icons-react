@@ -1,0 +1,10 @@
+.f8e8fbbfq {
+  cx: 18.45px;
+  cy: 16.95px;
+  r: 4px;
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+}

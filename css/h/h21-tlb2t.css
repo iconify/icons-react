@@ -1,0 +1,8 @@
+.h21-tlb2t {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("M18 5.8h1.8m0 0l1.2-1m-1.2 1l1.2 1");
+}

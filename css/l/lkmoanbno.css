@@ -1,0 +1,8 @@
+.lkmoanbno {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M9.3 9.8h6.5l-4.75 6.25Z");
+}

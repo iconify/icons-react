@@ -1,0 +1,8 @@
+.hink8ktmv {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--6-4px, 6.4px);
+  d: path("M2.6 15c2.2-5.8 6.2-5.6 8.2-1.6s5.6 3.6 6.4-1.8");
+}

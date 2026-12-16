@@ -1,0 +1,8 @@
+.gyh8sgtpe {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M17.45 10.45V6.7m-1 0h2M16.5 9.5V5.75m-1 0h2");
+}

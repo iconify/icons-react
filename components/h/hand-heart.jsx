@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/t/tglxzvbqv.css';
-import '../../css/w/wd84n_baq.css';
-import '../../css/i/inro79bve.css';
-import '../../css/t/twegkvbfq.css';
-import '../../css/p/pcdyyib2z.css';
+import '../../css/b/bs2jrgb_p.css';
+import '../../css/t/twva-klrc.css';
+import '../../css/c/czjpmrb8r.css';
+import '../../css/f/fptcz-kjf.css';
+import '../../css/l/ljpswqdym.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="tglxzvbqv wm-shadow"/><path class="wd84n_baq wm-shadow"/><path class="inro79bve"/><path class="twegkvbfq"/><path class="pcdyyib2z"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="bs2jrgb_p wm-shadow"/><path class="twva-klrc wm-shadow"/><path class="czjpmrb8r"/><path class="fptcz-kjf"/><path class="ljpswqdym"/></g>`,
 		"fallback": "withicons-brutal:hand-heart",
 	});
 }

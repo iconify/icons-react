@@ -1,0 +1,6 @@
+.q_k5hhbus {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--4px, 4px);
+  d: path("M7.15 3.15h3c1.1 0 2 .9 2 2v1.5c0 1.1-.9 2-2 2h-3c-1.1 0-2-.9-2-2v-1.5c0-1.1.9-2 2-2M3.3 11.4h5.6l-1 7.4c-.1.9-.7 1.5-1.6 1.5H4.2c-1 0-1.7-.8-1.5-1.7Z");
+}

@@ -1,0 +1,6 @@
+.lukeadcmt {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("M18.15 10.15a1 1 0 0 1 1-1h.75a1 1 0 0 1 1 1v3.75h-2.75Z");
+}

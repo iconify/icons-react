@@ -1,0 +1,6 @@
+.puac9c5ly {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M4.5 11.5V7.25Q3.75 7 4 5.75Q4.5 4 6.75 4T9.5 5.75Q9.75 7 9 7.25v4.25Zm8.45.95V8.2q-.75-.25-.5-1.5q.5-1.75 2.75-1.75t2.75 1.75q.25 1.25-.5 1.5v4.25Z");
+}

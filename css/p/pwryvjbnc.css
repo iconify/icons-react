@@ -1,0 +1,8 @@
+.pwryvjbnc {
+  fill: none;
+  stroke: var(--svg-color--4d7cfe, #4d7cfe);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M9.05 11.05c0-5 1.5-7.5 4.5-8c1.25-.25 2 .25 2.25 1.25");
+}

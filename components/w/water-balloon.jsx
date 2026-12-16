@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/h/hrwa0kb0o.css';
-import '../../css/y/yp5j36b-n.css';
-import '../../css/g/gjbcl_bbd.css';
-import '../../css/u/u4nwn9bwk.css';
+import '../../css/z/zy8dmisas.css';
+import '../../css/z/ziw749b0r.css';
+import '../../css/t/t7hh2kbqw.css';
+import '../../css/u/uo8mejy7p.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="hrwa0kb0o wm-shadow"/><path class="wm-shadow yp5j36b-n"/><path class="gjbcl_bbd"/><path class="u4nwn9bwk"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="wm-shadow zy8dmisas"/><path class="wm-shadow ziw749b0r"/><path class="t7hh2kbqw"/><path class="uo8mejy7p"/></g>`,
 		"fallback": "withicons-brutal:water-balloon",
 	});
 }

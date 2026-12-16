@@ -1,0 +1,8 @@
+.lf576ub2s {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M11.05 16.05h-5.5L9.3 9.8m6.5 0l1.75 6.25M15.8 9.8l-.75-3h3m-8.75 3l-.5-2m-1.5 0h3.25");
+}

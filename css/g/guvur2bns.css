@@ -1,0 +1,5 @@
+.guvur2bns {
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("m8.45 7.2l-5-2v6l5-2Zm8 0l5-2v6l-5-2Z");
+}

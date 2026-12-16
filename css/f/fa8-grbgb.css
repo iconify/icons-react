@@ -1,0 +1,6 @@
+.fa8-grbgb {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M13.45 15.95v5m-4 .25h8");
+}

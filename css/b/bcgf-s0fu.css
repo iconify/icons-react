@@ -1,0 +1,8 @@
+.bcgf-s0fu {
+  fill: var(--svg-color--3ddc97, #3ddc97);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M1 7h21A10.5 10.5 0 0 1 1 7");
+}

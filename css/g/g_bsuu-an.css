@@ -1,0 +1,6 @@
+.g_bsuu-an {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--4px, 4px);
+  d: path("M9.85 16.25c-1.8-3.4-1.2-8 1.2-10.4s7-2.8 9.3-.4s1.7 6.7-1 8.9c-2.3 1.9-6.3 2.9-9.5 1.9");
+}

@@ -1,0 +1,6 @@
+.hkix-obei {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3-3px, 3.3px);
+  d: path("M11.05 4.15a3.6 3.6 0 1 1 7.2 0a3.6 3.6 0 1 1-7.2 0");
+}

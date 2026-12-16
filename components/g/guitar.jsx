@@ -1,10 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/w/wf9lekb8b.css';
-import '../../css/p/prqshyb1g.css';
-import '../../css/d/devv44bfd.css';
-import '../../css/x/xjqyizgxw.css';
+import '../../css/d/dlzfiwbia.css';
+import '../../css/o/odzsinbaw.css';
+import '../../css/n/n_i4zsbxu.css';
+import '../../css/g/glx3n-eht.css';
+import '../../css/l/l-11vve4g.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="wf9lekb8b wm-shadow"/><path class="prqshyb1g wm-shadow"/><path class="devv44bfd"/><path class="xjqyizgxw"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="dlzfiwbia wm-shadow"/><path class="odzsinbaw wm-shadow"/><path class="n_i4zsbxu"/><path class="glx3n-eht"/><path class="l-11vve4g"/></g>`,
 		"fallback": "withicons-brutal:guitar",
 	});
 }

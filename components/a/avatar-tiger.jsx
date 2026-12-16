@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/j/jln0xabaj.css';
-import '../../css/l/l564diblt.css';
-import '../../css/q/qddlig8lw.css';
-import '../../css/z/z8ghr5htt.css';
+import '../../css/q/qljrflgbc.css';
+import '../../css/s/s8msu2bao.css';
+import '../../css/q/qo07h4b6a.css';
+import '../../css/e/e8kgytdlg.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="jln0xabaj wm-shadow"/><path class="l564diblt wm-shadow"/><path class="qddlig8lw"/><path class="z8ghr5htt"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="qljrflgbc wm-shadow"/><path class="s8msu2bao wm-shadow"/><path class="qo07h4b6a"/><path class="e8kgytdlg"/></g>`,
 		"fallback": "withicons-brutal:avatar-tiger",
 	});
 }

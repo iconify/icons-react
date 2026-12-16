@@ -1,0 +1,7 @@
+.mie-yp_8q {
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M3.15 11.65a6.25 6.25 0 1 1 12.5 0a6.25 6.25 0 1 1-12.5 0");
+}

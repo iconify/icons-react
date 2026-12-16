@@ -1,0 +1,8 @@
+.hfg50xblh {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M16.5 9.5V5.75m-1 0h2");
+}

@@ -1,0 +1,8 @@
+.r6p26kbet {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("m20.2 9.7l2.5 1.75l-2 2.25Zm.5 5l2.25 2l-2 2Z");
+}

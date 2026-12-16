@@ -1,0 +1,6 @@
+.t_vc3bcnk {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M8.3 17.16c.24 2.18-.68 4.03-1.81 5.04c-1.27 1.02-3.7-1.07-2.88-2.48c.82-1.27 2.5-2.46 4.69-2.56");
+}

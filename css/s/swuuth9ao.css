@@ -1,0 +1,8 @@
+.swuuth9ao {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M2.5 3.25h6.75c1.4 0 2.25.85 2.25 2.25V7");
+}

@@ -1,0 +1,5 @@
+.osv0eko_t {
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M5.05 13.45c.6-3.4 3.6-5 7.4-5s6.8 1.6 7.4 5Zm5.4 5.5h4c.55 0 1 .45 1 1v1c0 .55-.45 1-1 1h-4c-.55 0-1-.45-1-1v-1c0-.55.45-1 1-1");
+}

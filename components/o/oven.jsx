@@ -1,10 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/m/mu3jqivbv.css';
-import '../../css/e/e487-9bwl.css';
-import '../../css/v/vxl20rsou.css';
-import '../../css/q/qd6c1mbjc.css';
+import '../../css/g/gb09mwu8l.css';
+import '../../css/z/zy32v-e3p.css';
+import '../../css/s/socehpbox.css';
+import '../../css/x/xbbf9ab5n.css';
+import '../../css/o/oy2vvob2f.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="mu3jqivbv wm-shadow"/><path class="e487-9bwl wm-shadow"/><path class="vxl20rsou"/><path class="qd6c1mbjc wm-s"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="gb09mwu8l wm-shadow"/><path class="wm-shadow zy32v-e3p"/><path class="socehpbox"/><path class="xbbf9ab5n"/><path class="oy2vvob2f wm-s"/></g>`,
 		"fallback": "withicons-brutal:oven",
 	});
 }

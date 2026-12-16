@@ -1,0 +1,6 @@
+.plhn2_jqk {
+  fill: var(--svg-color--ff8a3d, #ff8a3d);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M8.6 15C6.8 11.6 7.4 7 9.8 4.6s7-2.8 9.3-.4s1.7 6.7-1 8.9C15.8 15 11.8 16 8.6 15");
+}

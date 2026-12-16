@@ -1,0 +1,8 @@
+.inrkrobxs {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M10.05 2.25v7.8M8.8 1v7.8");
+}

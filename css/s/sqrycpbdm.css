@@ -1,0 +1,6 @@
+.sqrycpbdm {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3-4px, 3.4px);
+  d: path("M18.27 6.6c-2.43 2.15-.76 7.66 3.6 11.98c1.83-5.87.72-11.52-2.44-12.28ZM10.9 5.5c-2.88 1.86-2.59 8.99.6 15.5c3.19-6.51 3.48-13.64.6-15.5Z");
+}

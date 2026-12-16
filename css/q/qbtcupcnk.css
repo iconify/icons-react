@@ -1,0 +1,8 @@
+.qbtcupcnk {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("m19.7 15.7l3.25 1.5m-4.2-2.45l3.25 1.5");
+}

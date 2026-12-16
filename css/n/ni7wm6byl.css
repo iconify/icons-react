@@ -1,0 +1,8 @@
+.ni7wm6byl {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-6px, 3.6px);
+  d: path("m11.4 2l5.8 10.8l-5.8 7.6l-5.8-7.6Z");
+}

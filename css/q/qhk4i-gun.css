@@ -1,0 +1,6 @@
+.qhk4i-gun {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("m8.3 9.05l6.5-.75m-6.5 3.65l6.5-.75m-6.5 3.65l6.5-.75");
+}

@@ -1,0 +1,8 @@
+.so0kv5srm {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M7.6 4.8c-.8-1.2-.8-2.6-.2-3.6c1.2.8 1.8 2 1.8 3.2Zm7.6 0c.8-1.2.8-2.6.2-3.6c-1.2.8-1.8 2-1.8 3.2Z");
+}

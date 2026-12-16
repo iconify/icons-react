@@ -1,0 +1,8 @@
+.k90lt-p_m {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m6.25 11.85l-2.2-1m1.6 4.4h-2.1m2.7 3.4l-2 1.2m14.8-8l2.2-1m-1.6 4.4h2.1m-2.7 3.4l2 1.2");
+}

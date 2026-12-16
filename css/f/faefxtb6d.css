@@ -1,0 +1,8 @@
+.faefxtb6d {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M1 7h21A10.5 10.5 0 0 1 1 7");
+}

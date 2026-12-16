@@ -1,0 +1,8 @@
+.z5k6i1b2m {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M3 15h17a2 2 0 0 1 0 4H3a2 2 0 0 1 0-4");
+}

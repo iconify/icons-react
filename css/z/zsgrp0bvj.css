@@ -1,0 +1,8 @@
+.zsgrp0bvj {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M3.95 10.45h15c0 3.25-3.25 5-7.5 5s-7.5-1.75-7.5-5");
+}

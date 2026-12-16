@@ -1,0 +1,6 @@
+.m4ve46b_p {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("M10.45 18.95h4c.55 0 1 .45 1 1v1c0 .55-.45 1-1 1h-4c-.55 0-1-.45-1-1v-1c0-.55.45-1 1-1");
+}

@@ -1,0 +1,6 @@
+.o_uhdqvrr {
+  fill: var(--svg-color--ff6ba8, #ff6ba8);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M4.65 2.4h6.25a2.25 2.25 0 0 1 2.25 2.25v6.25a2.25 2.25 0 0 1-2.25 2.25H4.65A2.25 2.25 0 0 1 2.4 10.9V4.65A2.25 2.25 0 0 1 4.65 2.4");
+}

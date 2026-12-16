@@ -1,10 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/u/u14h2nnim.css';
-import '../../css/j/jv0fhacxo.css';
-import '../../css/b/bg79nabpd.css';
-import '../../css/m/mq7rj2aqp.css';
+import '../../css/a/a8a_hjb6r.css';
+import '../../css/c/c7haunbew.css';
+import '../../css/a/antffvb_f.css';
+import '../../css/l/lm2v9y-tf.css';
+import '../../css/l/l_me7yomh.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="u14h2nnim wm-shadow"/><path class="jv0fhacxo wm-shadow"/><path class="bg79nabpd"/><path class="mq7rj2aqp"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="a8a_hjb6r wm-shadow"/><path class="c7haunbew wm-shadow"/><path class="antffvb_f"/><path class="lm2v9y-tf"/><path class="l_me7yomh"/></g>`,
 		"fallback": "withicons-brutal:martini",
 	});
 }

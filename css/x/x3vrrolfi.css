@@ -1,0 +1,6 @@
+.x3vrrolfi {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("m15.5 6.25l5-2v6l-5-2Z");
+}

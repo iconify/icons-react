@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/n/nit4bmvhy.css';
-import '../../css/p/p48i41b9t.css';
-import '../../css/r/rkmu18b6w.css';
+import '../../css/v/vfsyfqz8h.css';
+import '../../css/z/zkcm6ybph.css';
+import '../../css/n/nqsd4gbby.css';
 import '../../css/d/dlh8ambyq.css';
 
 const viewBox = {"width":24,"height":24};
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="nit4bmvhy wm-shadow"/><path class="p48i41b9t wm-shadow"/><path class="rkmu18b6w"/><path class="dlh8ambyq"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="vfsyfqz8h wm-shadow"/><path class="wm-shadow zkcm6ybph"/><path class="nqsd4gbby"/><path class="dlh8ambyq"/></g>`,
 		"fallback": "withicons-brutal:zap-off",
 	});
 }

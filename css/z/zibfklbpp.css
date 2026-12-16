@@ -1,0 +1,7 @@
+.zibfklbpp {
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M9.36 8.59a3.5 3.5 0 1 1 6.18 0q.16.61.77.77a3.5 3.5 0 1 1 0 6.18q-.61.16-.77.77a3.5 3.5 0 1 1-6.18 0q-.16-.61-.77-.77a3.5 3.5 0 1 1 0-6.18q.61-.16.77-.77");
+}

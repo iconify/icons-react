@@ -1,0 +1,8 @@
+.dgiid5_go {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
+  d: path("M4.35 15.35c-2.5.25-3.25 2-2.5 3.25s3.25 1.6 6.25.9");
+}

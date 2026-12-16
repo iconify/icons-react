@@ -1,0 +1,8 @@
+.f3l_-opdq {
+  fill: var(--svg-color--ffd23f, #ffd23f);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M15.4 11.65c2.75-.25 4.25 1 4.25 3.5v2.25c0 .5.35.8.85.7l.25 1.9c-2.25.7-4.35-.4-4.35-2.6v-1.75c0-.75-.5-1.25-1.25-1.25Z");
+}

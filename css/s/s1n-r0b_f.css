@@ -1,0 +1,6 @@
+.s1n-r0b_f {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--2-7px, 2.7px);
+  d: path("M3.55 9.05c-1.25-1 1-2.25-.25-3.75m3.25 3c-1.25-1 1-2.25-.25-3.75");
+}

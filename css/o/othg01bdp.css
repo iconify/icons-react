@@ -1,0 +1,5 @@
+.othg01bdp {
+  fill: var(--svg-color--ff6ba8, #ff6ba8);
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M10.55 4.65a2.8 2.8 0 0 1 0 5.6a2.8 2.8 0 0 1 0-5.6Zm-4.5 12.9a4.5 4.5 0 0 1 9 0Z");
+}

@@ -1,0 +1,8 @@
+.dqz1spb1b {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("M2.9 12.9c0-3.5 2.5-5.5 6-5.5h4.5v13H9.9v-3H7.15v3H3.9a1 1 0 0 1-1-1Z");
+}

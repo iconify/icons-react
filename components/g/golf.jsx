@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/q/qig0jrbck.css';
-import '../../css/t/txunxsk1p.css';
-import '../../css/k/k4zv6th2j.css';
-import '../../css/z/zeqm8jz8e.css';
-import '../../css/n/n_11z4psr.css';
+import '../../css/c/c55_vx1uo.css';
+import '../../css/w/w5k0wpbyq.css';
+import '../../css/c/c6mbepyja.css';
+import '../../css/p/pgpowbb0d.css';
+import '../../css/i/ip0euxbiv.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="qig0jrbck wm-shadow"/><path class="txunxsk1p wm-shadow"/><path class="k4zv6th2j"/><path class="zeqm8jz8e"/><path class="n_11z4psr"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="c55_vx1uo wm-shadow"/><path class="w5k0wpbyq wm-shadow"/><path class="c6mbepyja"/><path class="pgpowbb0d"/><path class="ip0euxbiv"/></g>`,
 		"fallback": "withicons-brutal:golf",
 	});
 }

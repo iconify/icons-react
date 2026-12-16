@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/b/b4_l1obsd.css';
-import '../../css/d/dr2ub2b3c.css';
-import '../../css/w/ww6dn4vxg.css';
-import '../../css/w/wb62jpb7x.css';
+import '../../css/m/ml_93qbyk.css';
+import '../../css/e/eqxfxbbsm.css';
+import '../../css/k/ktxlbkbon.css';
+import '../../css/e/el_mqzk3m.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="b4_l1obsd wm-shadow"/><path class="dr2ub2b3c wm-shadow"/><path class="ww6dn4vxg"/><path class="wb62jpb7x"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="ml_93qbyk wm-shadow"/><path class="eqxfxbbsm wm-shadow"/><path class="ktxlbkbon"/><path class="el_mqzk3m"/></g>`,
 		"fallback": "withicons-brutal:cactus",
 	});
 }

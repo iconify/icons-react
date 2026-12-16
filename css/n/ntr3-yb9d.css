@@ -1,0 +1,6 @@
+.ntr3-yb9d {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M8 14.5h7l.5 2.5h-8Zm.45 3.45h8l.5 2.5h-9Z");
+}

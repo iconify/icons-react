@@ -1,0 +1,6 @@
+.vyt-freec {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3-4px, 3.4px);
+  d: path("M11.5 12.5v7.8m.95-6.85v7.8");
+}

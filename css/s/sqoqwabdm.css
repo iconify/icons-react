@@ -1,0 +1,8 @@
+.sqoqwabdm {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("M9.05 8.3c0-2.25 1-4.25 3.25-5c-.5 1.25-.25 2.5.5 3.5Z");
+}

@@ -1,0 +1,8 @@
+.yi_ptca8y {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.05 8.25c-1-2.2.2-4.6 3.2-5.2");
+}

@@ -1,0 +1,8 @@
+.ru-pfjbib {
+  fill: var(--svg-color--3ddc97, #3ddc97);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M12.4 16.4a4.75 4.75 0 1 1 9.5 0a4.75 4.75 0 1 1-9.5 0");
+}

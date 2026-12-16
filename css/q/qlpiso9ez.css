@@ -1,0 +1,6 @@
+.qlpiso9ez {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3-4px, 3.4px);
+  d: path("M4.8 2.95h15.05c1.15 0 2.1.95 2.1 2.1v.05c0 1.15-.95 2.1-2.1 2.1H4.8c-1.15 0-2.1-.95-2.1-2.1v-.05c0-1.15.95-2.1 2.1-2.1");
+}

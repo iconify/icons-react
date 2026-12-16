@@ -1,0 +1,6 @@
+.qbpx2dijc {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M12.7 4.45h2.75v9.25h3V4.45h2.75v9.25h1.75v2.75H21.2v4h-2.75v-4H12.7Z");
+}

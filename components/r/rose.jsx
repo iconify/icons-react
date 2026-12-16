@@ -1,17 +1,17 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/e/exwrc0-ch.css';
-import '../../css/u/u_9ezcbip.css';
-import '../../css/d/d9_xmgbap.css';
-import '../../css/m/ma15n6b7f.css';
-import '../../css/y/yczoltybo.css';
-import '../../css/g/g1clapw-o.css';
-import '../../css/s/s3joiyb_w.css';
-import '../../css/x/x0mq93b8i.css';
-import '../../css/y/yspcrib1y.css';
-import '../../css/d/dayvdlbbp.css';
-import '../../css/y/y24q8if3h.css';
-import '../../css/n/nr7-h1b3i.css';
+import '../../css/v/vyt-freec.css';
+import '../../css/s/snhq-qbrr.css';
+import '../../css/n/nygp6bbtq.css';
+import '../../css/r/r-fgrko4w.css';
+import '../../css/q/q5pqa6tve.css';
+import '../../css/u/ulsddhn-d.css';
+import '../../css/b/bfgw31b4e.css';
+import '../../css/a/alc71xbgi.css';
+import '../../css/e/eaps22bpb.css';
+import '../../css/y/yvalou_hf.css';
+import '../../css/q/q30wncc2y.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="exwrc0-ch"><path class="u_9ezcbip wm-shadow"/><path class="d9_xmgbap wm-shadow"/><path class="ma15n6b7f wm-shadow"/><path class="wm-shadow yczoltybo"/><path class="g1clapw-o wm-shadow"/><path class="s3joiyb_w wm-shadow"/><path class="wm-shadow x0mq93b8i"/><path class="wm-k yspcrib1y"/><path class="dayvdlbbp wm-a"/><path class="wm-k y24q8if3h"/><path class="nr7-h1b3i wm-k"/></g>`,
+		"content": `<g class="exwrc0-ch"><path class="vyt-freec wm-shadow"/><path class="snhq-qbrr wm-shadow"/><path class="nygp6bbtq wm-shadow"/><path class="r-fgrko4w wm-shadow"/><path class="q5pqa6tve wm-shadow"/><path class="ulsddhn-d wm-shadow"/><path class="bfgw31b4e wm-shadow"/><path class="alc71xbgi wm-k"/><path class="eaps22bpb wm-a"/><path class="wm-k yvalou_hf"/><path class="q30wncc2y wm-k"/></g>`,
 		"fallback": "withicons-brutal:rose",
 	});
 }

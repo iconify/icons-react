@@ -1,0 +1,6 @@
+.p-u-4ab-y {
+  fill: var(--svg-color--4d7cfe, #4d7cfe);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M9.55 18.05h4c.55 0 1 .45 1 1v1c0 .55-.45 1-1 1h-4c-.55 0-1-.45-1-1v-1c0-.55.45-1 1-1");
+}

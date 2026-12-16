@@ -1,0 +1,6 @@
+.iuashunwr {
+  fill: none;
+  stroke: var(--svg-color--ff6ba8, #ff6ba8);
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M5.15 11.95c3.9 1.5 8.9 1.5 12.8 0m-12.8 6c3.9 1.5 8.9 1.5 12.8 0");
+}

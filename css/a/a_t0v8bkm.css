@@ -1,0 +1,8 @@
+.a_t0v8bkm {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M7.95 8.95h9a1.5 1.5 0 0 1 1.5 1.5v5.5h-12v-5.5a1.5 1.5 0 0 1 1.5-1.5");
+}

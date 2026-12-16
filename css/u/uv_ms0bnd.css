@@ -1,0 +1,6 @@
+.uv_ms0bnd {
+  fill: var(--svg-color--4d7cfe, #4d7cfe);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M18.15 10.15a1 1 0 0 1 1-1h.75a1 1 0 0 1 1 1v3.75h-2.75Z");
+}

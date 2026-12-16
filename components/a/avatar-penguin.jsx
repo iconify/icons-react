@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/c/c4tjji0yl.css';
-import '../../css/j/jl1zyerdy.css';
-import '../../css/z/zi7kpcbav.css';
-import '../../css/v/vxiu5wdec.css';
-import '../../css/a/ayec1tbve.css';
+import '../../css/f/f7x-iu2_t.css';
+import '../../css/g/ga3oisb6q.css';
+import '../../css/q/q_v2bnblm.css';
+import '../../css/h/hdjqast7d.css';
+import '../../css/i/i6sho7xzw.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="c4tjji0yl wm-shadow"/><path class="jl1zyerdy wm-shadow"/><path class="zi7kpcbav"/><path class="vxiu5wdec"/><path class="ayec1tbve"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="f7x-iu2_t wm-shadow"/><path class="ga3oisb6q wm-shadow"/><path class="q_v2bnblm"/><path class="hdjqast7d"/><path class="i6sho7xzw"/></g>`,
 		"fallback": "withicons-brutal:avatar-penguin",
 	});
 }

@@ -1,0 +1,8 @@
+.dx55awb-o {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("m16.7 5.2l2.75 12.75M15.8 4.3l2.75 12.75");
+}

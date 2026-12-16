@@ -1,0 +1,8 @@
+.je0qpfbvn {
+  fill: var(--svg-color--ff6ba8, #ff6ba8);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M13 16V9.75q0-1 1-1h1q1 0 1 1V16Z");
+}

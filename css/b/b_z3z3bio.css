@@ -1,0 +1,6 @@
+.b_z3z3bio {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M1.8 16.05v-8.5q0-1.5 1.5-1.5h4c.75 0 1 .5 1 1c0 1.25 1 2.25 2.75 2.75l5.75 2c2.75.75 4.5 2 4.5 4.25Zm.65.9H22.2c.5 0 .5.5.5 1v.75c0 1-.75 1.75-1.75 1.75h-17c-1 0-1.75-.75-1.75-1.75v-1.25c0-.25 0-.5.25-.5");
+}

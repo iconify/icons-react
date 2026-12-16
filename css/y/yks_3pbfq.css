@@ -1,0 +1,8 @@
+.yks_3pbfq {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("m9.05 2.55l2.1 2.4c1-.3 1.8-.3 2.8 0l2.1-2.4l.5 4.8c.2 2-.5 3.6-1.7 4.5c2.3 1.4 3.5 4.3 3.5 8.2H6.75c0-3.9 1.2-6.8 3.5-8.2c-1.2-.9-1.9-2.5-1.7-4.5Z");
+}

@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/x/xvhcfdc7w.css';
-import '../../css/i/i9yds1bhx.css';
-import '../../css/z/z3c37ob2w.css';
+import '../../css/o/o--d-nq8z.css';
+import '../../css/x/xokpdqrgs.css';
+import '../../css/h/hlfk8216j.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="wm-shadow xvhcfdc7w"/><path class="i9yds1bhx wm-shadow"/><path class="z3c37ob2w"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="o--d-nq8z wm-shadow"/><path class="wm-shadow xokpdqrgs"/><path class="hlfk8216j"/></g>`,
 		"fallback": "withicons-brutal:recycle",
 	});
 }

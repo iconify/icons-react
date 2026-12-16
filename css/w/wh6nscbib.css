@@ -1,0 +1,6 @@
+.wh6nscbib {
+  fill: var(--svg-color--ffd23f, #ffd23f);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M4.7 3.8h3.7c.77 0 1.4.63 1.4 1.4v3.2c0 .77-.63 1.4-1.4 1.4H4.7c-.77 0-1.4-.63-1.4-1.4V5.2c0-.77.63-1.4 1.4-1.4");
+}

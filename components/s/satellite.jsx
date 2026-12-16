@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/z/z6vt-ok-t.css';
-import '../../css/v/vftkf4f-a.css';
-import '../../css/w/wrs12o3tn.css';
-import '../../css/b/b5o2ydj_o.css';
-import '../../css/y/ywi9lmb7z.css';
+import '../../css/e/euwefx3pl.css';
+import '../../css/t/t8zy07b3j.css';
+import '../../css/w/w1f3v9_bs.css';
+import '../../css/c/c5dobcb_q.css';
+import '../../css/b/bzu3-8frg.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="wm-shadow z6vt-ok-t"/><path class="vftkf4f-a wm-shadow"/><path class="wrs12o3tn"/><path class="b5o2ydj_o"/><path class="wm-s ywi9lmb7z"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="euwefx3pl wm-shadow"/><path class="t8zy07b3j wm-shadow"/><path class="w1f3v9_bs"/><path class="c5dobcb_q"/><path class="bzu3-8frg wm-s"/></g>`,
 		"fallback": "withicons-brutal:satellite",
 	});
 }

@@ -1,0 +1,6 @@
+.ucenzacgl {
+  fill: var(--svg-color--ffd23f, #ffd23f);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M11.4 10.65c2 1.75 2.3 2.85 2.3 3.75a2.3 2.3 0 0 1-4.6 0c0-.9.3-2 2.3-3.75");
+}

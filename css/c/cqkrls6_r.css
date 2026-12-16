@@ -1,0 +1,8 @@
+.cqkrls6_r {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M3.05 16.55a4.75 4.75 0 1 1 9.5 0a4.75 4.75 0 1 1-9.5 0");
+}

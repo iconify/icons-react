@@ -1,0 +1,6 @@
+.xhan5-32m {
+  stroke: var(--svg-color--ff6ba8, #ff6ba8);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M17.8 3.05c0 4.5-12.5 4-12.5 8.5s12.5 4 12.5 8.5");
+}

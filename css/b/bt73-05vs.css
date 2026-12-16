@@ -1,0 +1,7 @@
+.bt73-05vs {
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M10.95 10.45c-2-3-6-4.5-8.75-2.25q2.5 1 2.5 3.5q2.25-.5 3.25 2q1.75-.5 3 1.75Zm3 0c2-3 6-4.5 8.75-2.25q-2.5 1-2.5 3.5q-2.25-.5-3.25 2q-1.75-.5-3 1.75Z");
+}

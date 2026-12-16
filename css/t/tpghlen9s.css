@@ -1,0 +1,5 @@
+.tpghlen9s {
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M4.2 10.2h16.5c1.24 0 2.25 1.01 2.25 2.25s-1.01 2.25-2.25 2.25H4.2c-1.24 0-2.25-1.01-2.25-2.25S2.96 10.2 4.2 10.2");
+}

@@ -1,0 +1,8 @@
+.k89n_8bol {
+  fill: var(--svg-color--ffd23f, #ffd23f);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M1.8 18.05v-3c0-2.75 1.75-4.5 4.5-4.5h1.75c2.75 0 4.5 1.75 4.5 4.5v3Z");
+}

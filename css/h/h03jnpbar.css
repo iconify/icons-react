@@ -1,0 +1,6 @@
+.h03jnpbar {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--4px, 4px);
+  d: path("M6.55 9.55c0 8.5 10-4.5 10 4");
+}

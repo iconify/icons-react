@@ -1,0 +1,6 @@
+.uod__ikeo {
+  fill: var(--svg-color--3ddc97, #3ddc97);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M13.9 9.4a4 4 0 1 1 8 0a4 4 0 1 1-8 0");
+}

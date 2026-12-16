@@ -1,0 +1,6 @@
+.ifhwubbdf {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M8.95 20.2h9.5a3.5 3.5 0 0 0 .25-6.99a4.75 4.75 0 1 0-9.49.5a3.25 3.25 0 1 0-.26 6.49");
+}

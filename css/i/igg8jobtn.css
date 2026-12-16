@@ -1,0 +1,6 @@
+.igg8jobtn {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("m11.95 19.45l-1.82-2.94l-2.15-.97l-2.39.42l-2.64 1.99l1.86 2.74l2.11 1.17l2.35-.22Z");
+}

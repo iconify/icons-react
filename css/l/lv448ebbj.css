@@ -1,0 +1,6 @@
+.lv448ebbj {
+  fill: var(--svg-color--ffd23f, #ffd23f);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M5.05 2.05h11a2 2 0 0 1 2 2v15a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2");
+}

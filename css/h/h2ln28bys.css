@@ -1,0 +1,8 @@
+.h2ln28bys {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M1.74 12.58a9.5 9.5 0 0 0 11.27 7.32c5.13-1.09 8.4-6.14 7.31-11.27Z");
+}

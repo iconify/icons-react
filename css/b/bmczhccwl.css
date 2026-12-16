@@ -1,0 +1,8 @@
+.bmczhccwl {
+  fill: var(--svg-color--7b4b2c, #7b4b2c);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M6.8 11.55a4.75 5 0 1 1 9.5 0a4.75 5 0 1 1-9.5 0");
+}

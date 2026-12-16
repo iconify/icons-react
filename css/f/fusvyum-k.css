@@ -1,0 +1,10 @@
+.fusvyum-k {
+  cx: 13.45px;
+  cy: 13.25px;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  rx: 2.2px;
+  ry: 2px;
+}

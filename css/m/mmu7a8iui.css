@@ -1,0 +1,6 @@
+.mmu7a8iui {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--4px, 4px);
+  d: path("m11.98 15.58l-3.11 3.11c1.41.71 1.2 2.19.28 2.83c-1.2.92-2.68.28-3.04-1.06c-.21-.42-.32-.67-.42-.85c-.18-.1-.43-.21-.85-.42c-1.34-.36-1.98-1.84-1.06-3.04c.64-.92 2.12-1.13 2.83.28l3.11-3.11Z");
+}

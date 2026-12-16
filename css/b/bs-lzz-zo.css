@@ -1,0 +1,6 @@
+.bs-lzz-zo {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M12 11.5V7.25q-.75-.25-.5-1.5Q12 4 14.25 4T17 5.75q.25 1.25-.5 1.5v4.25Z");
+}

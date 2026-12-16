@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/w/w5o1y7q0f.css';
+import '../../css/w/w0_ojdbse.css';
 import '../../css/o/ofhmsu0_e.css';
-import '../../css/l/l11km2bja.css';
+import '../../css/p/paj80cbzt.css';
 import '../../css/i/i3wlnevav.css';
 import '../../css/y/yji_q_09v.css';
 import '../../css/z/zufwj8b9k.css';
@@ -19,7 +19,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="w5o1y7q0f wm-shadow"/><path class="ofhmsu0_e wm-s"/><path class="l11km2bja wm-shadow"/><path class="i3wlnevav"/><path class="yji_q_09v"/><path class="wm-s zufwj8b9k"/><path class="tkhjjdbxx wm-s"/><path class="f9o52vb6x wm-s"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="w0_ojdbse wm-shadow"/><path class="ofhmsu0_e wm-s"/><path class="paj80cbzt wm-shadow"/><path class="i3wlnevav"/><path class="yji_q_09v"/><path class="wm-s zufwj8b9k"/><path class="tkhjjdbxx wm-s"/><path class="f9o52vb6x wm-s"/></g>`,
 		"fallback": "withicons-brutal:piggy-bank",
 	});
 }

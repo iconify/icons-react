@@ -1,0 +1,6 @@
+.km8h2p4_d {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M13.15 13.15c1.15-.35 2.4-.2 3.4.4m-10-.6c.75.8 1 1.6 1.25 2.2");
+}

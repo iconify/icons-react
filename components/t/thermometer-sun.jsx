@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/o/og2bz-m0s.css';
-import '../../css/o/o0_9dsboj.css';
-import '../../css/v/vwipwnble.css';
-import '../../css/g/gknynpjfs.css';
-import '../../css/x/x95z-zbte.css';
+import '../../css/d/dt6o0ge0b.css';
+import '../../css/n/n-pjrh03k.css';
+import '../../css/w/wt5zwjbhk.css';
+import '../../css/p/px0xolhiy.css';
+import '../../css/n/ny273ih0v.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="og2bz-m0s wm-shadow"/><path class="o0_9dsboj wm-shadow"/><path class="vwipwnble"/><path class="gknynpjfs"/><path class="x95z-zbte"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="dt6o0ge0b wm-shadow"/><path class="n-pjrh03k wm-shadow"/><path class="wt5zwjbhk"/><path class="px0xolhiy"/><path class="ny273ih0v"/></g>`,
 		"fallback": "withicons-brutal:thermometer-sun",
 	});
 }

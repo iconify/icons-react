@@ -1,0 +1,8 @@
+.it42p0t3d {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-6px, 5.6px);
+  d: path("M7.4 12c-1.6 2.8-5 2.4-4.8 5.2c.2 1.6 2 2 2.8.8m5.85-3.95c-.4 3-2.2 4.6-2.2 6.4M10 12.8c-.4 3-2.2 4.6-2.2 6.4m6.25-5.15c.4 3 2.2 4.6 2.2 6.4M12.8 12.8c.4 3 2.2 4.6 2.2 6.4m1.65-5.95c1.6 2.8 5 2.4 4.8 5.2c-.2 1.6-2 2-2.8.8");
+}

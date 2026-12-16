@@ -1,0 +1,6 @@
+.rnscxmb6d {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M2 8.75q0-1 1-1h3.5v6.5H3q-1 0-1-1Zm5.45-.05L18.7 4.2q1.5-.5 1.5 1v13.5q0 1.5-1.5 1L7.45 15.2Z");
+}

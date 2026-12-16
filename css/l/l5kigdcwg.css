@@ -1,0 +1,8 @@
+.l5kigdcwg {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M11.95 16.95h-5.5l3.75-6.25m6.5 0l1.75 6.25M16.7 10.7l-.75-3h3m-8.75 3l-.5-2m-1.5 0h3.25");
+}

@@ -1,0 +1,8 @@
+.o7904t_lm {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("m9.3 15.95l.75 1.6l.75-1.4Zm3 .2l.75 1.4l.75-1.6Z");
+}

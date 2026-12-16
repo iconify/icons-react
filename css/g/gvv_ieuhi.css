@@ -1,0 +1,8 @@
+.gvv_ieuhi {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M11 9.5h8q1.25 0 1.25 1.25V14H11Z");
+}

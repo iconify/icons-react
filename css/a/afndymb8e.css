@@ -1,0 +1,8 @@
+.afndymb8e {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("M8.45 8.65h8q3.4 0 3.4 3.4v5.6q0 3.4-3.4 3.4h-8q-3.4 0-3.4-3.4v-5.6q0-3.4 3.4-3.4");
+}

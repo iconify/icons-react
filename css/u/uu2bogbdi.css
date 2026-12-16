@@ -1,0 +1,6 @@
+.uu2bogbdi {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("m12.45 3.65l6 6l-6 6l-6-6Zm-2.4 12.5h3l2.3 4.9c.2.5-.1.9-.6.9h-6.4c-.5 0-.8-.4-.6-.9Z");
+}

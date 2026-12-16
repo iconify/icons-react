@@ -1,0 +1,9 @@
+.tbe8_c5pa {
+  cx: 8.15px;
+  cy: 13.45px;
+  r: 1.3px;
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}

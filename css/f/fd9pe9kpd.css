@@ -1,0 +1,8 @@
+.fd9pe9kpd {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M13.05 9.55c2-3 6-4.5 8.75-2.25q-2.5 1-2.5 3.5q-2.25-.5-3.25 2q-1.75-.5-3 1.75Z");
+}

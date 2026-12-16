@@ -1,0 +1,6 @@
+.e32x17b0x {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M4.05 15.55h11m-7 3h11m-15 3h11");
+}

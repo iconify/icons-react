@@ -1,15 +1,15 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/h/h-7-v0bln.css';
-import '../../css/r/rwf6cybxx.css';
-import '../../css/e/evqc3kb0b.css';
-import '../../css/c/ch_iogbid.css';
-import '../../css/w/wpjaoob0o.css';
-import '../../css/l/lu-_g6b4r.css';
-import '../../css/f/fzfm513hq.css';
-import '../../css/q/qs72avldn.css';
-import '../../css/i/icz8w1vxh.css';
+import '../../css/g/g7ukumb7m.css';
+import '../../css/e/e9w2u7sbu.css';
+import '../../css/p/pmh6jfbck.css';
+import '../../css/b/brx_0sbfz.css';
+import '../../css/m/mvjwa4b3g.css';
+import '../../css/n/n1e0cvuly.css';
+import '../../css/z/zsmiacb-k.css';
+import '../../css/k/kav1pquvz.css';
+import '../../css/d/dqwq0j2qj.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -20,7 +20,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="h-7-v0bln wm-shadow"/><path class="rwf6cybxx wm-s"/><path class="evqc3kb0b wm-shadow"/><path class="ch_iogbid"/><path class="wpjaoob0o"/><path class="lu-_g6b4r"/><path class="fzfm513hq wm-s"/><path class="qs72avldn wm-s"/><path class="icz8w1vxh wm-s"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="g7ukumb7m wm-shadow"/><path class="e9w2u7sbu wm-s"/><path class="pmh6jfbck wm-shadow"/><path class="brx_0sbfz"/><path class="mvjwa4b3g"/><path class="n1e0cvuly"/><path class="wm-s zsmiacb-k"/><path class="kav1pquvz wm-s"/><path class="dqwq0j2qj wm-s"/></g>`,
 		"fallback": "withicons-brutal:teapot",
 	});
 }

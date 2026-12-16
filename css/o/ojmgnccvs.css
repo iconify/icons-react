@@ -1,0 +1,6 @@
+.ojmgnccvs {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M14.05 8.05q6.59 1.84 6.75-5q-6.59-1.84-6.75 5");
+}

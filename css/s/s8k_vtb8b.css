@@ -1,0 +1,6 @@
+.s8k_vtb8b {
+  fill: var(--svg-color--fffdf5, #fffdf5);
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("m8.25 5.25l3.25-3l3.25 3Z");
+}

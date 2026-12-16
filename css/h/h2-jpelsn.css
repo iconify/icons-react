@@ -1,0 +1,8 @@
+.h2-jpelsn {
+  fill: none;
+  stroke: var(--svg-color--fffdf5, #fffdf5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M10.2 8.95v-4h4.5v4");
+}

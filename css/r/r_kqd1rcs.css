@@ -1,0 +1,8 @@
+.r_kqd1rcs {
+  fill: none;
+  stroke: var(--svg-color--16130f, #16130f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("m4.25 11.25l-1.8 1.8m1.8-.2l-1.6 2.2M3 10l-1.8 1.8m1.8-.2l-1.6 2.2");
+}

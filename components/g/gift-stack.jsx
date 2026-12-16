@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sv7ay2bxn.css';
-import '../../css/m/m0y0vys4k.css';
-import '../../css/o/ojoagmbpt.css';
-import '../../css/u/ub3tv7bue.css';
-import '../../css/s/srqnpzlqw.css';
-import '../../css/z/zjgvabcro.css';
+import '../../css/z/z22r_qr6m.css';
+import '../../css/e/excxppb7v.css';
+import '../../css/l/lr-ejzbhb.css';
+import '../../css/y/y4ywav-ng.css';
+import '../../css/y/yxu8mubiq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="sv7ay2bxn"><path class="m0y0vys4k wm-shadow"/><path class="ojoagmbpt wm-shadow"/><path class="ub3tv7bue"/><path class="srqnpzlqw"/><path class="zjgvabcro"/></g>`,
+		"content": `<g class="sv7ay2bxn"><path class="wm-shadow z22r_qr6m"/><path class="excxppb7v wm-shadow"/><path class="lr-ejzbhb"/><path class="y4ywav-ng"/><path class="yxu8mubiq"/></g>`,
 		"fallback": "withicons-brutal:gift-stack",
 	});
 }

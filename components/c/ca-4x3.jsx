@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/eqz-ogqhl.css';
-import '../../css/a/a2nfcgrow.css';
+import '../../css/m/mcv9-ibkg.css';
+import '../../css/i/id927zb3e.css';
 
 const viewBox = {"width":640,"height":480};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="eqz-ogqhl"/><path class="a2nfcgrow"/>`,
+		"content": `<path class="mcv9-ibkg"/><path class="id927zb3e"/>`,
 		"fallback": "flag:ca-4x3",
 	});
 }

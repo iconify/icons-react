@@ -2,7 +2,7 @@
 	"prefix": "kubai-duotone",
 	"info": {
 		"name": "Kubai Two-tone",
-		"total": 808,
+		"total": 814,
 		"author": {
 			"name": "Kubai087",
 			"url": "https://github.com/kubai087/kubai-icons"
@@ -27,5 +27,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1796885759
+	"lastModified": 1797406030
 }

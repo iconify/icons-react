@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/kubai-duotone",
   "type": "module",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "homepage": "https://icon-sets.iconify.design/kubai-duotone/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -349,6 +349,10 @@
     "./brick-phone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/brick-phone.jsx"
+    },
+    "./brick-wall": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/brick-wall.jsx"
     },
     "./bridge": {
       "types": "./types/hqrkovbr.d.ts",
@@ -761,6 +765,10 @@
     "./comb": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/comb.jsx"
+    },
+    "./combination-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/combination-lock.jsx"
     },
     "./command": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1558,6 +1566,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/key-card.jsx"
     },
+    "./key-round": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/key-round.jsx"
+    },
     "./keyboard": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/keyboard.jsx"
@@ -1681,6 +1693,10 @@
     "./lock-open": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lock-open.jsx"
+    },
+    "./locker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/locker.jsx"
     },
     "./log-in": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2426,6 +2442,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/search-sparkle.jsx"
     },
+    "./security-key": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/security-key.jsx"
+    },
     "./send": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/send.jsx"
@@ -2585,6 +2605,10 @@
     "./smart-bulb": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/smart-bulb.jsx"
+    },
+    "./smart-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/smart-lock.jsx"
     },
     "./smartphone": {
       "types": "./types/hqrkovbr.d.ts",

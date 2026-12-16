@@ -1,0 +1,6 @@
+.cvl8kebos {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M0 5.833H16M0 10.167H16M8 0V5.833M8 10.167V16M4.5 5.833V10.167M11.5 5.833V10.167");
+}

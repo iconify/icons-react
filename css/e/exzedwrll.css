@@ -1,0 +1,8 @@
+.exzedwrll {
+  stroke: var(--svg-color--837a6f, #837a6f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-26px, 0.26px);
+  d: path("M6.48 17h1.44m1.62-3.28v1.44m.16-2.34h1.36m-1.36-2.4h1.36m-.14-2.6l.11 1.84m5.03-4.16v1.4m1.44.86h-1.28m1.28 2.4h-1.28m1.25.78l-.14 1.84m2.93 2.02h-1.28m1.28 2.5h-1.28");
+}

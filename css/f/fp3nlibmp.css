@@ -1,0 +1,5 @@
+.fp3nlibmp {
+  fill: var(--svg-color--fff6de, #fff6de);
+  fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
+  d: path("M7.6 13.4c.2-1.5.7-1.8 2.1-2c-.9-.2-2 .3-2.1 1.4zm-2.3 0c.1-.5.2-.7.7-.9c-.7 0-.7.3-.7.9m4.6-.4c-.3 1.2-.7 1.5-1.8 1.9c1-.2 1.8-.5 1.8-1.6z");
+}

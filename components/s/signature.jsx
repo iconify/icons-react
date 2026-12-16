@@ -1,26 +1,24 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/i/ilrcy5bhq.css';
-import '../../css/w/wn2d3g8bv.css';
-import '../../css/x/x9u6zv8qy.css';
-import '../../css/w/wjjzj4bgk.css';
-import '../../css/q/qamx5_bsf.css';
-import '../../css/s/snjcxdbje.css';
-import '../../css/l/lu3djyc7g.css';
-import '../../css/a/a6go6d45k.css';
-import '../../css/r/rfzw84m-w.css';
-import '../../css/w/wp5qbmbkj.css';
-import '../../css/u/uuxlevyaa.css';
-import '../../css/s/sxri0dywj.css';
-import '../../css/v/vkzus0plj.css';
-import '../../css/n/n5bzjbb6k.css';
-import '../../css/z/zz08uzgsc.css';
-import '../../css/j/j89wlyz6h.css';
-import '../../css/i/iyp56jorc.css';
-import '../../css/d/d_ns2d9im.css';
-import '../../css/i/i7w3qpbiq.css';
-import '../../css/c/cuu3wpbuq.css';
+import '../../css/r/ry5f4sbph.css';
+import '../../css/l/l2wenfb8r.css';
+import '../../css/f/f-knq6bop.css';
+import '../../css/t/trh1jnb_y.css';
+import '../../css/u/ud30wwiyu.css';
+import '../../css/x/xkzpe_b9i.css';
+import '../../css/z/z9x593b-z.css';
+import '../../css/i/i8a1r5b4i.css';
+import '../../css/j/j1-_pyb2s.css';
+import '../../css/w/wsjxjcbjv.css';
+import '../../css/x/x2kwlu2ic.css';
+import '../../css/m/m_mc6hbgd.css';
+import '../../css/b/bv_uw1vaq.css';
+import '../../css/l/lxxhbwb7d.css';
+import '../../css/w/wre3yab4l.css';
+import '../../css/z/zx-ruvbbg.css';
+import '../../css/n/nh-wtubpy.css';
+import '../../css/w/wi5fb2bwv.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -31,7 +29,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="ilrcy5bhq wm-shadow"/><path class="wm-k wn2d3g8bv"/><path class="wm-k x9u6zv8qy"/><path class="wjjzj4bgk wm-k"/><path class="qamx5_bsf wm-k"/><path class="snjcxdbje wm-k"/><path class="lu3djyc7g wm-k"/><path class="a6go6d45k wm-k"/><path class="rfzw84m-w wm-k"/><path class="wm-k wp5qbmbkj"/><path class="uuxlevyaa wm-k"/><path class="sxri0dywj wm-k"/><path class="vkzus0plj wm-shine"/><path class="n5bzjbb6k wm-k"/><path class="wm-k zz08uzgsc"/><path class="j89wlyz6h wm-k"/><path class="iyp56jorc wm-deco"/><path class="d_ns2d9im wm-deco"/><path class="i7w3qpbiq wm-deco"/><path class="cuu3wpbuq wm-deco"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="ry5f4sbph wm-shadow"/><path class="l2wenfb8r wm-a"/><path class="f-knq6bop wm-a"/><path class="trh1jnb_y wm-a"/><path class="ud30wwiyu wm-a"/><path class="wm-a xkzpe_b9i"/><path class="wm-k z9x593b-z"/><path class="i8a1r5b4i wm-k"/><path class="j1-_pyb2s wm-k"/><path class="wm-k wsjxjcbjv"/><path class="wm-shine x2kwlu2ic"/><path class="m_mc6hbgd wm-k"/><path class="bv_uw1vaq wm-k"/><path class="lxxhbwb7d wm-k"/><path class="wm-k wre3yab4l"/><path class="wm-k zx-ruvbbg"/><path class="nh-wtubpy wm-k"/><path class="wi5fb2bwv wm-k"/></g>`,
 		"fallback": "withicons-gothic:signature",
 	});
 }

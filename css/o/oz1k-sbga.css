@@ -1,0 +1,5 @@
+.oz1k-sbga {
+  fill: var(--svg-color--fff6de, #fff6de);
+  fill-opacity: var(--svg-fill-opacity--0-16, 0.16);
+  d: path("M4.7 4.4v1.7l1.5-1.6c-.4 0-1-.1-1.5-.1");
+}

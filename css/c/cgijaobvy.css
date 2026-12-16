@@ -1,0 +1,5 @@
+.cgijaobvy {
+  fill: var(--svg-color--140f18, #140f18);
+  fill-opacity: var(--svg-fill-opacity--0-45, 0.45);
+  d: path("M10 13.8c-.1.6-.3 1.1-1 1.1H6.1c.8.8 2.4.4 3.3.3c.9 0 1.1-.7.6-1.4");
+}

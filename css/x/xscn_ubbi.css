@@ -1,0 +1,5 @@
+.xscn_ubbi {
+  fill: var(--svg-color--fff6de, #fff6de);
+  fill-opacity: var(--svg-fill-opacity--0-16, 0.16);
+  d: path("m4.8 11.2l1.9.1l.3-.3c-.7-.3-1.5-.2-2.2.2");
+}

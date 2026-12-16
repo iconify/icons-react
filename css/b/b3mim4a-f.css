@@ -1,0 +1,8 @@
+.b3mim4a-f {
+  stroke: var(--svg-color--221a26, #221a26);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-27px, 0.27px);
+  d: path("m17.37 11.37l1.8 3.39m-4.88-3.44l1.84 3.46m-4.9-3.46l1.84 3.46M6.41 8l.82 1.55m1.73 3.25l1.05 1.97M4.13 9.48l.83 1.55m1.69 3.18l.3.56m-2.85-.35l.82-1.55m1.77-3.32l.63-1.19m-.35 6.41l.3-.56m1.69-3.18l.37-.7m.7 4.44l1.84-3.46m1.22 3.46l1.8-3.39m1.26 3.39l1.8-3.39m1.26 3.38l.22-.42");
+}

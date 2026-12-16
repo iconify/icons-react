@@ -1,0 +1,8 @@
+.zhbiatbyz {
+  stroke: var(--svg-color--221a26, #221a26);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-27px, 0.27px);
+  d: path("M11.81 9.75V5.99m1.26 4.44l1.58-1.58m-.9 2.84h3.92m-4.6 1.25l2.83 2.83m-4.09-2.15v3.92m-1.25-4.6l-1.59 1.59m.91-2.84H6.12m4.44-1.26L7.73 7.6");
+}

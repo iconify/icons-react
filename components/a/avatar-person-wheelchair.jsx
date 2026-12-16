@@ -1,31 +1,41 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/d/d0s2e-bnw.css';
-import '../../css/x/xt0ibq6ba.css';
-import '../../css/o/o4xe7xbrr.css';
-import '../../css/t/tsplysbeh.css';
-import '../../css/r/r-2ouiezg.css';
-import '../../css/n/n0hrnjbrd.css';
-import '../../css/h/hcdzvo06n.css';
-import '../../css/a/aaylsbbjh.css';
-import '../../css/l/l4dc0bc1a.css';
-import '../../css/v/vmezmv6mu.css';
-import '../../css/s/susky0b2z.css';
-import '../../css/p/pl13zlb1d.css';
-import '../../css/e/egu1o0ran.css';
-import '../../css/h/h1op9aboc.css';
-import '../../css/m/m880wjzih.css';
-import '../../css/m/ma57g8qpx.css';
-import '../../css/r/r5h5rabrc.css';
-import '../../css/e/edhxknbec.css';
-import '../../css/y/yazr_qz1p.css';
-import '../../css/i/iwfanzu2g.css';
-import '../../css/e/epm8duwfh.css';
-import '../../css/j/jbd5jlbjz.css';
-import '../../css/s/sgchhbppz.css';
-import '../../css/a/awe2xh57x.css';
-import '../../css/f/fslq3vbyl.css';
+import '../../css/c/c2t3hvf5k.css';
+import '../../css/o/opeh3wbgv.css';
+import '../../css/x/xojkf_bck.css';
+import '../../css/p/pqfvbez_s.css';
+import '../../css/n/nf1x_z6ob.css';
+import '../../css/l/lvtl2kbtx.css';
+import '../../css/c/c5pagac9s.css';
+import '../../css/w/w7ts-1bzq.css';
+import '../../css/u/ue3uvobzk.css';
+import '../../css/h/hnp5_kbtx.css';
+import '../../css/r/rtdzbeb_k.css';
+import '../../css/o/ox-_w1iqy.css';
+import '../../css/u/urqy2bctb.css';
+import '../../css/k/km69y6bzp.css';
+import '../../css/h/hhn69ubyh.css';
+import '../../css/g/gqo7gp7ep.css';
+import '../../css/z/zn5qr8b6a.css';
+import '../../css/v/vqhpze-hx.css';
+import '../../css/d/drt-a-pef.css';
+import '../../css/d/d6tovhbqo.css';
+import '../../css/d/d6oocuhzb.css';
+import '../../css/z/zzevfbt4n.css';
+import '../../css/d/d_b-8bb5f.css';
+import '../../css/p/pdbek8bjf.css';
+import '../../css/i/iwigwubxp.css';
+import '../../css/a/aitmb8bjz.css';
+import '../../css/m/m5a565bmu.css';
+import '../../css/y/y1nvbmbix.css';
+import '../../css/m/mqi3bfiyz.css';
+import '../../css/u/uy991cgll.css';
+import '../../css/e/eov35rbmw.css';
+import '../../css/e/epqtzubpx.css';
+import '../../css/r/rj28jua6s.css';
+import '../../css/s/sn8ns6bqh.css';
+import '../../css/x/xds363y8w.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -36,7 +46,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="d0s2e-bnw wm-shadow"/><path class="wm-k xt0ibq6ba"/><path class="o4xe7xbrr wm-k"/><path class="tsplysbeh wm-k"/><path class="r-2ouiezg wm-a"/><path class="n0hrnjbrd wm-a"/><path class="hcdzvo06n wm-a"/><path class="aaylsbbjh wm-a"/><path class="l4dc0bc1a wm-a"/><path class="vmezmv6mu wm-a"/><path class="susky0b2z wm-shine"/><path class="pl13zlb1d wm-a"/><path class="egu1o0ran wm-a"/><path class="h1op9aboc wm-a"/><path class="m880wjzih wm-a"/><path class="ma57g8qpx wm-a"/><path class="r5h5rabrc wm-shine"/><path class="edhxknbec wm-a"/><path class="wm-a yazr_qz1p"/><path class="iwfanzu2g wm-a"/><path class="epm8duwfh wm-a"/><path class="jbd5jlbjz wm-k"/><path class="sgchhbppz wm-k"/><path class="awe2xh57x wm-k"/><path class="fslq3vbyl wm-k"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="c2t3hvf5k wm-shadow"/><path class="opeh3wbgv wm-a"/><path class="wm-a xojkf_bck"/><path class="pqfvbez_s wm-a"/><path class="nf1x_z6ob wm-a"/><path class="lvtl2kbtx wm-a"/><path class="c5pagac9s wm-a"/><path class="w7ts-1bzq wm-a"/><path class="ue3uvobzk wm-a"/><path class="hnp5_kbtx wm-a"/><path class="rtdzbeb_k wm-a"/><path class="ox-_w1iqy wm-a"/><path class="urqy2bctb wm-a"/><path class="km69y6bzp wm-a"/><path class="hhn69ubyh wm-a"/><path class="gqo7gp7ep wm-a"/><path class="wm-a zn5qr8b6a"/><path class="vqhpze-hx wm-a"/><path class="drt-a-pef wm-a"/><path class="d6tovhbqo wm-a"/><path class="d6oocuhzb wm-a"/><path class="wm-a zzevfbt4n"/><path class="d_b-8bb5f wm-shine"/><path class="pdbek8bjf wm-a"/><path class="iwigwubxp wm-a"/><path class="aitmb8bjz wm-a"/><path class="m5a565bmu wm-a"/><path class="wm-a y1nvbmbix"/><path class="mqi3bfiyz wm-a"/><path class="uy991cgll wm-a"/><path class="eov35rbmw wm-a"/><path class="epqtzubpx wm-k"/><path class="rj28jua6s wm-k"/><path class="sn8ns6bqh wm-k"/><path class="wm-k xds363y8w"/></g>`,
 		"fallback": "withicons-gothic:avatar-person-wheelchair",
 	});
 }

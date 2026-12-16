@@ -1,0 +1,8 @@
+.mi923nb2g {
+  stroke: var(--svg-color--837a6f, #837a6f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-26px, 0.26px);
+  d: path("m5.8 3.59l-1.34.42m1.85 2.11l-1.37.27m1.83 2.08l-1.26.26m1.67 2.21l-1.17.24m1.66 2.16l-1.16.33m2.43.05v1.44m2.5-1.44v1.44m2.4-1.44v1.44m2.47-1.46l.05 1.48m.71-2.53l1.35.33m-.71-2.64l1.28.31m-.62-2.73l1.13.28m-1.19-2.64l1.84.26m-2.53.08V4.58m-2.5 1.32V4.58m-2.4 1.32V4.58m-2.5 1.32V4.58M7.82 5.9V4.58");
+}

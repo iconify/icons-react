@@ -1,0 +1,8 @@
+.xlxi-gbir {
+  stroke: var(--svg-color--221a26, #221a26);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-27px, 0.27px);
+  d: path("m13.23 9.8l3.19-5.11m-1.85 6.63l5.19-1.89m-4.81 4.19l4.58 1.67m-5.96.52l2.02 3.5m-4.66-2.68l-.5 3.16");
+}

@@ -1,0 +1,5 @@
+.fbzckmbio {
+  fill: var(--svg-color--fff6de, #fff6de);
+  fill-opacity: var(--svg-fill-opacity--0-75, 0.75);
+  d: path("m15.04 7.38l.07.02l.03-.04c-.35-2.16 1.08-3.57 3.22-3.22l.04-.04l-.06-.11c-.34-.1-.6-.18-.96-.18c-1.87.02-3.04 1.9-2.34 3.57");
+}

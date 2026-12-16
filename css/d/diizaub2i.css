@@ -1,0 +1,8 @@
+.diizaub2i {
+  stroke: var(--svg-color--837a6f, #837a6f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-26px, 0.26px);
+  d: path("m4.89 15.36l.93.93m1.72-.95l-.82.82m1.44-.24l1.23 1.37m.89-2.7l.96.97m.79-2.75l.99.99m.47-3.21l1.7 1.7m.45-3.08l.93.93m.84-2.7l.98.99M5.82 7.07l-.98.99m1.89-.84l.79.79m1.87-1.94L8.16 7.44m3.03.42l-.91.91m2.69.84l-.94.94m3.16.52l-1.7 1.7m3.08.45l-.93.93m2.7.84l-.93.93");
+}

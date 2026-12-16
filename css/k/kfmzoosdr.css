@@ -1,0 +1,8 @@
+.kfmzoosdr {
+  stroke: var(--svg-color--837a6f, #837a6f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-26px, 0.26px);
+  d: path("M3.32 18.66h1.32m-1.32-2.5h1.32m-1.32-2.5h1.32m-1.32-2.5h1.32m1.64-3.34v1.36m2.48-.06H6.92m2.16 1v1.44m3.16.4v1.28M13 11.5h1.52m3.68-3.68v1.36m2.06.36h-1.28m1.28 2.5h-1.28m1.28 2.5h-1.28m1.28 2.5h-1.28m-1.44 3.64v-1.36m-2.5 1.36v-1.36m-2.5 1.36v-1.36m-2.5 1.36v-1.36m-2.5 1.36v-1.36m-2.5 1.36v-1.44");
+}

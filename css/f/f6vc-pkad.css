@@ -1,0 +1,5 @@
+.f6vc-pkad {
+  fill: var(--svg-color--fff6de, #fff6de);
+  fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
+  d: path("M3.53 8.13v5.25c0 .36.06.2.12.39l.11-.05l.02-.22l.01-5.25c0-.33.28-.39.5-.51c-.06-.05-.11-.11-.17-.16c-.38.03-.59.1-.59.55");
+}

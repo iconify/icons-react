@@ -1,0 +1,8 @@
+.x6gmffbot {
+  stroke: var(--svg-color--221a26, #221a26);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-27px, 0.27px);
+  d: path("m14.61 17.84l.71 1.34M8.1 11.35l1.5 2.82m1.69 3.17l1.5 2.82m-7.07-7.55l1.57 2.97m1.69 3.17l.6 1.13m-4-5.08l2.1-3.95m-.72 7.13l.33-.64m1.69-3.17l.68-1.27m-.55 6.77l.49-.92m1.65-3.1l.42-.78m.18 5.4l1.81-3.39");
+}

@@ -1,0 +1,5 @@
+.zzn-f_bet {
+  fill: var(--svg-color--fff6de, #fff6de);
+  fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
+  d: path("m13.7 14.6l-2.4 2.5l-.1.1v.1c.1 0 .2.1.2.1l2.7-2.6c.1-.2.5-.2.7-.3c-.4-.2-.8-.2-1.1.1m-5 2.5c0-.9.3-1 1.1-1.2c-1-.5-1.7.3-1.1 1.2");
+}

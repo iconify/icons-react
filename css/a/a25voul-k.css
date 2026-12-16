@@ -1,0 +1,8 @@
+.a25voul-k {
+  stroke: var(--svg-color--837a6f, #837a6f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-26px, 0.26px);
+  d: path("M7.46 18.76v-1.28m-2.52 1.26l.24-1.29m-2.29-1.01l1.27-.14m-1.3-2.33h1.32m-1.32-2.5h1.32m-1.32-2.4h1.32m-1.32-2.5h1.32m-.96-2.74l1.21.79m1.61-1.86v1.28m2.4-1.28v1.28m2.5-1.28v1.28m2.4-1.28v1.28m2.5-1.3v1.32m2.72-.2l-1.22.78");
+}

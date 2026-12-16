@@ -1,0 +1,8 @@
+.q7_sgdbmq {
+  stroke: var(--svg-color--837a6f, #837a6f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-26px, 0.26px);
+  d: path("m13.78 8.13l-1.04-.79m-1.93 2.15l.6-1.74M9.38 6.59l1.24.02m.42-2.37l.4 1.25m2.44-.22l-1.14.74m-2.21 4.8l-1.27-.57m.16 2.81l-1.17-.52m.16 2.81l-1.2-.54m.2 2.72L6.24 17m8.16-6.78l-1.31.59m2.33 1.69l-1.24.55m2.21 1.75l-1.2.54m2.24 1.63l-1.31.59");
+}

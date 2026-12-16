@@ -1,0 +1,8 @@
+.usfrtibcf {
+  stroke: var(--svg-color--837a6f, #837a6f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-26px, 0.26px);
+  d: path("M9.42 6.5v1.24m2.5-1.24v1.24m2.6-1.24v1.24m2.86-.53l-1.01.91m1.67 2.05H16.6m1.44 2.5H16.6m1.44 2.5H16.6m1.44 2.5H16.6m.38 2.88l-.77-1.02m-2.03 1.53V19.7m-2.6 1.36V19.7m-2.5 1.36V19.7m-2.87.6l1.09-.98m-1.68-1.99h1.24m-1.24-2.5h1.24m-1.24-2.5h1.24m-1.24-2.6h1.24m-.24-2.78l.77 1.02");
+}

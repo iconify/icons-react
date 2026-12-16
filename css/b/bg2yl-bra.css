@@ -1,0 +1,5 @@
+.bg2yl-bra {
+  fill: var(--svg-color--fff6de, #fff6de);
+  fill-opacity: var(--svg-fill-opacity--0-75, 0.75);
+  d: path("m6.27 18.07l.09.01c.24-1.27.48-1.47 1.72-1.72l-.01-.09c-.91-.26-1.95.27-1.9 1.36c.01.15.07.29.1.44");
+}

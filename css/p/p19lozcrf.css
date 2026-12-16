@@ -1,0 +1,8 @@
+.p19lozcrf {
+  stroke: var(--svg-color--221a26, #221a26);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-27px, 0.27px);
+  d: path("M8.13 13.49v-1.6m1.1 2.13l1.81-1.81m-1.28 2.92h3.28m-3.81 1.1l2.2 2.2m-3.3-1.67v1.6m-1.11-2.13l-2.2 2.2m1.67-3.3H3.21m3.81-1.11l-1.81-1.81");
+}

@@ -1,0 +1,8 @@
+.g4gmwm_su {
+  stroke: var(--svg-color--837a6f, #837a6f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-26px, 0.26px);
+  d: path("m7.25 5.6l1.3.42m.26-2.67l.85 1.07m1.68-2.1l.13 1.36m2.55-.83l-.63 1.2m2.66.8l-1.24.64m1.87 1.98l-1.48.01m1.46 2.42l-1.44-.05m.57 2.65l-1.09-.73m-1.13 2.51l-.48-1.19m-2.24 1.43l.27-1.33m-2.74.1l.96-.96m-2.21-1.49l1.25-.27M7 8.21h1.24");
+}

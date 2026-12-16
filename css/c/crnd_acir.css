@@ -1,0 +1,8 @@
+.crnd_acir {
+  stroke: var(--svg-color--837a6f, #837a6f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-26px, 0.26px);
+  d: path("M9.66 16.54V15.1m-2.5 1.44V15.1m-2.64 1.45l.08-1.46m-2.64-.4l1.34-.39m-1.36-2.41h1.32m-1.32-2.5h1.32m-1.32-2.5h1.32m-.6-2.91l.98.94m1.82-1.7V4.5m2.6-1.28V4.5m2.5-1.28V4.5m2.5-1.28V4.5m2.6-1.28V4.5m2.75-1.02l-.56 1.15");
+}

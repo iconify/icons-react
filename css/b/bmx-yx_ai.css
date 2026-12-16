@@ -1,0 +1,5 @@
+.bmx-yx_ai {
+  fill: var(--svg-color--fff6de, #fff6de);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  d: path("m14.2 9.8l.1-.1l.9-.8l-.2-.3c-1-.2-1.4.3-.8 1.2");
+}

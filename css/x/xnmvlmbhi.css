@@ -1,0 +1,8 @@
+.xnmvlmbhi {
+  stroke: var(--svg-color--837a6f, #837a6f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-26px, 0.26px);
+  d: path("M6.2 2.76v1.28m2.75-1.33l-.28 1.34m2.01 1.38H9.32m1.36 2.5H9.32m1.36 2.6H9.32m1.36 2.6H9.32m1.36 2.5H9.32m1.3 2.62l-1.24-.03m-.83 2.46l-.11-1.36m-2.45 1.36v-1.36m-3.13-2.68h1.32m-1.32-2.5h1.32m-1.32-2.6h1.32m-1.32-2.6h1.32m-1.32-2.5h1.32");
+}

@@ -1,0 +1,5 @@
+.wyozybb_u {
+  fill: var(--svg-color--140f18, #140f18);
+  fill-opacity: var(--svg-fill-opacity--0-14, 0.14);
+  d: path("M6.9 8.1v.2L8 10.4h.1l1.2-2.2zm9.1 0l1.2 2.4l1.3-2.4zm3.1 0v.2l1.1 2.1h.1l.2-.2c.2-1.1-.5-1.7-1.4-2.1m-2.2 7.5v1h.1c.1-.1.1-.2.2-.3z");
+}

@@ -1,0 +1,5 @@
+.bvh1mx2li {
+  fill: var(--svg-color--fff6de, #fff6de);
+  fill-opacity: var(--svg-fill-opacity--0-16, 0.16);
+  d: path("M5.3 5.2c-.1.5-.1 1.1 0 1.6l1.5-1.5c-.5 0-.8-.1-1.5-.1");
+}

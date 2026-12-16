@@ -1,0 +1,8 @@
+.dojunjbeg {
+  stroke: var(--svg-color--221a26, #221a26);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-27px, 0.27px);
+  d: path("m14.81 4.24l3.75 7.06m-7.3-7.97l3.9 7.33m.79 1.48l1.72 3.25M8.76 4.38l3.42 6.42m.63 1.2l3.08 5.78M6.23 5.37l3 5.64m.34.64l4.12 7.75M5.06 8.93l5.83 10.94M5.07 11.3l3.75-7.06M5.95 15.39l1.73-3.25m.78-1.48l3.9-7.33M7.7 17.86L10.81 12m.64-1.2l3.41-6.42M9.93 19.4l4.13-7.75m.41-.78l2.93-5.5m-4.66 14.5l5.82-10.94");
+}

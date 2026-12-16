@@ -1,0 +1,5 @@
+.todvrsbku {
+  fill: var(--svg-color--fff6de, #fff6de);
+  fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
+  d: path("M20.5 10.2c-.7.8-.9 1-1.9 1.1c-.1 0-.2.1-.2.2l.1.1c.4-.4.4-.2.9-.3c.6-.2.9-.6 1.4-1z");
+}

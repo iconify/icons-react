@@ -1,0 +1,5 @@
+.aklr4-bad {
+  fill: var(--svg-color--140f18, #140f18);
+  fill-opacity: var(--svg-fill-opacity--0-22, 0.22);
+  d: path("M9.8 10.7v1.9h4.1l-.1-1.9z");
+}

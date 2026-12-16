@@ -1,0 +1,8 @@
+.m8olbybtp {
+  stroke: var(--svg-color--221a26, #221a26);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-27px, 0.27px);
+  d: path("m15.26 9.48l.52.98m-3.56-.95l1.95 3.67M9.16 9.5l2.25 4.24m-3.57-3.28l.53-.98m1.09 3.7l1.95-3.67m.81 4.23l2.25-4.24");
+}

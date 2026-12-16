@@ -1,0 +1,8 @@
+.fciu2hr_e {
+  stroke: var(--svg-color--221a26, #221a26);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-27px, 0.27px);
+  d: path("M17.31 5.8v-.48m.89.85l.85-.84m-.48 1.73h.48m-.85.89l.45.45m-1.34-.08v5.59m-.89-5.96l-.73.74m-4.63 4.63l-.96.96m5.95-7.22h-.56m-6.46 0H5.99m10.43-.89l-.84-.84");
+}

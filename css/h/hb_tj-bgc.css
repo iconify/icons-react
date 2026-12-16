@@ -1,0 +1,8 @@
+.hb_tj-bgc {
+  stroke: var(--svg-color--221a26, #221a26);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-27px, 0.27px);
+  d: path("m10.73 7.69l1.43 2.68M6.62 5.71l3.57 6.7M4.2 6.91l5.21 9.81M3.69 11.7l3.3 6.21M3.69 8.4l.9-1.7m-.88 7.41l4.2-7.9M5.24 17l5.06-9.53M7.69 18.12l1.62-3.03m2.21-4.16l1.16-2.19m-2.55 10.55l.19-.35");
+}

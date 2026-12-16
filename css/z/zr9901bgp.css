@@ -1,0 +1,5 @@
+.zr9901bgp {
+  fill: var(--svg-color--fff6de, #fff6de);
+  fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
+  d: path("m13.9 6.1l-.5.4v.2l.6-.6zm-1.2 1.1c-.5.5.2-.4-.5.5c-.1.1 0 .2 0 .2h.1l.5-.5zm-4.6 4.6l-.4.4c-.1.1 0 .2-.1.2c.3-.2.1 0 .7-.5zM7 13l-.5.4v.3l.5-.5z");
+}

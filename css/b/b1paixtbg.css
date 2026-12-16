@@ -1,0 +1,5 @@
+.b1paixtbg {
+  fill: var(--svg-color--140f18, #140f18);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  d: path("M10.8 9.4c-.3.2-.6 1.1.1 1.1H13c.4 0 .4-.3.6-.5l-.1-.4c-.8-.6-1.8-.4-2.7-.2");
+}

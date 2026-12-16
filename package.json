@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/gcp",
   "type": "module",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "homepage": "https://icon-sets.iconify.design/gcp/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "Apache-2.0",
@@ -30,6 +30,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/ai-hub.jsx"
     },
+    "./ai-hypercomputer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ai-hypercomputer.jsx"
+    },
     "./ai-platform": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/ai-platform.jsx"
@@ -37,6 +41,10 @@
     "./ai-platform-unified": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/ai-platform-unified.jsx"
+    },
+    "./alloydb": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alloydb.jsx"
     },
     "./analytics-hub": {
       "types": "./types/hqrkovbr.d.ts",
@@ -490,6 +498,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dialogflow-insights.jsx"
     },
+    "./distributed-cloud": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/distributed-cloud.jsx"
+    },
     "./document-ai": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/document-ai.jsx"
@@ -562,6 +574,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/home.jsx"
     },
+    "./hyperdisk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hyperdisk.jsx"
+    },
     "./identity-and-access-management": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/identity-and-access-management.jsx"
@@ -605,6 +621,10 @@
     "./managed-service-for-microsoft-active-directory": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/managed-service-for-microsoft-active-directory.jsx"
+    },
+    "./mandiant": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mandiant.jsx"
     },
     "./media-translation-api": {
       "types": "./types/hqrkovbr.d.ts",
@@ -770,6 +790,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/security-key-enforcement.jsx"
     },
+    "./security-operations": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/security-operations.jsx"
+    },
     "./service-discovery": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/service-discovery.jsx"
@@ -801,6 +825,10 @@
     "./text-to-speech": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-to-speech.jsx"
+    },
+    "./threat-intelligence": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/threat-intelligence.jsx"
     },
     "./tools-for-powershell": {
       "types": "./types/hqrkovbr.d.ts",

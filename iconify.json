@@ -2,7 +2,7 @@
 	"prefix": "gcp",
 	"info": {
 		"name": "Google Cloud Icons",
-		"total": 214,
+		"total": 221,
 		"author": {
 			"name": "Google Cloud"
 		},
@@ -22,5 +22,5 @@
 		"category": "Programming",
 		"palette": true
 	},
-	"lastModified": 1791002463
+	"lastModified": 1797405803
 }

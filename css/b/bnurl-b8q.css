@@ -1,0 +1,6 @@
+.bnurl-b8q {
+  stroke: var(--svg-color--d8ff8a, #d8ff8a);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M11.25 3.6L7.9 12.9");
+}

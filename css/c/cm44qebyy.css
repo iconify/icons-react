@@ -1,0 +1,6 @@
+.cm44qebyy {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M5 12.5V10q0-2.25 2.5-2.25h9Q19 7.75 19 10v2.5Z");
+}

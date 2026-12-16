@@ -1,0 +1,10 @@
+.nnlnatu2i {
+  cx: 12px;
+  cy: 18.25px;
+  fill: var(--svg-color--fff1d6, #fff1d6);
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  rx: 2.9px;
+  ry: 2.6px;
+}

@@ -1,0 +1,6 @@
+.bo_mflb4d {
+  fill: var(--svg-color--11896a, #11896a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M13.1 11.5a3 3 0 1 0 6 0a3 3 0 1 0-6 0z");
+}

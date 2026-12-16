@@ -1,0 +1,8 @@
+.c2crjabyg {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m12 1.5l-.9 13.1l.9 7.9m-5.75-8.75l4.85.85l6.65-1");
+  opacity: var(--svg-opacity--0-9, 0.9);
+}

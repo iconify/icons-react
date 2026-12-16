@@ -1,0 +1,7 @@
+.zidf8frpd {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M8 18.5h2.5c1.13 0 2.48-.96 2.48-2.2L13 8c0-1.36-1.14-2.5-2.5-2.5H8C6.64 5.5 5.51 6.65 5.5 8v8c.02 1.36 1.13 2.5 2.5 2.5z");
+}

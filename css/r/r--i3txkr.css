@@ -1,0 +1,7 @@
+.r--i3txkr {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M8.75 14.75q-1.25.5-1.5 1.75");
+}

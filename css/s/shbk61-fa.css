@@ -1,0 +1,6 @@
+.shbk61-fa {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M7 15h3.25l.5 3.75q.15 1-.85 1h-1q-.9 0-1.15-.9Z");
+}

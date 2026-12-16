@@ -1,0 +1,7 @@
+.be0woxe-g {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M17.25 16.25v-.9");
+}

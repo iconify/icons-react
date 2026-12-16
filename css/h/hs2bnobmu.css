@@ -1,0 +1,7 @@
+.hs2bnobmu {
+  stroke: var(--svg-color--a8700f, #a8700f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M3.6 12.75c2.15 3.5 5.15 5.35 8.4 5.35s6.25-1.85 8.4-5.35");
+}

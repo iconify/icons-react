@@ -1,0 +1,6 @@
+.ytl_wibcg {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M16.7 4.75a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0-2.4 0zm1.35 1.35a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0-2.4 0z");
+}

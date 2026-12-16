@@ -1,0 +1,5 @@
+.txbnjibia {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M13.95 11.25a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0-4.6 0z");
+}

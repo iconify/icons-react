@@ -1,0 +1,6 @@
+.k90vs-bql {
+  fill: var(--svg-color--d8262c, #d8262c);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M3.5 21.75q0-4.25 4.5-5.25h8q4.5 1 4.5 5.25Z");
+}

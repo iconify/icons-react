@@ -1,0 +1,6 @@
+.qkx__qbxx {
+  fill: var(--svg-color--fff1d6, #fff1d6);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M5.75 8.25h3.5q.75 0 .75.75v2q0 .75-.75.75h-3.5Q5 11.75 5 11V9q0-.75.75-.75Z");
+}

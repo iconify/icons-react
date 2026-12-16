@@ -1,0 +1,6 @@
+.cd_x7pbrh {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m12.3 6.01l.8.38c.14.06.54.06.7.02c2.34-.67 1.97-3.63 0-3.82c-1.57-.16-2.8 1.46-1.95 2.91z");
+}

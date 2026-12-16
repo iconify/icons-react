@@ -1,0 +1,6 @@
+.sat2pi69v {
+  fill: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M3.5 10.5Q3.75 9.25 5 9.25h3.25q.75 0 .5 1.25Z");
+}

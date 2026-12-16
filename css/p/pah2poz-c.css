@@ -1,0 +1,6 @@
+.pah2poz-c {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m2.58 6.5l-.02 7c-.01.42.35.7.74.7l4.5.01c1.1.01.45-1.35.8-1.91l1.22-2c.1-.16.17-.52.03-.7l-.78-1l-.38-.8l-.35-1.7c-.07-.3-.6-.52-.84-.53l-3.8-.02c-.56.01-1.12.32-1.12.95z");
+}

@@ -1,0 +1,6 @@
+.mnx1a_biy {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m20.38 7.2l-1.04 1.1l-1.21.9l-1.13.52l-1.2.29c-.23.06-.53.43-.42.69l.34.8c.34.78-.88 2.23-.02 2.45l1.3.33l1.2.57l1.1.81l1.1 1.16l.4.14c.32-.12.65-.21.65-.66V7.7c0-.51-.68-.91-1.07-.5z");
+}

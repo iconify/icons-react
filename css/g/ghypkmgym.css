@@ -1,0 +1,6 @@
+.ghypkmgym {
+  fill-rule: evenodd;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M14.09 8.5L8.5 14.09l-3-2.96c-.66-.35-1.5.1-1.5.87v7c0 .54.45 1 1 1h7c.72 0 1.4-1 .8-1.6l-2.89-2.9l5.59-5.59l3 2.96c.67.32 1.5-.07 1.5-.87V5c0-.55-.45-1-1-1h-7c-.8 0-1.19.83-.87 1.5z");
+}

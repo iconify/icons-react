@@ -1,0 +1,7 @@
+.m6jaigb3s {
+  fill: var(--svg-color--fff1d6, #fff1d6);
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M9.25 6.25h5.5V10q0 1.75-2.75 1.75T9.25 10Z");
+}

@@ -1,0 +1,6 @@
+.bjswxhhbj {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M9 2.75v8");
+}

@@ -1,0 +1,7 @@
+.xmh86ebak {
+  fill: var(--svg-color--b0101e, #b0101e);
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M7.75 6.25q-4.5-.75-5 4.5q-.25 4.25 2 4.75q1.75.25 2.5-2.75Zm8.5 0q4.5-.75 5 4.5q.25 4.25-2 4.75q-1.75.25-2.5-2.75Z");
+}

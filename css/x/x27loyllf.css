@@ -1,0 +1,7 @@
+.x27loyllf {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M10 7q1-.75 2 0t2 0");
+}

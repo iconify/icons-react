@@ -1,0 +1,8 @@
+.urzlykpfx {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-dasharray: 0.01 1.25;
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M7 5.4h7.75");
+  opacity: var(--svg-opacity--0-5, 0.5);
+}

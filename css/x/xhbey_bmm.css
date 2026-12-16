@@ -1,0 +1,5 @@
+.xhbey_bmm {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M4.25 4.5q0-1 1-1h5q1 0 1 1v5h8.5Q21 9.5 21 10.75v4.75q0 .75-.75.75h-16Z");
+}

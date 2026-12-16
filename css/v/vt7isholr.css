@@ -1,0 +1,6 @@
+.vt7isholr {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M5.1 10.25h1.4V15H5.1a.7.7 0 0 1-.7-.7v-3.35a.7.7 0 0 1 .7-.7Z");
+}

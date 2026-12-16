@@ -1,0 +1,6 @@
+.c7h--cc7l {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-3px, 2.3px);
+  d: path("M5.5 3.25v17.5");
+}

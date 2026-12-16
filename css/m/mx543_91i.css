@@ -1,0 +1,6 @@
+.mx543_91i {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M8.25 9v6");
+}

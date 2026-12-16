@@ -1,0 +1,6 @@
+.qqbt-7b-w {
+  fill: var(--svg-color--fff1d6, #fff1d6);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M6.5 3h8.75q1 0 1 1v2.75q0 1-1 1H6.5q-1 0-1-1V4q0-1 1-1Z");
+}

@@ -1,0 +1,5 @@
+.sdaffpyan {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M3 13.5h18v6.25Q21 21 19.75 21H4.25Q3 21 3 19.75Z");
+}

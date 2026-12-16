@@ -1,0 +1,6 @@
+.hcf2xccco {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M18.3 5.69L3.5 12.34c-.7.31-.48 1.36.3 1.36h16.4c.4 0 .74-.28.75-.7c.01-.43 1.46-9.15-2.65-7.31z");
+}

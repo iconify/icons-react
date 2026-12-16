@@ -1,0 +1,7 @@
+.fs_l9zbra {
+  fill: var(--svg-color--11896a, #11896a);
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M10 11a2 2 0 1 0 4 0a2 2 0 1 0-4 0z");
+}

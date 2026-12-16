@@ -1,0 +1,7 @@
+.nobvggbci {
+  fill: var(--svg-color--fff1d6, #fff1d6);
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M5 21.5v-8C5 8 8 5 12.5 5c4 0 6.75 1.5 7.75 4.25c.75 2.25-.25 4.5-3 4.75H13.5q-1.75 0-1.75 1.75v5.75Z");
+}

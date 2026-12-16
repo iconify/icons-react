@@ -1,0 +1,6 @@
+.vbnd3nb3c {
+  fill: var(--svg-color--fff1d6, #fff1d6);
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M5 6.75h14q.75 0 .75.75v5.25q0 .75-.75.75H5q-.75 0-.75-.75V7.5q0-.75.75-.75Z");
+}

@@ -1,0 +1,6 @@
+.d48gitbuz {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M8.75 3h6.5q.75 0 .75.75v1.5H8v-1.5Q8 3 8.75 3ZM8 16.25h8v1.5q0 .75-.75.75h-6.5q-.75 0-.75-.75Z");
+}

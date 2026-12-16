@@ -1,0 +1,6 @@
+.gr4gybc-t {
+  fill: var(--svg-color--4a0a10, #4a0a10);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M2.75 16.5a4.75 4.75 0 1 0 9.5 0a4.75 4.75 0 1 0-9.5 0z");
+}

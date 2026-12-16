@@ -1,0 +1,7 @@
+.pjcqe7w_v {
+  fill: var(--svg-color--fff1d6, #fff1d6);
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M7 9.5h10V13q0 5.25-5 5.25T7 13Z");
+}

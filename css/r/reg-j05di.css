@@ -1,0 +1,8 @@
+.reg-j05di {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M7.25 7.5h2.5m5.5 0h2.5");
+  opacity: var(--svg-opacity--0-7, 0.7);
+}

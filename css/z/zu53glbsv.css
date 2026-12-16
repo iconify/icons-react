@@ -1,0 +1,6 @@
+.zu53glbsv {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m6.6 13.9l.5-8.3q.05-.6.65-.6h8.5q.6 0 .65.6l.5 8.3");
+}

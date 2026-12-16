@@ -1,0 +1,8 @@
+.roytvbczp {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m7 17.75l1.5-2.5m8.25-1L18 16.5");
+  opacity: var(--svg-opacity--0-7, 0.7);
+}

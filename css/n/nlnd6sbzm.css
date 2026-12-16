@@ -1,0 +1,6 @@
+.nlnd6sbzm {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("m2.25 9.25l3.25-6.5l3.25 6.5Zm13 0l3.25-6.5l3.25 6.5Z");
+}

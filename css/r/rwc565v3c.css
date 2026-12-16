@@ -1,0 +1,6 @@
+.rwc565v3c {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("m7 20.25l5-10.5l5 10.5");
+}

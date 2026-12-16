@@ -1,0 +1,6 @@
+.wkoirobjc {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M8 18.25v1h1.5m4.5-1v1h1.5");
+}

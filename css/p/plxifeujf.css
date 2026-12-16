@@ -1,0 +1,8 @@
+.plxifeujf {
+  stroke: var(--svg-color--ffeba6, #ffeba6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M6.5 16.25q5.5 1 11 0");
+  opacity: var(--svg-opacity--0-7, 0.7);
+}

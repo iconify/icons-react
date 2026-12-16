@@ -1,0 +1,6 @@
+.i2g-fb8pn {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M3.25 2.75h17.5Q22 2.75 22 4v.25q0 1.25-1.25 1.25H3.25Q2 5.5 2 4.25V4q0-1.25 1.25-1.25Z");
+}

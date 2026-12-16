@@ -1,0 +1,6 @@
+.csrn4lm_c {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M7.6 6.1c-4.02.74-2.81 6.57 1 5.77c3.77-.79 2.54-6.42-1-5.77zM3.4 19.96h9.2c1.28 0 .55-1.69.04-2.16l-.65-.6l-.79-.41l-.9-.21c-1.18-.27-4.93-.44-6.41.72c-.53.41-2.16 2.66-.49 2.66z");
+}

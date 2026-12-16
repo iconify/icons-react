@@ -1,0 +1,6 @@
+.jkjyefbod {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M6.5 8L4.6 2.9l4.8 3Zm11 0l1.9-5.1l-4.8 3Z");
+}

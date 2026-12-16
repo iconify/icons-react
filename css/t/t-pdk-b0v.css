@@ -1,0 +1,6 @@
+.t-pdk-b0v {
+  stroke: var(--svg-color--4a0a10, #4a0a10);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M7.9 16.25a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0-2.2 0z");
+}

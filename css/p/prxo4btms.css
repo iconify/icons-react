@@ -1,0 +1,6 @@
+.prxo4btms {
+  stroke: var(--svg-color--e8282e, #e8282e);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M11.5 12Q13 3.75 21 8");
+}

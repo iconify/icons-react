@@ -1,0 +1,7 @@
+.orcw79bbe {
+  fill: var(--svg-color--d8262c, #d8262c);
+  stroke: var(--svg-color--4a0a10, #4a0a10);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M7 10q0-2.25 2.5-2.25T12 10v1h3.5q1.75 0 1.75 1.75v5h-2v-4H9.5Q7 13.75 7 11.5Z");
+}

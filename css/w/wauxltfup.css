@@ -1,0 +1,6 @@
+.wauxltfup {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m8.7 11.6l.38.8c.16.34.66.33.92.13c.24-.18.29-.61.39-.83c.5-1.04 1.31-.88 2.21-.98c.29-.04.62-.54.44-.82l-.72-1.1c-.86-1.32-3.95 2.11-3.62 2.8z");
+}

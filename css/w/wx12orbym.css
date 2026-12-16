@@ -1,0 +1,7 @@
+.wx12orbym {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("m8.9 3.49l2 .01c.04.13.12.26.13.4l.17.1h1.6l.17-.1c.01-.14.09-.27.13-.4c.36 0 1.88.24 2.49-.2c.68-.48.43-1.79-.49-1.79l-6-.01c-1.4 0-1.4 1.99-.2 1.99z");
+}

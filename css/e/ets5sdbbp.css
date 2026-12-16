@@ -1,0 +1,6 @@
+.ets5sdbbp {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M10.5 10.25q1.5.75 3 0l.75 2.25q-1 1.25 0 2.75T14.5 19l-1.5-.25q.6-1.75-.25-3q-1.15-1.75-.5-3.25Z");
+}

@@ -1,0 +1,6 @@
+.s_fsnnb-n {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M4.7 16.9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0-4.6 0z");
+}

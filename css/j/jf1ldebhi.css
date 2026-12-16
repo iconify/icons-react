@@ -1,0 +1,6 @@
+.jf1ldebhi {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M8.25 14.25h4.5l-.5 2.5q-.25.75-1 .75h-2q-.75 0-1-.75Z");
+}

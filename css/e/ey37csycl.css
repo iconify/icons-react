@@ -1,0 +1,6 @@
+.ey37csycl {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M5.5 10.75h8.25L15 6.5h4.25Q21 6.5 21 8.25v.5q0 1.75-1.75 1.75h-2l-.5 2V14q0 2.75-2.75 2.75H5.5q-2.75 0-2.75-2.75v-.5q0-2.75 2.75-2.75Z");
+}

@@ -1,0 +1,7 @@
+.aw3knccee {
+  stroke: var(--svg-color--a8700f, #a8700f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M6 13.5v-.75");
+}

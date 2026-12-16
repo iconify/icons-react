@@ -1,0 +1,6 @@
+.f_8-wel6p {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M8.25 11.75v-4.6m2.6 4.6V5.9m2.6 5.85v-5.1m2.6 5.1V8.9M7 13.4L5 11");
+}

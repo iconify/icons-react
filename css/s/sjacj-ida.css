@@ -1,0 +1,6 @@
+.sjacj-ida {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M8.5 12.6c2.25-1.6 5.75-1.85 7.5.15c-1.25 2.75-4.75 3.5-7.75 2.5c1-.65 1.15-1.65.25-2.65Z");
+}

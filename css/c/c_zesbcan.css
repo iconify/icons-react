@@ -1,0 +1,6 @@
+.c_zesbcan {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M9.5 12.25c0-6 1.5-7.75 5-6.75");
+}

@@ -1,0 +1,6 @@
+.y7jis2yis {
+  fill: var(--svg-color--f79a8a, #f79a8a);
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M20.25 15.35a.75.75 0 1 0 1.5 0a.75.75 0 1 0-1.5 0z");
+}

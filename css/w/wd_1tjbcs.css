@@ -1,0 +1,6 @@
+.wd_1tjbcs {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m17.5 3.59l-.9.25l-.6.38l-1.1 1.08c-.28.27-.27.69 0 .97l2.83 2.83c.27.28.69.29.98 0l.8-.8l.48-.6l.37-.9c.46-1.13-.76-3.04-1.96-3.14z");
+}

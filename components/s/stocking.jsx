@@ -6,10 +6,13 @@ import '../../css/o/o7mwsacit.css';
 import '../../css/m/m7b3m4blq.css';
 import '../../css/t/tpe61zbnm.css';
 import '../../css/i/i7jq6qbvv.css';
-import '../../css/q/qz4zrobxw.css';
-import '../../css/d/d2qy_3bsu.css';
-import '../../css/u/u0g2qutig.css';
-import '../../css/z/z54b3vy3x.css';
+import '../../css/w/wtmn1nb3w.css';
+import '../../css/s/si7xydbre.css';
+import '../../css/e/ejgmfdhqp.css';
+import '../../css/q/qqbt-7b-w.css';
+import '../../css/u/urzlykpfx.css';
+import '../../css/x/x6taajetk.css';
+import '../../css/x/xteed4v6k.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -20,7 +23,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGKZDiwdQA" x1="0" x2="0" y1="2.5" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" class="wh1kkob1l"/><stop offset=".45" class="wh1kkob1l"/><stop offset="1" class="o7mwsacit"/></linearGradient><linearGradient id="SVGhF79xcNc" x1="4.5" x2="21.5" y1="2.5" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" class="m7b3m4blq"/><stop offset=".28" class="tpe61zbnm"/><stop offset=".5" class="m7b3m4blq"/><stop offset=".78" class="i7jq6qbvv"/><stop offset="1" class="m7b3m4blq"/></linearGradient></defs><path fill="url(#SVGKZDiwdQA)" stroke="url(#SVGhF79xcNc)" class="qz4zrobxw wm-k"/><path fill="url(#SVGhF79xcNc)" class="d2qy_3bsu wm-a"/><path class="u0g2qutig wm-shine"/><path class="wm-shine z54b3vy3x"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGpFkvscpi" x1="0" x2="0" y1="1" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" class="wh1kkob1l"/><stop offset=".45" class="wh1kkob1l"/><stop offset="1" class="o7mwsacit"/></linearGradient><linearGradient id="SVGNOTDxbBe" x1="3.5" x2="20.5" y1="1" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" class="m7b3m4blq"/><stop offset=".28" class="tpe61zbnm"/><stop offset=".5" class="m7b3m4blq"/><stop offset=".78" class="i7jq6qbvv"/><stop offset="1" class="m7b3m4blq"/></linearGradient></defs><path stroke="url(#SVGNOTDxbBe)" class="wm-k wtmn1nb3w"/><path fill="url(#SVGpFkvscpi)" stroke="url(#SVGNOTDxbBe)" class="si7xydbre wm-k"/><path fill="url(#SVGNOTDxbBe)" class="ejgmfdhqp wm-k"/><path stroke="url(#SVGNOTDxbBe)" class="qqbt-7b-w wm-k"/><path class="urzlykpfx wm-shine"/><path class="wm-deco x6taajetk"/><path class="wm-shine xteed4v6k"/></g>`,
 		"fallback": "withicons-lunar:stocking",
 	});
 }

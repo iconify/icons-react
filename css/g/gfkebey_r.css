@@ -1,0 +1,6 @@
+.gfkebey_r {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("m5.92 12.69l1.88 3.76a1.05 1.05 0 0 0 1.88-.94L7.8 11.75a1.05 1.05 0 0 0-1.88.94Zm8.4-4.2l1.88 3.76a1.05 1.05 0 0 0 1.88-.94L16.2 7.55a1.05 1.05 0 0 0-1.88.94Z");
+}

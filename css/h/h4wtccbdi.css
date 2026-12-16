@@ -1,0 +1,7 @@
+.h4wtccbdi {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m4.44 13.05l1.68 2.12m1.79-3.34l-.35 2.98m4.81.3l-2.18 2.2m3.39-1.59l-.09 3.19m1.01-3.76l2.5 2");
+}

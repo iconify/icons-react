@@ -1,0 +1,7 @@
+.se7leybxh {
+  stroke: var(--svg-color--11896a, #11896a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M12 14.5v7");
+}

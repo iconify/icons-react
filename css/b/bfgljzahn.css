@@ -1,0 +1,5 @@
+.bfgljzahn {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M6.5 5.25q2.5.5 3.25 2.5q1-3 2.25-5q1.25 2 2.25 5q.75-2 3.25-2.5q.25 3.25 0 5.25q-.5 4.25-5.5 4.25T6.5 10.5q-.25-2 0-5.25Z");
+}

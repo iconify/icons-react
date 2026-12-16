@@ -1,0 +1,6 @@
+.tdti23btk {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--4-4px, 4.4px);
+  d: path("M3 17.5c2-5 5.5-5.25 7.5-2.25s5.5 3.25 6.75-2.75");
+}

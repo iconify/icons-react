@@ -1,0 +1,5 @@
+.p_typym2d {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M7 9.5h10q2 0 2 2V19q0 2-2 2H7q-2 0-2-2v-7.5q0-2 2-2Z");
+}

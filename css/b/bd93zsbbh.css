@@ -1,0 +1,6 @@
+.bd93zsbbh {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M11.45 4v5.5a.55.55 0 0 0 1.1 0V4a.55.55 0 0 0-1.1 0Z");
+}

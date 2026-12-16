@@ -1,0 +1,7 @@
+.lfphhjbif {
+  stroke: var(--svg-color--a8700f, #a8700f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M17 9.5V6.25");
+}

@@ -1,0 +1,8 @@
+.on2uavgzu {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M6 12.1h12");
+  opacity: var(--svg-opacity--0-8, 0.8);
+}

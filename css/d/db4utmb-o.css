@@ -1,0 +1,6 @@
+.db4utmb-o {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M5.5 3.25v17.5");
+}

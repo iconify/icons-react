@@ -1,0 +1,6 @@
+.m29n73ltg {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M8 1.75h8q1 0 1 1v1.5q0 1-1 1H8q-1 0-1-1v-1.5q0-1 1-1Z");
+}

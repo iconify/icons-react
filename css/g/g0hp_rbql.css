@@ -1,0 +1,7 @@
+.g0hp_rbql {
+  stroke: var(--svg-color--fff1d6, #fff1d6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M14.8 3.79h1.4m2.1 6.06h1.4m-4.9 6.06h1.4m-8.4 0h1.4M4.3 9.85h1.4m2.1-6.06h1.4");
+}

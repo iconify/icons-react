@@ -1,0 +1,7 @@
+.uls_xhnur {
+  stroke: var(--svg-color--a8700f, #a8700f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.25 9c.25-1.75.5-3.5 1.75-4.75q.75-.75 1.75-.5m-2.25 5.5c.75-1.5 1.75-2.75 2.75-3.25q.5-.25 1 0");
+}

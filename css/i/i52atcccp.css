@@ -1,0 +1,5 @@
+.i52atcccp {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M9 6.25V2.6q0-.85.85-.85h4.3q.85 0 .85.85v3.65Z");
+}

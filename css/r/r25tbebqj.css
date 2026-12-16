@@ -1,0 +1,7 @@
+.r25tbebqj {
+  fill: var(--svg-color--e8282e, #e8282e);
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M10.5 17.3a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0-3 0z");
+}

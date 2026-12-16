@@ -1,0 +1,5 @@
+.edpccxi4g {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M6 6h12q1 0 1 1v14.5H5V7q0-1 1-1Z");
+}

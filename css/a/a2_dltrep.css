@@ -1,0 +1,6 @@
+.a2_dltrep {
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M11.15 5.6a.85.85 0 1 0 1.7 0a.85.85 0 1 0-1.7 0z");
+}

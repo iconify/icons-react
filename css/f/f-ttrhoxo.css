@@ -1,0 +1,6 @@
+.f-ttrhoxo {
+  stroke: var(--svg-color--fff1d6, #fff1d6);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M4.75 9H9.5m-4.75 2.75H9.5M4.75 14.5H8m6.5-.5h4.75m-4.75 2.5h4.75");
+}

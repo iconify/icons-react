@@ -1,0 +1,7 @@
+.tbac_0b6z {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--b0101e, #b0101e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M11 2v20c0 1.29 2 1.29 2 0V2c0-1.28-2-1.29-2 0z");
+}

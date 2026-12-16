@@ -1,0 +1,8 @@
+.k-dp7ydkh {
+  stroke: var(--svg-color--e8b030, #e8b030);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M17 5.5q-.75 2 .5 4m1.75 3.75q.75 2.25-.5 4.5");
+  opacity: var(--svg-opacity--0-85, 0.85);
+}

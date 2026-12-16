@@ -1,0 +1,7 @@
+.etpeo4bmo {
+  stroke: var(--svg-color--fff1d6, #fff1d6);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M13.5 8.5q2.25.75 3.25 2.75m-5.5 1Q13 12.25 14 14m1.75.75q1 .25 1.5 1.25");
+  opacity: var(--svg-opacity--0-6, 0.6);
+}

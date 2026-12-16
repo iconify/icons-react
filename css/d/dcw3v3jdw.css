@@ -1,0 +1,6 @@
+.dcw3v3jdw {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M18.75 16.75L16 8.5m-1.25-1.25L16 8.5l1.5-.25");
+}

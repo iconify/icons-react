@@ -1,0 +1,5 @@
+.w32szobun {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M17.2 3c-3 .5-2.3 5.2.8 4.8c3.2-.5 2.4-5.4-.8-4.8z");
+}

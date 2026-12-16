@@ -1,0 +1,7 @@
+.d-xtegokt {
+  stroke: var(--svg-color--6a0f2e, #6a0f2e);
+  stroke-linecap: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M15.28 10.71h1.34m-2.3 2.32l.95.95m-3.27.01v1.34m-2.32-2.3l-.95.95m-.01-3.27H7.38m2.3-2.31l-.95-.95M12 7.44V6.09m2.32 2.31l.95-.95");
+}

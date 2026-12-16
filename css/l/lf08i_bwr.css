@@ -1,0 +1,5 @@
+.lf08i_bwr {
+  fill: var(--svg-color--24166b, #24166b);
+  fill-opacity: var(--svg-fill-opacity--0-13, 0.13);
+  d: path("M14.21 19.75a2.7.58 0 1 0 5.39 0a2.7.58 0 1 0-5.39 0");
+}

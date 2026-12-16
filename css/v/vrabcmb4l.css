@@ -1,0 +1,5 @@
+.vrabcmb4l {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("m11.5 6.1l-3.1 4c-.3.3-.2.5-.1.8c.5.3.7.4 1.1-.1L12 7.5l2.8 3.5c.4.6 1.4-.2.9-.8l-3.2-4.1c-.3-.3-.7-.3-1 0z");
+}

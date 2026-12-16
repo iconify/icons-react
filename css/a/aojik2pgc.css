@@ -1,0 +1,5 @@
+.aojik2pgc {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M10.9 5v10.1c0 1.4 2.2 1.4 2.2.1V4.5l.1-.2q.3-.6 0-1.2c-.5-1-2.1-.9-2.5.2c-.2.7.2.8.2 1.2z");
+}

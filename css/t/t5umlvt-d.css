@@ -1,0 +1,7 @@
+.t5umlvt-d {
+  stroke: var(--svg-color--6b1e05, #6b1e05);
+  stroke-linecap: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("m13.09 8.21l-.89 1.06m-.47-1.6l-.37 1.34M10.2 7.79l.24 1.37m-1.61-.59l.79 1.16m-1.72.19l1.21.72");
+}

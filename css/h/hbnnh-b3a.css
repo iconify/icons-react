@@ -1,0 +1,8 @@
+.hbnnh-b3a {
+  stroke: var(--svg-color--6b1e05, #6b1e05);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m6.88 7.77l1.7 7.7l1.71-8.18L12 15.71l1.71-8.42l1.71 8.18l1.7-7.7");
+}

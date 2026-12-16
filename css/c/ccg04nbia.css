@@ -1,0 +1,5 @@
+.ccg04nbia {
+  fill: var(--svg-color--6a0f2e, #6a0f2e);
+  fill-opacity: var(--svg-fill-opacity--0-09, 0.09);
+  d: path("m12 2.2l-.6.6l4.5 4.1l-4.5 5.6L7 7c-.3.2-.5.4-.8.6l5.8 7.3l5.8-7.3z");
+}

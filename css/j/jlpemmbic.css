@@ -1,0 +1,7 @@
+.jlpemmbic {
+  fill: var(--svg-color--7b6cff, #7b6cff);
+  stroke: var(--svg-color--24166b, #24166b);
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-2px, 0.2px);
+  d: path("M18.6 7.43a.75.55 0 1 0 1.5 0a.75.55 0 1 0-1.5 0Z");
+}

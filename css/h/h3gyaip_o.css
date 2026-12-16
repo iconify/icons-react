@@ -1,0 +1,7 @@
+.h3gyaip_o {
+  stroke: var(--svg-color--0b4a2a, #0b4a2a);
+  stroke-linecap: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-32px, 0.32px);
+  d: path("m10.99 13.57l6.13-1.51");
+}

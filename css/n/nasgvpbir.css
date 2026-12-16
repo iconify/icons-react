@@ -1,0 +1,7 @@
+.nasgvpbir {
+  stroke: var(--svg-color--4a230c, #4a230c);
+  stroke-linecap: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m6.16 9.72l.67 2.18m.51-2.03l.67 2.18");
+}

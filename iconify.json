@@ -2,7 +2,7 @@
 	"prefix": "withicons-clay",
 	"info": {
 		"name": "with icons Clay",
-		"total": 1000,
+		"total": 1200,
 		"author": {
 			"name": "Evergrow",
 			"url": "https://github.com/withevergrow/withicons"
@@ -28,5 +28,5 @@
 		],
 		"palette": true
 	},
-	"lastModified": 1793294995
+	"lastModified": 1797407025
 }

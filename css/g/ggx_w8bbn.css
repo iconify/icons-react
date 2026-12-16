@@ -1,0 +1,8 @@
+.ggx_w8bbn {
+  stroke: var(--svg-color--6b1e05, #6b1e05);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-65px, 0.65px);
+  d: path("m5.81 9.36l3.71 8.45l-.76-9.49l3.79 8.8l-.74-9.39");
+}

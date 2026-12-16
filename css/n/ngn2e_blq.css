@@ -1,0 +1,6 @@
+.ngn2e_blq {
+  stroke: var(--svg-color--2cc4b0, #2cc4b0);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M17.38 3.99q1.51 2.52 1 6.68m0 3.45v4.13q0-.61-.92-.61q-.76 0-.84-.75");
+}

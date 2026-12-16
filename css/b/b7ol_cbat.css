@@ -1,0 +1,5 @@
+.b7ol_cbat {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-5, 0.5);
+  d: path("m20 12.1l-.1.2l-.2.1H4.2v.2l.2.1h15.4l.2-.1z");
+}

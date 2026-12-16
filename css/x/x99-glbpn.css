@@ -1,0 +1,6 @@
+.x99-glbpn {
+  stroke: var(--svg-color--7b6cff, #7b6cff);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-05px, 1.05px);
+  d: path("m11.58 7.69l3.78 4.62");
+}

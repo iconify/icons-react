@@ -1,0 +1,5 @@
+.gihkicccy {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M7.5 11.7c-1.3-1.4-2.5 0-2 1.6c1 2.8 4.8 3 6.1.4c.9-1.8-.4-4.1-2.5-3.5c-.8.2-1.2.8-1.6 1.5z");
+}

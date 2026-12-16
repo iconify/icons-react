@@ -1,0 +1,5 @@
+.dcrdo_bfy {
+  fill: var(--svg-color--24166b, #24166b);
+  fill-opacity: var(--svg-fill-opacity--0-1, 0.1);
+  d: path("M17.6 7c1.5 1.8-1.7 2.8-1.8.6c-.7 2 2.5 2.2 2.6.6c0-.6-.3-.9-.8-1.2");
+}

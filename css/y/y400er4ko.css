@@ -1,0 +1,7 @@
+.y400er4ko {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M17.13 9.54q3.19-5 4.03.67");
+}

@@ -1,0 +1,5 @@
+.m-ii1_bar {
+  fill: var(--svg-color--5a2a08, #5a2a08);
+  fill-opacity: var(--svg-fill-opacity--0-13, 0.13);
+  d: path("M6.01 20.65a4.34.66 0 1 0 8.68 0a4.34.66 0 1 0-8.68 0");
+}

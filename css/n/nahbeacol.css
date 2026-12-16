@@ -1,0 +1,4 @@
+.nahbeacol {
+  fill-opacity: var(--svg-fill-opacity--0-72, 0.72);
+  d: path("M9.2 6.4L7.4 8.2l-.1.1l.3.3h.1l1.8-1.8h.2c-.2-.2-.4-.3-.5-.4");
+}

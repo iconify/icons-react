@@ -1,0 +1,6 @@
+.vgexfeb2a {
+  stroke: var(--svg-color--3e2a24, #3e2a24);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("m17.29 17.32l.67.63");
+}

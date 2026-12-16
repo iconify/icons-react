@@ -1,0 +1,5 @@
+.ps_wmcc_g {
+  fill: var(--svg-color--24166b, #24166b);
+  fill-opacity: var(--svg-fill-opacity--0-13, 0.13);
+  d: path("M6.53 19.85a5.07.7 0 1 0 10.14 0a5.07.7 0 1 0-10.14 0");
+}

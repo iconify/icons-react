@@ -1,0 +1,5 @@
+.x5nsecbrs {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-92, 0.92);
+  d: path("M17.73 17.23a.36.21-40 1 0 .54-.46a.36.21-40 1 0-.54.46");
+}

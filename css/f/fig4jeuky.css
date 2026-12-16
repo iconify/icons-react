@@ -1,0 +1,5 @@
+.fig4jeuky {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M7.5 7.9v6.5c0 1.3 1.3 2.4 2.6 2.4h4c1.3 0 2.4-1.3 2.4-2.6V9c0-.4-.1-.7-.4-.9l-2.4-2.4c-.8-.9-3-.4-3.6-.4c-1.4 0-2.6 1.2-2.6 2.6z");
+}

@@ -1,0 +1,7 @@
+.vx_n_oggd {
+  stroke: var(--svg-color--4a1e06, #4a1e06);
+  stroke-linecap: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("m5.9 6.41l12.81 11.97");
+}

@@ -1,0 +1,7 @@
+.hz03-mnqj {
+  stroke: var(--svg-color--ffd23f, #ffd23f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-95px, 0.95px);
+  d: path("m6.62 10.71l1.26-.84l1.26.84l1.26-.84l1.26.84l1.26-.84l1.26.84l1.26-.84l1.26.84l1.01-.58");
+}

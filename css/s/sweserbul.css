@@ -1,0 +1,6 @@
+.sweserbul {
+  fill: var(--svg-color--ffe2e6, #ffe2e6);
+  stroke: var(--svg-color--ff8fa3, #ff8fa3);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M4.94 13.65a2.86 2.1 45 1 0 4.04 4.04a2.86 2.1 45 1 0-4.04-4.04Z");
+}

@@ -1,0 +1,7 @@
+.ixsc4ccgd {
+  stroke: var(--svg-color--6b1e05, #6b1e05);
+  stroke-linecap: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M4.1 11.39h1.7m6.7 0h8.9");
+}

@@ -1,0 +1,5 @@
+.xcfc--bpg {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M6.2 3.3c-4.2 1-2.9 7.1 1.3 6.4c3.3-.5 3.6-5.1.4-6.3c-.5-.2-1.2-.2-1.7-.1z");
+}

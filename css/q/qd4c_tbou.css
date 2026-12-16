@@ -1,0 +1,6 @@
+.qd4c_tbou {
+  stroke: var(--svg-color--ffd84a, #ffd84a);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-95px, 0.95px);
+  d: path("m8.79 7.6l-1.66-.35");
+}

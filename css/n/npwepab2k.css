@@ -1,0 +1,7 @@
+.npwepab2k {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M17.44 7.85c3.78-.68 4.2 6.72 0 5.88");
+}

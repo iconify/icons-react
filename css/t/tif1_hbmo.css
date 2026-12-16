@@ -1,0 +1,5 @@
+.tif1_hbmo {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("m10.8 6.2l.1 1.9c0 1.4 2.2 1.4 2.2 0l.1-1.9c0-.4 1.1-.9.4-2.3c-.8-1.4-3.1-1.1-3.3.5c-.2 1.2.5 1.4.5 1.8z");
+}

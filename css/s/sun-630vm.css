@@ -1,0 +1,5 @@
+.sun-630vm {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M12 11.1c.1.2.2.5.4.7c1 1.2 2.7-.2 1.7-1.8c-.9-1.4-2.9-1.6-4-.4l-.5.7c-.2.9.6 1.7 1.5 1.4c.3-.1.5-.3.7-.6z");
+}

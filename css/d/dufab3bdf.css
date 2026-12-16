@@ -1,0 +1,6 @@
+.dufab3bdf {
+  stroke: var(--svg-color--b34a1e, #b34a1e);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M10.95 14.49a1.22 1.22 0 1 0 2.44 0a1.22 1.22 0 1 0-2.44 0Z");
+}

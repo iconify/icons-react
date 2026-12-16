@@ -1,0 +1,8 @@
+.pixpv6bcl {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-37px, 0.37px);
+  d: path("M5.96 15.02c-2.31.46-3.24 2.13-2.5 3.24c.83 1.2 3.42.92 6.01.46");
+}

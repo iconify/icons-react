@@ -1,0 +1,5 @@
+.x0oombbar {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-55, 0.55);
+  d: path("m13.68 7.9l6.51-.55v1.1Z");
+}

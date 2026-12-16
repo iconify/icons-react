@@ -1,0 +1,7 @@
+.faefcpg_w {
+  stroke: var(--svg-color--163c6a, #163c6a);
+  stroke-linecap: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--1-05px, 1.05px);
+  d: path("M17.62 8.33c3.78-.68 4.2 6.72 0 5.88");
+}

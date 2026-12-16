@@ -1,0 +1,7 @@
+.cx-jnacsk {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.1;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M5.3 14.8a2.9 2.9 0 1 0 5.8 0a2.9 2.9 0 1 0-5.8 0Z");
+}

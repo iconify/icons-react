@@ -1,0 +1,6 @@
+.pwxa_kb-x {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M4.4 10.8h15.2l1.8 4.6H2.6Z");
+}

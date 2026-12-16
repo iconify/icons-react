@@ -1,0 +1,6 @@
+.swtueztzn {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M11.99 3.15a3.5 2.1 80 1 1 1.22 6.9a3.5 2.1 80 1 1-1.22-6.9Z");
+}

@@ -1,0 +1,8 @@
+.lhmew4b-s {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.25 10.4a7 7 0 1 0 14 0a7 7 0 1 0-14 0");
+}

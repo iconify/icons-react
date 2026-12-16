@@ -1,0 +1,7 @@
+.g2i852btb {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M10.12 20.23c1.26.2 2.52.39 3.78.59c.7.12-.04.15.59.09l-.1.01c1.77-.45 4.15-1.79 4.53-3.79");
+}

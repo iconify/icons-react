@@ -1,0 +1,5 @@
+.fcq-t-bud {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-14, 0.14);
+  d: path("M15.25 19.15a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0");
+}

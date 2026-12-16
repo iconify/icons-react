@@ -1,0 +1,7 @@
+.z_n3sabeh {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.57;
+  stroke-width: var(--svg-stroke-width--0-56px, 0.56px);
+  d: path("M6.51 5.64c-.96-.4-1.36-.52-2.37-.58m11.94 8.91L5.2 11.59m5.91-5.31c.5-.94 1.07-1.56 1.95-2.17m1.78-.65c.93-.13 1.81-.17 2.74-.13");
+}

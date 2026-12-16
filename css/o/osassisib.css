@@ -1,0 +1,7 @@
+.osassisib {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-56px, 0.56px);
+  d: path("m19.29 16.56l.75-10.35M4.73 13.96c.35.48.73.89 1.33 1.06l10.78 3.06c.75.2 1.64.08 2.12-.59c.26-.37.23-.5.33-.97");
+}

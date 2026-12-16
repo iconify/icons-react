@@ -1,0 +1,7 @@
+.kgg-m9cei {
+  stroke: var(--svg-color--e2b947, #e2b947);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M12 7v7.2M9.8 9.3h4.4");
+}

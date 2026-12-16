@@ -1,0 +1,7 @@
+.h443kybsm {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.57;
+  stroke-width: var(--svg-stroke-width--0-52px, 0.52px);
+  d: path("M15.75 3.01c-.83-.25-1.4-.31-2.25-.21m-1.37.49c-.73.46-.89.51-1.56 1.23c-1.07 1.15-5.62 5.22-7.23 8.27");
+}

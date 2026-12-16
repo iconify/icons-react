@@ -1,43 +1,40 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/p/p5_fqnb0s.css';
-import '../../css/s/stui2mbih.css';
-import '../../css/c/c6o1b5b4q.css';
+import '../../css/r/rprqj6bei.css';
 import '../../css/g/gn0r0xsdd.css';
-import '../../css/f/fxyzwcc_b.css';
-import '../../css/r/rhnwwacma.css';
-import '../../css/z/z77uu-bmj.css';
-import '../../css/v/vtd0wuiyt.css';
-import '../../css/r/rqq2qxx8s.css';
-import '../../css/e/e_6a7r4fm.css';
-import '../../css/n/n2oisrg8m.css';
-import '../../css/y/y7rtex6_k.css';
-import '../../css/o/oatj1lb1w.css';
-import '../../css/w/wg-jfo7gq.css';
-import '../../css/q/qdrvuybzh.css';
-import '../../css/k/ktsdk351z.css';
-import '../../css/q/qmh_i6gxd.css';
-import '../../css/x/x5zrjyfye.css';
-import '../../css/s/s9rm863kh.css';
-import '../../css/c/c9x9dlbur.css';
-import '../../css/o/o8i418kxu.css';
-import '../../css/e/e681mzido.css';
-import '../../css/z/zr40eti2l.css';
-import '../../css/h/hzw1h3btk.css';
-import '../../css/h/hn3972-gd.css';
-import '../../css/v/vv_y9o2xh.css';
-import '../../css/w/wcb-5_4ro.css';
-import '../../css/m/mdyx20bmq.css';
-import '../../css/d/dzy2skg_o.css';
-import '../../css/s/s-1qhibqg.css';
-import '../../css/p/p9fj5qb4y.css';
-import '../../css/t/tgfjmab2z.css';
-import '../../css/b/b4va5pbky.css';
-import '../../css/g/gf7ozbeoc.css';
-import '../../css/b/b_oh-y4or.css';
-import '../../css/v/v4izb_byl.css';
-import '../../css/s/s2z9mdd9y.css';
+import '../../css/c/c6o1b5b4q.css';
+import '../../css/f/f-c80ro0i.css';
+import '../../css/z/z7c8ljb6k.css';
+import '../../css/s/stui2mbih.css';
+import '../../css/k/kp69nqbng.css';
+import '../../css/y/yc1ebdbdv.css';
+import '../../css/w/wqhhqjetx.css';
+import '../../css/a/ajwzcpnah.css';
+import '../../css/u/uogcbxbhh.css';
+import '../../css/n/n68843bou.css';
+import '../../css/c/c562dsx2d.css';
+import '../../css/i/ievhjtp0c.css';
+import '../../css/p/po7hcxb4v.css';
+import '../../css/c/crg2ejbux.css';
+import '../../css/n/ng1p90b1y.css';
+import '../../css/s/sxo1h6tqt.css';
+import '../../css/l/l04gv26yn.css';
+import '../../css/q/qis2qgj0g.css';
+import '../../css/w/wybiy698m.css';
+import '../../css/s/s86_dwbhc.css';
+import '../../css/l/lu0990bdm.css';
+import '../../css/p/p37--gl_r.css';
+import '../../css/k/k1c1ch90w.css';
+import '../../css/s/sjyhrld-q.css';
+import '../../css/k/kighulcdu.css';
+import '../../css/z/zev7dzb4m.css';
+import '../../css/c/cogb8ybhg.css';
+import '../../css/j/j8nhg6y2r.css';
+import '../../css/g/g_nri0bhn.css';
+import '../../css/l/lep46ubbi.css';
+import '../../css/e/eaasonb_v.css';
+import '../../css/h/hfh0w4qsn.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -48,7 +45,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGnGF63brm" x1="0" x2="1" y1="0" y2="1"><stop offset="0" class="p5_fqnb0s"/><stop offset=".42" class="stui2mbih"/><stop offset=".62" class="c6o1b5b4q"/><stop offset="1" class="gn0r0xsdd"/></linearGradient></defs><path class="fxyzwcc_b wm-shadow"/><path class="rhnwwacma wm-shadow"/><path class="wm-shadow z77uu-bmj"/><path class="vtd0wuiyt wm-k"/><path class="rqq2qxx8s wm-k"/><path class="e_6a7r4fm wm-k"/><path class="n2oisrg8m wm-k"/><path class="wm-k y7rtex6_k"/><path class="oatj1lb1w wm-k"/><path class="wg-jfo7gq wm-k"/><path class="qdrvuybzh wm-k"/><path fill="url(#SVGnGF63brm)" class="ktsdk351z wm-k"/><path class="qmh_i6gxd wm-shine"/><path class="wm-shine x5zrjyfye"/><path class="s9rm863kh wm-shine"/><path class="c9x9dlbur wm-shine"/><path class="o8i418kxu wm-k"/><path class="e681mzido wm-k"/><path class="wm-k zr40eti2l"/><path class="hzw1h3btk wm-k"/><path class="hn3972-gd wm-k"/><path class="vv_y9o2xh wm-a"/><path class="wcb-5_4ro wm-a"/><path class="mdyx20bmq wm-a"/><path class="dzy2skg_o wm-a"/><path class="s-1qhibqg wm-a"/><path fill="url(#SVGnGF63brm)" class="p9fj5qb4y wm-a"/><path class="tgfjmab2z wm-a"/><path class="b4va5pbky wm-a"/><path class="gf7ozbeoc wm-a"/><path class="b_oh-y4or wm-a"/><path class="v4izb_byl wm-a"/><path class="s2z9mdd9y wm-a"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVG3VhuHeuG" cx=".5" cy=".5" r=".5"><stop offset="0" class="rprqj6bei"/><stop offset=".45" class="gn0r0xsdd"/><stop offset="1" class="c6o1b5b4q"/></radialGradient><radialGradient id="SVG87p0DdiY" cx=".5" cy=".5" r=".5"><stop offset="0" class="f-c80ro0i"/><stop offset=".55" class="z7c8ljb6k"/><stop offset="1" class="stui2mbih"/></radialGradient><radialGradient id="SVGwNm7pbQa" cx=".42" cy=".4" r=".6"><stop offset="0" class="kp69nqbng"/><stop offset=".5" class="yc1ebdbdv"/><stop offset=".82" class="stui2mbih"/></radialGradient><radialGradient id="SVGYwvTGcsJ" cx=".34" cy=".26" r=".92"><stop offset="0" class="wqhhqjetx"/><stop offset=".38" class="ajwzcpnah"/><stop offset=".7" class="c6o1b5b4q"/><stop offset="1" class="uogcbxbhh"/></radialGradient><linearGradient id="SVGirZ4JbXL" x1=".15" x2=".85" y1=".1" y2=".95"><stop offset="0" class="c6o1b5b4q"/><stop offset=".55" class="n68843bou"/><stop offset="1" class="c562dsx2d"/></linearGradient></defs><path fill="url(#SVG3VhuHeuG)" class="ievhjtp0c wm-shadow"/><path class="po7hcxb4v wm-k"/><path class="crg2ejbux wm-k"/><path class="ng1p90b1y wm-k"/><path class="sxo1h6tqt wm-k"/><path fill="url(#SVGYwvTGcsJ)" class="l04gv26yn wm-k"/><path fill="url(#SVGirZ4JbXL)" class="qis2qgj0g wm-k"/><path fill="url(#SVGwNm7pbQa)" class="wm-k wybiy698m"/><path fill="url(#SVG87p0DdiY)" class="s86_dwbhc wm-k"/><path class="lu0990bdm wm-k"/><path class="p37--gl_r wm-k"/><path class="k1c1ch90w wm-k"/><path class="sjyhrld-q wm-a"/><path class="kighulcdu wm-a"/><path class="wm-a zev7dzb4m"/><path class="cogb8ybhg wm-a"/><path fill="url(#SVGYwvTGcsJ)" class="j8nhg6y2r wm-a"/><path fill="url(#SVGirZ4JbXL)" class="g_nri0bhn wm-a"/><path fill="url(#SVGwNm7pbQa)" class="lep46ubbi wm-a"/><path fill="url(#SVG87p0DdiY)" class="eaasonb_v wm-a"/><path class="hfh0w4qsn wm-a"/></g>`,
 		"fallback": "withicons-soft3d:bell-concierge",
 	});
 }

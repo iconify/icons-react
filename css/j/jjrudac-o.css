@@ -1,0 +1,7 @@
+.jjrudac-o {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M10.2 15.2h.8a1.6 1.6 0 0 1 1.6 1.6V19a1.6 1.6 0 0 1-1.6 1.6h-.8A1.6 1.6 0 0 1 8.6 19v-2.2a1.6 1.6 0 0 1 1.6-1.6Z");
+}

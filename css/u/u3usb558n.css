@@ -1,0 +1,7 @@
+.u3usb558n {
+  stroke: var(--svg-color--4f7fe8, #4f7fe8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-4px, 3.4px);
+  d: path("M2.9 20L8.1 5.4L13.3 20");
+}

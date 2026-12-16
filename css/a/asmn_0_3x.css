@@ -1,0 +1,8 @@
+.asmn_0_3x {
+  stroke: var(--svg-color--8c95a8, #8c95a8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M19.2 11.6a1.35 1.35 0 0 1 1.8-.4");
+}

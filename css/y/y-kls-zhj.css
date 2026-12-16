@@ -1,0 +1,7 @@
+.y-kls-zhj {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.57;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("m11.25 13.18l.4-.35m.38-.11l.78.12");
+}

@@ -1,0 +1,8 @@
+.wjtde4cwm {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M4.4 10.3h14.4");
+}

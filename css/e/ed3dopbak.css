@@ -1,0 +1,8 @@
+.ed3dopbak {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--1-55px, 1.55px);
+  d: path("m16.14 14.37l4 4m0-4l-4 4");
+}

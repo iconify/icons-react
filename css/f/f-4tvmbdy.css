@@ -1,0 +1,7 @@
+.f-4tvmbdy {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M18.8 10.6h.4a.8.8 0 0 1 .8.8v1.2a.8.8 0 0 1-.8.8h-.4a.8.8 0 0 1-.8-.8v-1.2a.8.8 0 0 1 .8-.8Z");
+}

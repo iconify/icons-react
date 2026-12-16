@@ -1,0 +1,7 @@
+.h3nzsnb_m {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-34px, 1.34px);
+  d: path("M16.85 13.62v4.33m-2.16-2.16h4.33");
+}

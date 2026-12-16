@@ -1,0 +1,8 @@
+.h685uwbch {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M4.08 10.5a7.92 7.92 0 1 0 15.84 0a7.92 7.92 0 1 0-15.84 0");
+}

@@ -1,0 +1,8 @@
+.n_orrqbuc {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M7.6 10.2v3.6");
+}

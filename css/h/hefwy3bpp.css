@@ -1,0 +1,5 @@
+.hefwy3bpp {
+  fill: var(--svg-color--3a404c, #3a404c);
+  fill-rule: evenodd;
+  d: path("M15.79 15.37v-4.39L12 9.04l-3.79 1.94v4.39L12 17.31z");
+}

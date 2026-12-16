@@ -1,0 +1,5 @@
+.ofp3inryl {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-22, 0.22);
+  d: path("m3.51 16.87l.19.59c.32.65.21.27.21 1.16l-.21-.43c-.27-.83-.19-.39-.19-1.32m9.3-.69v.73l.35.83v-.73z");
+}

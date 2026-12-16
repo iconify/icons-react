@@ -1,0 +1,8 @@
+.mklpl153q {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M7.2 2.3c0 2.1 1.1 3.5 2.7 3.5s2.7-1.4 2.7-3.5");
+}

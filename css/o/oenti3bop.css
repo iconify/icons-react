@@ -1,0 +1,7 @@
+.oenti3bop {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--0-53px, 0.53px);
+  d: path("m13.13 9.92l-1.22-.87M7.72 10.2l-.36 1.16m.99 5.81l.65.52m6.84-.85l.6-1.41M5.17 10.52c.08-.69.24-1.33.48-1.98m7.75-2.11l1.48 1.1");
+}

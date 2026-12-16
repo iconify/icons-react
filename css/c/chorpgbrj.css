@@ -1,0 +1,5 @@
+.chorpgbrj {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-29, 0.29);
+  d: path("m8.86 9.08l.2.39v.31l-.2-.39zm4.52 0l.2.39v.31l-.2-.39z");
+}

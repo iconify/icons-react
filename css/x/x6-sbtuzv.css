@@ -1,0 +1,7 @@
+.x6-sbtuzv {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.27;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m4.43 10.64l-.61-1.16m-.2-1.55l-.25-1.57");
+}

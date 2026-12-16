@@ -1,0 +1,7 @@
+.l40lebbvf {
+  stroke: var(--svg-color--7ec8e3, #7ec8e3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M12 2.4v7.2m0-.2c-.4 1.2-1.2 1.8-2.2 2.2M12 9.4c.4 1.2 1.2 1.8 2.2 2.2");
+}

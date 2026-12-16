@@ -1,0 +1,8 @@
+.jqu874jms {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--1-32px, 1.32px);
+  d: path("m12.95 14.14l4.09 5.28m.22-4.26l-4.35 3.03");
+}

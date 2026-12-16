@@ -1,0 +1,8 @@
+.s800gcbfh {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--1-45px, 1.45px);
+  d: path("m16.43 13.9l3.74 3.74m0-3.74l-3.74 3.74");
+}

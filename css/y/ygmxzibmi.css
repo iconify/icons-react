@@ -1,0 +1,7 @@
+.ygmxzibmi {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-24px, 1.24px);
+  d: path("M13.08 7.64V4.43l3.21 3.21l3.21-3.21m-6.42 0h3.21");
+}

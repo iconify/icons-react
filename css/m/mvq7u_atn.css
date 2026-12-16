@@ -1,0 +1,8 @@
+.mvq7u_atn {
+  stroke: var(--svg-color--dadde2, #dadde2);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M13 9.1v-.6m.95.85l.2-.34m.5 1.04l.34-.2M14.9 11h.6m-.85.95l.34.2m-1.04.5l.2.34M13 12.9v.6m-.95-.85l-.2.34m-.5-1.04l-.34.2M11.1 11h-.6m.85-.95l-.34-.2m1.04-.5l-.2-.34");
+}

@@ -1,0 +1,7 @@
+.yapwacc0m {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--0-37px, 0.37px);
+  d: path("M6.82 15.92c-.19.79-.85 1.03-1.55.47c-.19-.23-.39-.46-.58-.69m11.57 2.89c-.61 1.56-2.28.67-2.93-.34");
+}

@@ -1,0 +1,7 @@
+.sp7t-kbhn {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("m12.53 3.09l-.44-.32m-2.37.59c-.31.69-.2.34-.34 1.05M3.94 8.1l-.09.67m10.96 4.5l-.39-.28");
+}

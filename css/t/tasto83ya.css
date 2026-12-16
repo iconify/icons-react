@@ -1,0 +1,6 @@
+.tasto83ya {
+  stroke: var(--svg-color--f4f8fc, #f4f8fc);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M5.4 8.6c-4.5-.4-4.5 7 0 6.6");
+}

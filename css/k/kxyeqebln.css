@@ -1,0 +1,8 @@
+.kxyeqebln {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M3.8 11.4c0-4 2.8-7.1 6.8-7.35");
+}

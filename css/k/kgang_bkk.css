@@ -1,0 +1,5 @@
+.kgang_bkk {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-22, 0.22);
+  d: path("m9.27 16.01l.12.26v.83l-.12-.27zm-7.51-3.06v.83l.34.86v-.83z");
+}

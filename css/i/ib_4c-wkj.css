@@ -1,0 +1,7 @@
+.ib_4c-wkj {
+  fill: var(--svg-color--2fb33a, #2fb33a);
+  stroke: var(--svg-color--2fb33a, #2fb33a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-25px, 0.25px);
+  d: path("m12 1.4l5.7 10.9l-6.9 1.3Z");
+}

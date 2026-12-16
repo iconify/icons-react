@@ -1,0 +1,8 @@
+.bd67u-ljo {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m15.3 5.88l.9-1.55m1.52 3.97l1.55-.9m-.67 4.2h1.8m-2.68 3.3l1.55.9m-3.97 1.52l.9 1.55M12 18.2V20m-3.3-2.68l-.9 1.55M6.28 14.9l-1.55.9m.67-4.2H3.6m2.68-3.3l-1.55-.9M8.7 5.88l-.9-1.55M12 5V3.2");
+}

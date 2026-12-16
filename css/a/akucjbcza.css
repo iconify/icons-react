@@ -1,0 +1,7 @@
+.akucjbcza {
+  stroke: var(--svg-color--e2a457, #e2a457);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  d: path("M11.65 7.95c-1.8-4-8.4-4.4-8.6 1.8s4.6 9.7 8.6 9.7s8.8-3.5 8.6-9.7s-6.8-5.8-8.6-1.8");
+}

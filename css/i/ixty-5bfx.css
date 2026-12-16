@@ -1,0 +1,5 @@
+.ixty-5bfx {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-22, 0.22);
+  d: path("m3.14 16.29l.15.36v.83l-.15-.36zm5 0v.83l.15.36v-.83zm5 0v.83l.15.36v-.83z");
+}

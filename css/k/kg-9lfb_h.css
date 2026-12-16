@@ -1,0 +1,7 @@
+.kg-9lfb_h {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M11.4 7.4h8.8A1.6 1.6 0 0 1 21.8 9a1.6 1.6 0 0 1-1.6 1.6h-8.8A1.6 1.6 0 0 1 9.8 9a1.6 1.6 0 0 1 1.6-1.6Z");
+}

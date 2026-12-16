@@ -1,0 +1,5 @@
+.xcb_djblu {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-11, 0.11);
+  d: path("M4.11 7.2v.78l.22.74v-.78zm9.46 3.16l.17 1.2v.79l-.17-1.2zm.19 8.74l.11.45v.79l-.11-.45z");
+}

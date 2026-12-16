@@ -1,0 +1,7 @@
+.y_415xbfs {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  d: path("M14.7 8.3h2.6");
+}

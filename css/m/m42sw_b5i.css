@@ -1,0 +1,6 @@
+.m42sw_b5i {
+  fill: var(--svg-color--ee5a3c, #ee5a3c);
+  fill-opacity: var(--svg-fill-opacity--0-6, 0.6);
+  fill-rule: evenodd;
+  d: path("m10.72 7.82l-.41.41l-.16-.21l-.47.48l-.55-.69L8.08 8.9l.68.88l-1.02 1.03zm1.8 4.32l.76.97l-1.19.97l-.67-.87l-1.11.83c.71-1.6.06-.27 3.25-3.03l.25.03z");
+}

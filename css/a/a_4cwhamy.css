@@ -1,0 +1,7 @@
+.a_4cwhamy {
+  stroke: var(--svg-color--f0503f, #f0503f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m12 10.6l2.4-3.3");
+}

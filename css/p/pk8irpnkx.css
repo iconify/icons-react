@@ -1,0 +1,8 @@
+.pk8irpnkx {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.22;
+  stroke-width: var(--svg-stroke-width--0-28px, 0.28px);
+  d: path("M8 8.26v.65m.85-.15v.65m1.3-.28v.65m1.6-.46v.65m1.7-.65v.65m1.6-.84v.65m1.3-1.02v.65m.85-1.15v.65");
+}

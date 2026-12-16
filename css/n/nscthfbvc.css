@@ -1,0 +1,7 @@
+.nscthfbvc {
+  stroke: var(--svg-color--f7892a, #f7892a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M7 10.9c1.4 1 8.6 1 10 0");
+}

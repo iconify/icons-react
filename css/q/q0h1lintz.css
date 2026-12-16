@@ -1,0 +1,8 @@
+.q0h1lintz {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.22;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m3.3 19.1l5.8-4.69m9 4.69l-5.8-4.69");
+}

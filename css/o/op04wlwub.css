@@ -1,0 +1,8 @@
+.op04wlwub {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-364px, 0.364px);
+  d: path("M12 14.38a3.94 3.94 0 0 1 3.12-2.86");
+}

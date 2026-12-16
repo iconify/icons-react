@@ -1,0 +1,7 @@
+.bosyxto_h {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.18;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("m10.51 18.72l-.38-.82m7.88-1.11l.24.98");
+}

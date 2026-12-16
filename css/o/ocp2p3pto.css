@@ -1,0 +1,5 @@
+.ocp2p3pto {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
+  d: path("M9.5 14.7a.7.7 0 1 0 1.4 0a.7.7 0 1 0-1.4 0m3.6 0a.7.7 0 1 0 1.4 0a.7.7 0 1 0-1.4 0");
+}

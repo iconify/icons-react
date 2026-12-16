@@ -1,0 +1,8 @@
+.gm5ms2blj {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("m12.25 10.4l-5.4 10.4m5.4-10.4l5.4 10.4");
+}

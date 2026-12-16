@@ -1,0 +1,7 @@
+.ka-roib7k {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M3.6 18.9h16.8a1.2 1.2 0 0 1 1.2 1.2a1.2 1.2 0 0 1-1.2 1.2H3.6a1.2 1.2 0 0 1-1.2-1.2a1.2 1.2 0 0 1 1.2-1.2Z");
+}

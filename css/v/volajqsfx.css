@@ -1,0 +1,6 @@
+.volajqsfx {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M7.2 8.2h9.6a1 1 0 0 1 1 1V11a1 1 0 0 1-1 1H7.2a1 1 0 0 1-1-1V9.2a1 1 0 0 1 1-1Z");
+}

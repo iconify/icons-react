@@ -1,0 +1,8 @@
+.docbg0bui {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M2.6 13h18.8c0 4.5-3.9 7.8-9.4 7.8S2.6 17.5 2.6 13");
+}

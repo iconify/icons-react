@@ -1,0 +1,7 @@
+.dtb4-ab0n {
+  stroke: var(--svg-color--f2f4f7, #f2f4f7);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  d: path("M4 11.6v5.2");
+}

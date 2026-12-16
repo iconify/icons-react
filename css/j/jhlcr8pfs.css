@@ -1,0 +1,7 @@
+.jhlcr8pfs {
+  stroke: var(--svg-color--3a3f4a, #3a3f4a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M19.2 4.4H22");
+}

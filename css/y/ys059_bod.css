@@ -1,0 +1,7 @@
+.ys059_bod {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--0-34px, 0.34px);
+  d: path("m14.11 3.47l-.91-.67m1.25 3.66l-.37.88M4.4 4.29l.07-.33m1.96-.68l.64.52m1.54 2.11l.38-1.08");
+}

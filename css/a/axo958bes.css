@@ -1,0 +1,8 @@
+.axo958bes {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M15.5 11.8V18c0 1.5-2.4 2.55-5.75 2.55c-1.15 0-2.15-.15-3-.4");
+}

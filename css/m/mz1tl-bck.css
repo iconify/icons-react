@@ -1,0 +1,5 @@
+.mz1tl-bck {
+  fill: var(--svg-color--c8861a, #c8861a);
+  fill-opacity: var(--svg-fill-opacity--0-5, 0.5);
+  d: path("M7.7 7.4v1.2a4.9 1.65 0 0 0 9.8 0V7.4a4.9 1.65 0 0 1-9.8 0");
+}

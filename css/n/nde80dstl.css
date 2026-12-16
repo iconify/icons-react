@@ -1,0 +1,7 @@
+.nde80dstl {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.57;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m7.85 14.56l.37-.34m.41-.09c.49.06.21-.01.83.29");
+}

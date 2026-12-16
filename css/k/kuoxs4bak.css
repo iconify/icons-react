@@ -1,0 +1,7 @@
+.kuoxs4bak {
+  stroke: var(--svg-color--fcbf49, #fcbf49);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M4.2 15.6V20M8.4 9.6V20m3.6-5.2V20m4.8-2.6V20m4.2-4.4V20");
+}

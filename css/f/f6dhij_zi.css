@@ -1,0 +1,7 @@
+.f6dhij_zi {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-35px, 1.35px);
+  d: path("M16.47 3.18v6.08m-3.04-3.04h6.08");
+}

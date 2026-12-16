@@ -1,0 +1,8 @@
+.e2zzacc-c {
+  stroke: var(--svg-color--7a5a1e, #7a5a1e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m8.57 12.96l-2.09-2.01m8.85 1.01l2.09-2.01m-8.66.99L6.67 8.93m8.47 1.01l2.09-2.01m-8.28 1L6.86 6.91m8.09 1.02l2.09-2.02m-7.9 1L7.05 4.9m7.71 1.01l2.09-2.01m-7.52.99L7.24 2.88m7.33 1.01l2.09-2.01M11.95 3V.1");
+}

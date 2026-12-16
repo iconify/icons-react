@@ -1,0 +1,6 @@
+.gx6sc1m1s {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m9.1 8.5l-3.82 3.82a4.1 4.1 0 0 0 5.8 5.8l3.82-3.82Z");
+}

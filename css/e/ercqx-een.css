@@ -1,0 +1,7 @@
+.ercqx-een {
+  stroke: var(--svg-color--d8503a, #d8503a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("m17.6 8.6l-.4-3.2l-1.8-1.8");
+}

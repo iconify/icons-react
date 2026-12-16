@@ -1,0 +1,7 @@
+.ymakf8l3s {
+  stroke: var(--svg-color--8c97a8, #8c97a8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M3 3.6h7.8c1.8 0 2.6 1 2.6 2.8");
+}

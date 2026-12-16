@@ -1,0 +1,8 @@
+.nzg_eufju {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("m4.6 16.9l.3 3.8M7 16.5l.3 4.3m1.9-5l.7 4.3");
+}

@@ -1,0 +1,7 @@
+.lg-winb3f {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.57;
+  stroke-width: var(--svg-stroke-width--0-48px, 0.48px);
+  d: path("M12.3 2.82c-1.22-.41-2.29-.59-3.57-.41m-1.78.69c-.7.5-1.36 1.05-1.79 1.81c-.17.37-.35.74-.53 1.11");
+}

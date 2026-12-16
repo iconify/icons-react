@@ -1,0 +1,7 @@
+.wapu--bmd {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("m15.98 17.39l-4.17-1.14m.41 3.09l1.5.87m1.67-.05c.52-.28.78-.53 1.11-1.02m-6.41-4.33c.42-.75.76-1.12 1.49-1.57m2.16-.24c1.03.3 1.72.66 2.58 1.3");
+}

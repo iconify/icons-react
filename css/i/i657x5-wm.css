@@ -1,0 +1,7 @@
+.i657x5-wm {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-32px, 0.32px);
+  d: path("m13.1 13.66l-.31.3c-1.54-.1-2.7-1.94-3.68-2.73m.99-4.52l-.03 4.15");
+}

@@ -1,0 +1,8 @@
+.pq8t-bbcw {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.22;
+  stroke-width: var(--svg-stroke-width--0-504px, 0.504px);
+  d: path("M4.38 15.88v4.4m4.2-10.4v10.4m3.6-5.2v5.2m4.8-2.6v2.6m4.2-4.4v4.4");
+}

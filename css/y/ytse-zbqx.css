@@ -1,0 +1,8 @@
+.ytse-zbqx {
+  stroke: var(--svg-color--ffb58a, #ffb58a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("M12.2 10.6v6.2");
+}

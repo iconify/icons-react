@@ -1,0 +1,7 @@
+.lgroj9bar {
+  fill: var(--svg-color--0b6b1e, #0b6b1e);
+  stroke: var(--svg-color--0b6b1e, #0b6b1e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-25px, 0.25px);
+  d: path("m10.8 13.6l6.9-1.3l-5.7 8.1Z");
+}

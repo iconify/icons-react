@@ -1,0 +1,7 @@
+.iafjs4bia {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("m15.45 3.63l4.2 4.21m0-4.21l-4.2 4.21");
+}

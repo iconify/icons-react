@@ -1,0 +1,8 @@
+.k68j69brj {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--1-25px, 1.25px);
+  d: path("M5 17.9h5.2");
+}

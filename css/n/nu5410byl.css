@@ -1,0 +1,8 @@
+.nu5410byl {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M4.4 15.75h1.3");
+}

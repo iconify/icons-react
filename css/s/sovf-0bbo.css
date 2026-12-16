@@ -1,0 +1,7 @@
+.sovf-0bbo {
+  stroke: var(--svg-color--8f99a8, #8f99a8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("m7.4 15.6l-.5 3m6.3-3l.5 3");
+}

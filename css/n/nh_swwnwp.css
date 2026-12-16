@@ -1,0 +1,8 @@
+.nh_swwnwp {
+  stroke: var(--svg-color--ffd49a, #ffd49a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m14.62 11.21l2.38.65m-4.15.51l.99 1.55m-3.49-1.55l-.99 1.55m-.78-2.71l-2.38.65m2.38-2.27L6.2 8.94m4.15-.51l-.99-1.55m3.49 1.55l.99-1.55m.78 2.71L17 8.94");
+}

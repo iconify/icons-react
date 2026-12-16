@@ -1,0 +1,7 @@
+.geo_a2tyj {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-opacity: 0.18;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M8.2 2.7v2.1m1.9-2.1v2.1M12 2.7v2.1m1.9-2.1v2.1m1.9-2.1v2.1");
+}

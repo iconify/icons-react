@@ -1,0 +1,7 @@
+.xf9zttbsc {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-51px, 1.51px);
+  d: path("M17.52 12.61v5.86m-2.93-2.93h5.86");
+}

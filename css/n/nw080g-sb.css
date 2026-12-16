@@ -1,0 +1,7 @@
+.nw080g-sb {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m3.02 4.43l.19-1.1m13.08-.05l.53.36M3.74 13.02l.18-.87m11.91 2.08l.48.38");
+}

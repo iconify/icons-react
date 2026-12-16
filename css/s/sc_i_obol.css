@@ -1,0 +1,7 @@
+.sc_i_obol {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M4.18 9.79c2.14 2.81 4.28 5.63 6.42 8.45c.42.52.89.58 1.48.57l.57-.63l.18-3.69l1.97-1.71m-.24-.35l.9-.13m-.34.44c.46.21.6.33 1.12.35c1.33.05 1.92-1.07 1.97-2.23");
+}

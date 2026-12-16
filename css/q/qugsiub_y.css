@@ -1,0 +1,8 @@
+.qugsiub_y {
+  stroke: var(--svg-color--f9c6c2, #f9c6c2);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M3 18.5c.4-4.8 5.2-5.2 7.2-1.8s6.8 3.8 7.6-1.4c.4-2.4.4-3.8.4-5.6");
+}

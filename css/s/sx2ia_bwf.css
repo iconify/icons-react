@@ -1,0 +1,5 @@
+.sx2ia_bwf {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  d: path("M7.25 12.05a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0-10.2 0");
+}

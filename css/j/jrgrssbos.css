@@ -1,0 +1,8 @@
+.jrgrssbos {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M4.7 7a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0-2.2 0");
+}

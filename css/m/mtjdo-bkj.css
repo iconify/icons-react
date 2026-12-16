@@ -1,0 +1,8 @@
+.mtjdo-bkj {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M13.6 11.2a3 3 0 0 1 1.8-2.1");
+}

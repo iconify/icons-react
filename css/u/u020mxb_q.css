@@ -1,0 +1,7 @@
+.u020mxb_q {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m19.43 6.37l-.39-.33m-8.83 4.66C3.66 4.32 6.37 5.86 3.47 4.25m-.34.23l-.04.34");
+}

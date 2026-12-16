@@ -1,0 +1,7 @@
+.tsy_tlbih {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M5.8 6.8h11.8a3.6 3.6 0 0 1 3.6 3.6v5.4a3.6 3.6 0 0 1-3.6 3.6H5.8a3.6 3.6 0 0 1-3.6-3.6v-5.4a3.6 3.6 0 0 1 3.6-3.6Z");
+}

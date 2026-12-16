@@ -1,0 +1,6 @@
+.v04wn_dcf {
+  stroke: var(--svg-color--2f3a55, #2f3a55);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M12 12V8.9m0 3.1l2.4 1.4");
+}

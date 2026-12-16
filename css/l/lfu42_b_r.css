@@ -1,0 +1,7 @@
+.lfu42_b_r {
+  stroke: var(--svg-color--457b9d, #457b9d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M5 10a7 7 0 1 0 14 0a7 7 0 1 0-14 0");
+}

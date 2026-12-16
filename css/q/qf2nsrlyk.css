@@ -1,0 +1,7 @@
+.qf2nsrlyk {
+  stroke: var(--svg-color--ff8a3d, #ff8a3d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M1.5 4.2V1.5h2.7");
+}

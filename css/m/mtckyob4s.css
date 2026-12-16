@@ -1,0 +1,7 @@
+.mtckyob4s {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M15.6 6.4c2.3-.3 3.5-1.9 3.1-4.1c-.9 1.5-2.3 2.3-4.3 2.5Z");
+}

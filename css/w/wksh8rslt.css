@@ -1,0 +1,7 @@
+.wksh8rslt {
+  fill: var(--svg-color--0b6b1e, #0b6b1e);
+  stroke: var(--svg-color--0b6b1e, #0b6b1e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("m12.13 1.57l5.7 10.9l-5.7 8.1l-5.7-8.1Zm.14.16l5.7 10.9l-5.7 8.1l-5.7-8.1Zm.13.17l5.7 10.9l-5.7 8.1l-5.7-8.1Z");
+}

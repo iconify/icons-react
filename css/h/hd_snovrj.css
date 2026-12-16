@@ -1,0 +1,8 @@
+.hd_snovrj {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M14.68 9.7v3.5");
+}

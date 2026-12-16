@@ -1,0 +1,8 @@
+.ev511r4kt {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--1-23px, 1.23px);
+  d: path("M12.13 12.98v7.51l-2.76-2.76m2.76 2.76l2.77-2.76");
+}

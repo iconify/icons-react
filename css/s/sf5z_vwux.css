@@ -1,0 +1,7 @@
+.sf5z_vwux {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-58px, 0.58px);
+  d: path("M5 17.19c.26.35.52.65.96.79c2.83.88 5.66 1.76 8.49 2.65c.62.19 1.43-.05 1.47-.83c.12-2.92.23-5.84.34-8.77");
+}

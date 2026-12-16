@@ -1,0 +1,8 @@
+.el_w-errz {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.18;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M6.6 7.35q1-.6 2 0q1-.6 2 0q1-.6 2 0q1-.6 2 0q.8-.5 1.5-.1");
+}

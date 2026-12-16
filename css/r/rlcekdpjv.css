@@ -1,0 +1,7 @@
+.rlcekdpjv {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M16.72 8.78a3 1.5 22 1 0 5.56 2.24a3 1.5 22 1 0-5.56-2.24Z");
+}

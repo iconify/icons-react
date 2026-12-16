@@ -1,0 +1,8 @@
+.fdkt4djtp {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M13.6 10.2c-2.4-1.6-4.2-3-4.2-5c0-1.4 1-2.4 2.2-2.4c.9 0 1.6.5 2 1.2c.4-.7 1.1-1.2 2-1.2c1.2 0 2.2 1 2.2 2.4c0 2-1.8 3.4-4.2 5");
+}

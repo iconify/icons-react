@@ -1,0 +1,4 @@
+.ietf_mvcz {
+  fill: var(--svg-color--ee5a3c, #ee5a3c);
+  d: path("M17.5 20.5a1.1 1.2 0 1 0 2.2 0a1.1 1.2 0 1 0-2.2 0");
+}

@@ -1,0 +1,7 @@
+.n6kbereou {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M7.04 17.91c1.41 1.75 4.2 2.12 6.41 2.24l.13-.38m-3.06-1.6l-.04-6.03m.05-.3l8.19-8.71");
+}

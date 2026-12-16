@@ -1,0 +1,8 @@
+.mixb5-taw {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-592px, 0.592px);
+  d: path("M3.81 8.34a6.41 6.41 0 0 1 5.08-4.65");
+}

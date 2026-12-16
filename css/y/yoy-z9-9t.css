@@ -1,0 +1,8 @@
+.yoy-z9-9t {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M5 15.45q3.4.85 6.6 1");
+}

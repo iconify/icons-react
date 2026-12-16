@@ -1,0 +1,8 @@
+.jgvav11cy {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M1.95 17.6a3.7 3.7 0 1 0 7.4 0a3.7 3.7 0 1 0-7.4 0");
+}

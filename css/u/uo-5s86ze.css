@@ -1,0 +1,8 @@
+.uo-5s86ze {
+  stroke: var(--svg-color--457b9d, #457b9d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M5 10h14M7.05 5.05l9.9 9.9M12 3v14m4.95-11.95l-9.9 9.9");
+}

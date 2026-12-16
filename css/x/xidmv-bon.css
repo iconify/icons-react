@@ -1,0 +1,5 @@
+.xidmv-bon {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-28, 0.28);
+  d: path("M4.25 10.87h1.7v8.1h-1.7Zm.1.06h1.7v8.1h-1.7Zm.1.07h1.7v8.1h-1.7Z");
+}

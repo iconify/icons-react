@@ -1,0 +1,7 @@
+.a006d6tag {
+  stroke: var(--svg-color--e8807e, #e8807e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--4-4px, 4.4px);
+  d: path("M3 17.4c.4-4.8 5.2-5.2 7.2-1.8s6.8 3.8 7.6-1.4c.4-2.4.4-3.8.4-5.6");
+}

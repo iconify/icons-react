@@ -1,0 +1,7 @@
+.u22d9p0go {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M1.8 16h20.4v2q0 1.8-1.8 1.8H3.6q-1.8 0-1.8-1.8Z");
+}

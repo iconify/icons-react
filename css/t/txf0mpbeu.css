@@ -1,0 +1,7 @@
+.txf0mpbeu {
+  stroke: var(--svg-color--7fc8f8, #7fc8f8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M17 7V4.6m0 .2c-.6-1.6-2-2.2-3.2-1.6M17 4.8c.6-1.6 2-2.2 3.2-1.6");
+}

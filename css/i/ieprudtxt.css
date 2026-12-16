@@ -1,0 +1,4 @@
+.ieprudtxt {
+  fill: var(--svg-color--e3a92b, #e3a92b);
+  d: path("M3.5 3a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0-2.7 0");
+}

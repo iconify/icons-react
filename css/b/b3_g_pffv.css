@@ -1,0 +1,5 @@
+.b3_g_pffv {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-22, 0.22);
+  d: path("m18.92 17.14l.14.44v.76l-.14-.44zm.29.89l.15.47v.75l-.15-.47zM4.18 11.56v.75l.7 1.97v-.76z");
+}

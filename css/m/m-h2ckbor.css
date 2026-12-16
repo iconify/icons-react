@@ -1,0 +1,8 @@
+.m-h2ckbor {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--1-48px, 1.48px);
+  d: path("m8.17 11.65l.2 4.98m-2.23-2.99l4.44 1.17");
+}

@@ -1,0 +1,7 @@
+.gt93lacpy {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.57;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M10.75 3.82c-.92-.39-1.68-.57-2.68-.52m-1.01-.34c-.6-.21-1.08-.29-1.72-.29M4.29 3c-.73.52-1.1 1.04-1.44 1.86");
+}

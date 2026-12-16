@@ -1,0 +1,7 @@
+.u4kag16ak {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-34px, 0.34px);
+  d: path("m11.29 12.46l-3.74-.79m-.2.17l.16 3.97m5.1 1.93c-.39.47-.64.68-1.28.5c-1.72-.49-3.26-.53-4.43-1.75m5.83-3.53c-.04 4.49.28 2.9-.16 4.85");
+}

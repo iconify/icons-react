@@ -1,0 +1,5 @@
+.vnfwambdv {
+  stroke: var(--svg-color--c8861a, #c8861a);
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M13.9 9.6a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0-3.4 0Z");
+}

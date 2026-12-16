@@ -1,0 +1,5 @@
+.pcu_b4boc {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-11, 0.11);
+  d: path("M18.05 9.98v.74l.07.3v-.74zm-4.39 2.68v.74l.07.29v-.74z");
+}

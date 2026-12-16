@@ -1,0 +1,6 @@
+.wezx-nbrq {
+  stroke: var(--svg-color--e9b43a, #e9b43a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M7.6 16.8v2.6m7.6-2.6v2.6");
+}

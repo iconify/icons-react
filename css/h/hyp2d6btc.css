@@ -1,0 +1,7 @@
+.hyp2d6btc {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.76;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m2.41 6.37l.5-.2m1.66-1.29c.65-.33.33-.23.94-.34m2.45-.16l.51-.14m2.84 1.41l.73-.17");
+}

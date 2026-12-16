@@ -1,0 +1,8 @@
+.alignyb3e {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--1-45px, 1.45px);
+  d: path("M18.06 13.43v4.68m-2.33-2.34h4.67");
+}

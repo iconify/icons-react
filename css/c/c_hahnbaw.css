@@ -1,0 +1,5 @@
+.c_hahnbaw {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-24, 0.24);
+  d: path("M5.2 9.2a2.4 2.4 0 0 1 2.4 2.4v5A2.4 2.4 0 0 1 5.2 19a2.4 2.4 0 0 1-2.4-2.4v-5a2.4 2.4 0 0 1 2.4-2.4");
+}

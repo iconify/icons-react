@@ -1,0 +1,7 @@
+.dfil-9bpw {
+  stroke: var(--svg-color--d8503a, #d8503a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-35px, 1.35px);
+  d: path("m14.3 13.6l2.7 2l1.4 3.8M12.6 14l1.2 2.6l1 3.2m-3.8-6L9.4 16l.2 3.6");
+}

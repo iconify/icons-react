@@ -1,0 +1,7 @@
+.incr12buo {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M8.76 13.91c-.26.63-.21.8-.67 1.19c-1.39 1.22-3.13-.47-3.83-1.59m4.47-.92l.02 1.36m-.92-2.57c-.66-.71-1.99-1.91-3.02-.91l-.49.64c-.2.36-.15.83-.16 1.21");
+}

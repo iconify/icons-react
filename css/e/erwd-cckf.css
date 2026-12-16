@@ -1,0 +1,7 @@
+.erwd-cckf {
+  stroke: var(--svg-color--3fa9f0, #3fa9f0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("m8.13 13.6l-.34 2.8m-.21 1.8l-.29 2.4m2.89-5.8l-.19 2.8m-.12 1.8l-.16 2.4m2.68-8.2l-.06 2.8m-.03 1.8l-.05 2.4m2.19-5.8l.05 2.8m.04 1.8l.05 2.4m1.96-8.2l.19 2.8m.12 1.8l.16 2.4m1.81-5.8l.33 2.8m.22 1.8l.29 2.4");
+}

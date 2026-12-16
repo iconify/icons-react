@@ -1,0 +1,8 @@
+.pmgl2z32f {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-39px, 0.39px);
+  d: path("M1.54 16.94a3.7 3.7 0 1 0 7.4 0a3.7 3.7 0 1 0-7.4 0");
+}

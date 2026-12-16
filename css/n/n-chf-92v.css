@@ -1,0 +1,7 @@
+.n-chf-92v {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-37px, 0.37px);
+  d: path("m18.13 16.09l.29-5.8m-1.9 5.68c.11.15.21.29.31.43c.27.26 1.01.47 1.21 0c.03-.12.07-.24.1-.36");
+}

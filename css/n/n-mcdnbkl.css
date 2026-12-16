@@ -1,0 +1,8 @@
+.n-mcdnbkl {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-756px, 0.756px);
+  d: path("m3.82 20.72l7.2-7.2");
+}

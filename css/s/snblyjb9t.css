@@ -1,0 +1,7 @@
+.snblyjb9t {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.22;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M5.8 4.4h1.4A1.8 1.8 0 0 1 9 6.2v3A1.8 1.8 0 0 1 7.2 11H5.8A1.8 1.8 0 0 1 4 9.2v-3a1.8 1.8 0 0 1 1.8-1.8Z");
+}

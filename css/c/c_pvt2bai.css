@@ -1,0 +1,5 @@
+.c_pvt2bai {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-35, 0.35);
+  d: path("M2.12 8.4a10 10 0 0 0 20 0Zm.11.2a10 10 0 0 0 20 0Zm.12.2a10 10 0 0 0 20 0Z");
+}

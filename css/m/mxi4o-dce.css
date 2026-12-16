@@ -1,0 +1,6 @@
+.mxi4o-dce {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-55, 0.55);
+  fill-rule: evenodd;
+  d: path("M11.3 7.18c-.24.35-.23.35-.64.3c-.33-.23-.43-.56-.26-.93l.4-.19c.43.2.49.35.5.82");
+}

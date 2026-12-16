@@ -1,0 +1,8 @@
+.gffuctern {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.22;
+  stroke-width: var(--svg-stroke-width--0-714px, 0.714px);
+  d: path("M1.78 18.88c3 0 3.4-10 6.8-10c3 0 3 8 6 8h2.2a4.6 4.6 0 0 0 4.6-4.6a4.6 4.6 0 0 0-9.2 0a4.6 4.6 0 0 0 4.6 4.6h5.8");
+}

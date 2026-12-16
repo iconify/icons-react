@@ -1,0 +1,5 @@
+.r1nopebfx {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-32, 0.32);
+  d: path("M19.46 7.61c.35-.54.25-.24.3-.9l.43-.27c-.05.64-.2.8-.73 1.17");
+}

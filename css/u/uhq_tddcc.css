@@ -1,0 +1,8 @@
+.uhq_tddcc {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M19.8 7.5h2.8");
+}

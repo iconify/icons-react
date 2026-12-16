@@ -1,0 +1,7 @@
+.a4efdf3va {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M4.38 11.4h15.24a.98.98 0 0 1 .98.98v-.01a.98.98 0 0 1-.98.98H4.38a.98.98 0 0 1-.98-.98v.01a.98.98 0 0 1 .98-.98Z");
+}

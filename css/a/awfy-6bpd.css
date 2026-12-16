@@ -1,0 +1,7 @@
+.awfy-6bpd {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.15;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M5.4 7.4H18a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5.4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1Z");
+}

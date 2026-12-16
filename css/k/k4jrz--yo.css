@@ -1,0 +1,8 @@
+.k4jrz--yo {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M12 8V5m2.4 4l2.13-2.13M15.4 11.4h3m-4 2.4l2.13 2.13M12 14.8v3m-2.4-4l-2.13 2.13M8.6 11.4h-3m4-2.4L7.47 6.87");
+}

@@ -1,0 +1,8 @@
+.f5cikcc8k {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M4.2 3.5Q4.2 5 5.7 5Q4.2 5 4.2 6.5Q4.2 5 2.7 5q1.5 0 1.5-1.5");
+}

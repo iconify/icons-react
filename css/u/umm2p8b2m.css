@@ -1,0 +1,7 @@
+.umm2p8b2m {
+  stroke: var(--svg-color--3a3d48, #3a3d48);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("m16.2 16.2l3.4 3.4");
+}

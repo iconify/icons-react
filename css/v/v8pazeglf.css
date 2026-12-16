@@ -1,0 +1,8 @@
+.v8pazeglf {
+  stroke: var(--svg-color--8e1b18, #8e1b18);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m12.53 11.61l1.7-1.7");
+}

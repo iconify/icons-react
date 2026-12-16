@@ -1,0 +1,7 @@
+.rshx-r2wt {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--0-58px, 0.58px);
+  d: path("M4.65 11.39c.18-.92.05-.52.33-1.22m9.85-6.96l1.04.77");
+}

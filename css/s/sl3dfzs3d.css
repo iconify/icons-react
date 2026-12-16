@@ -1,0 +1,6 @@
+.sl3dfzs3d {
+  stroke: var(--svg-color--d99a4e, #d99a4e);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M12 4.4v5");
+}

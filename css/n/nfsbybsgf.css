@@ -1,0 +1,7 @@
+.nfsbybsgf {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-38px, 0.38px);
+  d: path("M8.8 4.6L4.6 8.8m6.07-3.52l-5.39 5.39m6.83-4.28l-5.72 5.72m6.83-4.28l-5.39 5.39M13.9 9.7l-4.2 4.2M8.36 4.54l5.6 5.6m-7.7-5.15l7.25 7.25M4.99 6.26l7.25 7.25m-7.7-5.15l5.6 5.6");
+}

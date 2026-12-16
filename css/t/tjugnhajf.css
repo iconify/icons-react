@@ -1,0 +1,7 @@
+.tjugnhajf {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("m3.43 11.31l-.12-.37m2.86-.58l.12.4m4.53 2.23l-.13-.43m3.89-.55l.13.46");
+}

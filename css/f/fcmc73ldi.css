@@ -1,0 +1,8 @@
+.fcmc73ldi {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M11.43 9.22C9.5 7.91 7.69 5.37 10.35 3.9c2.13-.28 3.25 1.02 2.52 2.49c-.35 1.16-.31 2.4-.26 2.85Z");
+}

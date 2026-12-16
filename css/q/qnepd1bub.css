@@ -1,0 +1,8 @@
+.qnepd1bub {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M5.4 18.85h4.4");
+}

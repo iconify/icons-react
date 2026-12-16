@@ -1,0 +1,7 @@
+.jukdbbcun {
+  stroke: var(--svg-color--f4c542, #f4c542);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("M2.95 16.24a9.05 9.05 0 0 1 18.1 0");
+}

@@ -1,0 +1,8 @@
+.w_vug34ed {
+  stroke: var(--svg-color--d6e0ea, #d6e0ea);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M7.5 10.5a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0");
+}

@@ -1,0 +1,7 @@
+.n29ti-bpr {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.57;
+  stroke-width: var(--svg-stroke-width--0-39px, 0.39px);
+  d: path("m12.67 15.36l-1.21-.03c-1.08-.12-1.96-.55-2.9-1.06");
+}

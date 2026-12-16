@@ -1,0 +1,8 @@
+.pybbdibho {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M9.26 8.14c.4-1.82 1.9-3.48 3.65-4.59");
+}

@@ -1,0 +1,7 @@
+.sssvdlbrt {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.27;
+  stroke-width: var(--svg-stroke-width--0-38px, 0.38px);
+  d: path("M7.81 3.52L7.77 3M6.8 8.48l.24.37m5.2.87l-.26-.4m-.9.29l-.28-.43m.43-6.01l.99 6.05");
+}

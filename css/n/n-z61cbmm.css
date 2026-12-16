@@ -1,0 +1,7 @@
+.n-z61cbmm {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M7 2.6h10a4.6 4.6 0 0 1 4.6 4.6v9a4.6 4.6 0 0 1-4.6 4.6H7a4.6 4.6 0 0 1-4.6-4.6v-9A4.6 4.6 0 0 1 7 2.6Z");
+}

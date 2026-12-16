@@ -1,0 +1,7 @@
+.olrabob2u {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--0-37px, 0.37px);
+  d: path("M14.09 10c-.2.51-.22.73-.67 1.1c-1.22 1.02-2.63-.02-3.31-1.08m3.99-1.13l-.03 1.16");
+}

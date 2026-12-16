@@ -1,0 +1,8 @@
+.xnero29rp {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.22;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M6.4 4.95h12.2q1.65 0 1.65 1.65v8.8");
+}

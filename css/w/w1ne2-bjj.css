@@ -1,0 +1,7 @@
+.w1ne2-bjj {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("M8.93 12.94c-.16.56-.14.67-.46 1.13c-.61.85-1.75.87-2.61.42c-.54-.28-.9-.68-1.29-1.14m4.4-1.09l-.05.72");
+}

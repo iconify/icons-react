@@ -1,0 +1,7 @@
+.e-yym20bo {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M3.4 1.8h17.2A1.4 1.4 0 0 1 22 3.2a1.4 1.4 0 0 1-1.4 1.4H3.4A1.4 1.4 0 0 1 2 3.2a1.4 1.4 0 0 1 1.4-1.4Z");
+}

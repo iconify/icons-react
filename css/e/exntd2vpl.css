@@ -1,0 +1,7 @@
+.exntd2vpl {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.57;
+  stroke-width: var(--svg-stroke-width--0-49px, 0.49px);
+  d: path("M5.7 5.54c.21-.35.36-.58.81-.54c6.91.66 4.77-.02 7.51.91");
+}

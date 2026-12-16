@@ -1,0 +1,7 @@
+.ntifc8n_y {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-74px, 1.74px);
+  d: path("m9.7 6.06l4.59 4.59m0-4.59L9.7 10.65");
+}

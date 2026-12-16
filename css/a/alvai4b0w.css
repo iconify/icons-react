@@ -1,0 +1,8 @@
+.alvai4b0w {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.65;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M3.4 12.6c.2-1.2 1-2.1 2.2-2.5");
+}

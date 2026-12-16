@@ -1,0 +1,7 @@
+.eu4d7530y {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-72px, 1.72px);
+  d: path("m12.45 13.23l1.81 1.81l2.72-3.62");
+}

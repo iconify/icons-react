@@ -1,0 +1,8 @@
+.i-izybcnf {
+  stroke: var(--svg-color--c98463, #c98463);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M9.2 10.4v2m3.25-2.4v2.4m3.15-1.8v1.8");
+}

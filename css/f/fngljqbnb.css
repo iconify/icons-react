@@ -1,0 +1,7 @@
+.fngljqbnb {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M2.9 18.9h9.2a.9.9 0 0 1 .9.9v.1a.9.9 0 0 1-.9.9H2.9a.9.9 0 0 1-.9-.9v-.1a.9.9 0 0 1 .9-.9Z");
+}

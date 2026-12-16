@@ -1,0 +1,5 @@
+.fnugytogu {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-29, 0.29);
+  d: path("m2.97 10.35l.23.39v.33l-.23-.39zm3.42 1.58l.52 1.06v.32l-.52-1.05zm.87-4.44v.32l.24.39v-.32zm7.62-.12v.32l.18.42v-.33z");
+}

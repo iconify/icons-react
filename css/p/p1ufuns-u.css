@@ -1,0 +1,8 @@
+.p1ufuns-u {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.22;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M15.8 16.7h3.8m-1.9-1.9v3.8");
+}

@@ -1,0 +1,7 @@
+.olhtv7bbf {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M3.5 2.4h17A1.5 1.5 0 0 1 22 3.9a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 3.9a1.5 1.5 0 0 1 1.5-1.5Z");
+}

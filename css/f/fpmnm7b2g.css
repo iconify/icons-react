@@ -1,0 +1,7 @@
+.fpmnm7b2g {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M18.01 16.07c-.18.46-.21.71-.54 1.06c-1.73 1.84-4.21.18-5.26-1.49m5.82-.85L18 16.11m-1.13-2.67c-.49-.52-.71-.87-1.33-1.14c-1.01-.43-2.39-.39-2.97.72c-.3.55-.23.62-.29 1.3");
+}

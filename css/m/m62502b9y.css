@@ -1,0 +1,8 @@
+.m62502b9y {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M7.3 7.2v4.2");
+}

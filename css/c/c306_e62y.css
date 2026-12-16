@@ -1,0 +1,8 @@
+.c306_e62y {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M6.6 13h.8m4-9h.8m4 6h.8");
+}

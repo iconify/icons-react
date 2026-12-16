@@ -1,0 +1,4 @@
+.spq64abib {
+  fill: var(--svg-color--f5cd47, #f5cd47);
+  d: path("M4.6 4.3h2.6a1 1 0 0 1 1 1a1 1 0 0 1-1 1H4.6a1 1 0 0 1-1-1a1 1 0 0 1 1-1");
+}

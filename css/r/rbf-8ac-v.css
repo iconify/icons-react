@@ -1,0 +1,8 @@
+.rbf-8ac-v {
+  stroke: var(--svg-color--9a3b1e, #9a3b1e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M7 8h1.5M7 8.9h1.5m1.35-2.7h1.5m-1.5.9h1.5m1.35-.3h1.5m-1.5.9h1.5M15.55 9h1.5m-1.5.9h1.5");
+}

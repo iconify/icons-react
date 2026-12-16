@@ -1,0 +1,7 @@
+.tc260-kzm {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.57;
+  stroke-width: var(--svg-stroke-width--0-37px, 0.37px);
+  d: path("M10.19 10.76c.4-.6.81-.96 1.47-1.25m.59-.13c1.71 0 3.46.17 5.04.86m-4.65 5l4.16 1.18");
+}

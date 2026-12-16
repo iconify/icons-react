@@ -1,0 +1,7 @@
+.flyt0radp {
+  stroke: var(--svg-color--5dbb63, #5dbb63);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m12.6 12l.7.5");
+}

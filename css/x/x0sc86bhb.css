@@ -1,0 +1,7 @@
+.x0sc86bhb {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M15.8 16.4h3.8m-1.9-1.9v3.8");
+}

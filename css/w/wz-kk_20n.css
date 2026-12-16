@@ -1,0 +1,8 @@
+.wz-kk_20n {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-416px, 0.416px);
+  d: path("M9.6 11.7H14");
+}

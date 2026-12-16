@@ -1,0 +1,8 @@
+.wp52v5mea {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M16.05 9v2.3m0 4.4v2.8q-.05 1.1-1.15 1.1h-2.3");
+}

@@ -1,0 +1,8 @@
+.jfr-1bc4u {
+  stroke: var(--svg-color--2e7d32, #2e7d32);
+  stroke-dasharray: 0.8 1.9;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--2-9px, 2.9px);
+  d: path("M4.2 17.4a7.4 2.5 0 0 1 14.8 0");
+}

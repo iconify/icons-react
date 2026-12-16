@@ -1,0 +1,7 @@
+.etc6b30_c {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-54px, 0.54px);
+  d: path("m19.05 16.07l.73-10.01M4.97 13.55c.34.47.71.86 1.28 1.03c3.48.99 6.96 1.97 10.43 2.95c.72.2 1.58.08 2.05-.56c.25-.36.22-.49.32-.95");
+}

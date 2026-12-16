@@ -1,0 +1,7 @@
+.mnw2-7bmi {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--0-57px, 0.57px);
+  d: path("m17.4 8.97l-.53-.39m-2.91-3.06l-.86-.6M8.23 5.97l-.34.76m-6.01.12l-.2.81m2.47 7.05l-.28.93");
+}

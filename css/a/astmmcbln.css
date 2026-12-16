@@ -1,0 +1,7 @@
+.astmmcbln {
+  stroke: var(--svg-color--5dbe6a, #5dbe6a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M6.9 11.4c-1-9 11.8-9 10.8 0");
+}

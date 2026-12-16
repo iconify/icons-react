@@ -1,0 +1,6 @@
+.e4fovebxu {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M11 8.6h4.8c.8 0 1.4.6 1.4 1.4s-.6 1.4-1.4 1.4H11Z");
+}

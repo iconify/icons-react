@@ -1,0 +1,7 @@
+.gwmyblbds {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.19;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M5.15 4.63L5.49 12m-.63.48l-.05.39");
+}

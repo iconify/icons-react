@@ -1,0 +1,8 @@
+.tbboag68o {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M22 20.4v-7L17 12l-5 1.4L7 12l-5 1.4v7L7 19l5 1.4l5-1.4Z");
+}

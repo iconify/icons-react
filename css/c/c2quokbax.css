@@ -1,0 +1,7 @@
+.c2quokbax {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M4.59 9.15L4.11 7.8m6.98 1.61l-.1-.29m3.55-6.01l-.19-.53M9.8 9.12l.42 1.24");
+}

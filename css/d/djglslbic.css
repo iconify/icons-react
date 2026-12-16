@@ -1,0 +1,5 @@
+.djglslbic {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-32, 0.32);
+  d: path("M7.68 11.82c.31.27.37.42.82.43H16v.34H8.5c-.45-.01-.51-.15-.82-.43z");
+}

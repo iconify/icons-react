@@ -1,0 +1,5 @@
+.fj_tn2cif {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-25, 0.25);
+  d: path("M13.6 2.5v3.9c0 .8.7 1.5 1.5 1.5H19Z");
+}

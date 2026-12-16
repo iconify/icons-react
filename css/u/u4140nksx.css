@@ -1,0 +1,7 @@
+.u4140nksx {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m17.7 10.63l-.22-.62m-4.25-5.9l-.14-.38m-10.24 9.3l.19.49");
+}

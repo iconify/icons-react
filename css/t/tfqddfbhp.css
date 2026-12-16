@@ -1,0 +1,8 @@
+.tfqddfbhp {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M2.7 12.25c4-.6 15.2-.6 19.2 0");
+}

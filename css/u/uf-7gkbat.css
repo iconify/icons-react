@@ -1,0 +1,8 @@
+.uf-7gkbat {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("m17.6 8.6l-.4-3.2l-1.8-1.8");
+}

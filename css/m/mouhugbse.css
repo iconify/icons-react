@@ -1,0 +1,7 @@
+.mouhugbse {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-27px, 1.27px);
+  d: path("M16.37 3.58v4.08m-2.04-2.04h4.08");
+}

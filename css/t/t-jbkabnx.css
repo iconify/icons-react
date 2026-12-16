@@ -1,0 +1,8 @@
+.t-jbkabnx {
+  stroke: var(--svg-color--c45a5a, #c45a5a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M5.61 15.61q-.89-1.7-2.51-2.72m3.44 2.33q.41-1.87-.17-3.69m1.34 4.04q1.43-1.28 2.03-3.1m-.04 5.51q1.68-.93 2.65-2.58m.27 4.36q.99-1.64 1.02-3.55m2.39 3.43q-.21-1.9-1.35-3.45m4.08.98q-1.38-1.33-3.25-1.78m4.39-2.93q-1.79-.69-3.68-.38");
+}

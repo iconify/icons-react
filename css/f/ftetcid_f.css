@@ -1,0 +1,6 @@
+.ftetcid_f {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-55, 0.55);
+  fill-rule: evenodd;
+  d: path("m15.04 7.97l-1.61-.23l.02-1.53L4.94 5.2l.08 1.34l-1.15-.17zm.33 10.43l-.14-6.06L3.94 9.98L4.12 15l.87.29l-.53-4.11l10.1 2.31l-.42 4.58z");
+}

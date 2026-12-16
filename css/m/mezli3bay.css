@@ -1,0 +1,5 @@
+.mezli3bay {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-11, 0.11);
+  d: path("M7.14 21.9a5.26.42 0 1 0 10.52 0a5.26.42 0 1 0-10.52 0");
+}

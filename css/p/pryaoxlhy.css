@@ -1,0 +1,7 @@
+.pryaoxlhy {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("m19.2 16.37l.74-10.22M4.82 13.8c.35.48.72.88 1.31 1.06c3.55 1 7.1 2.01 10.65 3.01c.74.2 1.62.08 2.09-.58c.26-.36.23-.5.33-.96");
+}

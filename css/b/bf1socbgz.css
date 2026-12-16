@@ -1,0 +1,5 @@
+.bf1socbgz {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-06, 0.06);
+  d: path("M6.4 22.1a5.2.75 0 1 0 10.4 0a5.2.75 0 1 0-10.4 0");
+}

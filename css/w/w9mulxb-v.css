@@ -1,0 +1,7 @@
+.w9mulxb-v {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.76;
+  stroke-width: var(--svg-stroke-width--0-53px, 0.53px);
+  d: path("M10 8.65c-.89.18-.47.04-1.25.4m3.12 9.75c1.11-.01.57.04 1.6-.15M7.82 6.1l1.31-.48");
+}

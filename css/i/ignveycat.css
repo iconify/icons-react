@@ -1,0 +1,5 @@
+.ignveycat {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-14, 0.14);
+  d: path("m16.85 2.84l-.8-.5l.8-.18l.77.47z");
+}

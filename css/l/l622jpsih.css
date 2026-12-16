@@ -1,0 +1,7 @@
+.l622jpsih {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M15.4 15.4h3.4a2 2 0 0 1 2 2a2 2 0 0 1-2 2h-3.4a2 2 0 0 1-2-2a2 2 0 0 1 2-2Z");
+}

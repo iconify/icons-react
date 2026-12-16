@@ -1,0 +1,6 @@
+.i88pp-bjy {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M9.1 3.4c0-.4.2-.6.5-.7");
+}

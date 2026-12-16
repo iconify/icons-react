@@ -1,0 +1,8 @@
+.ohdueyb2h {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M11.4 7.25h1c1.5 0 2.6.65 3.2 1.65");
+}

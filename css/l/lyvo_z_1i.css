@@ -1,0 +1,7 @@
+.lyvo_z_1i {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-54px, 0.54px);
+  d: path("m18.94 15.45l.64-8.94M3.41 13.15c.35.4.68.75 1.22.9c3.91 1.03 7.82 2.07 11.73 3.1c.96.25 2.05-.09 2.44-1.08c.05-.22.1-.44.15-.67");
+}

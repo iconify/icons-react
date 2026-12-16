@@ -1,0 +1,8 @@
+.si-shfo_k {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--4-4px, 4.4px);
+  d: path("M3.4 17.9c.4-4.8 5.2-5.2 7.2-1.8s6.8 3.8 7.6-1.4c.4-2.4.4-3.8.4-5.6");
+}

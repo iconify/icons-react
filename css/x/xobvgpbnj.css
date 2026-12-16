@@ -1,0 +1,7 @@
+.xobvgpbnj {
+  stroke: var(--svg-color--d6e0ea, #d6e0ea);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M4.8 10.5a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0-14.4 0");
+}

@@ -1,0 +1,7 @@
+.bsqb-pb3p {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M19.2 6.6a4.1 4.1 0 0 0-5.8-5Z");
+}

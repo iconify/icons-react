@@ -1,0 +1,8 @@
+.juo0occne {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--1-34px, 1.34px);
+  d: path("M16.97 13.88v4.33m-2.16-2.16h4.33");
+}

@@ -1,0 +1,7 @@
+.frd2k8_fk {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.19;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("m13.41 19.16l-.28-.33m-3.78-3.3l.05 1.9");
+}

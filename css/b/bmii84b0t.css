@@ -1,0 +1,7 @@
+.bmii84b0t {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M5.08 14.01L4.61 3.86m-.97.46c.23.25.08.14.5.28m-.09 8.86c.32.44.13.28.54.5l.63-.15");
+}

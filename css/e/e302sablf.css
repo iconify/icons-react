@@ -1,0 +1,7 @@
+.e302sablf {
+  fill: var(--svg-color--7ee05a, #7ee05a);
+  stroke: var(--svg-color--7ee05a, #7ee05a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-25px, 0.25px);
+  d: path("m6.3 12.3l4.5 1.3l1.2 6.8Z");
+}

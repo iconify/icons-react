@@ -1,13 +1,12 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
+import '../../css/r/rprqj6bei.css';
+import '../../css/g/gn0r0xsdd.css';
+import '../../css/c/c6o1b5b4q.css';
 import '../../css/p/p5_fqnb0s.css';
 import '../../css/s/stui2mbih.css';
-import '../../css/c/c6o1b5b4q.css';
-import '../../css/g/gn0r0xsdd.css';
-import '../../css/o/omk75bbrb.css';
-import '../../css/z/zpzok-beo.css';
-import '../../css/v/vka4p81-j.css';
+import '../../css/c/csiyn4bae.css';
 import '../../css/d/d9jrk6bhg.css';
 import '../../css/t/t_muvibok.css';
 import '../../css/r/ro2mohavc.css';
@@ -55,7 +54,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGnGF63brm" x1="0" x2="1" y1="0" y2="1"><stop offset="0" class="p5_fqnb0s"/><stop offset=".42" class="stui2mbih"/><stop offset=".62" class="c6o1b5b4q"/><stop offset="1" class="gn0r0xsdd"/></linearGradient></defs><path class="omk75bbrb wm-shadow"/><path class="wm-shadow zpzok-beo"/><path class="vka4p81-j wm-shadow"/><path class="d9jrk6bhg wm-k"/><path class="t_muvibok wm-k"/><path class="ro2mohavc wm-k"/><path class="cw3lq-bas wm-k"/><path class="sdtj8tbtj wm-k"/><path class="daa-82xir wm-k"/><path class="uz2qiqb7a wm-k"/><path fill="url(#SVGnGF63brm)" class="oozmqxj6d wm-k"/><path class="wm-shine wy5nz2bbz"/><path class="nv8jcwbmw wm-shine"/><path class="moed8kaks wm-shine"/><path class="vmpjx1b0i wm-shine"/><path class="gs3t-dd-u wm-k"/><path class="dixe77boj wm-k"/><path class="hv74jacsf wm-k"/><path class="lwtvc3bxz wm-k"/><path class="lf7yqqbaz wm-k"/><path class="iit2sibrm wm-a"/><path class="wm-a xfwftccwb"/><path class="s3zjsfaiq wm-a"/><path fill="url(#SVGnGF63brm)" class="s70novlzr wm-a"/><path class="c60zb9bsw wm-a"/><path class="fve1xkb7g wm-a"/><path class="wm-a zte2rumno"/><path class="rcl-dp-bd wm-a"/><path class="alfk-9boa wm-a"/><path class="pepg3gbqy wm-a"/><path class="fqric8b_l wm-a"/><path class="rgq_iubhu wm-a"/><path fill="url(#SVGnGF63brm)" class="h0gd6_bqh wm-a"/><path class="wm-a y5-pl_blj"/><path class="sl8n6jbkz wm-a"/><path class="pqoi9dtfs wm-a"/><path class="f1yfrdb9n wm-a"/><path class="b5b_121pb wm-a"/><path class="alu02mbqv wm-a"/><path class="nur6pzbgw wm-a"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVG3VhuHeuG" cx=".5" cy=".5" r=".5"><stop offset="0" class="rprqj6bei"/><stop offset=".45" class="gn0r0xsdd"/><stop offset="1" class="c6o1b5b4q"/></radialGradient><linearGradient id="SVGnGF63brm" x1="0" x2="1" y1="0" y2="1"><stop offset="0" class="p5_fqnb0s"/><stop offset=".42" class="stui2mbih"/><stop offset=".62" class="c6o1b5b4q"/><stop offset="1" class="gn0r0xsdd"/></linearGradient></defs><path fill="url(#SVG3VhuHeuG)" class="csiyn4bae wm-shadow"/><path class="d9jrk6bhg wm-k"/><path class="t_muvibok wm-k"/><path class="ro2mohavc wm-k"/><path class="cw3lq-bas wm-k"/><path class="sdtj8tbtj wm-k"/><path class="daa-82xir wm-k"/><path class="uz2qiqb7a wm-k"/><path fill="url(#SVGnGF63brm)" class="oozmqxj6d wm-k"/><path class="wm-shine wy5nz2bbz"/><path class="nv8jcwbmw wm-shine"/><path class="moed8kaks wm-shine"/><path class="vmpjx1b0i wm-shine"/><path class="gs3t-dd-u wm-k"/><path class="dixe77boj wm-k"/><path class="hv74jacsf wm-k"/><path class="lwtvc3bxz wm-k"/><path class="lf7yqqbaz wm-k"/><path class="iit2sibrm wm-a"/><path class="wm-a xfwftccwb"/><path class="s3zjsfaiq wm-a"/><path fill="url(#SVGnGF63brm)" class="s70novlzr wm-a"/><path class="c60zb9bsw wm-a"/><path class="fve1xkb7g wm-a"/><path class="wm-a zte2rumno"/><path class="rcl-dp-bd wm-a"/><path class="alfk-9boa wm-a"/><path class="pepg3gbqy wm-a"/><path class="fqric8b_l wm-a"/><path class="rgq_iubhu wm-a"/><path fill="url(#SVGnGF63brm)" class="h0gd6_bqh wm-a"/><path class="wm-a y5-pl_blj"/><path class="sl8n6jbkz wm-a"/><path class="pqoi9dtfs wm-a"/><path class="f1yfrdb9n wm-a"/><path class="b5b_121pb wm-a"/><path class="alu02mbqv wm-a"/><path class="nur6pzbgw wm-a"/></g>`,
 		"fallback": "withicons-soft3d:library",
 	});
 }

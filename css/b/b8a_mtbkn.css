@@ -1,0 +1,5 @@
+.b8a_mtbkn {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-19, 0.19);
+  d: path("M10.84 11.95v.78l.17.33v-.78zm2.78-1.43l.28.69v.78l-.28-.69zM2.74 9.63l.25.52v.78l-.25-.52zm2.84 8.6l.57 1.36v.77L5.58 19z");
+}

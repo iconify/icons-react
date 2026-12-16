@@ -1,0 +1,8 @@
+.u0_es6b-a {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--1-25px, 1.25px);
+  d: path("M19.35 20.3v-3.2m-1.5 1.45l1.5-1.5l1.5 1.5");
+}

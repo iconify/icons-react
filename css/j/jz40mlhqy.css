@@ -1,0 +1,7 @@
+.jz40mlhqy {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-32px, 1.32px);
+  d: path("M13.08 6.12h6.38m-2.97-2.97l2.97 2.97l-2.97 2.98");
+}

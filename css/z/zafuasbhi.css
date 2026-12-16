@@ -1,0 +1,7 @@
+.zafuasbhi {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("M8.67 6.24L5.84 2.68m1.32 6.46L4.09 5.16");
+}

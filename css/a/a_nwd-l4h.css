@@ -1,0 +1,7 @@
+.a_nwd-l4h {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-33px, 0.33px);
+  d: path("m6.68 15.71l-.2.21c-.31-.01-.42-.13-.63-.36m3.51-2.21l-.23.24c-.37.03-.48-.08-.74-.35m4.12-2.66l-.27.29c-.44.06-.57-.03-.88-.34");
+}

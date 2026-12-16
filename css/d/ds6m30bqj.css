@@ -1,0 +1,6 @@
+.ds6m30bqj {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M5.75 4a6.25.9 0 1 0 12.5 0a6.25.9 0 1 0-12.5 0Z");
+}

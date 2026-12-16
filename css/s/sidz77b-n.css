@@ -1,0 +1,8 @@
+.sidz77b-n {
+  stroke: var(--svg-color--ffd3b6, #ffd3b6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M2.6 13.1c2.4-.8 4.2-1 5.6-1m7.6 0c1.4 0 3.2.2 5.6 1");
+}

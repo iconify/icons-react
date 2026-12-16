@@ -1,0 +1,7 @@
+.ee-3osb2p {
+  stroke: var(--svg-color--c93b32, #c93b32);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M1.3 2.8q1.1 1.4 2.1 1.6q2.15 3.6 4.3 0Q9.85 8 12 4.4q2.15 3.6 4.3 0q2.15 3.6 4.3 0q1-.2 2.1-1.6");
+}

@@ -1,0 +1,5 @@
+.e5_dwib8v {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-18, 0.18);
+  d: path("M8.4 13.5h6.7a.8.8 0 0 1 .8.8v.8a.8.8 0 0 1-.8.8H8.4a.8.8 0 0 1-.8-.8v-.8a.8.8 0 0 1 .8-.8");
+}

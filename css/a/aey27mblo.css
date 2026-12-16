@@ -1,0 +1,8 @@
+.aey27mblo {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M5.6 11.4Q7 9.8 9.2 9.3");
+}

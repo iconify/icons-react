@@ -1,0 +1,8 @@
+.gkzk1vt3b {
+  stroke: var(--svg-color--f08a6a, #f08a6a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M4.6 10.6c1 1.8 1 4-.2 6m3-6.6c1 2 1 4.4-.2 6.6");
+}

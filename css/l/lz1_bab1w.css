@@ -1,0 +1,7 @@
+.lz1_bab1w {
+  stroke: var(--svg-color--d9442f, #d9442f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M18 10.67c1.8.73 4 1.93 4.2 5.73m-4-7.93C20.4 5.8 21.6 4 21 1.8");
+}

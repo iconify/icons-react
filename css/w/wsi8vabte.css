@@ -1,0 +1,7 @@
+.wsi8vabte {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-46px, 1.46px);
+  d: path("m16.04 13.73l3.77 3.78m0-3.78l-3.77 3.78");
+}

@@ -1,0 +1,7 @@
+.p1__1dbgk {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-72px, 1.72px);
+  d: path("M14.71 10.97v4.53m-2.26-2.27h4.53");
+}

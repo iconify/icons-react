@@ -1,0 +1,8 @@
+.fet0rfy4m {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.65;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M10.2 10q.6-.5 1.3-.1m1.8.5q.6-.5 1.3-.1");
+}

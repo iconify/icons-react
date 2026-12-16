@@ -1,0 +1,7 @@
+.giv362bug {
+  stroke: var(--svg-color--d7263d, #d7263d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("m12.8 6.2l3.6 4.4");
+}

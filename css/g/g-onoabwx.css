@@ -1,0 +1,8 @@
+.g-onoabwx {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M4.45 16v4.4M8.65 10v10.4m3.6-5.2v5.2m4.8-2.6v2.6m4.2-4.4v4.4");
+}

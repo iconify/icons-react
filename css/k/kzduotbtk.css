@@ -1,0 +1,7 @@
+.kzduotbtk {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M2.6 10.6h16.8c0 3.8-3.4 6.4-8.4 6.4s-8.4-2.6-8.4-6.4Z");
+}

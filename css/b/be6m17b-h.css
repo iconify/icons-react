@@ -1,0 +1,6 @@
+.be6m17b-h {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M3.4 13V6.4c0-2 1.6-3.2 3.6-3.2h10c2 0 3.6 1.2 3.6 3.2V13Z");
+}

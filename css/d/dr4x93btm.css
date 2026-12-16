@@ -1,0 +1,5 @@
+.dr4x93btm {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-22, 0.22);
+  d: path("m17.27 7.22l.28.65l.45-.26l-.26-.63z");
+}

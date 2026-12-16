@@ -1,0 +1,7 @@
+.o2pyerbss {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.19;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("m3.88 6.33l.05-1.46m-.19-1.24l5.18 6.58m8.07-4.4l-.4-.38M14.42 2.7l-.39-.37M9.74 7.4l-.03 1.07");
+}

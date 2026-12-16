@@ -1,0 +1,7 @@
+.c7-c-wbbb {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.18;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M3 15.4q0-.8.77-1l16.06-4.2q.77-.2.77.6V15q0 1-.97 1.25l-15.66 4.1Q3 20.6 3 19.6Z");
+}

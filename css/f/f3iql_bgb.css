@@ -1,0 +1,6 @@
+.f3iql_bgb {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M11 6.4V3.6");
+}

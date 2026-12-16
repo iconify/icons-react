@@ -1,0 +1,7 @@
+.m8ivcdnby {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("m9.6 6.12l.14-.37m.5-2.51l.15-.43m1.02-.82l.35.23");
+}

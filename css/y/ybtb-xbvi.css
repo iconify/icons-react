@@ -1,0 +1,7 @@
+.ybtb-xbvi {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-51px, 0.51px);
+  d: path("m17.16 16.17l-1.14-.3m-1.14-5.61L8.15 9.08m2.03-5.64l-4.75-.43m2.01 5.95l-2.92-.51m-.62 4.32l-.74-.19");
+}

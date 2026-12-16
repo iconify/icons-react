@@ -1,0 +1,7 @@
+.i2yekpbss {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M16.5 8.6a3 3 0 0 1 3 3v3.6a3 3 0 0 1-3 3a3 3 0 0 1-3-3v-3.6a3 3 0 0 1 3-3Z");
+}

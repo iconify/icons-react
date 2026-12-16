@@ -1,0 +1,4 @@
+.osasyhbmd {
+  fill: var(--svg-color--f2c230, #f2c230);
+  d: path("M7.75 9.8V11a4.9 1.65 0 0 0 9.8 0V9.8a4.9 1.65 0 0 1-9.8 0");
+}

@@ -1,0 +1,7 @@
+.ci_t50bvi {
+  stroke: var(--svg-color--3a3f4c, #3a3f4c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M2.35 12.4a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0-2.7 0");
+}

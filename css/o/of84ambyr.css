@@ -1,0 +1,7 @@
+.of84ambyr {
+  stroke: var(--svg-color--3f8ff0, #3f8ff0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-6px, 2.6px);
+  d: path("M3.2 8.6A11.4 11.4 0 0 1 14.6 20");
+}

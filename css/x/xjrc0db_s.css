@@ -1,0 +1,7 @@
+.xjrc0db_s {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-45px, 1.45px);
+  d: path("M17.93 13.15v4.68m-2.33-2.34h4.67");
+}

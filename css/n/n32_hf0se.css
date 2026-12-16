@@ -1,0 +1,7 @@
+.n32_hf0se {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.57;
+  stroke-width: var(--svg-stroke-width--0-61px, 0.61px);
+  d: path("m10.65 17.08l-.49.39m-.76.14c-.38-.07-.66-.18-.99-.38m9.91-14.71c-.47-.11-.62-.21-.98.16C4 16.45 6.36 10.62 3.9 16.78m5.94-3.08l-.55-.28");
+}

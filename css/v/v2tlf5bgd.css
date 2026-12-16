@@ -1,0 +1,8 @@
+.v2tlf5bgd {
+  stroke: var(--svg-color--8e887b, #8e887b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M8.2 3.9h11m.7 1.3V17");
+}

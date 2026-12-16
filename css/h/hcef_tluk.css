@@ -1,0 +1,5 @@
+.hcef_tluk {
+  fill: var(--svg-color--ffe48a, #ffe48a);
+  fill-opacity: var(--svg-fill-opacity--0-85, 0.85);
+  d: path("M13.9 9.6a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0-3.4 0");
+}

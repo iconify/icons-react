@@ -1,0 +1,6 @@
+.fa-rd6brt {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-55, 0.55);
+  fill-rule: evenodd;
+  d: path("m15.71 15.37l-2.09-.01l2.21-2.42c.25-.1.39-.12.66-.07c.32.15.46.32.55.66c-.02.81-.81 1.29-1.33 1.84");
+}

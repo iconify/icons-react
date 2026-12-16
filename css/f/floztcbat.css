@@ -1,0 +1,5 @@
+.floztcbat {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-32, 0.32);
+  d: path("m10.26 12.96l-2.05-1.73v.3l2.05 1.73zm1.74 0c-.12.14-2.33 4.12-3.73 2.71v.3c1.4 1.4 3.61-2.57 3.73-2.71z");
+}

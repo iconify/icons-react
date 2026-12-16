@@ -1,0 +1,8 @@
+.o05xwacez {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M12.3 2.8V10m0-.2c-.4 1.2-1.2 1.8-2.2 2.2m2.2-2.2c.4 1.2 1.2 1.8 2.2 2.2");
+}

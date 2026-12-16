@@ -1,0 +1,7 @@
+.iakltibra {
+  stroke: var(--svg-color--3e9b4f, #3e9b4f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M12 11.2c0 3.2-.2 6.4-.2 9.8");
+}

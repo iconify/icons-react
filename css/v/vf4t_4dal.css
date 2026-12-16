@@ -1,0 +1,7 @@
+.vf4t_4dal {
+  stroke: var(--svg-color--8a5a2b, #8a5a2b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M11.2 16.4H2.4m10.4 0h8.8");
+}

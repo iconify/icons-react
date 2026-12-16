@@ -1,0 +1,7 @@
+.hoqwv_mkc {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("m7.04 6.92l-.32-.2m-.43.23l-.06.38");
+}

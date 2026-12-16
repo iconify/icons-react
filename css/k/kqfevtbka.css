@@ -1,0 +1,7 @@
+.kqfevtbka {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  d: path("M3 13.3h18");
+}

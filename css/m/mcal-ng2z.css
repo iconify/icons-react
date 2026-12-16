@@ -1,0 +1,8 @@
+.mcal-ng2z {
+  stroke: var(--svg-color--18181a, #18181a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m20.2 15.8l2.4 1.8m-2.8-1.4l1.6 2.4");
+}

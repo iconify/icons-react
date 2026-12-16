@@ -1,0 +1,8 @@
+.r32hnacte {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--1-72px, 1.72px);
+  d: path("M14.84 11.24v4.53m-2.26-2.27h4.53");
+}

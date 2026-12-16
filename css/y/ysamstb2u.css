@@ -1,0 +1,7 @@
+.ysamstb2u {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("m6.66 13.24l9.2-9.2a1.5 1.5 0 0 1 2.12 0l1.98 1.98a1.5 1.5 0 0 1 0 2.12l-9.2 9.2a1.5 1.5 0 0 1-2.12 0l-1.98-1.98a1.5 1.5 0 0 1 0-2.12Z");
+}

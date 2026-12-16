@@ -1,0 +1,4 @@
+.pillshcyt {
+  fill: var(--svg-color--eef1f5, #eef1f5);
+  d: path("M11.08 8.58L9.9 7.08l1.02-.39l1.14 1.44zm-.76.71l.76-.71l.98-.45l-.74.69z");
+}

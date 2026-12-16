@@ -1,0 +1,8 @@
+.ezhy1ibdi {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.65;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M10.4 13.27c-.56 1.29-1.37 1.98-2.43 1.4");
+}

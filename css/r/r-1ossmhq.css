@@ -1,0 +1,7 @@
+.r-1ossmhq {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M8.15 4.2h.7a.7.7 0 0 1 .7.7v.2a.7.7 0 0 1-.7.7h-.7a.7.7 0 0 1-.7-.7v-.2a.7.7 0 0 1 .7-.7Z");
+}

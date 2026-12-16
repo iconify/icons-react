@@ -1,0 +1,8 @@
+.zj2ydlrct {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M5.1 10.4C5.7 8.3 7 6.6 8.8 5.8");
+}

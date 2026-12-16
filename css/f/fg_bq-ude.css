@@ -1,0 +1,5 @@
+.fg_bq-ude {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-28, 0.28);
+  d: path("m16.55 12.55l-1.14-.38l.77-.56l1.1.36z");
+}

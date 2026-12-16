@@ -1,0 +1,7 @@
+.du2n_b8lx {
+  stroke: var(--svg-color--d9303a, #d9303a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M2.4 11.8c4-.6 15.2-.6 19.2 0");
+}

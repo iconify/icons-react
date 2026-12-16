@@ -1,0 +1,8 @@
+.gm6y69byk {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M5 5.6v1.8");
+}

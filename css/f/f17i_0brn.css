@@ -1,0 +1,5 @@
+.f17i_0brn {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-32, 0.32);
+  d: path("M5.25 12.5h7c.61-.01.8-.39.99-.88c0 .62-.27 1.21-.99 1.22h-7z");
+}

@@ -1,0 +1,7 @@
+.dym8_qump {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.27;
+  stroke-width: var(--svg-stroke-width--0-59px, 0.59px);
+  d: path("m7.98 7.67l.06.52m-4.67 8.74l-.66-1.2m2.68-6.71l-.38-.68");
+}

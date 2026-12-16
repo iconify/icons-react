@@ -1,0 +1,7 @@
+.j3par-bji {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("m11.27 19.99l-.21-.56m7.07-1.63l.16.65");
+}

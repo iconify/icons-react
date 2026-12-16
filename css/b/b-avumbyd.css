@@ -1,0 +1,7 @@
+.b-avumbyd {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-49px, 0.49px);
+  d: path("M5.64 14.11c.87 1.17 1.71 2.12 2.93 2.94c2.2 1.5 5.35 1.66 7.41-.16c.52-.46.96-1.03 1.29-1.65c.49-.93.69-1.91.8-2.94");
+}

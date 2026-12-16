@@ -1,0 +1,8 @@
+.rtsvv7qng {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M2.6 20.6L8.8 9.2q.5-.9 1.3-.6l.9.5l1-.7l1 .7l.9-.5q.8-.3 1.3.6l6.2 11.4q.4.8-.5.8H3.1q-.9 0-.5-.8");
+}

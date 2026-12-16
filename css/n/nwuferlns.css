@@ -1,0 +1,7 @@
+.nwuferlns {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M5.75 4h12.5l-1.5 15.75a1.75 1.75 0 0 1-1.75 1.5H9a1.75 1.75 0 0 1-1.75-1.5Z");
+}

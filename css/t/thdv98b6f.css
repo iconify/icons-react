@@ -1,0 +1,8 @@
+.thdv98b6f {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.34;
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("M10.5 14.85c-.8-2.2-2.4-3-2.4-5.2c0-2.6 2.8-4 5.6-3.6");
+}

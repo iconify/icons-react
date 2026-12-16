@@ -1,0 +1,7 @@
+.l0_beab_v {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.57;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m19.22 6.14l-.48-.11m-.33.1l-8 4.73M3.45 4.31l-.31.02m.01-.01l-.18.28");
+}

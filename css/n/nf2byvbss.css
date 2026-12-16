@@ -1,0 +1,5 @@
+.nf2byvbss {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-42, 0.42);
+  d: path("m18.24 5.92l.68-.34l.23-.03l-.45.25zM3.25 4.11l.72-.15l.3-.02l-.72.16z");
+}

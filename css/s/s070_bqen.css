@@ -1,0 +1,5 @@
+.s070_bqen {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-11, 0.11);
+  d: path("M4.05 7.3v.77l.22.72v-.77zm9.44 11.65l.11.44v.77l-.11-.44z");
+}

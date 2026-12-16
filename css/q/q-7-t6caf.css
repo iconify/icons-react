@@ -1,0 +1,8 @@
+.q-7-t6caf {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5.4 9.3C6.2 7.4 7.8 6 9.8 5.5");
+}

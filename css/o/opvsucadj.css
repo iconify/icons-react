@@ -1,0 +1,5 @@
+.opvsucadj {
+  fill: var(--svg-color--c98a5a, #c98a5a);
+  fill-opacity: var(--svg-fill-opacity--0-7, 0.7);
+  d: path("M4.1 17.6c.2-2.4 1.4-4.8 2.9-6.3c.9-.9 2.4-.3 2.1 1c-.4 1.6-.7 3.3-.8 5.3Z");
+}

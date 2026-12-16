@@ -1,0 +1,7 @@
+.jbfmuehhr {
+  fill: var(--svg-color--b6f24a, #b6f24a);
+  stroke: var(--svg-color--b6f24a, #b6f24a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-25px, 0.25px);
+  d: path("m12 1.4l-1.2 12.2l-4.5-1.3Z");
+}

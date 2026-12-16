@@ -1,0 +1,7 @@
+.cw7mlaciu {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.27;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("m19.94 6.19l-.05-.84m-15.26 8.1l.21.39");
+}

@@ -1,0 +1,7 @@
+.yed0jdber {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M13.3 18.9a2.1 2.1 0 1 0 4.2 0a2.1 2.1 0 1 0-4.2 0Z");
+}

@@ -1,0 +1,8 @@
+.rv-u1bchl {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M5.38 20.92c2.5-4.02 5.8-7.77 8.63-10.63");
+}

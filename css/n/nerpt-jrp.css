@@ -1,0 +1,5 @@
+.nerpt-jrp {
+  fill: var(--svg-color--eef1f5, #eef1f5);
+  fill-rule: evenodd;
+  d: path("M10.83 9.29V6.2H7.74v3.09zm4.98 4.97v-2.18h-2.19v2.18z");
+}

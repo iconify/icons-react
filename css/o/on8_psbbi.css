@@ -1,0 +1,5 @@
+.on8_psbbi {
+  fill: var(--svg-color--f27ba5, #f27ba5);
+  fill-rule: evenodd;
+  d: path("m6.48 8.22l-.25-5.07l-.8-.07l-.76.42l.23 4c1 .75.46.54 1.58.72");
+}

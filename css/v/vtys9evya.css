@@ -1,0 +1,7 @@
+.vtys9evya {
+  stroke: var(--svg-color--8a94a3, #8a94a3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 17.6v2");
+}

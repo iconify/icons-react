@@ -1,0 +1,7 @@
+.w502vvypk {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M20.2 13.15H2.81l.08 1.11l.26.99l.43.87l.65.8l.84.63l.88.41l1.13.28l1.13.08l7.02-.02l1.21-.16l.96-.31l.63-.34l.57-.41l.48-.49l.41-.57l.31-.65l.23-.72l.12-.65Z");
+}

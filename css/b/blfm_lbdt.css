@@ -1,0 +1,7 @@
+.blfm_lbdt {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M17.38 17.85V2.57H15.5v15.28Z");
+}

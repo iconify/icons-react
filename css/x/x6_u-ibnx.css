@@ -1,0 +1,8 @@
+.x6_u-ibnx {
+  stroke: var(--svg-color--3e3a8c, #3e3a8c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.62;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M4.92 9.62h13.1m.53 4.7l-2.6.02l-.57.17l-.49.34l-.36.48l-.18.57l-.03 2.6");
+}

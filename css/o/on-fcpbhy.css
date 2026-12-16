@@ -1,0 +1,7 @@
+.on-fcpbhy {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m2.81 10.56l-.36-1.44l-.11-1.45l.11-1.31l.36-1.44l5.87 2.12v1.87Zm17.86-2.75l-.12-1.45l-.35-1.44l-5.88 2.12v1.87l5.88 1.65l.35-1.44Z");
+}

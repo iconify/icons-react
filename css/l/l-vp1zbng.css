@@ -1,0 +1,7 @@
+.l-vp1zbng {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M18.74 10.43V4.22l-.09-.26l-.23-.15l-.14-.02l-.25.11l-.09.11l-.05.21v6.21l.22-.05Z");
+}

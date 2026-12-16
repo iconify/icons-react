@@ -1,0 +1,7 @@
+.l8garlplr {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M17.61 7.36L17 7.27l-.37.02l-.7-2.5l-2.23-1.51l-.16-.21l-.07-.26l.07-.27l.16-.21l.25-.12l.4.05l2.59 1.85l.99 3.36Zm3.42-4.92V2.2l-.12-.25l-.34-.21l-.4.05l-.29.28l-.49 2.64l-1.4 2.78l.52.28l.49.44l1.54-3.08Z");
+}

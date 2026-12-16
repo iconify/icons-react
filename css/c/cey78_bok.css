@@ -1,0 +1,8 @@
+.cey78_bok {
+  stroke: var(--svg-color--3e3a8c, #3e3a8c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.62;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m6.05 17.99l.05.27l.14.23l.22.17l.27.07l.28-.02l.24-.12l.11-.1l.14-.23l.05-.27l-.05-.28l-.14-.23l-.22-.17l-.27-.07l-.28.02l-.24.13l-.19.2l-.1.26Zm9.4 0l.05.27l.14.23l.22.17l.27.07l.28-.02l.24-.12l.19-.21l.1-.26l.01-.13l-.05-.28l-.14-.23l-.22-.17l-.27-.07l-.28.02l-.24.13l-.19.2l-.1.26Z");
+}

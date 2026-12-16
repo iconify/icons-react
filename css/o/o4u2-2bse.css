@@ -1,0 +1,8 @@
+.o4u2-2bse {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M19.02 20.99v-3.1h-3.76v3.1l.08.3l.3.08l3.13-.01l.17-.07Z");
+}

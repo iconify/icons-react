@@ -1,0 +1,7 @@
+.iop40kbgc {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M11.13 16a.88.88 0 0 1 .87.88v1.25a.88.88 0 0 1-.87.87a.88.88 0 0 1-.88-.87v-1.25a.88.88 0 0 1 .88-.88Z");
+}

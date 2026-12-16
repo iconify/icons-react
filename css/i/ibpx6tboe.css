@@ -1,0 +1,7 @@
+.ibpx6tboe {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m14.57 4.07l-1.42-2.44V4.1Zm.85 0l1.01-2.44l.38 2.44Z");
+}

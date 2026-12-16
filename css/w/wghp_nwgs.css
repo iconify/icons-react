@@ -1,0 +1,7 @@
+.wghp_nwgs {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M10.09 9.15V5.39H6.1v3.76Zm1.65-1.12V4.45l-.04-.27l-.19-.35l-.32-.23l-.39-.09H4.92l-.26.04l-.36.19l-.23.32l-.09.39v7.05l.51-.34l.84-.4l.92-.23l.94-.06l.94.12l.9.29l.82.45l.5.39l.68.72h.23l.16-4.4Z");
+}

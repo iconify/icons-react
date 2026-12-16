@@ -1,0 +1,7 @@
+.fy-smqpku {
+  stroke: var(--svg-color--3e3a8c, #3e3a8c);
+  stroke-linecap: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M11.5 7.18V3.79m3.06 4.65l2.39-2.39m-1.13 5.45h3.39m-4.65 3.06l2.39 2.39m-5.45-1.13v3.39m-3.06-4.65l-2.39 2.39m1.13-5.45H3.79m4.65-3.06L6.05 6.05");
+}

@@ -1,0 +1,7 @@
+.vt27fh-ma {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m17.42 7.04l-.01-3.67l-.1-.26l-.19-.2l-.38-.15l-.28.03l-.35.21l-.18.37v3.8l.1.26l.19.21l.24.12l.28.02l.27-.07l.22-.17l.14-.23Z");
+}

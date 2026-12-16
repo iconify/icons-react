@@ -1,0 +1,8 @@
+.xfo_wobuh {
+  stroke: var(--svg-color--3e3a8c, #3e3a8c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.62;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m9.62 8.92l.04-1.1l.13-.38l.2-.34l.34-.36l.34-.21l.47-.16l.4-.04l.49.08l.37.15l.4.3l.26.3l.19.35l.1.39l.03 1.1m-3.29 8.14h2.8");
+}

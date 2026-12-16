@@ -1,0 +1,8 @@
+.gr55fubbu {
+  stroke: var(--svg-color--3e3a8c, #3e3a8c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.62;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M7.27 10.09h8.4m-7.46 0v4.7l.03.3l.19.46l.34.36l.35.2l.49.09l3.9-.01l.29-.06l.28-.11l.38-.32l.21-.34l.11-.48l.01-4.7m-4.7 2.97h2.8");
+}

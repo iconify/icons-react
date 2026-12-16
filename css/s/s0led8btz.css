@@ -1,0 +1,7 @@
+.s0led8btz {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M7.04 19.26v-3.29H4.92v3.29l.12.39l.19.19l.26.11h.98l.25-.11l.2-.19Zm7.28 0v-3.29h-2.11v3.29l.11.39l.2.19l.25.11h.98l.26-.11l.19-.19Z");
+}

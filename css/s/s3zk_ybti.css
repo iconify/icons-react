@@ -1,0 +1,8 @@
+.s3zk_ybti {
+  stroke: var(--svg-color--3e3a8c, #3e3a8c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.62;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M4.45 18.55v-2.8m4.7 2.8v-6.5m4.7 6.5V8.25");
+}

@@ -1,0 +1,8 @@
+.rq5c-gbyp {
+  stroke: var(--svg-color--3e3a8c, #3e3a8c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m6.8 12.91l.29.85l.46.9l.59.81l.43.47l.48.43l.86.61l.84.45l.93.37l1 .28");
+}

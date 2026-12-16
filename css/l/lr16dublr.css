@@ -1,0 +1,8 @@
+.lr16dublr {
+  fill: var(--svg-color--f2679e, #f2679e);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.12;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m6.4 13.2l-.4.05l-.31.15l-.29.3l-.17.4l-.01.4l.1.3l.21.3l.37.25l.4.09l3-.01l.54-.23l.2-.2l.16-.3l.07-.4l-.08-.4l-.28-.4l-.31-.21l-.4-.09z");
+}

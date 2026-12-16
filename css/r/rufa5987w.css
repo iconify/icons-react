@@ -1,0 +1,7 @@
+.rufa5987w {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m6.89 15.73l.47-2.58h8.28l.47 2.58Z");
+}

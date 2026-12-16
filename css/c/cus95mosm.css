@@ -1,0 +1,7 @@
+.cus95mosm {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m3.38 11.61l-.35.21l-1.71 2.94l-.05.4l.12.25l.34.21H2l.34-.21l1.03-1.76Z");
+}

@@ -1,0 +1,8 @@
+.eygcanawz {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m10.55 8.1l-.07-1.99l-.33-.47l-.66-.49l-.82-.22l-.86.09l-.73.39l-.35.35l-.26.42l-.17.48l-.06.69l.16.67l.37.62l1.71-.32l2.03-.14Z");
+}

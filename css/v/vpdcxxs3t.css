@@ -1,0 +1,8 @@
+.vpdcxxs3t {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m12.91 20.43l-.23.25l-.29.19l-.7.19l-.5-.02l-.36-.08l-.32-.15l-.28-.21l-5.87-9.19l1.51.55l1.76.43l1.87.25l1.87.08l2.13-.08l1.74-.22L17 12l1.64-.59Z");
+}

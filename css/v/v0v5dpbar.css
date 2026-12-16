@@ -1,0 +1,5 @@
+.v0v5dpbar {
+  fill: var(--svg-color--3e3a8c, #3e3a8c);
+  fill-opacity: var(--svg-fill-opacity--0-55, 0.55);
+  d: path("m6.99 16.67l-.05.25l-.15.21l-.21.15l-.25.05l-.25-.05l-.21-.15l-.15-.21l-.05-.25l.05-.25l.15-.21l.21-.15l.25-.05l.25.05l.21.15l.15.21Z");
+}

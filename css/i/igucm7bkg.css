@@ -1,0 +1,7 @@
+.igucm7bkg {
+  stroke: var(--svg-color--3e3a8c, #3e3a8c);
+  stroke-linecap: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m18.5 14.5l-1.75-.25m2 1l-1.75.5");
+}

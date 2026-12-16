@@ -1,0 +1,8 @@
+.tv6bulbmz {
+  stroke: var(--svg-color--3e3a8c, #3e3a8c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.62;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M11.5 3.04v16.9m0-10.32h8.4m-4.17 0v10.3m-12.69-5.6h8.4");
+}

@@ -1,0 +1,8 @@
+.dc373cctd {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M7.74 5.11v-3.1l-.08-.3l-.3-.08h-3l-.3.08l-.08.3v3.1Z");
+}

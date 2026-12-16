@@ -1,0 +1,8 @@
+.swopyybja {
+  stroke: var(--svg-color--3e3a8c, #3e3a8c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.62;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M6.33 14.79h4.7l.49-.07l.55-.24l.44-.41l.29-.52l.11-.59");
+}

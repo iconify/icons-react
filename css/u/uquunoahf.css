@@ -1,0 +1,8 @@
+.uquunoahf {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M8.49 9.06V5.11H3.23l.01 4.24l.12.49l.31.43l.39.2l.52.09h2.41l.55-.06l.42-.17l.3-.3l.18-.42Z");
+}

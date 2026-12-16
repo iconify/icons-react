@@ -1,0 +1,8 @@
+.kf45xbcow {
+  stroke: var(--svg-color--3e3a8c, #3e3a8c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.62;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M11.03 7.81L9.85 4.54m3.63 2.98l.98-2.69m1.24 4.18l1.97-1.13");
+}

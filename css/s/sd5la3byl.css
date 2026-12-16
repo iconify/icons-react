@@ -1,0 +1,7 @@
+.sd5la3byl {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m4.45 4.36l3.48 3.47");
+}

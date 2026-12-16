@@ -1,0 +1,8 @@
+.lc7in4npz {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m21.43 20.52l-.24.5l-.44.33l-.54.11l-.41-.08l-.42-.27l-2.47-2.47l1-.73l.73-1l2.55 2.56l.2.36Z");
+}

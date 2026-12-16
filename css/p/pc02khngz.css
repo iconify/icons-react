@@ -1,0 +1,7 @@
+.pc02khngz {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M9.32 9.39V2.34l-.06-.27l-.17-.22l-.24-.13l-.27-.01l-.36.19l-.17.37v7.18l.18.38h.89l.14-.18Z");
+}

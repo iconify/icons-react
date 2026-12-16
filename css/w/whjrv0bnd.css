@@ -1,0 +1,7 @@
+.whjrv0bnd {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M11.31 7.55c1.69.94 3.01.38 5.08 1.51m-4.51 4.88c1.88-.94 3.38.19 5.45-.94");
+}

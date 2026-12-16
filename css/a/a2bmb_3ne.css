@@ -1,0 +1,7 @@
+.a2bmb_3ne {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m6.99 3.02l.94-.24l.47-.08l.47-.06l.47-.02l.47.01l.47.04l.47.07l.47.11l.47.12");
+}

@@ -1,0 +1,7 @@
+.kcinelbyq {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m16.76 3.51l-.15.53l-.24.34l-.32.27l-.51.2l-7.8.02l-.54-.1l-.47-.29l-.34-.44l-.1-.26l-.05-.41l.05-.41l.25-.5l.41-.37l.51-.2l7.8-.02l.41.05l.26.1l.44.34l.17.22l.17.38Z");
+}

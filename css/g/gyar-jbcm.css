@@ -1,0 +1,7 @@
+.gyar-jbcm {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m7.83 17.42l-.24.39l-.45.33l-.54.13l-.28-.02l-.4-.14l-.42-.36l-.21-.36l-.07-.28v-.41l.08-.31l3.6-8.76l.46.54l.52.39l.59.28l.81.16Z");
+}

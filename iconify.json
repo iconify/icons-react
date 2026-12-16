@@ -2,7 +2,7 @@
 	"prefix": "withicons-anime",
 	"info": {
 		"name": "with icons Anime",
-		"total": 1000,
+		"total": 1200,
 		"author": {
 			"name": "Evergrow",
 			"url": "https://github.com/withevergrow/withicons"
@@ -27,5 +27,5 @@
 		],
 		"palette": true
 	},
-	"lastModified": 1793189111
+	"lastModified": 1797406934
 }

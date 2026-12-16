@@ -1,24 +1,26 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/p/pyo1febmp.css';
-import '../../css/p/pearss5sq.css';
-import '../../css/y/yernarblx.css';
-import '../../css/t/t08rovw5b.css';
-import '../../css/x/xhjs0obfj.css';
-import '../../css/c/cjme0obly.css';
-import '../../css/q/q-gif5f_t.css';
-import '../../css/k/khl80he6f.css';
-import '../../css/f/fvhd0b6jd.css';
-import '../../css/t/tm67pobur.css';
-import '../../css/f/fvz-xfbot.css';
-import '../../css/t/tv3mnc03d.css';
-import '../../css/a/ae4jl-bwo.css';
-import '../../css/k/krh6ti8ca.css';
-import '../../css/j/jog1zrb8r.css';
-import '../../css/u/uqpyvhbsb.css';
-import '../../css/v/vs6s0e-zh.css';
-import '../../css/m/m0yl1ccoc.css';
+import '../../css/n/ny9iybcvr.css';
+import '../../css/c/cbc_mnbcz.css';
+import '../../css/s/sioi9_cwf.css';
+import '../../css/w/wdrk-2ofs.css';
+import '../../css/m/m619jtcjo.css';
+import '../../css/p/pqykq7bda.css';
+import '../../css/a/auff-7tmz.css';
+import '../../css/g/gg4gnbbvc.css';
+import '../../css/p/pzt-qcikb.css';
+import '../../css/e/ekuhiac0q.css';
+import '../../css/w/wd4hn24-c.css';
+import '../../css/e/ed5yfgb5g.css';
+import '../../css/j/jlcxxacxj.css';
+import '../../css/d/dowas6b1b.css';
+import '../../css/b/bzc9bhbxm.css';
+import '../../css/h/hph42ubpx.css';
+import '../../css/o/okk-tjqvw.css';
+import '../../css/r/r0ekfwu8z.css';
+import '../../css/q/qv7vnmbsg.css';
+import '../../css/m/m3i5kxbyy.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -29,7 +31,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="pyo1febmp wm-k"/><path class="pearss5sq wm-k"/><path class="wm-k yernarblx"/><path class="t08rovw5b wm-shine"/><path class="wm-a xhjs0obfj"/><path class="cjme0obly wm-a"/><path class="q-gif5f_t wm-a"/><path class="khl80he6f wm-a"/><path class="fvhd0b6jd wm-a"/><path class="tm67pobur wm-a"/><path class="fvz-xfbot wm-a"/><path class="tv3mnc03d wm-a"/><path class="ae4jl-bwo wm-a"/><path class="krh6ti8ca wm-k"/><path class="jog1zrb8r wm-k"/><path class="uqpyvhbsb wm-k"/><path class="vs6s0e-zh wm-k"/><path class="m0yl1ccoc wm-a"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="ny9iybcvr wm-k"/><path class="cbc_mnbcz wm-k"/><path class="sioi9_cwf wm-k"/><path class="wdrk-2ofs wm-k"/><path class="m619jtcjo wm-k"/><path class="pqykq7bda wm-k"/><path class="auff-7tmz wm-shine"/><path class="gg4gnbbvc wm-k"/><path class="pzt-qcikb wm-k"/><path class="ekuhiac0q wm-k"/><path class="wd4hn24-c wm-k"/><path class="ed5yfgb5g wm-k"/><path class="jlcxxacxj wm-k"/><path class="dowas6b1b wm-a"/><path class="bzc9bhbxm wm-a"/><path class="hph42ubpx wm-a"/><path class="okk-tjqvw wm-a"/><path class="r0ekfwu8z wm-a"/><path class="qv7vnmbsg wm-a"/><path class="m3i5kxbyy wm-shine"/></g>`,
 		"fallback": "withicons-anime:dhak",
 	});
 }

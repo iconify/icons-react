@@ -1,0 +1,5 @@
+.ppriscb-a {
+  fill: var(--svg-color--ff5d78, #ff5d78);
+  fill-opacity: var(--svg-fill-opacity--0-42, 0.42);
+  d: path("m15.8 15.6l-.1.1l-.04 2.6l-.23.5l-.43.38l-.4.14l-.4.03H8.6l-.6-.1l-.04.05l.03.2l.16.4l.25.3l.2.15l.3.14l.4.06h5.8l.4-.05l.3-.12l.3-.22l.2-.26l.14-.3l.06-.4v-3.6z");
+}

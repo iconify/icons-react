@@ -1,0 +1,4 @@
+.hk_dcdc_z {
+  fill: var(--svg-color--fff, #fff);
+  d: path("m3.8 6.65l-.12.15l.02.18l.1.11l.2.02l.13-.11l.03-.2L4 6.63z");
+}

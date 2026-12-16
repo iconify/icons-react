@@ -1,14 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/k/ksvp83bbe.css';
-import '../../css/e/enwh9ccup.css';
-import '../../css/n/nfl27rnaj.css';
-import '../../css/z/zi-vuibgq.css';
-import '../../css/g/g1o0-0bfl.css';
-import '../../css/o/ot97eesel.css';
-import '../../css/l/l2xy7mksm.css';
-import '../../css/f/f9z9tgbch.css';
+import '../../css/d/d7wtf_bxl.css';
+import '../../css/g/gznybob9a.css';
+import '../../css/q/q_i0v7buq.css';
+import '../../css/q/qe6b2c90a.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -19,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="ksvp83bbe wm-k"/><path class="enwh9ccup wm-k"/><path class="nfl27rnaj wm-k"/><path class="wm-shine zi-vuibgq"/><path class="g1o0-0bfl wm-a"/><path class="ot97eesel wm-a"/><path class="l2xy7mksm wm-a"/><path class="f9z9tgbch wm-k"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="d7wtf_bxl wm-k"/><path class="gznybob9a wm-k"/><path class="q_i0v7buq wm-k"/><path class="qe6b2c90a wm-a"/></g>`,
 		"fallback": "withicons-anime:mehndi-hand",
 	});
 }

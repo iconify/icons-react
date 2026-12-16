@@ -1,0 +1,5 @@
+.e-teabceg {
+  fill: var(--svg-color--ff5d78, #ff5d78);
+  fill-opacity: var(--svg-fill-opacity--0-42, 0.42);
+  d: path("m14.8 9.57l-.07.03l-.02.1l-.01 2.5l-.14.4l-.26.26l-2.6 1.5l-.3.12l-.3.02l-.3-.09l-2.3-1.32v.92l3.5 2.04l3.4-1.96l.11-.09v-4z");
+}

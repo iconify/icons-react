@@ -1,24 +1,17 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/b/b940cqq3r.css';
-import '../../css/a/a5lltibeq.css';
-import '../../css/t/ttogr1bdc.css';
-import '../../css/u/uhxxesbfq.css';
-import '../../css/c/cg-_wgbsk.css';
-import '../../css/t/tindjtbem.css';
-import '../../css/w/w0nrgbc3a.css';
-import '../../css/b/bdrzctitp.css';
-import '../../css/a/a-cfp8a8n.css';
-import '../../css/a/an7sgx3gt.css';
-import '../../css/e/edkwa7bzo.css';
-import '../../css/u/ubztzxoet.css';
-import '../../css/u/uwlnlze9i.css';
-import '../../css/f/fdw2t60nk.css';
-import '../../css/d/d8w5a8bed.css';
-import '../../css/e/ej-mu7zbp.css';
-import '../../css/q/q_qxusr5o.css';
-import '../../css/p/p4_amccbc.css';
+import '../../css/e/eq8dpqb7w.css';
+import '../../css/i/inp-3h4gl.css';
+import '../../css/w/w35izccio.css';
+import '../../css/j/jtpn_h47v.css';
+import '../../css/v/v9kb8v1il.css';
+import '../../css/f/fmfa5myix.css';
+import '../../css/n/n9pqrsl8f.css';
+import '../../css/p/psdz0gbnl.css';
+import '../../css/e/elkbue58d.css';
+import '../../css/n/n2dd924bk.css';
+import '../../css/e/emp-bm57o.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -29,7 +22,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="b940cqq3r wm-k"/><path class="a5lltibeq wm-k"/><path class="ttogr1bdc wm-k"/><path class="uhxxesbfq wm-k"/><path class="cg-_wgbsk wm-shine"/><path class="tindjtbem wm-a"/><path class="w0nrgbc3a wm-a"/><path class="bdrzctitp wm-a"/><path class="a-cfp8a8n wm-a"/><path class="an7sgx3gt wm-a"/><path class="edkwa7bzo wm-a"/><path class="ubztzxoet wm-a"/><path class="uwlnlze9i wm-a"/><path class="fdw2t60nk wm-a"/><path class="d8w5a8bed wm-a"/><path class="ej-mu7zbp wm-a"/><path class="q_qxusr5o wm-a"/><path class="p4_amccbc wm-a"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="eq8dpqb7w wm-k"/><path class="inp-3h4gl wm-k"/><path class="w35izccio wm-k"/><path class="jtpn_h47v wm-k"/><path class="v9kb8v1il wm-k"/><path class="fmfa5myix wm-k"/><path class="n9pqrsl8f wm-k"/><path class="psdz0gbnl wm-k"/><path class="elkbue58d wm-k"/><path class="n2dd924bk wm-shine"/><path class="emp-bm57o wm-deco"/></g>`,
 		"fallback": "withicons-anime:citrus",
 	});
 }

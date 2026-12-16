@@ -1,0 +1,7 @@
+.pk42roebd {
+  fill: var(--svg-color--eaf6ff, #eaf6ff);
+  stroke: var(--svg-color--eaf6ff, #eaf6ff);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M8.81 9.21c.44-.97 1.67-1.32 2.37-.97c-.35.97-1.58 1.41-2.37.97Zm1.58 1.06c.18-.88 1.06-1.41 1.85-1.23c-.09.88-1.06 1.49-1.85 1.23Z");
+}

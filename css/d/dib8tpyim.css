@@ -1,0 +1,6 @@
+.dib8tpyim {
+  stroke: var(--svg-color--b9e6ff, #b9e6ff);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M6.4 6.6C8.2 4.4 10 4 12 4");
+}

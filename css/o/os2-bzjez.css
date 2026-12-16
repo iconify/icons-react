@@ -1,0 +1,6 @@
+.os2-bzjez {
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-22px, 0.22px);
+  d: path("M12.4 11.9c-.72.14-4.09 1.27-4.48 1.65c-.77.75-.08 2.12.98 1.93c.55-.1 3.99-1.25 4.34-1.61c.77-.79.11-2.15-.84-1.97z");
+}

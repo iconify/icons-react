@@ -1,0 +1,6 @@
+.c_do8-pdv {
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-28px, 0.28px);
+  d: path("M9.18 5C1.85 6.04.11 15.91 6.78 19.42c.82.44 1.76.71 2.7.8c1.01.1 2.02.01 3-.29a7.5 7.5 0 0 0 2.62-1.4C21.08 13.65 16.8 3.92 9.18 5z");
+}

@@ -1,0 +1,6 @@
+.ncyot0brp {
+  stroke: var(--svg-color--b9e6ff, #b9e6ff);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M7.6 3.4V5m7.8-1.6V5");
+}

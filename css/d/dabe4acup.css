@@ -1,0 +1,6 @@
+.dabe4acup {
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-22px, 0.22px);
+  d: path("m3.62 14.58l.02 3.3l.18.42c.43.6 1.36.69 1.83.08l.2-.38l.05-9.57l-.03-3.3c0-.95-1.48-1.2-2-.5l-.2.37z");
+}

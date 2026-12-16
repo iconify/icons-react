@@ -1,0 +1,6 @@
+.twzgr_bls {
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-24px, 0.24px);
+  d: path("M7.6 19.73a.8.5 5 1 0 1.6.14a.8.5 5 1 0-1.6-.14Z");
+}

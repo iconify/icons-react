@@ -1,0 +1,6 @@
+.ez_mvrblf {
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-22px, 0.22px);
+  d: path("M14.6 9.4c1.8 1.6 1.6 5.2-1.2 8.2s-7 4-9.2 2s-1.4-6.2 1.6-9s7-2.8 8.8-1.2Z");
+}

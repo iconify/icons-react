@@ -1,0 +1,6 @@
+.fxnut-biu {
+  stroke: var(--svg-color--a77bff, #a77bff);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M12 19.75c1 1-1 1.75.25 3.25");
+}

@@ -1,0 +1,6 @@
+.t9kokqucd {
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-24px, 0.24px);
+  d: path("M17.31 10.64a2.6 1.35-20 1 0 4.88-1.78a2.6 1.35-20 1 0-4.88 1.78Z");
+}

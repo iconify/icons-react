@@ -1,0 +1,6 @@
+.o51fh_bcr {
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-22px, 0.22px);
+  d: path("m10.75 2.3l-.08 4.65l-.01 8.98l.02 4.57c.01.53.65.94 1.12.94c.41 0 1.09-.35 1.1-.84l.04-4.57V7.05l-.04-4.62c-.01-.82-1.47-1.2-2-.41z");
+}

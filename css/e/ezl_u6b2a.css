@@ -1,0 +1,7 @@
+.ezl_u6b2a {
+  stroke: var(--svg-color--1c3f9e, #1c3f9e);
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M5.6 10.2H13M5.6 13H11");
+}

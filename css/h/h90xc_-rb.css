@@ -1,0 +1,8 @@
+.h90xc_-rb {
+  fill: var(--svg-color--ff5f8f, #ff5f8f);
+  fill-opacity: var(--svg-fill-opacity--0-75, 0.75);
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-22px, 0.22px);
+  d: path("m18.32 15.62l-.33.03l-.53.96l-.33.25l-1.06.18l-.1.29l.81.91c.22.24-.08 1.43-.08 1.77c.31-.17 1.35-.85 1.68-.69l1.34.66l-.18-1.08c-.2-1.21 0 .01.03-.65c.3-.39.67-.74 1.02-1.11c-.42-.13-1.41-.08-1.67-.51z");
+}

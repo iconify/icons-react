@@ -1,0 +1,7 @@
+.ut1o94bkq {
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-24px, 0.24px);
+  d: path("m12 1.5l6 12.1l-6 8.9l-6-8.9Z");
+}

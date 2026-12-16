@@ -1,0 +1,8 @@
+.w4hgr9bil {
+  stroke: var(--svg-color--1c3f9e, #1c3f9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M15.25 12.1v2.1m2-2.1v2.1");
+}

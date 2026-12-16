@@ -1,0 +1,8 @@
+.i775_kxry {
+  fill: var(--svg-color--ff5f8f, #ff5f8f);
+  fill-opacity: var(--svg-fill-opacity--0-75, 0.75);
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-22px, 0.22px);
+  d: path("m14.79 8.14l-3.17 3.15l-1.43.56l-1.31-1.26c-.59-.56-1.82.12-1.66 1.11l.19.45l.66.69l1.24 1.24c.45.44 1.36 1.42 2.08.68l1.26-1.29c.22-.23 3-3.12 3.61-3.87c.69-.85-.81-2.12-1.47-1.46z");
+}

@@ -1,0 +1,7 @@
+.mrd0r33yl {
+  fill: var(--svg-color--ff5f8f, #ff5f8f);
+  stroke: var(--svg-color--ff5f8f, #ff5f8f);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M11.01 12.56h1.58l-.79 1.76Z");
+}

@@ -1,0 +1,8 @@
+.wotopkc3i {
+  fill: var(--svg-color--ff5f8f, #ff5f8f);
+  fill-opacity: var(--svg-fill-opacity--0-75, 0.75);
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-22px, 0.22px);
+  d: path("m8.96 10.98l.06 1.4c.01.29.28.62.47.81c.97.92 1.92.34 2.86-.31l1.86-1.34l1.01-.84c.52-.42.34-1.73-.14-2.11l-1-.78l-1.75-1.24c-.42-.29-.77-.63-1.25-.74c-.82-.17-1.99.36-2.07 1.3z");
+}

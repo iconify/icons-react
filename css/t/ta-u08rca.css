@@ -1,0 +1,10 @@
+.ta-u08rca {
+  width: 20px;
+  height: 2.5px;
+  x: 2px;
+  y: 17.25px;
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-24px, 0.24px);
+  rx: 1.25px;
+}

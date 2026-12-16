@@ -1,0 +1,8 @@
+.keav-lbwa {
+  fill: var(--svg-color--ff5f8f, #ff5f8f);
+  fill-opacity: var(--svg-fill-opacity--0-75, 0.75);
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-22px, 0.22px);
+  d: path("m11.59 16.4l.03 2.05c.01.84.95 1.92 1.81 1.99l1.65.06l2.92.01c2.38 0 3.67-.3 3.69-2.93c.01-.66.1-1.68-.1-2.35c-.49-1.67-1.85-1.7-3.36-1.72l-2.93-.02c-2.29 0-3.75.27-3.71 2.91z");
+}

@@ -1,0 +1,7 @@
+.wluw_wbvy {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-24px, 0.24px);
+  d: path("M10.5 9.25v-4H6.25v4Zm10.5 5.5l-.01-3.36l-.18-.48l-.4-.32l-.41-.09h-7.75l-.01-6.11l-.13-.39l-.27-.31l-.27-.14l-.32-.05H5.5l-.41.09l-.4.32l-.14.27l-.05.32V13h8v2.75l7.61-.01l.3-.08l.33-.24l.21-.35Z");
+}

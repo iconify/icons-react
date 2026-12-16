@@ -1,0 +1,6 @@
+.myy_feb_f {
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-22px, 0.22px);
+  d: path("M7.92 11.31c-1.03.37-.8 1.72-.77 2.57c.03.74.38 1.52 1.28 1.39c1.17-.18 1.01-1.59 1-2.47c-.01-.83-.45-1.87-1.51-1.49z");
+}

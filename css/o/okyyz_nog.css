@@ -1,0 +1,8 @@
+.okyyz_nog {
+  stroke: var(--svg-color--d8ff8a, #d8ff8a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("m6 13.6l4.9.9l7.1-.9");
+}

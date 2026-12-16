@@ -1,0 +1,8 @@
+.w7-jwtz_p {
+  fill: var(--svg-color--ff5f8f, #ff5f8f);
+  fill-opacity: var(--svg-fill-opacity--0-75, 0.75);
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-22px, 0.22px);
+  d: path("M15.9 1.61c-1.58.62-.72 3.1.9 2.55c1.71-.58.76-3.19-.9-2.55zM2.08 8.81c-1.76.3-1.27 3.03.5 2.7c1.71-.33 1.2-2.99-.5-2.7zm12.9 10.5c-1.72.19-1.47 2.8.25 2.74c1.8-.06 1.57-2.94-.25-2.74z");
+}

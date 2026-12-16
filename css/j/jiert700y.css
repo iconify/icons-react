@@ -1,0 +1,9 @@
+.jiert700y {
+  cx: 15.2px;
+  cy: 20.3px;
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-24px, 0.24px);
+  rx: 2.3px;
+  ry: 1.05px;
+}

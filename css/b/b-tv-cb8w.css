@@ -1,0 +1,8 @@
+.b-tv-cb8w {
+  stroke: var(--svg-color--eaf6ff, #eaf6ff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M5 17.6c.8-3.2 3.4-6.2 7-7.2");
+}

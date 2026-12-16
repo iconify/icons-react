@@ -1,0 +1,5 @@
+.vjai2d_vb {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M3.44 7.2c.12.09-.02.15.21.15l2.05.02l5.86-.03l.1-.05c0-.1.12-.18.01-.29l-2.9-2.7l-1.04-.94c-.32-.28-1.03.64-1.39.96L3.49 7z");
+}

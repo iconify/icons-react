@@ -1,0 +1,5 @@
+.ps2imnbdu {
+  fill: var(--svg-color--ff7ec1, #ff7ec1);
+  fill-opacity: var(--svg-fill-opacity--0-6, 0.6);
+  d: path("M4.4 6.89c.23-.3.47-.52.75-.77l.01-.14l-.2-.11c-.31-.08-.79.45-.73.76z");
+}

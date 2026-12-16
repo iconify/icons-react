@@ -1,0 +1,7 @@
+.uky8_flrt {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-24px, 0.24px);
+  d: path("m16.6 16.6l-.81-.16l-.96-.06l-4.6.33l-2.37-.06l-1.37-.19l-1.38-.31l-1.12-.38l-.94-.47l.24.78l.37.69l.49.62l.68.59l.72.43l.81.35l1.03.28l.99.15l1.22.06l1.21-.06l1.18-.18l1.01-.26l1.07-.41l.91-.48l.85-.58Z");
+}

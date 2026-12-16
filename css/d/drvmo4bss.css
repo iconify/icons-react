@@ -1,0 +1,7 @@
+.drvmo4bss {
+  fill: var(--svg-color--ff5f8f, #ff5f8f);
+  stroke: var(--svg-color--ff5f8f, #ff5f8f);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M12.68 8.77c.53-.88 1.94-.97 2.29-.26c-.35.88-1.67 1.05-2.29.26Z");
+}

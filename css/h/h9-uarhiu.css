@@ -1,0 +1,6 @@
+.h9-uarhiu {
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-22px, 0.22px);
+  d: path("m6.13 13.01l-1.93.04c-.73.02-1.12 1.38-.38 1.97l.38.21c1.12.07 5.16.05 5.6.03l1.98-.06l.35-.22c.48-.45.48-1.2.02-1.66l-.37-.23l-1.98-.07z");
+}

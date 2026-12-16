@@ -1,0 +1,8 @@
+.ucf987bdm {
+  stroke: var(--svg-color--1c3f9e, #1c3f9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M17.3 8.3c.6.5 1.4.5 2 0");
+}

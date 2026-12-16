@@ -1,0 +1,6 @@
+.lspdg4hmb {
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-24px, 0.24px);
+  d: path("M18.18 10.38a1.4.6-20 1 0 2.64-.96a1.4.6-20 1 0-2.64.96Z");
+}

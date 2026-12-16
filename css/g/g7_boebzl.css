@@ -1,0 +1,6 @@
+.g7_boebzl {
+  stroke: var(--svg-color--000, #000);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-22px, 0.22px);
+  d: path("M11.05 5.51c-4.33.73-5.16 6.63-1.37 8.69c.9.5 1.98.66 3 .46c4.11-.81 4.94-6.28 1.52-8.52c-.92-.6-2.07-.81-3.15-.63z");
+}

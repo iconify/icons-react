@@ -1,0 +1,5 @@
+.pi25owsmr {
+  fill: var(--svg-color--b9e6ff, #b9e6ff);
+  fill-opacity: var(--svg-fill-opacity--0-85, 0.85);
+  d: path("M15.1 14c.2.7.9 5.8-1.1 5.8h-3.6l-1.8-.1c.2.2.4.4.7.4h5c.5 0 1.2-.7 1.2-1.2l.1-1.2l-.1-3z");
+}

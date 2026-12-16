@@ -1,0 +1,6 @@
+.eom189boo {
+  stroke: var(--svg-color--f43f75, #f43f75);
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M13.77 13.38a.59.59 0 0 1 .89-.52l2.65 1.77a.59.59 0 0 1 0 1.03l-2.65 1.77a.59.59 0 0 1-.89-.51Z");
+}

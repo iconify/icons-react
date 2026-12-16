@@ -1,0 +1,5 @@
+.b240r8b7p {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M9.75 7.75a1.6 1.6 0 0 1 .65-2.95a2.1 2.1 0 0 1 3.7-.2a1.6 1.6 0 0 1 .5 3.15Z");
+}

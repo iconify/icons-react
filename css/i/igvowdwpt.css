@@ -1,0 +1,6 @@
+.igvowdwpt {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-66px, 0.66px);
+  d: path("M7.87 14.11h2.66");
+}

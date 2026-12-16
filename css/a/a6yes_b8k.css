@@ -1,0 +1,6 @@
+.a6yes_b8k {
+  stroke: var(--svg-color--1e1b4b, #1e1b4b);
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M15.6 12c0 .4-.4.5-.9.5h-1.4l-2.1 2.9h-1l1.1-2.9H9.8l-.75 1h-.7l.4-1.5l-.4-1.5h.7l.75 1h1.5l-1.1-2.9h1l2.1 2.9h1.4c.5 0 .9.1.9.5");
+}

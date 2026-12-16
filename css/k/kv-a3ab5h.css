@@ -1,0 +1,6 @@
+.kv-a3ab5h {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-opacity: 0.08;
+  stroke-width: var(--svg-stroke-width--1-55px, 1.55px);
+  d: path("M6.99 12.79a5.01 5.01 0 1 0 .88-3.24m0-2.95v2.95h2.95m1.18 0l2.3 1.32v2.66L12 14.86l-2.3-1.33v-2.66Zm-2.3 1.32L12 12.2l2.3-1.33M12 12.2v2.66");
+}

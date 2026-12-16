@@ -1,0 +1,7 @@
+.lx_pp_npl {
+  fill: var(--svg-color--312e81, #312e81);
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--2-6px, 2.6px);
+  d: path("M6.99 11.86V8.62a1.18 1.18 0 0 1 1.17-1.18h7.68a1.18 1.18 0 0 1 1.18 1.18v3.24Zm-.59 1.18a1.18 1.18 0 0 1 1.18-1.18h8.85a1.18 1.18 0 0 1 1.18 1.18v2.36H6.4Z");
+  opacity: var(--svg-opacity--0-07, 0.07);
+}

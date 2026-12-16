@@ -1,0 +1,5 @@
+.tolefyn_y {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10.33 15.59v1.17m3.68-1.68l.4 1.34");
+}

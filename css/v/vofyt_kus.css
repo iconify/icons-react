@@ -1,0 +1,5 @@
+.vofyt_kus {
+  fill: var(--svg-color--f43f75, #f43f75);
+  fill-opacity: var(--svg-fill-opacity--0-85, 0.85);
+  d: path("M15.29 14.13a.8.8 0 1 1-1.62 0a.8.8 0 1 1 1.62 0m-.25 1.58a.8.8 0 1 1-1.61 0a.8.8 0 1 1 1.61 0");
+}

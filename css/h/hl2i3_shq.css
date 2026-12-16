@@ -1,0 +1,5 @@
+.hl2i3_shq {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M17.5 12.5h2.25a.75.75 0 0 1 .75.75v4.25h-3.75v-4.25a.75.75 0 0 1 .75-.75");
+}

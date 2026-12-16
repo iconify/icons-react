@@ -1,0 +1,7 @@
+.psm6srgsu {
+  fill: var(--svg-color--312e81, #312e81);
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--1-55px, 1.55px);
+  d: path("M6.4 12.2a1.18 1.18 0 0 1 2.36 0v-1.77a1.18 1.18 0 0 1 2.36 0v-.29a1.18 1.18 0 0 1 2.36 0v.59a1.18 1.18 0 0 1 2.36 0v1.33a1.18 1.18 0 0 1 1.42 1.86l-2.14 2.14a2.95 2.95 0 0 1-2.09.86H9.64a3.24 3.24 0 0 1-3.24-3.24Z");
+  opacity: var(--svg-opacity--0-08, 0.08);
+}

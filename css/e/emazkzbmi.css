@@ -1,0 +1,6 @@
+.emazkzbmi {
+  stroke: var(--svg-color--6366f1, #6366f1);
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m12.41 10.84l2.14 1.09l2.04-.82m-5.1 2.45l-.85 2.31l-1.09 2.45");
+}

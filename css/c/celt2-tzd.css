@@ -1,0 +1,6 @@
+.celt2-tzd {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m11.88 6.79l.06 3.01m-3.7-1.5l1.81 2.07m-3.33.66l2.43.59m-2.33 2.09L9 13.24m-.72 2.79l1.31-1.46");
+}

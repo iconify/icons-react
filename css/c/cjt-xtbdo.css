@@ -1,0 +1,6 @@
+.cjt-xtbdo {
+  stroke: var(--svg-color--6366f1, #6366f1);
+  stroke-opacity: 0.72;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M15.84 7.77v8.85m-2.07-2.06l2.07 2.06l2.06-2.06");
+}

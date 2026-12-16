@@ -1,0 +1,5 @@
+.tmu2b-bug {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M15.1 13.3a4.34 4.34 0 1 1-8.68 0a4.34 4.34 0 1 1 8.68 0");
+}

@@ -1,0 +1,5 @@
+.dc_vv2boe {
+  fill: var(--svg-color--6366f1, #6366f1);
+  fill-opacity: var(--svg-fill-opacity--0-25, 0.25);
+  d: path("M14.75 16.5V9a.75.75 0 0 1 .75-.75h1.75A.75.75 0 0 1 18 9v7.5Z");
+}

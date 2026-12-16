@@ -1,0 +1,5 @@
+.lrmouszmz {
+  fill: var(--svg-color--6366f1, #6366f1);
+  fill-opacity: var(--svg-fill-opacity--0-8, 0.8);
+  d: path("M13.1 13h6.65c-.15 3.4-2.35 5.8-5.5 6.5c1.35-2.1.75-4.4-1.15-6.5");
+}

@@ -1,0 +1,5 @@
+.vl1en9bod {
+  fill: var(--svg-color--f43f75, #f43f75);
+  fill-opacity: var(--svg-fill-opacity--0-85, 0.85);
+  d: path("M10.08 10.28a1.62 1.62 0 1 0 3.25 0a1.62 1.62 0 1 0-3.25 0");
+}

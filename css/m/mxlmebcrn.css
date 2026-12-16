@@ -1,0 +1,7 @@
+.mxlmebcrn {
+  fill: var(--svg-color--312e81, #312e81);
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--2-6px, 2.6px);
+  d: path("M6.4 13.04a1.77 1.77 0 0 1 1.76-1.77h7.68a1.77 1.77 0 0 1 1.77 1.77v2.66a1.47 1.47 0 0 1-1.48 1.47H7.87A1.47 1.47 0 0 1 6.4 15.7Zm2.06-1.77V8.91a1.18 1.18 0 0 1 2.36 0v2.36Zm4.72 0V8.91a1.18 1.18 0 0 1 2.36 0v2.36Z");
+  opacity: var(--svg-opacity--0-07, 0.07);
+}

@@ -1,0 +1,6 @@
+.sh-a-pb3s {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-opacity: 0.08;
+  stroke-width: var(--svg-stroke-width--2-65px, 2.65px);
+  d: path("M6.69 7.63h10.62");
+}

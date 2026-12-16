@@ -1,0 +1,7 @@
+.rah4pcb3n {
+  fill: var(--svg-color--312e81, #312e81);
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--1-55px, 1.55px);
+  d: path("M8.4 9.8h7.2c1 0 1.55.55 1.65 1.5l.6 6.25c.1 1.05-.5 1.75-1.55 1.75H7.7c-1.05 0-1.65-.7-1.55-1.75l.6-6.25c.1-.95.65-1.5 1.65-1.5m1.2-1.53l4.8-.84v1.05a.6.6 0 0 1-.6.7l-3.6.64a.6.6 0 0 1-.6-.5Z");
+  opacity: var(--svg-opacity--0-08, 0.08);
+}

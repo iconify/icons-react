@@ -1,0 +1,6 @@
+.fsk3greek {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M11.07 11.59c1.4.47 2.79.31 3.88-.31");
+}

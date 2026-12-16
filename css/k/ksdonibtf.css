@@ -1,0 +1,6 @@
+.ksdonibtf {
+  fill: var(--svg-color--f43f75, #f43f75);
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m13.77 14.56l.47 1l1.01.47l-1.01.47l-.47 1.01l-.47-1.01l-1-.47l1-.47Z");
+}

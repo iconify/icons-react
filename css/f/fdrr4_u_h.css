@@ -1,0 +1,6 @@
+.fdrr4_u_h {
+  fill: var(--svg-color--f43f75, #f43f75);
+  stroke: var(--svg-color--f43f75, #f43f75);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M12 5.71c.15.88.35 1.12 1.12 1.26c-.77.15-.97.39-1.12 1.27c-.15-.88-.35-1.12-1.12-1.27c.77-.14.97-.38 1.12-1.26");
+}

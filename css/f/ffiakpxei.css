@@ -1,0 +1,6 @@
+.ffiakpxei {
+  stroke: var(--svg-color--f43f75, #f43f75);
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M10.53 13.67h2.95a.59.59 0 0 1 .59.59v2.36a.59.59 0 0 1-.59.59h-2.95a.59.59 0 0 1-.59-.59v-2.36a.59.59 0 0 1 .59-.59");
+}

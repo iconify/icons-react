@@ -1,0 +1,6 @@
+.w_8d_mwum {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M11.25 7.4c.15-.3.4-.45.7-.45");
+}

@@ -1,0 +1,6 @@
+.fwiv_bq4u {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M8.6 6.75h6.8M8.35 9.5h7.3M12 3.9v9.2");
+}

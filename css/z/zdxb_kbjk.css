@@ -1,0 +1,7 @@
+.zdxb_kbjk {
+  fill: var(--svg-color--312e81, #312e81);
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--2-6px, 2.6px);
+  d: path("M9 12.85c0-1.65 1.05-2.55 2.4-2.55s2.4.9 2.4 2.55v4.5c0 .51-.39.9-.9.9h-3c-.51 0-.9-.39-.9-.9Zm1.5-4.2h1.8v1.8h-1.8Zm4.95 5.25h1.5l.45 2.4H15Z");
+  opacity: var(--svg-opacity--0-07, 0.07);
+}

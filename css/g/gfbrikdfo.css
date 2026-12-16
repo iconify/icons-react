@@ -1,0 +1,6 @@
+.gfbrikdfo {
+  stroke: var(--svg-color--6366f1, #6366f1);
+  stroke-opacity: 0.72;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M10.53 11.31h2.95a.59.59 0 0 1 .59.59v2.95a.59.59 0 0 1-.59.59h-2.95a.59.59 0 0 1-.59-.59V11.9a.59.59 0 0 1 .59-.59m-.59 2.07h4.13m-2.07 0v2.06");
+}

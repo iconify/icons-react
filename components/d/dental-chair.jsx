@@ -10,24 +10,27 @@ import '../../css/j/jyv7k6bzc.css';
 import '../../css/h/h4g6spbhi.css';
 import '../../css/k/k0kvkqcen.css';
 import '../../css/s/ss_52wb8n.css';
-import '../../css/t/tsb719bpu.css';
-import '../../css/b/by-0_2bon.css';
-import '../../css/x/xj5o_7blo.css';
-import '../../css/x/xnexzsbuj.css';
-import '../../css/p/p6-glabbo.css';
-import '../../css/e/ehysu7p5f.css';
-import '../../css/o/oy69l2lna.css';
-import '../../css/g/g7xr-qeed.css';
-import '../../css/l/lxsz6o3lm.css';
-import '../../css/c/c8_nssb6o.css';
-import '../../css/v/v5y4al7uv.css';
-import '../../css/w/w-nibnb7c.css';
-import '../../css/j/jvg0g40gz.css';
-import '../../css/y/y-w7iqb-p.css';
-import '../../css/s/svebv3p2c.css';
-import '../../css/m/m7mtg4b-z.css';
-import '../../css/z/znz85wbhx.css';
-import '../../css/r/rb1db_bud.css';
+import '../../css/x/xotvt8bos.css';
+import '../../css/x/xb1bjuleg.css';
+import '../../css/j/jpjaa9bms.css';
+import '../../css/r/r80jehb1i.css';
+import '../../css/v/vc6o3-bva.css';
+import '../../css/x/xeg-lw04e.css';
+import '../../css/h/h0-v4uu8a.css';
+import '../../css/k/ko6tn7bdm.css';
+import '../../css/z/z-07r5b8c.css';
+import '../../css/v/vkwk2obnr.css';
+import '../../css/u/u56-4jboe.css';
+import '../../css/h/ho8uqac_l.css';
+import '../../css/z/zkkie2bdm.css';
+import '../../css/f/f3zumbbmb.css';
+import '../../css/x/xjrgd2lwr.css';
+import '../../css/o/o45cvnb1q.css';
+import '../../css/f/famdm4f8k.css';
+import '../../css/r/rkq9nl17i.css';
+import '../../css/h/hgyidfbsm.css';
+import '../../css/y/y9n8dubvt.css';
+import '../../css/t/t029_iyye.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -38,7 +41,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="t_2lkqbxb"><defs><linearGradient id="SVGFWWBVdRg" x1="0" x2="0" y1="2" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" class="r-v2lbc1g"/><stop offset="1" class="olywqo88d"/></linearGradient><linearGradient id="SVG9nqHQcQr" x1="2" x2="22" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" class="stui2mbih"/><stop offset=".3" class="jttloou7d"/><stop offset=".7" class="jttloou7d"/><stop offset="1" class="stui2mbih"/></linearGradient><linearGradient id="SVGoPcwXcJp" x1="0" x2="0" y1="6" y2="15.73" gradientUnits="userSpaceOnUse"><stop offset="0" class="i6eac5-2m"/><stop offset="1" class="jyv7k6bzc"/></linearGradient></defs><path class="h4g6spbhi wm-deco"/><path fill="url(#SVGFWWBVdRg)" class="k0kvkqcen wm-deco"/><path stroke="url(#SVG9nqHQcQr)" class="ss_52wb8n wm-deco"/><path class="tsb719bpu wm-shadow"/><path class="by-0_2bon wm-shadow"/><path class="wm-shadow xj5o_7blo"/><path class="wm-shadow xnexzsbuj"/><path class="p6-glabbo wm-shadow"/><path class="ehysu7p5f wm-shadow"/><path class="oy69l2lna wm-shadow"/><path class="g7xr-qeed wm-shadow"/><path class="lxsz6o3lm"/><path class="c8_nssb6o"/><path class="v5y4al7uv"/><path stroke="url(#SVGoPcwXcJp)" class="w-nibnb7c"/><path class="jvg0g40gz"/><path class="y-w7iqb-p"/><path stroke="url(#SVGoPcwXcJp)" class="svebv3p2c"/><path class="m7mtg4b-z wm-a"/><path class="wm-a znz85wbhx"/><path class="rb1db_bud wm-a"/></g>`,
+		"content": `<g class="t_2lkqbxb"><defs><linearGradient id="SVGFWWBVdRg" x1="0" x2="0" y1="2" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" class="r-v2lbc1g"/><stop offset="1" class="olywqo88d"/></linearGradient><linearGradient id="SVG9nqHQcQr" x1="2" x2="22" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" class="stui2mbih"/><stop offset=".3" class="jttloou7d"/><stop offset=".7" class="jttloou7d"/><stop offset="1" class="stui2mbih"/></linearGradient><linearGradient id="SVG6fmrJ6QX" x1="0" x2="0" y1="7.77" y2="17.06" gradientUnits="userSpaceOnUse"><stop offset="0" class="i6eac5-2m"/><stop offset="1" class="jyv7k6bzc"/></linearGradient></defs><path class="h4g6spbhi wm-deco"/><path fill="url(#SVGFWWBVdRg)" class="k0kvkqcen wm-deco"/><path stroke="url(#SVG9nqHQcQr)" class="ss_52wb8n wm-deco"/><path class="wm-shadow xotvt8bos"/><path class="wm-shadow xb1bjuleg"/><path class="jpjaa9bms wm-shadow"/><path class="r80jehb1i wm-shadow"/><path class="vc6o3-bva wm-shadow"/><path class="wm-shadow xeg-lw04e"/><path class="h0-v4uu8a wm-shadow"/><path class="ko6tn7bdm wm-shadow"/><path class="z-07r5b8c"/><path class="vkwk2obnr"/><path fill="url(#SVG6fmrJ6QX)" class="u56-4jboe"/><path class="ho8uqac_l"/><path class="zkkie2bdm"/><path stroke="url(#SVG6fmrJ6QX)" class="f3zumbbmb"/><path class="xjrgd2lwr"/><path class="o45cvnb1q"/><path stroke="url(#SVG6fmrJ6QX)" class="famdm4f8k"/><path class="rkq9nl17i wm-a"/><path class="hgyidfbsm wm-a"/><path class="wm-a y9n8dubvt"/><path class="t029_iyye wm-a"/></g>`,
 		"fallback": "withicons-bento:dental-chair",
 	});
 }

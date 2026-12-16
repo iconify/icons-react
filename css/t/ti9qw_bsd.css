@@ -1,0 +1,6 @@
+.ti9qw_bsd {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-opacity: 0.08;
+  stroke-width: var(--svg-stroke-width--1-55px, 1.55px);
+  d: path("m8.13 15.56l2.01-3.41L12 15.56Zm2.01-3.41h4.19l1.55 3.41m-1.55-3.41l-.31-1.24h1.24m-5.89.93h1.55m-.47-.62l2.64-2.48m0 0l1.39 1.24l.47.93m-4.5.31l2.33 1.55l-.78 2.79");
+}

@@ -1,0 +1,6 @@
+.yg_pbtbpl {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-opacity: 0.08;
+  stroke-width: var(--svg-stroke-width--1-55px, 1.55px);
+  d: path("M12 6.6v1.18m1.18 1.18a1.18 1.18 0 1 1-2.36 0a1.18 1.18 0 1 1 2.36 0m-1.77 1.03l-3.25 7.23m4.43-7.23l3.25 7.23M9.2 13.97c1.77 1.03 3.83 1.03 5.6 0");
+}

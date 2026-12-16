@@ -1,0 +1,5 @@
+.gbgvysbss {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M11.07 5.55c.99 1.02 1.49 1.76 1.49 2.41c0 .81-.65 1.37-1.49 1.37s-1.49-.56-1.49-1.37c0-.65.5-1.39 1.49-2.41");
+}

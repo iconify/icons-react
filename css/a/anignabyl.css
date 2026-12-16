@@ -1,0 +1,6 @@
+.anignabyl {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-65px, 0.65px);
+  d: path("M9.77 9.05A2.595 2.595 0 0 1 12 7.19");
+}

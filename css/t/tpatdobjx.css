@@ -1,0 +1,5 @@
+.tpatdobjx {
+  fill: var(--svg-color--fff, #fff);
+  fill-rule: evenodd;
+  d: path("m6.69 12.2l9.09-4.08a1.03 1.03 0 0 1 1.53.95v6.67a.88.88 0 0 1-.88.88H7.58a.88.88 0 0 1-.89-.88Z");
+}

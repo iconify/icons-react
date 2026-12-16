@@ -1,0 +1,7 @@
+.f0vpkc-rt {
+  fill: var(--svg-color--312e81, #312e81);
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--2-6px, 2.6px);
+  d: path("M12.15 9.8a2.21 2.21 0 1 1-4.43 0a2.21 2.21 0 1 1 4.43 0M6.1 17.76a3.83 3.24 0 0 1 7.67 0Z");
+  opacity: var(--svg-opacity--0-07, 0.07);
+}

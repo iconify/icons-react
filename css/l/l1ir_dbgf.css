@@ -1,0 +1,5 @@
+.l1ir_dbgf {
+  stroke: var(--svg-color--8b5cf6, #8b5cf6);
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.58 10.87q.95-.99 1.91 0t1.91 0t1.92 0t1.91 0t1.91 0t1.91 0t1.92 0t1.91 0");
+}

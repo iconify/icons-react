@@ -1,0 +1,6 @@
+.nvpd_4foq {
+  stroke: var(--svg-color--6366f1, #6366f1);
+  stroke-opacity: 0.72;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M12 12.49V7.77m.89-.88a.88.88 0 1 1-1.77 0a.88.88 0 1 1 1.77 0m-1.77 8.26h1.77");
+}

@@ -2,7 +2,7 @@
 	"prefix": "withicons-bento",
 	"info": {
 		"name": "with icons Bento",
-		"total": 1000,
+		"total": 1200,
 		"author": {
 			"name": "Evergrow",
 			"url": "https://github.com/withevergrow/withicons"
@@ -28,5 +28,5 @@
 		],
 		"palette": true
 	},
-	"lastModified": 1793294952
+	"lastModified": 1797406962
 }

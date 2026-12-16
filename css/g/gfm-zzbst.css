@@ -1,0 +1,6 @@
+.gfm-zzbst {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M6.3 17.6h11.4");
+}

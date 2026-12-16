@@ -1,0 +1,6 @@
+.uroolziva {
+  stroke: var(--svg-color--6366f1, #6366f1);
+  stroke-opacity: 0.72;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M11.41 9.25V7.18l1.77 1.53m-.29 2.36l-.59 1.72l1.62-1.48m.88-1.62v.29");
+}

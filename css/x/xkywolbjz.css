@@ -1,0 +1,6 @@
+.xkywolbjz {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M7 15.25c.5.85 1.25 1.35 2.25 1.55");
+}

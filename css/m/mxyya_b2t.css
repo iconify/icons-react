@@ -1,0 +1,6 @@
+.mxyya_b2t {
+  stroke: var(--svg-color--e8ffb0, #e8ffb0);
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m12.34 4.7l.5 9.28l-.5 4.96m-4.02-5.7l4.52.74l3.01-.91");
+}

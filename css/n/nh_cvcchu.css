@@ -1,0 +1,5 @@
+.nh_cvcchu {
+  fill: var(--svg-color--fff, #fff);
+  fill-rule: evenodd;
+  d: path("M9.05 6.3h4.43l2.65 2.65v7.38a1.18 1.18 0 0 1-1.18 1.18h-5.9a1.18 1.18 0 0 1-1.18-1.18V7.48A1.18 1.18 0 0 1 9.05 6.3");
+}

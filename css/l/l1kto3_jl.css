@@ -1,0 +1,6 @@
+.l1kto3_jl {
+  fill: var(--svg-color--f43f75, #f43f75);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  fill-rule: evenodd;
+  d: path("M14.36 10.13h2.36a.88.88 0 0 1 .89.89v5.6a.88.88 0 0 1-.89.89h-2.36a.88.88 0 0 1-.88-.89v-5.6a.88.88 0 0 1 .88-.89");
+}

@@ -1,0 +1,7 @@
+.nu9of7bid {
+  fill: var(--svg-color--312e81, #312e81);
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--2-6px, 2.6px);
+  d: path("M6.9 17.55V16.5c0-.75.6-1.2 1.35-1.2h4.35v2.25Zm4.05-2.25l.75-4.35c.15-.75.75-1.05 1.44-.9l.96.24c.66.18 1.02.81.84 1.47l-.99 3.54Zm1.65 1.05a1.65 1.65 0 1 0 3.3 0a1.65 1.65 0 1 0-3.3 0");
+  opacity: var(--svg-opacity--0-07, 0.07);
+}

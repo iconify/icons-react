@@ -1,0 +1,5 @@
+.tlplrep2v {
+  fill: var(--svg-color--f43f75, #f43f75);
+  fill-opacity: var(--svg-fill-opacity--0-85, 0.85);
+  d: path("m8.14 9.54l3.05.48c-.28 1.27-.8 2.33-1.99 2.68c-1.02-.71-1.2-1.87-1.06-3.16");
+}

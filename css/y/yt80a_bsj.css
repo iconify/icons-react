@@ -1,0 +1,6 @@
+.yt80a_bsj {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-opacity: 0.08;
+  stroke-width: var(--svg-stroke-width--1-55px, 1.55px);
+  d: path("m10.25 8.2l3.5 6.58M6.11 16.3c.78-.78 1.55-.78 2.33 0c.77.77 1.55.77 2.32 0");
+}

@@ -1,0 +1,4 @@
+.risvc-bci {
+  fill: var(--svg-color--fff, #fff);
+  d: path("M5.63 12.53a2.57 2.11 0 1 0 5.15 0a2.57 2.11 0 1 0-5.15 0");
+}

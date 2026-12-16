@@ -1,0 +1,6 @@
+.fp73_sbkn {
+  stroke: var(--svg-color--f43f75, #f43f75);
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M16.43 16.62v-5.9l-2.36 3.84h3.54");
+}

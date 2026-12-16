@@ -1,0 +1,7 @@
+.enix0bbpp {
+  fill: var(--svg-color--c7d2fe, #c7d2fe);
+  fill-opacity: var(--svg-fill-opacity--0-35, 0.35);
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-width: var(--svg-stroke-width--0-605px, 0.605px);
+  d: path("M13.21 16.47a1.2 1.2 0 1 1-2.42 0a1.2 1.2 0 1 1 2.42 0");
+}

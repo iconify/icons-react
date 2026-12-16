@@ -1,0 +1,5 @@
+.psslb5_cv {
+  stroke: var(--svg-color--f43f75, #f43f75);
+  stroke-opacity: 0.8;
+  d: path("M10.75 10.75L9.8 12.2m2.8-.45l-.95 1.45m2.85-.7l-.95 1.45");
+}

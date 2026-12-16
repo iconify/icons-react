@@ -1,0 +1,6 @@
+.kuog-vd8s {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.5 11.75L7.75 11L9 12l1.25-1l1.25 1l1.25-1L14 12l1.25-1l1.25 1l1-.6");
+}

@@ -1,0 +1,6 @@
+.wdmsynerq {
+  stroke-dasharray: 0.3 .75;
+  stroke-linecap: butt;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+}

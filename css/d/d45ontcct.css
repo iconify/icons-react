@@ -1,0 +1,6 @@
+.d45ontcct {
+  stroke: var(--svg-color--312e81, #312e81);
+  stroke-opacity: 0.08;
+  stroke-width: var(--svg-stroke-width--1-55px, 1.55px);
+  d: path("m12 17.81l5.31-5.31h-3.24V7.78a.88.88 0 0 0-.89-.89h-2.36a.88.88 0 0 0-.88.89v4.72H6.69Z");
+}

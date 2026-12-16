@@ -1,0 +1,5 @@
+.lg--v3-5s {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m13.09 8.37l4.18-2.17");
+}

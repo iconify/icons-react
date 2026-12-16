@@ -1,0 +1,6 @@
+.n4dsssbam {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--6-14px, 6.14px);
+  d: path("M9.2 3.4v7.8");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

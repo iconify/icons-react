@@ -1,0 +1,6 @@
+.s5mc-1b9w {
+  fill: var(--svg-color--a98bff, #a98bff);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M12 12.3a3.15 3.78 45 0 1-.45 4.9a3.15 3.78 45 0 1-4.9.45a3.15 3.78 45 0 1 .45-4.9a3.15 3.78 45 0 1 4.9-.45");
+}

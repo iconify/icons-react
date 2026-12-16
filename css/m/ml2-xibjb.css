@@ -1,0 +1,7 @@
+.ml2-xibjb {
+  fill: var(--svg-color--1d1530, #1d1530);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--4-4px, 4.4px);
+  d: path("M3.5 18.4q0-5.2 4.6-5.2t4.6 5.2v.8q0 1-1 1H4.5q-1 0-1-1ZM15.1 21v-1.2q0-1.6 1.8-1.8l3.6-.3q1.6-.1 1.6 1.5V21Zm-8.5-.6c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5s-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5");
+  opacity: var(--svg-opacity--0-22, 0.22);
+}

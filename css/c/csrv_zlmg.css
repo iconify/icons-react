@@ -1,0 +1,6 @@
+.csrv_zlmg {
+  fill: var(--svg-color--c98a3e, #c98a3e);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M13.93 12.06h2.15q.3 0 .3.35v1.29q0 .34-.3.34h-2.15q-.3 0-.3-.34v-1.29q0-.35.3-.35");
+}

@@ -1,0 +1,5 @@
+.nkyykyctf {
+  stroke: var(--svg-color--a98bff, #a98bff);
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m3.6 20l4-10.6l4 10.6m-6.5-3.6h5");
+}

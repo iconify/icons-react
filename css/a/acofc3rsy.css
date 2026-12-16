@@ -1,0 +1,5 @@
+.acofc3rsy {
+  stroke: var(--svg-color--3fdda4, #3fdda4);
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.19 15.85a7.14 7.14 0 0 1 12.18-5.04l2.52 2.52m0-5.04v5.04h-5.04");
+}

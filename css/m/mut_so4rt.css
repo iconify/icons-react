@@ -1,0 +1,5 @@
+.mut_so4rt {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.92;
+  d: path("M8.21 8.67h-.9l-.51.08l-.44.22l-.33.35m-.2 1.47h.01");
+}

@@ -1,0 +1,5 @@
+.rdixo_bah {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9.3 6.6q-.9-2-2.4-2.7m7.3 2.7q.9-2 2.4-2.7");
+}

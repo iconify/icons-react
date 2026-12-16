@@ -1,0 +1,6 @@
+.uss6_lbfq {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--fff, #fff);
+  stroke-width: var(--svg-stroke-width--4-4px, 4.4px);
+  d: path("M4.3 10.2C4.1 6.3 7.4 4 11.8 4.1c4.8.1 8.3 2.8 8.2 7c-.1 3.6-2.2 6.2-5.4 7.9c-2.3 1.2-4.3 1.4-5.7.4c-1.3-.9-1.5-2.4-2.5-3.6c-1.2-1.4-2-3.2-2.1-5.6");
+}

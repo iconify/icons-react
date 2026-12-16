@@ -1,0 +1,5 @@
+.wdtctncee {
+  stroke: var(--svg-color--ffd43b, #ffd43b);
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.75 7.87V4.51m-2.52 0h6.3a1.26 1.26 0 0 1 1.26 1.26v.42");
+}

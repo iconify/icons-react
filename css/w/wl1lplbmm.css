@@ -1,0 +1,6 @@
+.wl1lplbmm {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--6-24px, 6.24px);
+  d: path("M7.6 6.6q.6-2.8 3.2-3.8");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

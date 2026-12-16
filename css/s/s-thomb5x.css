@@ -1,0 +1,5 @@
+.s-thomb5x {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.92;
+  d: path("M15.1 8.4q.2-.9.9-1.1");
+}

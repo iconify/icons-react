@@ -1,0 +1,5 @@
+.karesobny {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.92;
+  d: path("m8.83 7.64l-.64.25l-.53.29l-.48.36l-.47.49m-.7 1.33h.01");
+}

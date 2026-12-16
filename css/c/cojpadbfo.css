@@ -1,0 +1,7 @@
+.cojpadbfo {
+  fill: var(--svg-color--1d1530, #1d1530);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--4-4px, 4.4px);
+  d: path("M4.55 10.8h2.8v4.6h-2.8q-1 0-1-1v-2.6q0-1 1-1m2.8 0l8.4-4v12.6l-8.4-4Zm8.4-4.4q0-.8.8-.8h.4q.8 0 .8.8v13.4q0 .8-.8.8h-.4q-.8 0-.8-.8ZM8.55 16l.8 3.2h1.8l-.6-2.3Z");
+  opacity: var(--svg-opacity--0-22, 0.22);
+}

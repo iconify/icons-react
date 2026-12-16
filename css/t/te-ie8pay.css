@@ -1,0 +1,7 @@
+.te-ie8pay {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--5-04px, 5.04px);
+  d: path("M2.8 9.8h4.7V4.6h8.9v8.2h4.7v7.5H2.8Z");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

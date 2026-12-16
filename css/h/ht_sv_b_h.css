@@ -1,0 +1,5 @@
+.ht_sv_b_h {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.92;
+  d: path("m15.77 13.04l-.12-.02l-.12.09l-.04.33");
+}

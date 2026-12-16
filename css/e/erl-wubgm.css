@@ -1,0 +1,6 @@
+.erl-wubgm {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--6-94px, 6.94px);
+  d: path("M4 10.4h2m7.4 0h1.8");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

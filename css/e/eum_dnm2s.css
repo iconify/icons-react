@@ -1,0 +1,5 @@
+.eum_dnm2s {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12.59 7.03H9.86A1.47 1.47 0 0 0 8.39 8.5v6.3a1.47 1.47 0 0 0 1.47 1.47h3.78a1.47 1.47 0 0 0 1.47-1.47V9.55Zm0 0v1.68a.84.84 0 0 0 .84.84h1.68");
+}

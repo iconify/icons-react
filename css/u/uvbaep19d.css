@@ -1,0 +1,5 @@
+.uvbaep19d {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.29 11.65v-2.1a5.46 5.46 0 0 1 10.92 0v2.1c0 1.26-1.26 1.68-5.46 1.68s-5.46-.42-5.46-1.68m3.36-2.31v.84m4.2-.84v.84");
+}

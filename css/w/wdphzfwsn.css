@@ -1,0 +1,6 @@
+.wdphzfwsn {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--6-24px, 6.24px);
+  d: path("m12 7.2l-1.7-1.9L12 3.4l1.7 1.9Z");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

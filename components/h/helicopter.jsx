@@ -1,16 +1,22 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/z/zlom2kw5g.css';
 import '../../css/t/t_2lkqbxb.css';
-import '../../css/p/p9xr8m5wd.css';
-import '../../css/l/lmc8d-bwt.css';
-import '../../css/e/e-2ucub5b.css';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/f/frct47m8g.css';
-import '../../css/w/w65chmr2u.css';
-import '../../css/v/vtzyvkc6z.css';
-import '../../css/m/m312h4u7b.css';
-import '../../css/f/ffjc7kupf.css';
+import '../../css/b/bz7qmxbhd.css';
+import '../../css/q/qd_ccfy2q.css';
+import '../../css/r/r-5fg5bsj.css';
+import '../../css/n/ncyp2uvki.css';
+import '../../css/v/vovhz810l.css';
+import '../../css/y/y2k_jr9qa.css';
+import '../../css/x/xmlbr_8nh.css';
+import '../../css/x/xc5fxghlb.css';
+import '../../css/y/ywg7jabit.css';
+import '../../css/k/k-voucb7s.css';
+import '../../css/l/li1h29bwn.css';
+import '../../css/v/vdbr6xl6c.css';
+import '../../css/q/qxnosbjbu.css';
+import '../../css/g/g3izmy3-q.css';
+import '../../css/n/nsf84jeby.css';
+import '../../css/d/dz4dmbc2y.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -21,7 +27,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><path id="SVGOpubueze" class="zlom2kw5g"/></defs><g class="t_2lkqbxb"><path class="p9xr8m5wd wm-shadow"/><path class="lmc8d-bwt"/><path class="e-2ucub5b"/><use href="#SVGOpubueze" class="d2kvgvbvc"/><path class="frct47m8g"/><use href="#SVGOpubueze" class="d2kvgvbvc"/><path class="w65chmr2u"/><path class="vtzyvkc6z"/><path class="m312h4u7b wm-shine"/><path class="ffjc7kupf wm-deco"/></g>`,
+		"content": `<g class="t_2lkqbxb"><path class="bz7qmxbhd wm-shadow"/><path class="qd_ccfy2q wm-shadow"/><path class="r-5fg5bsj"/><path class="ncyp2uvki"/><path class="vovhz810l"/><path class="y2k_jr9qa"/><path class="xmlbr_8nh"/><path class="xc5fxghlb"/><path class="ywg7jabit"/><path class="k-voucb7s"/><path class="li1h29bwn"/><path class="vdbr6xl6c"/><path class="qxnosbjbu"/><path class="g3izmy3-q wm-shine"/><path class="nsf84jeby wm-shine"/><path class="dz4dmbc2y wm-deco"/></g>`,
 		"fallback": "withicons-sticker:helicopter",
 	});
 }

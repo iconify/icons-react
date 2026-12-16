@@ -1,0 +1,5 @@
+.s5mkv3bal {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.92;
+  d: path("M8.6 5.8h.01m5.59 0h.01M8.6 11.4h.01m5.59 0h.01M8.6 17h.01m5.59 0h.01");
+}

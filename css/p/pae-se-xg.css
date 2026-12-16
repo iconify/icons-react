@@ -1,0 +1,5 @@
+.pae-se-xg {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.8;
+  d: path("M10 17.8v-3");
+}

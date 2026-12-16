@@ -1,0 +1,6 @@
+.if08a4bpg {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m6.54 17.03l-.53 2.24m2.92-2.74l1.46 1.78m-.11-3.29l1.82 1.4m-.16-3.3l1.51 1.74");
+}

@@ -1,0 +1,6 @@
+.gpkozab_u {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M10.3 12a1.7 1.7 0 0 1 3.4 0a1.7 1.7 0 0 1-3.4 0");
+}

@@ -1,0 +1,5 @@
+.x-vf1sbzf {
+  stroke: var(--svg-color--ffd43b, #ffd43b);
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.71 9.97V6.19a.84.84 0 0 1 .84-.84h5.04a.84.84 0 0 1 .84.84v3.78m2.94-5.88v14.28h3.36m-6.3-6.3h2.94");
+}

@@ -1,0 +1,5 @@
+.ldjusebmy {
+  stroke: var(--svg-color--ffd43b, #ffd43b);
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("m8.53 17.54l6.94-10.28");
+}

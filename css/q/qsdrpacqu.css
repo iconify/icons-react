@@ -1,0 +1,7 @@
+.qsdrpacqu {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--5-04px, 5.04px);
+  d: path("m12 2.6l5.5 11.1l-5.5 7.6l-5.5-7.6Z");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

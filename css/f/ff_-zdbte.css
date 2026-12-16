@@ -1,0 +1,6 @@
+.ff_-zdbte {
+  fill: var(--svg-color--fff7ea, #fff7ea);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M8 10.6a2.2 2.2 0 0 1 2.2-2.2a2.2 2.2 0 0 1 2.2 2.2a2.2 2.2 0 0 1-2.2 2.2A2.2 2.2 0 0 1 8 10.6");
+}

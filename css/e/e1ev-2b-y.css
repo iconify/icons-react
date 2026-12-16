@@ -1,0 +1,5 @@
+.e1ev-2b-y {
+  stroke: var(--svg-color--ff6fb5, #ff6fb5);
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.88 19.15v-5.53m-2.37 2.37l2.37-2.37l2.37 2.37");
+}

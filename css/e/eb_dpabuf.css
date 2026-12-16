@@ -1,0 +1,5 @@
+.eb_dpabuf {
+  stroke: var(--svg-color--a98bff, #a98bff);
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M6.06 12.39v6.3m11.43-6.3v6.3");
+}

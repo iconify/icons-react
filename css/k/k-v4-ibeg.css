@@ -1,0 +1,6 @@
+.k-v4-ibeg {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--5-6px, 5.6px);
+  d: path("m8.2 17.1l-2-.2m2 .2l.2 2m-1.3-.9l-2-.2m2 .2l.2 2");
+  opacity: var(--svg-opacity--0-22, 0.22);
+}

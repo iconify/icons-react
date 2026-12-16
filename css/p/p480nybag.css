@@ -1,0 +1,5 @@
+.p480nybag {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.97 7.45a3.78 3.78 0 0 1 7.56 0v2.52a3.78 3.78 0 0 1-7.56 0Zm0 1.26h7.56");
+}

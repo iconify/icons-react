@@ -1,0 +1,5 @@
+.uu_ti_bzd {
+  stroke: var(--svg-color--ffd43b, #ffd43b);
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.75 13.75v5.04m-4.2 0h8.4");
+}

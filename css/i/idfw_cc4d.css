@@ -1,0 +1,6 @@
+.idfw_cc4d {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M6.87 15.43q-.18-1.35.54-2.34");
+}

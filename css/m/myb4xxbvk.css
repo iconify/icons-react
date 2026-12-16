@@ -1,0 +1,6 @@
+.myb4xxbvk {
+  fill: var(--svg-color--1d1530, #1d1530);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8.39 8.29h1.68v1.68H8.39Zm5.04 0h1.68v1.68h-1.68Zm-5.04 5.04h1.68v1.68H8.39Zm5.46.42h.84v.84h-.84Z");
+}

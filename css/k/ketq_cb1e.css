@@ -1,0 +1,7 @@
+.ketq_cb1e {
+  fill: var(--svg-color--1d1530, #1d1530);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--4-4px, 4.4px);
+  d: path("m8.37 18.36l1.94 1.03l-1.03 1.94a1.1 1.1 0 0 1-1.49.46a1.1 1.1 0 0 1-.45-1.49Zm5.26-13.51l-2.6 10.85l7.54-8.23Z");
+  opacity: var(--svg-opacity--0-22, 0.22);
+}

@@ -1,0 +1,6 @@
+.arb6-xm4i {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--6-44px, 6.44px);
+  d: path("M5.6 8.4h1.2v6h8.8m0 0l.6 5h2.6");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

@@ -1,0 +1,7 @@
+.dkbgsnb2h {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--5-04px, 5.04px);
+  d: path("M12.7 10.9V3.2q4.9 0 6.9 3.4q-4.4.4-6.9 4.3m.4 1.8h7.7q0 4.9-3.4 6.9q-.4-4.4-4.3-6.9m-1.8.4v7.7q-4.9 0-6.9-3.4q4.4-.4 6.9-4.3m-.4-1.8H3.2q0-4.9 3.4-6.9q.4 4.4 4.3 6.9m-1.5.7a2.6 2.6 0 0 1 5.2 0a2.6 2.6 0 0 1-5.2 0");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

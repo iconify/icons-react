@@ -1,0 +1,5 @@
+.ooiqi2srr {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m8.4 18.6l-1 2m8.2-2l1 2m-13 .2h16.8");
+}

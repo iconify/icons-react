@@ -1,0 +1,7 @@
+.p8occcbou {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--5-04px, 5.04px);
+  d: path("M13.93 12.06h2.15q.3 0 .3.35v1.29q0 .34-.3.34h-2.15q-.3 0-.3-.34v-1.29q0-.35.3-.35");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

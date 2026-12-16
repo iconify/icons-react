@@ -1,0 +1,6 @@
+.p2u06_mpz {
+  fill: var(--svg-color--ff6fb5, #ff6fb5);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M7.6 10.2h8.8q2.2 0 2.4 2.2l.4 5.4q.2 2.6-2.4 2.6H7.2q-2.6 0-2.4-2.6l.4-5.4q.2-2.2 2.4-2.2");
+}

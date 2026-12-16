@@ -1,0 +1,5 @@
+.kgs-gcclr {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
+  d: path("m11.4 5.6l-1.4 2m2.6-2l1.4 2");
+}

@@ -1,0 +1,6 @@
+.unlwdfjrd {
+  fill: var(--svg-color--ff4d6d, #ff4d6d);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M11.05 5.2a.95.95 0 0 1 .95-.95a.95.95 0 0 1 .95.95a.95.95 0 0 1-.95.95a.95.95 0 0 1-.95-.95");
+}

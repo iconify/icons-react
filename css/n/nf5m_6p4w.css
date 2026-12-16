@@ -1,0 +1,6 @@
+.nf5m_6p4w {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M16.95 5.8q.6-1.8 3.4-1.6m-1.4 3q1.2-1.2 2.4-.4");
+  opacity: var(--svg-opacity--0-22, 0.22);
+}

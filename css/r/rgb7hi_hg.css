@@ -1,0 +1,5 @@
+.rgb7hi_hg {
+  stroke: var(--svg-color--ff6fb5, #ff6fb5);
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M6.96 13.29q2.34 2.16 4.82 0q2.47 2.16 4.81 0");
+}

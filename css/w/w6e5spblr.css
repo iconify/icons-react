@@ -1,0 +1,6 @@
+.w6e5spblr {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--6-64px, 6.64px);
+  d: path("M4 20L18.6 4.2");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

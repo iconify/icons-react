@@ -1,0 +1,6 @@
+.veo51bcpp {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M6 13.4v1.2");
+}

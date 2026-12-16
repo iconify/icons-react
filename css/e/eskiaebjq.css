@@ -1,0 +1,6 @@
+.eskiaebjq {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--5-85px, 5.85px);
+  d: path("M10.03 7.95Q8.95 6.33 7.51 5.07m1.17 1.26q-1.35.09-2.52.81m8.91.81q1.08-1.62 2.52-2.88m-1.17 1.26q1.35.09 2.52.81");
+  opacity: var(--svg-opacity--0-22, 0.22);
+}

@@ -1,0 +1,6 @@
+.xu1-pbswi {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--7-04px, 7.04px);
+  d: path("M12 6.5h8.4m-8.4 6h8.4m-8.4 6h8.4");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

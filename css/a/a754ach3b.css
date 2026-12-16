@@ -1,0 +1,6 @@
+.a754ach3b {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--6-14px, 6.14px);
+  d: path("M6.2 12.4v6.8m2.4-10v10m2.6-6.8v6.8m5-2v2");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

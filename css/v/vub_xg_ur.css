@@ -1,0 +1,5 @@
+.vub_xg_ur {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10.94 18.16H6.06a1.63 1.63 0 0 1-1.63-1.63V7.58a1.63 1.63 0 0 1 1.63-1.62h3.25l1.63 1.62h6.5a1.63 1.63 0 0 1 1.63 1.63v1.63");
+}

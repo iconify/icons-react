@@ -1,0 +1,6 @@
+.wz-rhvivc {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.92;
+  stroke-width: var(--svg-stroke-width--0-64px, 0.64px);
+  d: path("m8.59 4.46l-.37.3l-1.27 1.26m-.86-.38h.01");
+}

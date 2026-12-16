@@ -1,0 +1,6 @@
+.ngycer30p {
+  fill: var(--svg-color--3fdda4, #3fdda4);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M12.24 11.15c3.51.64 4.99 4.54 3.31 7.39c-3.25-.64-5.17-4.36-3.31-7.39m-.48 0c1.86 3.03-.06 6.75-3.31 7.39c-1.68-2.85-.2-6.75 3.31-7.39");
+}

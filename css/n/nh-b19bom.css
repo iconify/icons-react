@@ -1,0 +1,5 @@
+.nh-b19bom {
+  stroke: var(--svg-color--ff6fb5, #ff6fb5);
+  stroke-opacity: 0.7;
+  d: path("M10 10.2h.01m3.99 0h.01");
+}

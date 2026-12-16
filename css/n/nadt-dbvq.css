@@ -1,0 +1,5 @@
+.nadt-dbvq {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("M9.65 10.39V8.71a2.1 2.1 0 0 1 2.1-2.1h6.3a1.68 1.68 0 0 1 1.68 1.68v2.1m-13.02 8.4h1.68m2.52 0h1.68m2.52 0h1.68");
+}

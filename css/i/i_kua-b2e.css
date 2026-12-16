@@ -1,0 +1,5 @@
+.i_kua-b2e {
+  stroke: var(--svg-color--ffd43b, #ffd43b);
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m8.39 10.6l-.84-5.67m4.2 6.3V3.67m3.36 6.93l.84-5.67");
+}

@@ -1,0 +1,6 @@
+.x2uod_2wf {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m8.9 7.4l3.4-1.1V11l-3.4.6Z");
+}

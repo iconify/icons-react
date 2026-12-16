@@ -1,0 +1,5 @@
+.nrk5hdigm {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M17.1 13c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5s-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5");
+}

@@ -1,0 +1,6 @@
+.c3s_v_mky {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--4-8px, 4.8px);
+  d: path("m8.69 20.52l-.68 1.03m.68-1.03l.18 1.2m-.18-1.2l.95.77");
+  opacity: var(--svg-opacity--0-22, 0.22);
+}

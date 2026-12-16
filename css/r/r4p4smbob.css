@@ -1,0 +1,5 @@
+.r4p4smbob {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.2 19.6V5q0-1 1-1h9.6q1 0 1 1v14.6Z");
+}

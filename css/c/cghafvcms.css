@@ -1,0 +1,5 @@
+.cghafvcms {
+  stroke: var(--svg-color--3fdda4, #3fdda4);
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5.87 17.53L17.63 5.77m-5.88 0h5.88v5.88m-11.76 0v5.88h5.88");
+}

@@ -1,0 +1,6 @@
+.m6xb_nmyz {
+  fill: var(--svg-color--ffd43b, #ffd43b);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M5.9 5.6a1.4 1.4 0 0 1 1.4-1.4h2.6a1.4 1.4 0 0 1 1.4 1.4v1H5.9Z");
+}

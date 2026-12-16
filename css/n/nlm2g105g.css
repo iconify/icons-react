@@ -1,0 +1,6 @@
+.nlm2g105g {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M11 15.8q-.4 2.2 0 4.3");
+}

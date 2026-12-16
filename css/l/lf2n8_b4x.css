@@ -1,0 +1,6 @@
+.lf2n8_b4x {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--6-14px, 6.14px);
+  d: path("M16.4 5q.6-1.8 3.4-1.6m-1.4 3q1.2-1.2 2.4-.4");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

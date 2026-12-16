@@ -1,0 +1,7 @@
+.ttpmc0b5m {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--5-04px, 5.04px);
+  d: path("M4 10h2.8v4.6H4q-1 0-1-1V11q0-1 1-1m2.8 0l8.4-4v12.6l-8.4-4Zm8.4-4.4q0-.8.8-.8h.4q.8 0 .8.8V19q0 .8-.8.8H16q-.8 0-.8-.8ZM8 15.2l.8 3.2h1.8l-.6-2.3Z");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

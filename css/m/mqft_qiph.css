@@ -1,0 +1,6 @@
+.mqft_qiph {
+  fill: var(--svg-color--ff6fb5, #ff6fb5);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M15.8 17.8a.8.8 0 0 1 .8-.8a.8.8 0 0 1 .8.8a.8.8 0 0 1-.8.8a.8.8 0 0 1-.8-.8");
+}

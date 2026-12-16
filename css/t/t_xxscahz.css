@@ -1,0 +1,6 @@
+.t_xxscahz {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--fff, #fff);
+  stroke-width: var(--svg-stroke-width--4-4px, 4.4px);
+  d: path("M13.93 12.06h2.15q.3 0 .3.35v1.29q0 .34-.3.34h-2.15q-.3 0-.3-.34v-1.29q0-.35.3-.35");
+}

@@ -1,0 +1,5 @@
+.d7vol1b6w {
+  stroke: var(--svg-color--ff9fc6, #ff9fc6);
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M10 17.25v1.15m4.75-1.15v1.15");
+}

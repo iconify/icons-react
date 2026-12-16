@@ -1,14 +1,21 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/xdg2xbckk.css';
 import '../../css/t/t_2lkqbxb.css';
-import '../../css/w/wp8n82nzp.css';
-import '../../css/w/wwtyb_bsg.css';
-import '../../css/t/ts-p6jj4n.css';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/b/b95gq-bzd.css';
-import '../../css/j/j9429-rqy.css';
-import '../../css/t/tmw7ssh_r.css';
+import '../../css/n/n9nw9v4rd.css';
+import '../../css/j/jreiazupz.css';
+import '../../css/v/vhmhig4kk.css';
+import '../../css/y/y3e0k5p8w.css';
+import '../../css/v/v2czhqplq.css';
+import '../../css/a/a9yvyto1k.css';
+import '../../css/v/vwb74vjuw.css';
+import '../../css/t/tslmv3c7t.css';
+import '../../css/a/acpwlibhr.css';
+import '../../css/l/likis-bju.css';
+import '../../css/p/pyu_olbrt.css';
+import '../../css/o/oa6rnjkyr.css';
+import '../../css/x/xtnpcibme.css';
+import '../../css/c/c_99lybes.css';
+import '../../css/e/eotttjb0z.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -19,7 +26,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><path id="SVG4xLRAcdQ" class="xdg2xbckk"/></defs><g class="t_2lkqbxb"><path class="wm-shadow wp8n82nzp"/><path class="wwtyb_bsg"/><path class="ts-p6jj4n"/><use href="#SVG4xLRAcdQ" class="d2kvgvbvc"/><path class="b95gq-bzd"/><use href="#SVG4xLRAcdQ" class="d2kvgvbvc"/><path class="j9429-rqy"/><path class="tmw7ssh_r wm-deco"/></g>`,
+		"content": `<g class="t_2lkqbxb"><path class="n9nw9v4rd wm-shadow"/><path class="jreiazupz wm-shadow"/><path class="vhmhig4kk"/><path class="y3e0k5p8w"/><path class="v2czhqplq"/><path class="a9yvyto1k"/><path class="vwb74vjuw"/><path class="tslmv3c7t"/><path class="acpwlibhr"/><path class="likis-bju"/><path class="pyu_olbrt"/><path class="oa6rnjkyr"/><path class="wm-shine xtnpcibme"/><path class="c_99lybes wm-deco"/><path class="eotttjb0z wm-deco"/></g>`,
 		"fallback": "withicons-sticker:playground",
 	});
 }

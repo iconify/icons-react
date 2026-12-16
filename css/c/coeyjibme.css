@@ -1,0 +1,5 @@
+.coeyjibme {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.92;
+  d: path("M10.2 6.06L7.34 7.2m-.25 1.36h.01");
+}

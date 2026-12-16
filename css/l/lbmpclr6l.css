@@ -1,0 +1,5 @@
+.lbmpclr6l {
+  fill: var(--svg-color--ffd43b, #ffd43b);
+  fill-rule: evenodd;
+  d: path("m11.75 7.87l3.28 1.89v3.78l-3.28 1.89l-3.28-1.89V9.76Z");
+}

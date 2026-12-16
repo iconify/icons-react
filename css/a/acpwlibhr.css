@@ -1,0 +1,5 @@
+.acpwlibhr {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M4.8 19.6V6.2m4.8 13.4V6.2M4.8 16.6h4.8m-4.8-3.4h4.8");
+}

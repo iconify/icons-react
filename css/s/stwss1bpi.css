@@ -1,0 +1,5 @@
+.stwss1bpi {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M16.4 5q.6-1.8 3.4-1.6m-1.4 3q1.2-1.2 2.4-.4");
+}

@@ -1,0 +1,5 @@
+.korrvhbtf {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("M11.75 3.67v5.46m0 0c0 1.47-1.05 2.31-2.52 2.73m2.52-2.73c0 1.47 1.05 2.31 2.52 2.73");
+}

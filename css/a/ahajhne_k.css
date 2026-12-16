@@ -1,0 +1,6 @@
+.ahajhne_k {
+  fill: var(--svg-color--1c1c28, #1c1c28);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M9 7.4v-3q0-1.6 1.6-1.6h2.8q1.6 0 1.6 1.6v3Z");
+}

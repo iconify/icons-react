@@ -1,0 +1,6 @@
+.z-hs-rbxb {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--6-04px, 6.04px);
+  d: path("M7.6 8.2V6.6m2.1 1.6V6.6m2.1 1.6V6.6");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

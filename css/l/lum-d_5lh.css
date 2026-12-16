@@ -1,0 +1,6 @@
+.lum-d_5lh {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.92;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M13.04 12.06c.2-.17.79-.63 1.22-1.03s1.13-1.13 1.35-1.36");
+}

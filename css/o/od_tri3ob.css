@@ -1,0 +1,6 @@
+.od_tri3ob {
+  fill: var(--svg-color--ff9563, #ff9563);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m7.4 5.2l6.4-2v18.2l-6.4-1.8Z");
+}

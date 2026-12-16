@@ -1,0 +1,5 @@
+.kcykskbrv {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.55 9.97a3.36 3.36 0 0 1 6.72 0v7.98a1.68 1.68 0 0 1-1.68 1.68H9.23a1.68 1.68 0 0 1-1.68-1.68Zm10.5 4.62l1.26 2.94h-2.52Zm-10.5-2.1h6.72");
+}

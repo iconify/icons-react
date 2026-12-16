@@ -1,0 +1,6 @@
+.sdogfackb {
+  fill: var(--svg-color--3fdda4, #3fdda4);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M12.56 10.81c2.76-2.12 6.38-.55 7.14 2.61c-2.62 1.92-6.4.78-7.14-2.61m-1.12 0c-.74 3.39-4.52 4.53-7.14 2.61c.76-3.16 4.38-4.73 7.14-2.61");
+}

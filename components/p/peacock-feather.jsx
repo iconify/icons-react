@@ -1,17 +1,23 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/a/adx0zzbyr.css';
 import '../../css/t/t_2lkqbxb.css';
-import '../../css/e/e5e4nh4gi.css';
-import '../../css/p/prx16hbnf.css';
-import '../../css/r/ryag88nfo.css';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/n/na77jjb9f.css';
-import '../../css/r/rm958bbkc.css';
-import '../../css/o/oi4h6_bpc.css';
-import '../../css/o/owck4mb7d.css';
-import '../../css/w/wl6bsu7es.css';
-import '../../css/o/oji-pf87i.css';
+import '../../css/a/at0nvnzum.css';
+import '../../css/m/mqqr864jb.css';
+import '../../css/u/uqka46bry.css';
+import '../../css/y/ypbevm1un.css';
+import '../../css/y/yefxtjqih.css';
+import '../../css/j/j4lbv_otd.css';
+import '../../css/l/loqq04bhw.css';
+import '../../css/h/hfp2kvgwd.css';
+import '../../css/y/yxgf28bsi.css';
+import '../../css/l/lbqeycbjg.css';
+import '../../css/d/d8kvsw84v.css';
+import '../../css/y/ydi12hbca.css';
+import '../../css/d/duj5m6bsp.css';
+import '../../css/m/mizba49pt.css';
+import '../../css/q/qmu6g43fy.css';
+import '../../css/b/b6c-dmb2h.css';
+import '../../css/u/ub6vgxliu.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -22,7 +28,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><path id="SVGtRBxGeHb" class="adx0zzbyr"/></defs><g class="t_2lkqbxb"><path class="e5e4nh4gi wm-shadow"/><path class="prx16hbnf"/><path class="ryag88nfo"/><use href="#SVGtRBxGeHb" class="d2kvgvbvc"/><path class="na77jjb9f"/><use href="#SVGtRBxGeHb" class="d2kvgvbvc"/><path class="rm958bbkc"/><path class="oi4h6_bpc"/><path class="owck4mb7d"/><path class="wl6bsu7es wm-shine"/><path class="oji-pf87i wm-deco"/></g>`,
+		"content": `<g class="t_2lkqbxb"><path class="at0nvnzum wm-shadow"/><path class="mqqr864jb wm-shadow"/><path class="uqka46bry"/><path class="ypbevm1un"/><path class="yefxtjqih"/><path class="j4lbv_otd"/><path class="loqq04bhw"/><path class="hfp2kvgwd"/><path class="yxgf28bsi"/><path class="lbqeycbjg"/><path class="d8kvsw84v wm-a"/><path class="wm-a ydi12hbca"/><path class="duj5m6bsp wm-a"/><path class="mizba49pt wm-a"/><path class="qmu6g43fy wm-shine"/><path class="b6c-dmb2h wm-deco"/><path class="ub6vgxliu wm-deco"/></g>`,
 		"fallback": "withicons-sticker:peacock-feather",
 	});
 }

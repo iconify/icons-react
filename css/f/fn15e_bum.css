@@ -1,0 +1,5 @@
+.fn15e_bum {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m7.6 20.6l1.6-10.4h5.6l1.6 10.4Z");
+}

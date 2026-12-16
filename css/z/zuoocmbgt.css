@@ -1,0 +1,6 @@
+.zuoocmbgt {
+  fill: var(--svg-color--ffd43b, #ffd43b);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M6.8 8.2c0-.88.72-1.6 1.6-1.6s1.6.72 1.6 1.6s-.72 1.6-1.6 1.6s-1.6-.72-1.6-1.6m7.2 0c0-.88.72-1.6 1.6-1.6s1.6.72 1.6 1.6s-.72 1.6-1.6 1.6S14 9.08 14 8.2");
+}

@@ -1,0 +1,6 @@
+.ivojsvpip {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--7-8px, 7.8px);
+  d: path("M4.9 10q9.8.6 10.4 10.4");
+  opacity: var(--svg-opacity--0-22, 0.22);
+}

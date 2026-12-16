@@ -1,0 +1,5 @@
+.jaiiy-sse {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("m15.3 17.3l4.6.1");
+}

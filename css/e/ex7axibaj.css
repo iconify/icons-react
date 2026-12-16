@@ -1,0 +1,6 @@
+.ex7axibaj {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--5-6px, 5.6px);
+  d: path("m12.5 8l-1.7-1.9l1.7-1.9l1.7 1.9Z");
+  opacity: var(--svg-opacity--0-22, 0.22);
+}

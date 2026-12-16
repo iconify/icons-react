@@ -1,0 +1,6 @@
+.pqaerob0x {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--6-44px, 6.44px);
+  d: path("M5 15.5c-2.25.25-2.75 2.75-1.5 3.75s3.25.85 5 .5");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

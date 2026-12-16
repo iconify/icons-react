@@ -1,0 +1,6 @@
+.qhan_zbvg {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--4-4px, 4.4px);
+  d: path("M9.85 7.4q-.9-2-2.4-2.7m7.3 2.7q.9-2 2.4-2.7");
+  opacity: var(--svg-opacity--0-22, 0.22);
+}

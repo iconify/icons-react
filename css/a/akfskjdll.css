@@ -1,0 +1,6 @@
+.akfskjdll {
+  fill: var(--svg-color--1d1530, #1d1530);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("m7.82 17.56l1.94 1.03l-1.03 1.94a1.1 1.1 0 0 1-1.49.46a1.1 1.1 0 0 1-.45-1.49Z");
+}

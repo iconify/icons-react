@@ -1,0 +1,5 @@
+.nhd-4xbol {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-width: var(--svg-stroke-width--4-6px, 4.6px);
+  d: path("m8.81 9.97l2.1 2.1l3.78-4.2");
+}

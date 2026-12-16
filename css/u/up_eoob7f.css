@@ -1,0 +1,5 @@
+.up_eoob7f {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("M19.31 15.85a7.14 7.14 0 0 0-12.18-5.04l-2.52 2.52m0-5.04v5.04h5.04");
+}

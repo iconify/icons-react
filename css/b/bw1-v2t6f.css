@@ -1,0 +1,6 @@
+.bw1-v2t6f {
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--8-14px, 8.14px);
+  d: path("M3.9 17.6c1.7 0 2.3-10 4.7-10s2.8 8.4 5.8 8.4h1.8a3.4 3.4 0 1 0 0-6.8a3.4 3.4 0 1 0 0 6.8h4.6");
+  opacity: var(--svg-opacity--0-3, 0.3);
+}

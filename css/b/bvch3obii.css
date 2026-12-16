@@ -1,0 +1,5 @@
+.bvch3obii {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M13 8.4h1.1M8.4 13v1.1m-3.25-2.45l-.78.78M3.8 8.4H2.7m2.45-3.25l-.78-.78M8.4 3.8V2.7m3.25 2.45l.78-.78");
+}

@@ -1,0 +1,6 @@
+.jx01embls {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--fff, #fff);
+  stroke-width: var(--svg-stroke-width--4-4px, 4.4px);
+  d: path("M9.2 3.6h5.6a2.8 2.8 0 0 1 2.8 2.8v11.2a2.8 2.8 0 0 1-2.8 2.8H9.2a2.8 2.8 0 0 1-2.8-2.8V6.4a2.8 2.8 0 0 1 2.8-2.8");
+}

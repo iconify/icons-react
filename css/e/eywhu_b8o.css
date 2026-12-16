@@ -1,0 +1,6 @@
+.eywhu_b8o {
+  fill: var(--svg-color--a98bff, #a98bff);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3 4.2a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v1.4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1Z");
+}

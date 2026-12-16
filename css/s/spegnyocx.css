@@ -1,0 +1,6 @@
+.spegnyocx {
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--7-6px, 7.6px);
+  d: path("m15.15 10l3.8-3.8");
+  opacity: var(--svg-opacity--0-22, 0.22);
+}

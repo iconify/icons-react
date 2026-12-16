@@ -1,0 +1,5 @@
+.hliepwmok {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.92;
+  d: path("M7.6 10.4q0-1 .6-1.5");
+}

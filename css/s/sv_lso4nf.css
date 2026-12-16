@@ -1,0 +1,6 @@
+.sv_lso4nf {
+  fill: var(--svg-color--ffd43b, #ffd43b);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M10.92 13.92h1.71q.54 0 .54.54v1.53q0 .9-.9.9h-.99q-.9 0-.9-.9v-1.53q0-.54.54-.54");
+}

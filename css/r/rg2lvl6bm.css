@@ -1,0 +1,5 @@
+.rg2lvl6bm {
+  stroke: var(--svg-color--3fdda4, #3fdda4);
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.27 14.59v-1.68a2.1 2.1 0 0 1 4.2 0v1.68");
+}

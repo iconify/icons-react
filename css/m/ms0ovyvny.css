@@ -1,0 +1,6 @@
+.ms0ovyvny {
+  fill: var(--svg-color--ff9563, #ff9563);
+  stroke: var(--svg-color--1d1530, #1d1530);
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M13 4.6h2.6a.8.8 0 0 1 .8.8V12a.8.8 0 0 1-.8.8H13a.8.8 0 0 1-.8-.8V5.4a.8.8 0 0 1 .8-.8");
+}

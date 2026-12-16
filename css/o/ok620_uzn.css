@@ -1,0 +1,6 @@
+.ok620_uzn {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--fff, #fff);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m9.21 15.93l.58 1.35l.59-1.17Zm5.58 0l-.58 1.35l-.59-1.17Z");
+}

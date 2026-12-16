@@ -1,15 +1,23 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/eimepcb2v.css';
 import '../../css/t/t_2lkqbxb.css';
-import '../../css/s/svgs-byfp.css';
-import '../../css/g/g6_w17gtu.css';
-import '../../css/d/dp01x0bqj.css';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/k/kaumivwjc.css';
-import '../../css/z/zfjxjnd_l.css';
-import '../../css/h/hqo-5iyyy.css';
-import '../../css/z/zcuufcgyc.css';
+import '../../css/z/zdrc8ccnb.css';
+import '../../css/v/v42r46bjy.css';
+import '../../css/p/ptrpt49bn.css';
+import '../../css/q/qrh8wob7r.css';
+import '../../css/r/r4kd1ncva.css';
+import '../../css/f/fcmvc0b9x.css';
+import '../../css/b/b8lydob_j.css';
+import '../../css/k/k1v9sd__u.css';
+import '../../css/h/h4d-51bgs.css';
+import '../../css/r/r4p4smbob.css';
+import '../../css/o/od_tri3ob.css';
+import '../../css/x/x2uod_2wf.css';
+import '../../css/n/nt92k_b-p.css';
+import '../../css/v/vjnskmbfj.css';
+import '../../css/o/om14tsb4x.css';
+import '../../css/n/nc7w7z0yv.css';
+import '../../css/a/aj3zzqkhx.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -20,7 +28,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><path id="SVG59a0Eefn" class="eimepcb2v"/></defs><g class="t_2lkqbxb"><path class="svgs-byfp wm-shadow"/><path class="g6_w17gtu"/><path class="dp01x0bqj"/><use href="#SVG59a0Eefn" class="d2kvgvbvc"/><path class="kaumivwjc"/><use href="#SVG59a0Eefn" class="d2kvgvbvc"/><path class="zfjxjnd_l"/><path class="hqo-5iyyy wm-shine"/><path class="wm-deco zcuufcgyc"/></g>`,
+		"content": `<g class="t_2lkqbxb"><path class="wm-shadow zdrc8ccnb"/><path class="v42r46bjy wm-shadow"/><path class="ptrpt49bn"/><path class="qrh8wob7r"/><path class="r4kd1ncva"/><path class="fcmvc0b9x"/><path class="b8lydob_j"/><path class="k1v9sd__u"/><path class="h4d-51bgs"/><path class="r4p4smbob"/><path class="od_tri3ob"/><path class="x2uod_2wf"/><path class="nt92k_b-p"/><path class="vjnskmbfj wm-a"/><path class="om14tsb4x wm-shine"/><path class="nc7w7z0yv wm-shine"/><path class="aj3zzqkhx wm-deco"/></g>`,
 		"fallback": "withicons-sticker:door-open",
 	});
 }

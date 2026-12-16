@@ -1,0 +1,35 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.en5inh-5t {
+  d: path("M8 2L8 8M16 2L16 8");
+}
+
+.gp_8x1bzb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.lgg8h6bga {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M3 4L21 4C21.5523 4 22 4.4477 22 5L22 10L10 10L10 22L3 22C2.4477 22 2 21.5523 2 21L2 5C2 4.4477 2.4477 4 3 4ZM17 12C19.7614 12 22 14.2386 22 17C22 19.7614 19.7614 22 17 22C14.2386 22 12 19.7614 12 17C12 14.2386 14.2386 12 17 12ZM17 15.5C16.1716 15.5 15.5 16.1716 15.5 17C15.5 17.8284 16.1716 18.5 17 18.5C17.8284 18.5 18.5 17.8284 18.5 17C18.5 16.1716 17.8284 15.5 17 15.5Z");
+  stroke: none;
+}
+</style><g class="gp_8x1bzb"><path clip-rule="evenodd" class="lgg8h6bga"/><path class="en5inh-5t"/></g>`,
+		"fallback": "keyline-icons:calendar-record-sharp-fill",
+	});
+}
+
+export default Component;

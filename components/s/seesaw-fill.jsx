@@ -1,0 +1,35 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.nrj6p8qat {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.vhhgrobso {
+  d: path("M2 11L22 5");
+}
+
+.zyfuaf65i {
+  fill: currentColor;
+  d: path("M17.6679 16.3028L12.8779 7.5211C12.7027 7.1999 12.3659 7 12 7C11.6341 7 11.2973 7.1999 11.1221 7.5211L6.3321 16.3029C5.9104 17.0761 5.9274 18.0188 6.3771 18.7761C6.8267 19.5336 7.6459 20 8.5268 20L15.4732 20C16.3541 20 17.1733 19.5336 17.6228 18.7763C18.0726 18.0188 18.0896 17.0761 17.6679 16.3028Z");
+  stroke: none;
+}
+</style><g class="nrj6p8qat"><path class="zyfuaf65i"/><path class="vhhgrobso"/></g>`,
+		"fallback": "keyline-icons:seesaw-fill",
+	});
+}
+
+export default Component;

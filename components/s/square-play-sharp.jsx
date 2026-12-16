@@ -10,14 +10,14 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.dg3pwub2o {
+		"content": `<style>.t00bzmb8d {
   fill: none;
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 3L21 3L21 21L3 21L3 3ZM8.9627 7.3013L16.4807 12L8.9627 16.6987L8.9627 7.3013Z");
+  d: path("M3 3L21 3L21 21L3 21L3 3ZM8.241 7.3013L15.759 12L8.241 16.6987L8.241 7.3013Z");
 }
-</style><path class="dg3pwub2o"/>`,
+</style><path class="t00bzmb8d"/>`,
 		"fallback": "keyline-icons:square-play-sharp",
 	});
 }

@@ -1,0 +1,36 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.a4kvhvb3b {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M13 5C13 4.4477 13.4477 4 14 4L19 4C21.2091 4 23 5.7909 23 8L23 19C23 21.2091 21.2091 23 19 23L8 23C5.7909 23 4 21.2091 4 19L4 11C4 10.4477 4.4477 10 5 10L8.6 10C11.0301 10 13 8.0301 13 5.6L13 5ZM14.9592 16.4835C14.9858 16.3936 15 16.2985 15 16.2L15 11L16.4 12.05C16.5731 12.1798 16.7836 12.25 17 12.25C17.5523 12.25 18 11.8023 18 11.25C18 10.9352 17.8518 10.6389 17.6 10.45L14.6 8.2C14.4269 8.0702 14.2164 8 14 8C13.4477 8 13 8.4477 13 9L13 13.1714C12.6867 13.0604 12.3494 13 11.998 13C10.3411 13 8.998 14.3431 8.998 16C8.998 17.6569 10.3411 19 11.998 19C13.4903 19 14.728 17.9105 14.9592 16.4835Z");
+  stroke: none;
+}
+
+.j8ea4hbhg {
+  d: path("M2 3.5L2 5.5M6 2L6 7M10 3.5L10 5.5");
+}
+
+.nrj6p8qat {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+</style><g class="nrj6p8qat"><path clip-rule="evenodd" class="a4kvhvb3b"/><path class="j8ea4hbhg"/></g>`,
+		"fallback": "keyline-icons:audio-to-music-fill",
+	});
+}
+
+export default Component;

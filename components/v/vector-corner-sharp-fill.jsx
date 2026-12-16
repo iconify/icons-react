@@ -10,8 +10,14 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.eafvylb4e {
-  d: path("M10 8L1.812 19.417M14 8L22.187 19.417");
+		"content": `<style>.d7vgsdb9c {
+  fill: currentColor;
+  d: path("M9 4L15 4C15.5523 4 16 4.4477 16 5L16 11C16 11.5523 15.5523 12 15 12L9 12C8.4477 12 8 11.5523 8 11L8 5C8 4.4477 8.4477 4 9 4Z");
+  stroke: none;
+}
+
+.eeu4lid0s {
+  d: path("M9 10L1.7933 19.3912M15 10L22.2067 19.3912");
 }
 
 .gp_8x1bzb {
@@ -20,14 +26,7 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-
-.k6j0tvp6u {
-  fill: currentColor;
-  fill-rule: evenodd;
-  d: path("M12 4H14C14.552 4 15 4.448 15 5V9C15 9.552 14.552 10 14 10H10C9.448 10 9 9.552 9 9V5C9 4.448 9.448 4 10 4H12Z");
-  stroke: none;
-}
-</style><g class="gp_8x1bzb"><path clip-rule="evenodd" class="k6j0tvp6u"/><path class="eafvylb4e"/></g>`,
+</style><g class="gp_8x1bzb"><path class="d7vgsdb9c"/><path class="eeu4lid0s"/></g>`,
 		"fallback": "keyline-icons:vector-corner-sharp-fill",
 	});
 }

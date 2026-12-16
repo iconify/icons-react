@@ -1,0 +1,5 @@
+.r07_16jss {
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("m9.9 10.6l3.5-3.4");
+}

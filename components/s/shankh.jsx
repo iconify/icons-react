@@ -5,12 +5,12 @@ import '../../css/p/pgqql6bua.css';
 import '../../css/n/np49-gpai.css';
 import '../../css/q/qpkhh7b3c.css';
 import '../../css/d/d5we7ybdi.css';
-import '../../css/o/osojatb5l.css';
-import '../../css/h/hbcx4fbvl.css';
-import '../../css/d/dyboz8b7z.css';
-import '../../css/r/rrrn0sb9o.css';
-import '../../css/g/gh8_7obef.css';
-import '../../css/r/r_hcj7byw.css';
+import '../../css/w/wub28_bzj.css';
+import '../../css/l/ln7xe_byp.css';
+import '../../css/g/g43tlhgmc.css';
+import '../../css/u/uq05o1ijc.css';
+import '../../css/e/enlrj0b6x.css';
+import '../../css/l/lxu-jy19w.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -21,7 +21,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVG5qjYidWA" cx="6.9" cy="6.67" r="26.22" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGDCUexbkg" x1="4" x2="20" y1="3" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="osojatb5l wm-shadow"/><path fill="url(#SVG5qjYidWA)" class="hbcx4fbvl wm-k"/><path class="dyboz8b7z wm-shine"/><path class="rrrn0sb9o wm-deco"/><path fill="url(#SVGDCUexbkg)" class="gh8_7obef wm-deco"/><path class="r_hcj7byw wm-deco"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVG9zumBzvN" cx="9" cy="8" r="15" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGRMuNMcUc" x1="5" x2="17" y1="13" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="wm-shadow wub28_bzj"/><path fill="url(#SVG9zumBzvN)" class="ln7xe_byp wm-k"/><path class="g43tlhgmc wm-k"/><path fill="url(#SVGRMuNMcUc)" class="uq05o1ijc wm-a"/><path class="enlrj0b6x wm-a"/><path class="lxu-jy19w wm-shine"/></g>`,
 		"fallback": "withicons-rangoli:shankh",
 	});
 }

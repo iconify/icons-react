@@ -5,10 +5,12 @@ import '../../css/p/pgqql6bua.css';
 import '../../css/n/np49-gpai.css';
 import '../../css/q/qpkhh7b3c.css';
 import '../../css/d/d5we7ybdi.css';
-import '../../css/e/erpl1y0dv.css';
-import '../../css/c/c9r2_if6v.css';
-import '../../css/w/wkeu9qb2x.css';
-import '../../css/p/pu-krcb7o.css';
+import '../../css/h/hn4gqlb0n.css';
+import '../../css/i/i1ck1n3-m.css';
+import '../../css/w/wdh1pfb6t.css';
+import '../../css/k/kaqlo5b0w.css';
+import '../../css/l/lxg-ebckb.css';
+import '../../css/p/peqybc4hi.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -19,7 +21,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGYE9DXGvt" cx="8.52" cy="8.43" r="18.59" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGDCUexbkg" x1="4" x2="20" y1="3" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="erpl1y0dv wm-shadow"/><path fill="url(#SVGDCUexbkg)" class="c9r2_if6v wm-a"/><path fill="url(#SVGYE9DXGvt)" class="wkeu9qb2x wm-k"/><path class="pu-krcb7o wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGzv9Glbdp" cx="8" cy="8.5" r="15" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGYGmIfdze" x1="2" x2="22" y1="8" y2="16" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path stroke="url(#SVGYGmIfdze)" class="hn4gqlb0n wm-a"/><path stroke="url(#SVGYGmIfdze)" class="i1ck1n3-m wm-a"/><path class="wdh1pfb6t wm-shadow"/><path fill="url(#SVGzv9Glbdp)" class="kaqlo5b0w wm-k"/><path class="lxg-ebckb wm-k"/><path class="peqybc4hi wm-shine"/></g>`,
 		"fallback": "withicons-rangoli:face-mask",
 	});
 }

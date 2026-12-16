@@ -1,0 +1,8 @@
+.nmvdttb-e {
+  stroke: var(--svg-color--ffe9ae, #ffe9ae);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M14 5.1c1.6-.7 3.2-1.1 4.6-1.3");
+}

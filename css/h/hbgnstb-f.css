@@ -1,0 +1,8 @@
+.hbgnstb-f {
+  stroke: var(--svg-color--5a1240, #5a1240);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--2-3px, 2.3px);
+  d: path("M3.3 11.85q11.1-1.7 9.4 9.4");
+}

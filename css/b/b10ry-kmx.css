@@ -1,0 +1,6 @@
+.b10ry-kmx {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M13 8h1.3M8 13v1.3m-3.54-2.76l-.91.91M3 8H1.7m2.76-3.54l-.91-.91M8 3V1.7m3.54 2.76l.91-.91");
+}

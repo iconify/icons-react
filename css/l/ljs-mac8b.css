@@ -1,0 +1,7 @@
+.ljs-mac8b {
+  stroke: var(--svg-color--ffe9ae, #ffe9ae);
+  stroke-linecap: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("m6.4 9.6l2 1.6m-.2 2.2l2.2-.8m6-2.2l1.8 2");
+}

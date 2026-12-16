@@ -1,0 +1,8 @@
+.xcplrub-f {
+  stroke: var(--svg-color--5a1240, #5a1240);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M12 7.6c-2 2.2-2.6 6.6-1.2 10.8");
+}

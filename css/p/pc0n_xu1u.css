@@ -1,0 +1,7 @@
+.pc0n_xu1u {
+  stroke: var(--svg-color--ffe9ae, #ffe9ae);
+  stroke-linecap: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M9.2 16.2q2.8.8 5.6 0m-5.7 2.4q2.9.8 5.8 0");
+}

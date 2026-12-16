@@ -1,0 +1,6 @@
+.vivkg-b7m {
+  stroke: var(--svg-color--ffe9ae, #ffe9ae);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M12 12.9v2.2");
+}

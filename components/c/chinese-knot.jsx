@@ -5,13 +5,15 @@ import '../../css/p/pgqql6bua.css';
 import '../../css/n/np49-gpai.css';
 import '../../css/q/qpkhh7b3c.css';
 import '../../css/d/d5we7ybdi.css';
-import '../../css/o/oeknsdb2j.css';
-import '../../css/x/x31af2bib.css';
-import '../../css/d/dyqvw8bfm.css';
-import '../../css/a/ahmadwbtg.css';
-import '../../css/w/w60uczf_e.css';
-import '../../css/h/h7ordfbmv.css';
-import '../../css/p/pkkhkpexs.css';
+import '../../css/e/e4ys7kb2n.css';
+import '../../css/e/e0i4gibzs.css';
+import '../../css/v/vm6kswb_q.css';
+import '../../css/s/spbtwv8oz.css';
+import '../../css/w/wcqqnsbfs.css';
+import '../../css/i/iwfpebc_e.css';
+import '../../css/h/hym8i-mrp.css';
+import '../../css/w/wts8yx5bj.css';
+import '../../css/k/kc4z6nkyn.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -22,7 +24,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGrlqludRD" cx="7.2" cy="4.81" r="23.61" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGDCUexbkg" x1="4" x2="20" y1="3" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="oeknsdb2j wm-shadow"/><path fill="url(#SVGDCUexbkg)" class="wm-a x31af2bib"/><path fill="url(#SVGrlqludRD)" class="dyqvw8bfm wm-k"/><path class="ahmadwbtg wm-shine"/><path class="w60uczf_e wm-deco"/><path fill="url(#SVGDCUexbkg)" class="h7ordfbmv wm-deco"/><path class="pkkhkpexs wm-deco"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGs9vEWc9L" cx="10" cy="7" r="10" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGKzkfUcKa" x1="6" x2="18" y1="2" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="e4ys7kb2n wm-shadow"/><path stroke="url(#SVGKzkfUcKa)" class="e0i4gibzs wm-k"/><path fill="url(#SVGs9vEWc9L)" class="vm6kswb_q wm-k"/><path class="spbtwv8oz wm-k"/><path class="wcqqnsbfs wm-shine"/><path stroke="url(#SVGKzkfUcKa)" class="iwfpebc_e wm-a"/><circle class="hym8i-mrp wm-a"/><path fill="url(#SVGKzkfUcKa)" class="wm-a wts8yx5bj"/><path class="kc4z6nkyn wm-a"/></g>`,
 		"fallback": "withicons-rangoli:chinese-knot",
 	});
 }

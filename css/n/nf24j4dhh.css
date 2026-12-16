@@ -1,0 +1,8 @@
+.nf24j4dhh {
+  stroke: var(--svg-color--f2462c, #f2462c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M7.3 13c.3-1.2 1.1-2.1 2.1-2.5");
+}

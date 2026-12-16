@@ -1,0 +1,7 @@
+.kzfs24bfb {
+  stroke: var(--svg-color--ffe9ae, #ffe9ae);
+  stroke-linecap: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M18.6 15.6c.4-2-.6-3.4-2.2-4.6m.4-4.6c.1-1.4.8-2.2 2-2.4");
+}

@@ -1,0 +1,8 @@
+.siygscd2z {
+  stroke: var(--svg-color--ffe9ae, #ffe9ae);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M10.8 11.2L13 10m-.6 4.6l2.2-1.2");
+}

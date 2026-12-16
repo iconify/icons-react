@@ -1,0 +1,6 @@
+.f-p200k8z {
+  stroke: var(--svg-color--f2462c, #f2462c);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M10 6.9h4v3h-4Zm2 0v3");
+}

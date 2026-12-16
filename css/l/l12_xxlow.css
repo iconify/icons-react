@@ -1,0 +1,7 @@
+.l12_xxlow {
+  stroke: var(--svg-color--ffe9ae, #ffe9ae);
+  stroke-linecap: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M10 9.2c1.2 0 2 1 2 2");
+}

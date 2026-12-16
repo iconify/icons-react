@@ -1,0 +1,7 @@
+.m4_pcac8v {
+  stroke: var(--svg-color--5a1240, #5a1240);
+  stroke-linecap: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M10.6 6.5h3m-3 9h3");
+}

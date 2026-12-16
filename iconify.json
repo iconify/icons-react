@@ -2,7 +2,7 @@
 	"prefix": "withicons-rangoli",
 	"info": {
 		"name": "with icons Rangoli",
-		"total": 1000,
+		"total": 1200,
 		"author": {
 			"name": "Evergrow",
 			"url": "https://github.com/withevergrow/withicons"
@@ -27,5 +27,5 @@
 		],
 		"palette": true
 	},
-	"lastModified": 1793295072
+	"lastModified": 1797407174
 }

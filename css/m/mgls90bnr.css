@@ -1,0 +1,6 @@
+.mgls90bnr {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M10 9.6L7.4 5.4v-1M14 9.6l2.6-4.2v-1M9 10.8L4.6 8.6v-.8m10.4 3l4.4-2.2v-.8");
+}

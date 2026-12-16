@@ -1,0 +1,7 @@
+.gff2v9qie {
+  stroke: var(--svg-color--2b1660, #2b1660);
+  stroke-linecap: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("m9 15.8l-3.2-.5M9 16.8l-3 .6m9-1.6l3.2-.5M15 16.8l3 .6");
+}

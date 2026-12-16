@@ -1,0 +1,8 @@
+.ufhont-_q {
+  stroke: var(--svg-color--5a1240, #5a1240);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M8.2 12.6c2.2 3 5.4 4.8 9.4 5");
+}

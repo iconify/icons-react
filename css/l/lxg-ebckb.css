@@ -1,0 +1,7 @@
+.lxg-ebckb {
+  stroke: var(--svg-color--5a1240, #5a1240);
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("M7.2 10.3q4.8.9 9.6 0M7 12.5c3.3.6 6.7.6 10 0m-9.8 2.2q4.8.9 9.6 0");
+}

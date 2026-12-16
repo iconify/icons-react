@@ -1,0 +1,9 @@
+.a2pp7eb_r {
+  fill: var(--svg-color--e81f7a, #e81f7a);
+  fill-opacity: var(--svg-fill-opacity--0-5, 0.5);
+  stroke: var(--svg-color--e81f7a, #e81f7a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m6.3 4.7l2.3 2c-.8.4-1.5.9-2 1.5Zm11.4 0l-2.3 2c.8.4 1.5.9 2 1.5Z");
+}

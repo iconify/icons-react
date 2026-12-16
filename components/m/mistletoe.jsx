@@ -5,13 +5,16 @@ import '../../css/p/pgqql6bua.css';
 import '../../css/n/np49-gpai.css';
 import '../../css/q/qpkhh7b3c.css';
 import '../../css/d/d5we7ybdi.css';
-import '../../css/v/vxihmeb6w.css';
-import '../../css/n/nxyo4iypc.css';
-import '../../css/r/rx9cb3btx.css';
-import '../../css/a/ajz52rbke.css';
-import '../../css/t/t7euwbcfb.css';
-import '../../css/a/a87y-r_oh.css';
-import '../../css/f/f3bni0b0j.css';
+import '../../css/h/hcfmk4hfp.css';
+import '../../css/s/snwi66w5j.css';
+import '../../css/e/eoh2ml_ow.css';
+import '../../css/x/xdn_nbdhj.css';
+import '../../css/a/a9pk9d8_e.css';
+import '../../css/m/mwyzhcbsa.css';
+import '../../css/z/zp8hoybym.css';
+import '../../css/u/uh4vmdbdi.css';
+import '../../css/r/rp3alrbln.css';
+import '../../css/j/j1t0_4bqa.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -22,7 +25,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVG6Qi6GeBs" cx="8.26" cy="15.02" r="17.4" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGDCUexbkg" x1="4" x2="20" y1="3" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="vxihmeb6w wm-shadow"/><path fill="url(#SVGDCUexbkg)" class="nxyo4iypc wm-a"/><path fill="url(#SVG6Qi6GeBs)" class="rx9cb3btx wm-k"/><path class="ajz52rbke wm-shine"/><path class="t7euwbcfb wm-s"/><path class="a87y-r_oh wm-deco"/><path class="f3bni0b0j wm-deco"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGS76MtduT" cx="9" cy="12" r="12" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVG4ZIb7bAu" x1="8" x2="16" y1="2" y2="14" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="hcfmk4hfp wm-shadow"/><path stroke="url(#SVG4ZIb7bAu)" class="snwi66w5j wm-k"/><path fill="url(#SVG4ZIb7bAu)" class="eoh2ml_ow wm-k"/><path fill="url(#SVGS76MtduT)" class="wm-k xdn_nbdhj"/><path class="a9pk9d8_e wm-k"/><path fill="url(#SVGS76MtduT)" class="mwyzhcbsa wm-k"/><path class="wm-k zp8hoybym"/><path class="uh4vmdbdi wm-s"/><path fill="url(#SVG4ZIb7bAu)" class="rp3alrbln wm-s"/><path class="j1t0_4bqa wm-s"/></g>`,
 		"fallback": "withicons-rangoli:mistletoe",
 	});
 }

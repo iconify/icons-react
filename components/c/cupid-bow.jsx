@@ -5,13 +5,14 @@ import '../../css/p/pgqql6bua.css';
 import '../../css/n/np49-gpai.css';
 import '../../css/q/qpkhh7b3c.css';
 import '../../css/d/d5we7ybdi.css';
-import '../../css/s/se11sjbtt.css';
-import '../../css/l/l3e75tbsa.css';
-import '../../css/w/wy91e-baz.css';
-import '../../css/e/efkbaql5n.css';
-import '../../css/j/jyp1-4bdd.css';
-import '../../css/s/sw0il5bwn.css';
-import '../../css/q/qxkezqb2t.css';
+import '../../css/h/hbgnstb-f.css';
+import '../../css/x/xzs_ytbvl.css';
+import '../../css/y/y2okjbi3k.css';
+import '../../css/q/qn68s6p1t.css';
+import '../../css/n/n1iu3lbjl.css';
+import '../../css/y/yblz48boa.css';
+import '../../css/y/yfdyc8pje.css';
+import '../../css/k/k-5ubehmi.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -22,7 +23,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGyDCTIbAD" cx="5.35" cy="12.85" r="14.76" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGDCUexbkg" x1="4" x2="20" y1="3" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="se11sjbtt wm-shadow"/><path fill="url(#SVGDCUexbkg)" class="l3e75tbsa wm-a"/><path fill="url(#SVGyDCTIbAD)" class="wm-k wy91e-baz"/><path class="efkbaql5n wm-shine"/><path class="jyp1-4bdd wm-deco"/><path fill="url(#SVGDCUexbkg)" class="sw0il5bwn wm-deco"/><path class="qxkezqb2t wm-deco"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGALqzwcod" cx="6" cy="9" r="14" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGXU36EbSl" x1="4" x2="21" y1="20" y2="3" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="hbgnstb-f wm-shadow"/><path class="wm-k xzs_ytbvl"/><path stroke="url(#SVGALqzwcod)" class="wm-k y2okjbi3k"/><path stroke="url(#SVGXU36EbSl)" class="qn68s6p1t wm-a"/><path class="n1iu3lbjl wm-a"/><path class="wm-a yblz48boa"/><path class="wm-shine yfdyc8pje"/><path class="k-5ubehmi wm-deco"/></g>`,
 		"fallback": "withicons-rangoli:cupid-bow",
 	});
 }

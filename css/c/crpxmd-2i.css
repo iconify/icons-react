@@ -1,0 +1,7 @@
+.crpxmd-2i {
+  stroke: var(--svg-color--ffc21a, #ffc21a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m9.23 9.1l1.16 1.27m5.38-2.14l.81.76M4.54 12.24l.57-.76");
+}

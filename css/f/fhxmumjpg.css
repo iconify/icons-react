@@ -1,0 +1,7 @@
+.fhxmumjpg {
+  stroke: var(--svg-color--5a1240, #5a1240);
+  stroke-linecap: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M6.55 10.4h1.7m1.2 0h1.7m1.2 0h1.7m1.2 0h1.7");
+}

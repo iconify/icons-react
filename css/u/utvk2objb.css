@@ -1,0 +1,6 @@
+.utvk2objb {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M10.8 9.6L8.4 8.2L6.8 5.6m3.8 5l-3 .4l-2.2 2.4m5.4-1.8l-2 2.8l-1 4m5.4-8.8l2.4-1.4l1.6-2.6m-3.8 5l3 .4l2.2 2.4m-5.4-1.8l2 2.8l1 4");
+}

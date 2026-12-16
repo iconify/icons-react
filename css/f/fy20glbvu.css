@@ -1,0 +1,7 @@
+.fy20glbvu {
+  stroke: var(--svg-color--ffe9ae, #ffe9ae);
+  stroke-linecap: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M12.2 4.6q-.8 2.6-.6 5m4-4.4L14 9.9m4.4-2.3L15 11.3m4.9-.3l-4.6 1.9m4.2 1.9l-4.6-.3m2.5 2.8l-3.5-1.5m.7 3l-1.9-2.5");
+}

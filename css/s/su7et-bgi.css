@@ -1,0 +1,6 @@
+.su7et-bgi {
+  stroke: var(--svg-color--ffe9ae, #ffe9ae);
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m18.4 4.47l1.13 1.13m-2.05-.22l1.14 1.14m-2.06-.22l1.14 1.14");
+}

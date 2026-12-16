@@ -1,0 +1,6 @@
+.jacu5vbxs {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.6 3.3v3.8m-1.9-1.9h3.8");
+}

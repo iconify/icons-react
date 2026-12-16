@@ -3,12 +3,17 @@ import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/p/pgqql6bua.css';
 import '../../css/n/np49-gpai.css';
-import '../../css/q/qpkhh7b3c.css';
-import '../../css/d/d5we7ybdi.css';
-import '../../css/e/eegptcbtb.css';
-import '../../css/a/avnqtfk7i.css';
-import '../../css/u/ufgo60zvp.css';
-import '../../css/s/shang-b0l.css';
+import '../../css/v/v8qorf_wu.css';
+import '../../css/i/i2t6a3khf.css';
+import '../../css/a/a2pp7eb_r.css';
+import '../../css/z/zkbtg2bjj.css';
+import '../../css/z/zjhtrpc_s.css';
+import '../../css/p/pp-m-x5ii.css';
+import '../../css/z/z8t6gcctp.css';
+import '../../css/t/txvboyboe.css';
+import '../../css/l/lk6flyh4b.css';
+import '../../css/g/gff2v9qie.css';
+import '../../css/v/vyrnedc7s.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -19,7 +24,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGvA2XoBcp" cx="8.52" cy="7.52" r="21.42" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGDCUexbkg" x1="4" x2="20" y1="3" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="eegptcbtb wm-shadow"/><path fill="url(#SVGvA2XoBcp)" class="avnqtfk7i wm-k"/><path fill="url(#SVGDCUexbkg)" class="ufgo60zvp wm-a"/><path class="shang-b0l wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGddLcUEjy" cx="8.4" cy="8.8" r="15" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient></defs><path class="v8qorf_wu wm-shadow"/><path fill="url(#SVGddLcUEjy)" class="i2t6a3khf wm-k"/><path class="a2pp7eb_r wm-k"/><ellipse class="wm-a zkbtg2bjj"/><ellipse class="wm-a zjhtrpc_s"/><circle class="pp-m-x5ii wm-a"/><circle class="wm-a z8t6gcctp"/><path class="txvboyboe wm-k"/><path class="lk6flyh4b wm-k"/><path class="gff2v9qie wm-k"/><path class="vyrnedc7s wm-shine"/></g>`,
 		"fallback": "withicons-rangoli:avatar-cat",
 	});
 }

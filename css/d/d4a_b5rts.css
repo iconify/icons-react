@@ -1,0 +1,7 @@
+.d4a_b5rts {
+  stroke: var(--svg-color--f1ffd6, #f1ffd6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m6.4 13.5l4.45.65l6.75-1.1");
+}

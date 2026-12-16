@@ -1,0 +1,6 @@
+.dxr2_3pnk {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
+  d: path("m3 5.5l4 4l3-2L20.5 18m0-4.7V18h-4.7");
+}

@@ -1,0 +1,7 @@
+.p3jjn3-bc {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M5.2 9.8Q5.8 8 7.6 7.5");
+}

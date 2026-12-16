@@ -5,13 +5,13 @@ import '../../css/p/pgqql6bua.css';
 import '../../css/n/np49-gpai.css';
 import '../../css/q/qpkhh7b3c.css';
 import '../../css/d/d5we7ybdi.css';
-import '../../css/d/d2ee8zi-i.css';
-import '../../css/m/m821rsl8o.css';
-import '../../css/r/rbf9bwrct.css';
-import '../../css/v/vjsribs2b.css';
-import '../../css/r/rrrn0sb9o.css';
-import '../../css/g/gh8_7obef.css';
-import '../../css/r/r_hcj7byw.css';
+import '../../css/j/jjlvs7i8k.css';
+import '../../css/j/j9n6tbbqy.css';
+import '../../css/d/digwpst1h.css';
+import '../../css/e/ev7h2b8vl.css';
+import '../../css/b/b9a394bjd.css';
+import '../../css/h/h_zlxbcns.css';
+import '../../css/s/sb5wx87ez.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGn3AvOdqP" cx="8.52" cy="7.08" r="20.11" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGDCUexbkg" x1="4" x2="20" y1="3" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="d2ee8zi-i wm-shadow"/><path fill="url(#SVGn3AvOdqP)" class="m821rsl8o wm-k"/><path fill="url(#SVGDCUexbkg)" class="rbf9bwrct wm-a"/><path class="vjsribs2b wm-shine"/><path class="rrrn0sb9o wm-deco"/><path fill="url(#SVGDCUexbkg)" class="gh8_7obef wm-deco"/><path class="r_hcj7byw wm-deco"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGrF8bCdzy" cx="8" cy="6.5" r="15" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGU4IQkzTJ" x1="10" x2="18" y1="12" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="jjlvs7i8k wm-shadow"/><path stroke="url(#SVGU4IQkzTJ)" class="j9n6tbbqy wm-a"/><path fill="url(#SVGrF8bCdzy)" class="digwpst1h wm-k"/><circle class="ev7h2b8vl wm-k"/><path class="b9a394bjd wm-shine"/><path class="h_zlxbcns wm-deco"/><path class="sb5wx87ez wm-deco"/></g>`,
 		"fallback": "withicons-rangoli:clover",
 	});
 }

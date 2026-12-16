@@ -1,0 +1,8 @@
+.jcfqbgbnl {
+  stroke: var(--svg-color--5a1240, #5a1240);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5.95 12.91q4.29 2 5.52 6.58m3.06-13.78q1.23 4.58 5.52 6.58");
+}

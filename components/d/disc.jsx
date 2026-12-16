@@ -5,12 +5,12 @@ import '../../css/p/pgqql6bua.css';
 import '../../css/n/np49-gpai.css';
 import '../../css/q/qpkhh7b3c.css';
 import '../../css/d/d5we7ybdi.css';
-import '../../css/t/ttg8ixkhc.css';
-import '../../css/o/of19sibpy.css';
-import '../../css/b/bbqp_7gyi.css';
-import '../../css/q/qi1_j_b_o.css';
-import '../../css/g/gyytzlc5m.css';
-import '../../css/n/nqrq7rbor.css';
+import '../../css/c/cb_78unzp.css';
+import '../../css/k/kq1jz0b_a.css';
+import '../../css/r/rg5u3ab4c.css';
+import '../../css/g/gi0wlrp0c.css';
+import '../../css/u/u51ipjv2v.css';
+import '../../css/k/k1pzcs8az.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -21,7 +21,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGssztEN0r" cx="7.42" cy="6.18" r="26.47" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGDCUexbkg" x1="4" x2="20" y1="3" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="ttg8ixkhc wm-shadow"/><path fill="url(#SVGssztEN0r)" class="of19sibpy wm-k"/><path fill="url(#SVGDCUexbkg)" class="bbqp_7gyi wm-a"/><path class="qi1_j_b_o wm-shine"/><path class="gyytzlc5m wm-deco"/><path class="nqrq7rbor wm-deco"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVG5NJoebZu" cx="8" cy="7.5" r="16" gradientUnits="userSpaceOnUse"><stop offset="0" class="pgqql6bua"/><stop offset=".3" class="pgqql6bua"/><stop offset="1" class="np49-gpai"/></radialGradient><linearGradient id="SVGk7lHDcIQ" x1="9" x2="15" y1="9" y2="15" gradientUnits="userSpaceOnUse"><stop offset="0" class="qpkhh7b3c"/><stop offset="1" class="d5we7ybdi"/></linearGradient></defs><path class="cb_78unzp wm-shadow"/><path fill="url(#SVG5NJoebZu)" class="kq1jz0b_a wm-k"/><path fill="url(#SVGk7lHDcIQ)" class="rg5u3ab4c wm-k"/><path class="gi0wlrp0c wm-k"/><path class="u51ipjv2v wm-shine"/><path class="k1pzcs8az wm-deco"/></g>`,
 		"fallback": "withicons-rangoli:disc",
 	});
 }

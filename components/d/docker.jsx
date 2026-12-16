@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/y/yzbtfs3un.css';
+import '../../css/g/gdq2i_--g.css';
 
-const viewBox = {"width":24,"height":24};
+const viewBox = {"width":1251.74,"height":754.67};
 
 /** @param {{width?: string; height?: string;}} */
 function Component({width, height, ...props}) {
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="yzbtfs3un"/>`,
+		"content": `<path class="gdq2i_--g"/>`,
 		"fallback": "thesvg:docker",
 	});
 }

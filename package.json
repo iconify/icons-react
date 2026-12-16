@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg",
   "type": "module",
-  "version": "1.0.24",
+  "version": "1.0.25",
   "homepage": "https://icon-sets.iconify.design/thesvg/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -942,9 +942,9 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/appveyor.jsx"
     },
-    "./appwrite": {
+    "./appwrite-legacy": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/a/appwrite.jsx"
+      "default": "./components/a/appwrite-legacy.jsx"
     },
     "./aqua": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2998,6 +2998,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/csdn.jsx"
     },
+    "./csharp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/csharp.jsx"
+    },
     "./css": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/css.jsx"
@@ -3533,6 +3537,10 @@
     "./docker": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/docker.jsx"
+    },
+    "./docker-legacy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/docker-legacy.jsx"
     },
     "./docker-new": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8878,9 +8886,9 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/netim.jsx"
     },
-    "./netlify": {
+    "./netlify-legacy": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/n/netlify.jsx"
+      "default": "./components/n/netlify-legacy.jsx"
     },
     "./nette": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10574,9 +10582,9 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/printables.jsx"
     },
-    "./prisma": {
+    "./prisma-legacy": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/p/prisma.jsx"
+      "default": "./components/p/prisma-legacy.jsx"
     },
     "./prismic": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10766,9 +10774,9 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pycqa.jsx"
     },
-    "./pydantic": {
+    "./pydantic-legacy": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/p/pydantic.jsx"
+      "default": "./components/p/pydantic-legacy.jsx"
     },
     "./pydanticai": {
       "types": "./types/hqrkovbr.d.ts",
@@ -15090,6 +15098,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yabai.jsx"
     },
+    "./yadisk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/yadisk.jsx"
+    },
     "./yale": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yale.jsx"
@@ -15410,6 +15422,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zyte.jsx"
     },
+    "./appwrite": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/appwrite.jsx"
+    },
     "./confluence": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/confluence.jsx"
@@ -15417,6 +15433,18 @@
     "./glincker": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/glincker.jsx"
+    },
+    "./netlify": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/netlify.jsx"
+    },
+    "./prisma": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/prisma.jsx"
+    },
+    "./pydantic": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pydantic.jsx"
     },
     "./*": "./*"
   },

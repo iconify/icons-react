@@ -1,0 +1,5 @@
+.bartjo_ph {
+  fill: var(--svg-color--abebe2, #abebe2);
+  fill-rule: evenodd;
+  d: path("M114.7 133.3q0-.1-.1-.1l-.2-1.6q.8 0 1.4.5z");
+}

@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/d2kvgvbvc.css';
-import '../../css/y/yr0k3sbts.css';
-import '../../css/x/xni4fzb_z.css';
-import '../../css/i/i4jft8vho.css';
-import '../../css/r/rthofi-re.css';
-import '../../css/w/wcy88z0dy.css';
+import '../../css/v/vcb-08bpw.css';
+import '../../css/a/a84n_d9ln.css';
+import '../../css/v/vjmuq2bej.css';
+import '../../css/a/a5jzhutmn.css';
+import '../../css/h/hslg7-tvf.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="wm-shadow yr0k3sbts"/><path class="xni4fzb_z"/><path class="i4jft8vho"/><path class="rthofi-re"/><path class="wcy88z0dy"/></g>`,
+		"content": `<g class="d2kvgvbvc"><path class="vcb-08bpw wm-shadow"/><path class="a84n_d9ln"/><path class="vjmuq2bej"/><path class="a5jzhutmn"/><path class="hslg7-tvf wm-a"/></g>`,
 		"fallback": "withicons-retro:sleigh",
 	});
 }

@@ -1,0 +1,4 @@
+.lfea_obft {
+  fill: var(--svg-color--de4b3a, #de4b3a);
+  d: path("m4 11.9l-.1.1l.1.6l.3 1l.4 1l.3.6h6.2v-.7l.1-.3l.3-.4l.5-.1l.4.1l.3.4l.1.3v.7H19l.5-.7l.3-.8l.2-.9l.2-.9z");
+}

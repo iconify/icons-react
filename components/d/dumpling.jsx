@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/d2kvgvbvc.css';
-import '../../css/b/byi0xnwub.css';
-import '../../css/d/d-svysbuz.css';
-import '../../css/n/nfn_378wm.css';
-import '../../css/x/xb-lwab4t.css';
-import '../../css/s/s9l91xv6t.css';
+import '../../css/y/y_48tybwt.css';
+import '../../css/l/ln84477bd.css';
+import '../../css/p/p4x3cubuq.css';
+import '../../css/e/ep45xfboi.css';
+import '../../css/r/rcvsywbbj.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="byi0xnwub wm-shadow"/><path class="d-svysbuz"/><path class="nfn_378wm"/><path class="xb-lwab4t"/><path class="s9l91xv6t"/></g>`,
+		"content": `<g class="d2kvgvbvc"><path class="wm-shadow y_48tybwt"/><path class="ln84477bd"/><path class="p4x3cubuq"/><path class="ep45xfboi wm-shine"/><path class="rcvsywbbj"/></g>`,
 		"fallback": "withicons-retro:dumpling",
 	});
 }

@@ -1,0 +1,4 @@
+.din6_vbnq {
+  fill: var(--svg-color--de4b3a, #de4b3a);
+  d: path("M8.5 11.4v1.9l2.2 1.3V12l-1.1-.6zm4.9 0l-1 .7v2.5l2.2-1.3v-1.9z");
+}

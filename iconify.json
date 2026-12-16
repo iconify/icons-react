@@ -2,7 +2,7 @@
 	"prefix": "withicons-retro",
 	"info": {
 		"name": "with icons Retro",
-		"total": 1000,
+		"total": 1200,
 		"author": {
 			"name": "Evergrow",
 			"url": "https://github.com/withevergrow/withicons"
@@ -27,5 +27,5 @@
 		],
 		"palette": true
 	},
-	"lastModified": 1793290462
+	"lastModified": 1797407184
 }

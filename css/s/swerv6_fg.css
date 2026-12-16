@@ -1,0 +1,4 @@
+.swerv6_fg {
+  fill: var(--svg-color--f4b53f, #f4b53f);
+  d: path("m4.2 5.4l-.4.3l-.4.5v1.4H19l.1-.1l-.6-.1h-8.1l-.4-.2l-1.8-1.8z");
+}

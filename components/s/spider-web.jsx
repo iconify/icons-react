@@ -1,12 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/d2kvgvbvc.css';
-import '../../css/o/oew13bbxd.css';
-import '../../css/x/x53pk-bhg.css';
-import '../../css/o/oxupixzhe.css';
-import '../../css/f/fcplvcczx.css';
-import '../../css/s/sigw5-b8p.css';
-import '../../css/h/hvdivdizi.css';
+import '../../css/n/nr_wo1btp.css';
+import '../../css/w/w156uebeh.css';
+import '../../css/p/p7fj64bmw.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -17,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="oew13bbxd wm-shadow"/><path class="x53pk-bhg"/><path class="oxupixzhe"/><path class="fcplvcczx"/><path class="sigw5-b8p"/><path class="hvdivdizi"/></g>`,
+		"content": `<g class="d2kvgvbvc"><path class="nr_wo1btp wm-shadow"/><path class="w156uebeh"/><path class="p7fj64bmw"/></g>`,
 		"fallback": "withicons-retro:spider-web",
 	});
 }

@@ -3,11 +3,11 @@ import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/w/w0z479bro.css';
 import '../../css/i/ixw7lfekk.css';
-import '../../css/i/ie1x0hbmj.css';
-import '../../css/j/jljkj-bjl.css';
-import '../../css/p/p88jhsbpe.css';
-import '../../css/h/hv63gzbxq.css';
-import '../../css/w/w-e2yruex.css';
+import '../../css/a/apode92xk.css';
+import '../../css/b/b6zed4bcr.css';
+import '../../css/q/qlyhy6wiv.css';
+import '../../css/v/vqux-bcoy.css';
+import '../../css/t/t1jlpxc-z.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -18,7 +18,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="w0z479bro"/><path class="ixw7lfekk wm-s"/><path class="ie1x0hbmj wm-shine"/><path class="jljkj-bjl wm-k"/><path class="p88jhsbpe wm-a"/><path class="hv63gzbxq wm-s"/><path class="w-e2yruex wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="w0z479bro"/><path class="ixw7lfekk wm-s"/><path class="apode92xk wm-shine"/><path class="b6zed4bcr wm-k"/><path class="qlyhy6wiv wm-a"/><path class="vqux-bcoy wm-s"/><path class="t1jlpxc-z wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:clipboard-pen",
 	});
 }

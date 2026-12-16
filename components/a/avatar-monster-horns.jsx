@@ -4,10 +4,10 @@ import '../../css/d/dkv48acbf.css';
 import '../../css/l/lhktn3brq.css';
 import '../../css/x/x4gvs2bzs.css';
 import '../../css/u/uf12nwbju.css';
-import '../../css/x/xsqjbkjqg.css';
-import '../../css/k/klfzlu_vz.css';
-import '../../css/u/ujrkc1bmm.css';
-import '../../css/v/v_qpa3bus.css';
+import '../../css/x/x60sjrlox.css';
+import '../../css/b/bwdlh-bla.css';
+import '../../css/u/ugc2unbhh.css';
+import '../../css/k/kxcrgerlq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -18,7 +18,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="lhktn3brq"/><path class="x4gvs2bzs"/><path class="uf12nwbju"/><path class="wm-shine xsqjbkjqg"/><path class="klfzlu_vz wm-k"/><path class="ujrkc1bmm wm-a"/><path class="v_qpa3bus wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="lhktn3brq"/><path class="x4gvs2bzs"/><path class="uf12nwbju"/><path class="wm-shine x60sjrlox"/><path class="bwdlh-bla wm-k"/><path class="ugc2unbhh wm-a"/><path class="kxcrgerlq wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:avatar-monster-horns",
 	});
 }

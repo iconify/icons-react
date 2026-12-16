@@ -1,0 +1,7 @@
+.swekwtdbp {
+  fill: var(--svg-color--ff6fa5, #ff6fa5);
+  fill-opacity: var(--svg-fill-opacity--0-55, 0.55);
+  fill-rule: evenodd;
+  d: path("M21.5 17.6v-.2l-.11-.36l-.23-.3l-4.66-3.11l-.36-.12l-.38.01l-.34.16l-.26.28l-.09.17l-.07.37v6l.02.19l.14.35l.26.28l.16.09l.37.09l.38-.05l.17-.08l4.5-3l.29-.25l.1-.16z");
+  stroke: none;
+}

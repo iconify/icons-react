@@ -1,0 +1,6 @@
+.j90p24jjm {
+  fill: var(--svg-color--ffd23a, #ffd23a);
+  fill-opacity: var(--svg-fill-opacity--0-95, 0.95);
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M8.5 8.75h7q.75 0 .75.75v.25q0 .75-.75.75h-7q-.75 0-.75-.75V9.5q0-.75.75-.75");
+}

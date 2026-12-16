@@ -2,9 +2,9 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/d/dhjw8b08q.css';
-import '../../css/d/dorurldnh.css';
-import '../../css/l/l07-_1bjq.css';
-import '../../css/n/nmq5enqga.css';
+import '../../css/u/u092u7bxi.css';
+import '../../css/b/b38m3cbmc.css';
+import '../../css/o/o1f29_eko.css';
 import '../../css/e/e-gsjcw2p.css';
 
 const viewBox = {"width":24,"height":24};
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="dhjw8b08q"/><path class="dorurldnh wm-shine"/><path class="l07-_1bjq wm-k"/><path class="nmq5enqga wm-a"/><path class="e-gsjcw2p wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="dhjw8b08q"/><path class="u092u7bxi wm-shine"/><path class="b38m3cbmc wm-k"/><path class="o1f29_eko wm-a"/><path class="e-gsjcw2p wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:sailboat",
 	});
 }

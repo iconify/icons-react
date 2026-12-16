@@ -1,0 +1,6 @@
+.fc-4ebcel {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("m17.18 6.57l-.16.39l-.29.37l-1.66 1.16");
+}

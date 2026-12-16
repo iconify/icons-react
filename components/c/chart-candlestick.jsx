@@ -2,8 +2,8 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/j/jcdesib7u.css';
-import '../../css/w/wnz0iqbyf.css';
-import '../../css/t/tzhb1vbig.css';
+import '../../css/x/xebffisae.css';
+import '../../css/n/nl86rcbqf.css';
 import '../../css/w/wb3c7x6fa.css';
 
 const viewBox = {"width":24,"height":24};
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="jcdesib7u"/><path class="wm-k wnz0iqbyf"/><path class="tzhb1vbig wm-a"/><path class="wb3c7x6fa wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="jcdesib7u"/><path class="wm-k xebffisae"/><path class="nl86rcbqf wm-a"/><path class="wb3c7x6fa wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:chart-candlestick",
 	});
 }

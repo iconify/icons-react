@@ -1,0 +1,6 @@
+.bnsf38bul {
+  fill: var(--svg-color--ff9a66, #ff9a66);
+  fill-opacity: var(--svg-fill-opacity--0-72, 0.72);
+  d: path("M5 4.4c1.6-2.2 10.4-2.2 12 0c.8 1.2.6 2.6.4 4l-1.1 6.2q-.3 1.6-1.9 1.6H7.6q-1.6 0-1.9-1.6L4.6 8.4c-.2-1.4-.4-2.8.4-4");
+  stroke: none;
+}

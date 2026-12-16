@@ -1,0 +1,4 @@
+.yowp_hcep {
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 7.5a6 6 0 0 0 12 0");
+}

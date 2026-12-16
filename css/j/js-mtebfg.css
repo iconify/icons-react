@@ -1,0 +1,6 @@
+.js-mtebfg {
+  fill: var(--svg-color--a98bff, #a98bff);
+  fill-opacity: var(--svg-fill-opacity--0-8, 0.8);
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.5 12.6c0-4.2 3.3-7 7.5-7s7.5 2.8 7.5 7Z");
+}

@@ -1,0 +1,6 @@
+.bkatif-of {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M8.6 5.85q.8-.6 1.7-.75m4.6 6.75q.4-.8.35-1.6M5 19.1h2");
+}

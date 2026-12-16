@@ -1,0 +1,6 @@
+.wodgfdees {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M5.4 11.2q.4-1.8 2.2-2.5");
+}

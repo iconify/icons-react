@@ -1,0 +1,5 @@
+.bsethpbpt {
+  fill: var(--svg-color--ffd23a, #ffd23a);
+  stroke-width: var(--svg-stroke-width--1-05px, 1.05px);
+  d: path("M9.8 12a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0-4.4 0");
+}

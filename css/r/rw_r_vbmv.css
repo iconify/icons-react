@@ -1,0 +1,5 @@
+.rw_r_vbmv {
+  fill: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M10.9 2.6h2.2q.8 0 .8.8v.2q0 .8-.8.8h-2.2q-.8 0-.8-.8v-.2q0-.8.8-.8");
+}

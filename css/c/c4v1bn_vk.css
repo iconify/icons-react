@@ -1,0 +1,7 @@
+.c4v1bn_vk {
+  fill: var(--svg-color--5ab4ff, #5ab4ff);
+  fill-opacity: var(--svg-fill-opacity--0-55, 0.55);
+  fill-rule: evenodd;
+  d: path("m18.48 10.7l-.15.36l-.27.27l-.18.09l-.38.08h-2l-.2-.02l-.36-.15l-.27-.27l-.15-.36l-.02-.2l.02-2.2l.15-.36l.12-.15l.33-.21l.38-.08l2.2.02l.36.15l.27.27l.15.36z");
+  stroke: none;
+}

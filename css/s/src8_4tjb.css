@@ -1,0 +1,4 @@
+.src8_4tjb {
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 2.5V6m5-3.5V6m-2.5 8v7.5");
+}

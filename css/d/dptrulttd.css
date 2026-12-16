@@ -1,0 +1,4 @@
+.dptrulttd {
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M3 6h9.5m5 0H21M3 12h3.5m5 0H21M3 18h8m5 0h5");
+}

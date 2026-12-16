@@ -1,0 +1,4 @@
+.uctran2lf {
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 12.75c-.5 5 2 8.75 5 8.75s5.5-3.75 5-8.75");
+}

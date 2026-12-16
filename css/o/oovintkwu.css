@@ -1,0 +1,6 @@
+.oovintkwu {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("m7.72 9.94l-.71.32l-.56.35l-.42.38l-.53.63");
+}

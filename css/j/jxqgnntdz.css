@@ -1,0 +1,6 @@
+.jxqgnntdz {
+  fill: var(--svg-color--ffd23a, #ffd23a);
+  fill-opacity: var(--svg-fill-opacity--0-95, 0.95);
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M12 2.25c1.75 2 2.25 3.25 2.25 4c0 1.25-1 2-2.25 2s-2.25-.75-2.25-2c0-.75.5-2 2.25-4");
+}

@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
-import '../../css/i/icg4znpvz.css';
-import '../../css/c/c93kobbbl.css';
+import '../../css/e/epc-33btb.css';
+import '../../css/r/rrlh8rx3k.css';
 import '../../css/b/btx7f2bco.css';
 
 const viewBox = {"width":24,"height":24};
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="icg4znpvz wm-k"/><path class="c93kobbbl wm-a"/><path class="btx7f2bco wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="epc-33btb wm-k"/><path class="rrlh8rx3k wm-a"/><path class="btx7f2bco wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:sliders",
 	});
 }

@@ -1,0 +1,4 @@
+.pdqnsub1m {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.88 6q1.37 0 1.66 1.34l.09.45Q9 9.5 7.25 9.5T5.5 7.75v-.37Q5.5 6 6.88 6M15 9.5v-3m-8 10v.01");
+}

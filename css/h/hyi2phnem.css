@@ -1,0 +1,6 @@
+.hyi2phnem {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("M3.4 11.9Q3.8 10.4 5 10");
+}

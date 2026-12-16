@@ -2,10 +2,11 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/z/zkn8wzkji.css';
-import '../../css/q/qgq8y23lq.css';
-import '../../css/u/uoju-z_9h.css';
-import '../../css/s/sla9ccbde.css';
-import '../../css/p/pnqfu2f1y.css';
+import '../../css/z/z9c14cbpt.css';
+import '../../css/m/mhq125bvj.css';
+import '../../css/n/nib7j-b2p.css';
+import '../../css/a/ap1n6di_b.css';
+import '../../css/u/uw2_mtbzk.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +17,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="zkn8wzkji"/><path class="qgq8y23lq wm-k"/><path class="uoju-z_9h wm-a"/><path class="sla9ccbde wm-s"/><path class="pnqfu2f1y wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="zkn8wzkji"/><path class="wm-shine z9c14cbpt"/><path class="mhq125bvj wm-k"/><path class="nib7j-b2p wm-a"/><path class="ap1n6di_b wm-s"/><path class="uw2_mtbzk wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:lunar-drum",
 	});
 }

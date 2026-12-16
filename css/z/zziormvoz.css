@@ -1,0 +1,4 @@
+.zziormvoz {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M13.38 6.25L14.75 8H13.5l2 3h-7l2-3H9.25l1.38-1.75q1.37-1.75 2.75 0M12 11v3");
+}

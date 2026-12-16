@@ -2,9 +2,9 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/e/e090zebhe.css';
-import '../../css/y/yyvmm6cxs.css';
-import '../../css/i/iagn37brf.css';
-import '../../css/i/ik857bg1p.css';
+import '../../css/t/tqqt4sfie.css';
+import '../../css/l/l4eb2nngz.css';
+import '../../css/s/s4guqebak.css';
 import '../../css/i/i49wp7b0m.css';
 
 const viewBox = {"width":24,"height":24};
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="e090zebhe"/><path class="wm-shine yyvmm6cxs"/><path class="iagn37brf wm-k"/><path class="ik857bg1p wm-a"/><path class="i49wp7b0m wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="e090zebhe"/><path class="tqqt4sfie wm-shine"/><path class="l4eb2nngz wm-k"/><path class="s4guqebak wm-a"/><path class="i49wp7b0m wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:library",
 	});
 }

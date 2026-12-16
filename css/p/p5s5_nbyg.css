@@ -1,0 +1,7 @@
+.p5s5_nbyg {
+  fill: var(--svg-color--5ab4ff, #5ab4ff);
+  fill-opacity: var(--svg-fill-opacity--0-55, 0.55);
+  fill-rule: evenodd;
+  d: path("M20 14.5v-8l-.02-.2l-.15-.36l-.27-.27l-.18-.09L19 5.5H5l-.38.08l-.33.21l-.21.33L4 6.5v8l.08.38l.21.33l.15.12l.36.15l.2.02h14l.38-.08l.33-.21l.12-.15l.15-.36z");
+  stroke: none;
+}

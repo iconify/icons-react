@@ -1,0 +1,6 @@
+.tzlamy_8b {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M6.6 10.2q.6-2.2 2.6-3");
+}

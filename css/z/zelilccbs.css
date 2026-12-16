@@ -1,0 +1,4 @@
+.zelilccbs {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.5 10V8.5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1V10M8 7.5v-2");
+}

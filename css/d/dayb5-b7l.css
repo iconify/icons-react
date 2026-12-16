@@ -1,0 +1,4 @@
+.dayb5-b7l {
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M14.5 12a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M7 21.5a5 4 0 0 1 10 0");
+}

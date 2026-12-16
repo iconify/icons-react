@@ -2,10 +2,10 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/a/amsjq0xuj.css';
-import '../../css/j/j62ormb7l.css';
-import '../../css/o/oe63dbb3d.css';
-import '../../css/j/j7hpscfgt.css';
-import '../../css/b/b078eumno.css';
+import '../../css/o/oxg2ljbmx.css';
+import '../../css/r/rcrwfxb1i.css';
+import '../../css/n/nf_aijkui.css';
+import '../../css/x/xg5dcqb1n.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="amsjq0xuj"/><path class="j62ormb7l wm-shine"/><path class="oe63dbb3d wm-k"/><path class="j7hpscfgt wm-a"/><path class="b078eumno wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="amsjq0xuj"/><path class="oxg2ljbmx wm-shine"/><path class="rcrwfxb1i wm-k"/><path class="nf_aijkui wm-a"/><path class="wm-deco xg5dcqb1n"/></g>`,
 		"fallback": "withicons-kawaii:mic-vocal",
 	});
 }

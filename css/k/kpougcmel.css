@@ -1,0 +1,4 @@
+.kpougcmel {
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.5 7H8m-4.5 5H8m-4.5 5H8");
+}

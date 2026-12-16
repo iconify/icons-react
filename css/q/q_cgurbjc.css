@@ -1,0 +1,6 @@
+.q_cgurbjc {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("m6.96 5.49l-.25.62l-.25.35l-.35.25l-.71.34l-.44.49");
+}

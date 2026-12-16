@@ -3,10 +3,10 @@ import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/s/sqfiisb1o.css';
 import '../../css/l/lzq8mubvg.css';
-import '../../css/g/gc9ew1bqh.css';
-import '../../css/l/l2fpngjgy.css';
-import '../../css/w/wxx3ysb1g.css';
-import '../../css/w/wnveq1bjc.css';
+import '../../css/u/uglr9r9wz.css';
+import '../../css/m/mkj6ilazk.css';
+import '../../css/g/g9wa9_brt.css';
+import '../../css/w/w49ngccqq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -17,7 +17,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="sqfiisb1o"/><path class="lzq8mubvg"/><path class="gc9ew1bqh wm-shine"/><path class="l2fpngjgy wm-k"/><path class="wm-a wxx3ysb1g"/><path class="wm-deco wnveq1bjc"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="sqfiisb1o"/><path class="lzq8mubvg"/><path class="uglr9r9wz wm-shine"/><path class="mkj6ilazk wm-k"/><path class="g9wa9_brt wm-a"/><path class="w49ngccqq wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:folder-lock",
 	});
 }

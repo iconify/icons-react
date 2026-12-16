@@ -3,8 +3,8 @@ import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/c/cuszwubiq.css';
 import '../../css/w/wf6p9ebkw.css';
-import '../../css/k/kcag22w9s.css';
-import '../../css/v/vimxy0xre.css';
+import '../../css/x/xxpf2tbte.css';
+import '../../css/o/o_kwbbctf.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="cuszwubiq"/><path class="wf6p9ebkw"/><path class="kcag22w9s wm-k"/><path class="vimxy0xre wm-a"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="cuszwubiq"/><path class="wf6p9ebkw"/><path class="wm-k xxpf2tbte"/><path class="o_kwbbctf wm-a"/></g>`,
 		"fallback": "withicons-kawaii:qr-code",
 	});
 }

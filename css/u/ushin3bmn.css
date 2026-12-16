@@ -1,0 +1,4 @@
+.ushin3bmn {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12 11c-2 0-3-1.5-2.75-3S11 5 12 2.5c1 2.5 2.5 4 2.75 5.5S14 11 12 11");
+}

@@ -1,0 +1,6 @@
+.hj1ta-bve {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("M6.71 8.64L4.2 8.63l-.29.08l-.24.2");
+}

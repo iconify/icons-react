@@ -1,0 +1,6 @@
+.bv3nnibho {
+  fill: var(--svg-color--ff5c9a, #ff5c9a);
+  fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("M8.1 13.5c1 1.25 1.15 2.1 1.15 2.75q0 1.25-1.15 1.25t-1.15-1.25c0-.65.15-1.5 1.15-2.75m7.8 0c1 1.25 1.15 2.1 1.15 2.75q0 1.25-1.15 1.25t-1.15-1.25c0-.65.15-1.5 1.15-2.75");
+}

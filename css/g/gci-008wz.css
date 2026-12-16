@@ -1,0 +1,6 @@
+.gci-008wz {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("m10.82 3.97l-.57.23l-.59.37l-.5.45l-.42.52");
+}

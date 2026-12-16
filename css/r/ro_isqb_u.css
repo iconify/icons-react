@@ -1,0 +1,5 @@
+.ro_isqb_u {
+  fill: var(--svg-color--95b9ee, #95b9ee);
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M10.4 9.4h3.2c.9 0 1.4.6 1.4 1.5v4H9v-4c0-.9.5-1.5 1.4-1.5");
+}

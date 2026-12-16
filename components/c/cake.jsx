@@ -2,9 +2,9 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/i/iqyfnccjz.css';
-import '../../css/h/h8rvyfble.css';
-import '../../css/y/yhtn9ti7t.css';
-import '../../css/f/fiogixb5h.css';
+import '../../css/p/pzufq0cki.css';
+import '../../css/s/sd5hq1bbu.css';
+import '../../css/x/x64uklb0r.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="iqyfnccjz"/><path class="h8rvyfble wm-shine"/><path class="wm-k yhtn9ti7t"/><path class="fiogixb5h wm-a"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="iqyfnccjz"/><path class="pzufq0cki wm-shine"/><path class="sd5hq1bbu wm-k"/><path class="wm-a x64uklb0r"/></g>`,
 		"fallback": "withicons-kawaii:cake",
 	});
 }

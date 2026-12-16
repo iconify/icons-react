@@ -2,10 +2,10 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/d/doj9fhgbh.css';
-import '../../css/r/rcorzpbks.css';
-import '../../css/j/jmvv3kbnk.css';
-import '../../css/b/b091wry5w.css';
-import '../../css/i/i1g1qkwrt.css';
+import '../../css/o/o78ou1biw.css';
+import '../../css/n/nbtnjvy8y.css';
+import '../../css/n/n515_gb4z.css';
+import '../../css/z/zw6ateyqv.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="doj9fhgbh"/><path class="rcorzpbks wm-shine"/><path class="jmvv3kbnk wm-k"/><path class="b091wry5w wm-a"/><path class="i1g1qkwrt wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="doj9fhgbh"/><path class="o78ou1biw wm-shine"/><path class="nbtnjvy8y wm-k"/><path class="n515_gb4z wm-a"/><path class="wm-deco zw6ateyqv"/></g>`,
 		"fallback": "withicons-kawaii:calendar-plus",
 	});
 }

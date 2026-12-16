@@ -1,0 +1,4 @@
+.cmt_ffvsw {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.5 12h7m-4-4.5l1.68 3.79q.32.71 0 1.42L9.5 16.5m-3-7l.74 1.85q.26.65 0 1.3L6.5 14.5");
+}

@@ -1,0 +1,6 @@
+.ioletibae {
+  fill: var(--svg-color--ff6f9c, #ff6f9c);
+  fill-opacity: var(--svg-fill-opacity--0-65, 0.65);
+  d: path("M7.75 12.3a.85.48 0 1 0 1.7 0a.85.48 0 1 0-1.7 0m6.8 0a.85.48 0 1 0 1.7 0a.85.48 0 1 0-1.7 0");
+  stroke: none;
+}

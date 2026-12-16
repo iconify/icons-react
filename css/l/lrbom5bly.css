@@ -1,0 +1,6 @@
+.lrbom5bly {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M10.25 19.25L7 18.6m6.75.65L17 18.6");
+}

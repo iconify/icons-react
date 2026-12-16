@@ -1,0 +1,6 @@
+.b80g62tci {
+  fill: var(--svg-color--ffd23a, #ffd23a);
+  fill-opacity: var(--svg-fill-opacity--0-85, 0.85);
+  d: path("M11.05 4.65h1.9q1 0 1 1v4.75q0 1-1 1h-1.9q-1 0-1-1V5.65q0-1 1-1");
+  stroke: none;
+}

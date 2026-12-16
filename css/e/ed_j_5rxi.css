@@ -1,0 +1,6 @@
+.ed_j_5rxi {
+  fill: var(--svg-color--ffd23a, #ffd23a);
+  fill-opacity: var(--svg-fill-opacity--0-95, 0.95);
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("M12 14c1 1.1 1.25 1.75 1.25 2.25c0 .7-.55 1.15-1.25 1.15s-1.25-.45-1.25-1.15c0-.5.25-1.15 1.25-2.25");
+}

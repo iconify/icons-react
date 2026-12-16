@@ -5,9 +5,9 @@ import '../../css/p/p1oil9bys.css';
 import '../../css/u/uahb0jbml.css';
 import '../../css/a/a35wsx3va.css';
 import '../../css/k/kr9qfqbem.css';
-import '../../css/g/g61owubvw.css';
-import '../../css/u/u-80cn9xz.css';
-import '../../css/z/zv-y4lbxw.css';
+import '../../css/g/g66pjkewn.css';
+import '../../css/f/f_4lp3bmr.css';
+import '../../css/u/uvb6gobzl.css';
 import '../../css/d/d1k4vcd7l.css';
 import '../../css/a/atpikebfo.css';
 import '../../css/z/z22xbkb-t.css';
@@ -21,7 +21,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="p1oil9bys"/><path class="uahb0jbml"/><path class="a35wsx3va"/><path class="kr9qfqbem"/><path class="g61owubvw wm-shine"/><path class="u-80cn9xz wm-k"/><path class="wm-a zv-y4lbxw"/><path class="d1k4vcd7l"/><path class="atpikebfo"/><path class="wm-shine z22xbkb-t"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="p1oil9bys"/><path class="uahb0jbml"/><path class="a35wsx3va"/><path class="kr9qfqbem"/><path class="g66pjkewn wm-shine"/><path class="f_4lp3bmr wm-k"/><path class="uvb6gobzl wm-a"/><path class="d1k4vcd7l"/><path class="atpikebfo"/><path class="wm-shine z22xbkb-t"/></g>`,
 		"fallback": "withicons-kawaii:avatar-baby",
 	});
 }

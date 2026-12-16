@@ -1,0 +1,4 @@
+.pg-zembfx {
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M9 7.25V6.5M8.5 2a2.3 2.3 0 1 0 2.75 2.75");
+}

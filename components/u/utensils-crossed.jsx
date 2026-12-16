@@ -2,9 +2,10 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/e/exmqpbbns.css';
-import '../../css/b/b5jgdnp5j.css';
-import '../../css/s/squ5f254c.css';
-import '../../css/c/czn2-cbwf.css';
+import '../../css/n/n8_tevqzc.css';
+import '../../css/a/aijpejo_v.css';
+import '../../css/b/bddmisbia.css';
+import '../../css/e/eakq9h2ub.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="exmqpbbns"/><path class="b5jgdnp5j wm-k"/><path class="squ5f254c wm-a"/><path class="czn2-cbwf wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="exmqpbbns"/><path class="n8_tevqzc wm-shine"/><path class="aijpejo_v wm-k"/><path class="bddmisbia wm-a"/><path class="eakq9h2ub wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:utensils-crossed",
 	});
 }

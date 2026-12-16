@@ -1,0 +1,4 @@
+.tmmo2nupi {
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
+  d: path("m15.5 15.5l5 5m0-5l-5 5");
+}

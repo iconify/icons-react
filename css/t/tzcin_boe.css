@@ -1,0 +1,4 @@
+.tzcin_boe {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M21 4.5A2.25 2.25 0 1 1 18.5 2A1.75 1.75 0 0 0 21 4.5");
+}

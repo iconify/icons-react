@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
-import '../../css/x/x-tp0_soj.css';
-import '../../css/q/qrlg7vb3j.css';
+import '../../css/f/fk-vpwb7s.css';
+import '../../css/t/tm84nwbtu.css';
 import '../../css/v/v3bzhxbbh.css';
 
 const viewBox = {"width":24,"height":24};
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="wm-k x-tp0_soj"/><path class="qrlg7vb3j wm-a"/><path class="v3bzhxbbh wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="fk-vpwb7s wm-k"/><path class="tm84nwbtu wm-a"/><path class="v3bzhxbbh wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:subscript",
 	});
 }

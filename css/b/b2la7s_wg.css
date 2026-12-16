@@ -1,0 +1,6 @@
+.b2la7s_wg {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M6 7.6h3.5");
+}

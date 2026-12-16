@@ -1,0 +1,4 @@
+.oxvv-nrnd {
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
+  d: path("M21 11V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h5.5M3 10h18");
+}

@@ -1,0 +1,4 @@
+.nvaus_bfa {
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m3.5 17l2.76 2.76q1.24 1.24 2.48 0L11.5 17m1-10l2.76-2.76q1.24-1.24 2.48 0L20.5 7");
+}

@@ -3,9 +3,9 @@ import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/a/a4kx4u-7b.css';
 import '../../css/c/chv1cqj4q.css';
-import '../../css/g/g1e8lrx8n.css';
-import '../../css/c/c_zfviipj.css';
-import '../../css/u/uni3jpbzz.css';
+import '../../css/x/xv64x0bpm.css';
+import '../../css/s/s4t9teb9h.css';
+import '../../css/e/ea3fnac7s.css';
 import '../../css/f/fav5ggb0c.css';
 import '../../css/y/yakcktbgn.css';
 import '../../css/b/b-ejjckvo.css';
@@ -19,7 +19,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="a4kx4u-7b"/><path class="chv1cqj4q"/><path class="g1e8lrx8n wm-shine"/><path class="c_zfviipj wm-k"/><path class="uni3jpbzz wm-a"/><path class="fav5ggb0c"/><path class="yakcktbgn"/><path class="b-ejjckvo wm-shine"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="a4kx4u-7b"/><path class="chv1cqj4q"/><path class="wm-shine xv64x0bpm"/><path class="s4t9teb9h wm-k"/><path class="ea3fnac7s wm-a"/><path class="fav5ggb0c"/><path class="yakcktbgn"/><path class="b-ejjckvo wm-shine"/></g>`,
 		"fallback": "withicons-kawaii:drill",
 	});
 }

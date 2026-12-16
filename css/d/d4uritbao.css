@@ -1,0 +1,6 @@
+.d4uritbao {
+  fill: var(--svg-color--ff6f9c, #ff6f9c);
+  fill-opacity: var(--svg-fill-opacity--0-7, 0.7);
+  d: path("M9.2 10.3a.5.3 0 1 0 1 0a.5.3 0 1 0-1 0m4.6 0a.5.3 0 1 0 1 0a.5.3 0 1 0-1 0");
+  stroke: none;
+}

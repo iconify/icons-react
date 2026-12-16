@@ -2,7 +2,7 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/y/y48klo2sh.css';
-import '../../css/v/vp0b50bgz.css';
+import '../../css/w/wzdqd9bab.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="y48klo2sh"/><path class="vp0b50bgz"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="y48klo2sh"/><path class="wzdqd9bab"/></g>`,
 		"fallback": "withicons-kawaii:zap-off",
 	});
 }

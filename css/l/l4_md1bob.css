@@ -1,0 +1,4 @@
+.l4_md1bob {
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M2.5 9v11");
+}

@@ -1,0 +1,5 @@
+.rpf3k_bma {
+  stroke: var(--svg-color--ff9a66, #ff9a66);
+  stroke-width: var(--svg-stroke-width--2-6px, 2.6px);
+  d: path("m4 19.9l3.4-3.85");
+}

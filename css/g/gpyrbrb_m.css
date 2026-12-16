@@ -1,0 +1,4 @@
+.gpyrbrb_m {
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("M20 17a3 3 0 1 1-6 0a3 3 0 1 1 6 0m-.8 2.2l2.3 2.3");
+}

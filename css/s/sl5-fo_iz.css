@@ -1,0 +1,6 @@
+.sl5-fo_iz {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M7.4 3.9q.8-.6 1.8-.7");
+}

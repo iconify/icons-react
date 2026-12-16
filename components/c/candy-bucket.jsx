@@ -2,10 +2,13 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/n/n99u5-bno.css';
-import '../../css/i/i7eg65b6e.css';
-import '../../css/u/ujn-f1vfa.css';
-import '../../css/o/ojz0drb0s.css';
-import '../../css/u/uooj9_soa.css';
+import '../../css/o/ov8oscbgs.css';
+import '../../css/h/hv_z5bsbj.css';
+import '../../css/o/o3ti5_b_p.css';
+import '../../css/t/t7j7ez9-g.css';
+import '../../css/s/su-b1olza.css';
+import '../../css/l/l_12ppb7o.css';
+import '../../css/j/jzwb4mcbe.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +19,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="n99u5-bno"/><path class="i7eg65b6e wm-shine"/><path class="ujn-f1vfa wm-k"/><path class="ojz0drb0s wm-a"/><path class="uooj9_soa wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="n99u5-bno"/><path class="ov8oscbgs"/><path class="hv_z5bsbj wm-shine"/><path class="o3ti5_b_p wm-k"/><path class="t7j7ez9-g wm-a"/><path class="su-b1olza"/><path class="l_12ppb7o"/><path class="jzwb4mcbe wm-shine"/></g>`,
 		"fallback": "withicons-kawaii:candy-bucket",
 	});
 }

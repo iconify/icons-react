@@ -1,0 +1,5 @@
+.emqsl-bid {
+  stroke: var(--svg-color--a98bff, #a98bff);
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("m10.6 14.6l-2.4 6");
+}

@@ -1,0 +1,6 @@
+.bpkfu-gzy {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("m10.06 4.36l-1.47.63m4.81 4.78l1.48.62m-4.82 2.27l-1.47.63");
+}

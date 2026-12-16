@@ -1,0 +1,6 @@
+.hezz_pb_v {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("m16.37 7.32l-1.27 2.5");
+}

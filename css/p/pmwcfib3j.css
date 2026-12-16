@@ -1,0 +1,6 @@
+.pmwcfib3j {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M12 7.6V5.4m3.81 4.4l1.91-1.1m-1.91 5.5l1.91 1.1M12 16.4v2.2m-3.81-4.4l-1.91 1.1m1.91-5.5L6.28 8.7");
+}

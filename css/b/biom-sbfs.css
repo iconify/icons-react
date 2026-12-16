@@ -1,0 +1,4 @@
+.biom-sbfs {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18 17.5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0m0 0h3.5m-1 0V20");
+}

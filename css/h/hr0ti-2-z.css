@@ -1,0 +1,6 @@
+.hr0ti-2-z {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M8.3 4.4q1.9-.8 4.1-.9");
+}

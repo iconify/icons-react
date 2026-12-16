@@ -1,0 +1,4 @@
+.vu5joebat {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8 10h8a2 2 0 0 1 2 2v7.5a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V12a2 2 0 0 1 2-2m1.5 0v-.75q0-1.75 1.75-1.75h1.5q1.75 0 1.75 1.75V10");
+}

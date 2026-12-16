@@ -1,0 +1,4 @@
+.b730myb_d {
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2");
+}

@@ -1,0 +1,5 @@
+.sqg_n_bwo {
+  stroke: var(--svg-color--95b9ee, #95b9ee);
+  stroke-width: var(--svg-stroke-width--2-9px, 2.9px);
+  d: path("m10.2 11l2-2.6");
+}

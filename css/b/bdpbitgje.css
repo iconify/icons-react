@@ -1,0 +1,4 @@
+.bdpbitgje {
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("M8.5 5.5a3 3 0 1 1-6 0a3 3 0 1 1 6 0m13 0a3 3 0 1 1-6 0a3 3 0 1 1 6 0m-13 13a3 3 0 1 1-6 0a3 3 0 1 1 6 0m13 0a3 3 0 1 1-6 0a3 3 0 1 1 6 0");
+}

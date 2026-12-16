@@ -1,0 +1,5 @@
+.naabeacou {
+  fill: var(--svg-color--ffd23a, #ffd23a);
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M6.5 12.25a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0");
+}

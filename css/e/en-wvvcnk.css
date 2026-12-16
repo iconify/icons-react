@@ -1,0 +1,6 @@
+.en-wvvcnk {
+  fill: var(--svg-color--ff9a66, #ff9a66);
+  fill-opacity: var(--svg-fill-opacity--0-72, 0.72);
+  d: path("M8.6 7.6h6.8v4.8q0 2-2 2h-2.8q-2 0-2-2Z");
+  stroke: none;
+}

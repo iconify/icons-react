@@ -1,0 +1,4 @@
+.ps_zegbtn {
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M4 17.5v-6h2v6zm5-6v-6h2v6zm5-6v4h2v-4zm5 12v-8h2v8z");
+}

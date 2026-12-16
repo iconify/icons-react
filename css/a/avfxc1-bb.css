@@ -1,0 +1,5 @@
+.avfxc1-bb {
+  stroke: var(--svg-color--a98bff, #a98bff);
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M12.2 6.4h3.4c2.2 0 3.4 1.2 3.4 3.6v4");
+}

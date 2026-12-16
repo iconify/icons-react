@@ -1,0 +1,4 @@
+.dh_wih_nf {
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
+  d: path("m9 7.5l6 6m0-6l-6 6");
+}

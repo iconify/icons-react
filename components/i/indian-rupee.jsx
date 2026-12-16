@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
-import '../../css/g/g-df8cc8q.css';
-import '../../css/b/bx-9x2f1z.css';
-import '../../css/g/ghcq3vt4r.css';
+import '../../css/h/hgsuqx9ph.css';
+import '../../css/s/s5ur64nst.css';
+import '../../css/t/tgsx53bsj.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="g-df8cc8q wm-k"/><path class="bx-9x2f1z wm-a"/><path class="ghcq3vt4r wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="hgsuqx9ph wm-k"/><path class="s5ur64nst wm-a"/><path class="tgsx53bsj wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:indian-rupee",
 	});
 }

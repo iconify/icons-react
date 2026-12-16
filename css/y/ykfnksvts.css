@@ -1,0 +1,4 @@
+.ykfnksvts {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10 13h4a4 4 0 0 1 4 4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4a4 4 0 0 1 4-4m-2.5 1V8.5A2.5 2.5 0 0 1 10 6h4a2.5 2.5 0 0 1 2.5 2.5V14");
+}

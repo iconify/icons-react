@@ -1,0 +1,4 @@
+.vdf_btrch {
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M14 13.88V5.5a2.5 2.5 0 0 1 5 0v8.38a4 4 0 1 1-5 0");
+}

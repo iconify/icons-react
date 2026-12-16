@@ -1,0 +1,4 @@
+.rzo_sbgad {
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m2.5 19l2.82-9.41Q7 4 8.68 9.59L11.5 19M4 14h6");
+}

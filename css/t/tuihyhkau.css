@@ -1,0 +1,6 @@
+.tuihyhkau {
+  fill: var(--svg-color--5ab4ff, #5ab4ff);
+  fill-opacity: var(--svg-fill-opacity--0-8, 0.8);
+  d: path("M8.8 7.6v-3q0-1.4 1.4-1.4h3.6q1.4 0 1.4 1.4v3Z");
+  stroke: none;
+}

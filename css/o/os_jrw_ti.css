@@ -1,0 +1,4 @@
+.os_jrw_ti {
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M12 6v5M9.5 8.5h5m-4 12.5v-2.5q0-1.5 1.5-1.5t1.5 1.5V21");
+}

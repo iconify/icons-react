@@ -2,10 +2,10 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/p/pqhzlkrmx.css';
-import '../../css/a/apt2o957m.css';
-import '../../css/a/a6ey7sbng.css';
-import '../../css/r/rvvxdgw4h.css';
-import '../../css/w/w49ngccqq.css';
+import '../../css/y/ynufu420n.css';
+import '../../css/m/mwociv_xe.css';
+import '../../css/w/w-x3gdboj.css';
+import '../../css/r/rh9qoibkn.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="pqhzlkrmx"/><path class="apt2o957m wm-shine"/><path class="a6ey7sbng wm-k"/><path class="rvvxdgw4h wm-a"/><path class="w49ngccqq wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="pqhzlkrmx"/><path class="wm-shine ynufu420n"/><path class="mwociv_xe wm-k"/><path class="w-x3gdboj wm-a"/><path class="rh9qoibkn wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:face-mask",
 	});
 }

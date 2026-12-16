@@ -1,0 +1,6 @@
+.qrsook80m {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("m6.15 8.99l-.27.29l-.31.2l-1.06.23l-.33.14l-.5.47");
+}

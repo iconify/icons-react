@@ -3,9 +3,9 @@ import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/o/okuzz3tjw.css';
 import '../../css/k/kkjdlbmqh.css';
-import '../../css/o/owgnbuomu.css';
-import '../../css/z/zc2m5bbql.css';
-import '../../css/d/d4rt0lb-l.css';
+import '../../css/x/x961-bcjm.css';
+import '../../css/h/hpr_6k1zk.css';
+import '../../css/y/ylgwx7pvj.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="okuzz3tjw"/><path class="kkjdlbmqh"/><path class="owgnbuomu wm-shine"/><path class="wm-k zc2m5bbql"/><path class="d4rt0lb-l wm-a"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="okuzz3tjw"/><path class="kkjdlbmqh"/><path class="wm-shine x961-bcjm"/><path class="hpr_6k1zk wm-k"/><path class="wm-a ylgwx7pvj"/></g>`,
 		"fallback": "withicons-kawaii:crosshair",
 	});
 }

@@ -1,0 +1,6 @@
+.unbqdbbpg {
+  fill: var(--svg-color--ff9a66, #ff9a66);
+  fill-opacity: var(--svg-fill-opacity--0-85, 0.85);
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M4.2 2.6h15.6q1.2 0 1.2 1.2v.4q0 1-1.2 1H4.2Q3 5.2 3 4.2v-.4q0-1.2 1.2-1.2");
+}

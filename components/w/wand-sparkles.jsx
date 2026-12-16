@@ -2,9 +2,9 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/k/kncm1tx0o.css';
-import '../../css/m/mob2hr_-u.css';
-import '../../css/p/psyzc1_dw.css';
-import '../../css/m/mvz-u7b1a.css';
+import '../../css/e/e8w1qvdhf.css';
+import '../../css/a/at7c9zbap.css';
+import '../../css/b/bp9e-rbqa.css';
 import '../../css/g/g7tecfbpx.css';
 
 const viewBox = {"width":24,"height":24};
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="kncm1tx0o"/><path class="mob2hr_-u wm-shine"/><path class="psyzc1_dw wm-k"/><path class="mvz-u7b1a wm-a"/><path class="g7tecfbpx wm-deco"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="kncm1tx0o"/><path class="e8w1qvdhf wm-shine"/><path class="at7c9zbap wm-k"/><path class="bp9e-rbqa wm-a"/><path class="g7tecfbpx wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:wand-sparkles",
 	});
 }

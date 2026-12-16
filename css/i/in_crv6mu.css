@@ -1,0 +1,4 @@
+.in_crv6mu {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.5 16.5a3.5 3.5 0 1 1-7 0a3.5 3.5 0 1 1 7 0m-16 0h9m7 0h3");
+}

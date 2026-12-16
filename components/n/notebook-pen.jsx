@@ -3,14 +3,14 @@ import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/b/b9a5bac0z.css';
 import '../../css/r/r7idigb_j.css';
-import '../../css/x/xa132z0bh.css';
-import '../../css/f/fue-98b5r.css';
-import '../../css/u/u8djjoheg.css';
-import '../../css/m/mqfx5dq5o.css';
-import '../../css/x/xq_b5jfid.css';
-import '../../css/p/pzs58-0qh.css';
-import '../../css/l/lm_lr-b3x.css';
-import '../../css/y/yf2z04bve.css';
+import '../../css/d/dypv83hiy.css';
+import '../../css/q/qs6_urbyq.css';
+import '../../css/x/x89zilbwz.css';
+import '../../css/k/kpougcmel.css';
+import '../../css/r/re71g6s0u.css';
+import '../../css/u/u97m2mbrb.css';
+import '../../css/d/di5tcdkfc.css';
+import '../../css/a/azvfg9bwh.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -21,7 +21,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="b9a5bac0z"/><path class="r7idigb_j wm-s"/><path class="xa132z0bh"/><path class="fue-98b5r wm-shine"/><path class="u8djjoheg wm-k"/><path class="mqfx5dq5o wm-a"/><path class="wm-s xq_b5jfid"/><path class="pzs58-0qh"/><path class="lm_lr-b3x"/><path class="wm-shine yf2z04bve"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="b9a5bac0z"/><path class="r7idigb_j wm-s"/><path class="dypv83hiy"/><path class="qs6_urbyq wm-shine"/><path class="wm-k x89zilbwz"/><path class="kpougcmel wm-a"/><path class="re71g6s0u wm-s"/><path class="u97m2mbrb"/><path class="di5tcdkfc"/><path class="azvfg9bwh wm-shine"/></g>`,
 		"fallback": "withicons-kawaii:notebook-pen",
 	});
 }

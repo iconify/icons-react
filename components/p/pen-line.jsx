@@ -2,10 +2,10 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/t/t0x4sj40f.css';
-import '../../css/g/glt6q1bcl.css';
-import '../../css/s/spqppbh5d.css';
-import '../../css/s/sw9h8e1mf.css';
-import '../../css/y/y64zqrxgb.css';
+import '../../css/d/dcnahmb-u.css';
+import '../../css/n/n8dt_0b8w.css';
+import '../../css/s/sftlf2ivq.css';
+import '../../css/r/r2b6r36-w.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="t0x4sj40f"/><path class="glt6q1bcl wm-shine"/><path class="spqppbh5d wm-k"/><path class="sw9h8e1mf wm-a"/><path class="wm-deco y64zqrxgb"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="t0x4sj40f"/><path class="dcnahmb-u wm-shine"/><path class="n8dt_0b8w wm-k"/><path class="sftlf2ivq wm-a"/><path class="r2b6r36-w wm-deco"/></g>`,
 		"fallback": "withicons-kawaii:pen-line",
 	});
 }

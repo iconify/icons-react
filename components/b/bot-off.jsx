@@ -2,10 +2,10 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dkv48acbf.css';
 import '../../css/i/iy4kf9bde.css';
-import '../../css/o/oprhs5bpw.css';
-import '../../css/k/kv8k2xgor.css';
-import '../../css/j/j29ih9old.css';
-import '../../css/q/qr4ochb5c.css';
+import '../../css/y/y-bojvdhe.css';
+import '../../css/x/xutyejeym.css';
+import '../../css/y/ygw9s1x9x.css';
+import '../../css/j/jxbnhnb6d.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dkv48acbf"><path class="iy4kf9bde"/><path class="oprhs5bpw wm-shine"/><path class="kv8k2xgor wm-k"/><path class="j29ih9old wm-a"/><path class="qr4ochb5c wm-s"/></g>`,
+		"content": `<g class="dkv48acbf"><path class="iy4kf9bde"/><path class="wm-shine y-bojvdhe"/><path class="wm-k xutyejeym"/><path class="wm-a ygw9s1x9x"/><path class="jxbnhnb6d wm-s"/></g>`,
 		"fallback": "withicons-kawaii:bot-off",
 	});
 }

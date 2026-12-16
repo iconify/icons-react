@@ -1,0 +1,4 @@
+.x79mshcrd {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3.5 4.5V18m17-7v7m-17-2.5h17");
+}

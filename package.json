@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/vscode-icons",
   "type": "module",
-  "version": "1.0.65",
+  "version": "1.0.66",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -4201,6 +4201,10 @@
     "./file-type-ruff": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-ruff.jsx"
+    },
+    "./file-type-rumdl": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-rumdl.jsx"
     },
     "./file-type-rust": {
       "types": "./types/hqrkovbr.d.ts",

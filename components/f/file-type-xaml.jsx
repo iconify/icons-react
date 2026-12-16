@@ -14,20 +14,12 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--004695, #004695);
 }
 
-.dwz8g1b8n {
-  d: path("M248.74.103H116.26a49.77 49.77 0 0 0-43.105 24.886L7.157 139.299A53.4 53.4 0 0 0 0 166.009h182.5c0-1.052.277-1.885.803-2.796l90.324-156.44A49.74 49.74 0 0 0 248.741.105z");
+.dmp3mslra {
+  d: path("m215.2 108l33.6 58l-33.5 58.2l1.8 3l31.6 55l60.9-105.4l2.6-4.6a12.4 12.4 0 0 0 0-12.3l-2.6-4.67l-27.3-47.2l-33.6-58z");
 }
 
 .ey5cfuq_s {
   stop-color: var(--svg-color--fefefe, #fefefe);
-}
-
-.f_rr16b-a {
-  d: path("m357.84 192.72l-65.999 114.31a49.75 49.75 0 0 1-18.218 18.218l-90.524-156.79a4.5 4.5 0 0 1-.602-2.248c0-1.052.277-2.086.803-2.997l90.324-156.44a49.74 49.74 0 0 1 18.217 18.218l65.999 114.31a53.43 53.43 0 0 1 0 53.419");
-}
-
-.ft5dv1b6b {
-  fill: none;
 }
 
 .jkq1btb-j {
@@ -38,34 +30,38 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--9deaff, #9deaff);
 }
 
-.ltylpibej {
-  d: path("m182.62 49.876l-33.525 58.068l-32.453 56.245a3.7 3.7 0 0 0-.489 1.836l.006.188H51.237l-.002-.201c0-2.124.547-4.247 1.64-6.16c5.693-9.96 17.618-30.641 29.897-51.908h-.04l28.736-49.773a16.59 16.59 0 0 1 14.368-8.295z");
-}
-
-.m4au074gp {
-  d: path("m215.23 107.94l33.588 58.186l-33.523 58.063l1.795 3.122l31.645 54.833l60.876-105.39l2.624-4.596a12.39 12.39 0 0 0 0-12.291l-2.649-4.638l-27.241-47.168h-.02l-33.59-58.186z");
-}
-
 .ol7cejbxg {
   stop-color: var(--svg-color--0fafff, #0fafff);
 }
 
-.x0hqslbnp {
-  d: path("M248.74 331.92H116.26a49.77 49.77 0 0 1-43.104-24.887L7.157 192.723C2.502 184.66.035 175.321 0 166.014h182.5c0 .79.207 1.765.602 2.449l90.524 156.79a49.73 49.73 0 0 1-24.885 6.668z");
+.q8ceyfbmo {
+  d: path("M249 332H116.3a49.8 49.8 0 0 1-43.14-24.97L7.2 192.7A53.7 53.7 0 0 1 0 166h182.5c0 .8.2 1.8.6 2.46l90.5 157a49.7 49.7 0 0 1-25 6.5z");
+}
+
+.s5qzi1_4u {
+  d: path("m182.6 50l-33.5 58l-32.5 56a3.7 3.7 0 0 0-.4 2H51h.2c0-2 .6-4 1.7-6a6518 6518 0 0 1 29.87-52.06l28.7-50a17 17 0 0 1 14-8z");
+}
+
+.sd5cucc9f {
+  d: path("m357.8 192.7l-65.96 114.33a50 50 0 0 1-18.2 18.2l-90.5-156.8a4.5 4.5 0 0 1-.6-2c0-1.3.2-2.3.8-3.2l90.3-156.5a49.7 49.7 0 0 1 18.2 18.3l66 114.3a53.4 53.4 0 0 1 0 53.4");
+}
+
+.uvvii31ve {
+  d: path("m149 224.2l-32.36-56.36a3.6 3.6 0 0 1-.5-1.6H51.2a12.4 12.4 0 0 0 1.7 6c5.7 9.9 17.63 30.65 29.93 51.96l28.6 49.7a16.6 16.6 0 0 0 14.4 8.3h56.8z");
 }
 
 .xfsxv3b1x {
   stop-color: var(--svg-color--3bd5ff, #3bd5ff);
 }
 
-.y-wxasbih {
-  d: path("M149.03 224.2h.024l-32.414-56.358a3.65 3.65 0 0 1-.483-1.623l-.006-.187H51.233a12.4 12.4 0 0 0 1.64 6.145c5.703 9.978 17.66 30.715 29.96 52.019h-.039l28.672 49.66a16.59 16.59 0 0 0 14.368 8.296h56.8z");
+.y3_v-xbpr {
+  d: path("M248.7.1H116.3A49.8 49.8 0 0 0 73.2 25L7.16 139.3A53 53 0 0 0 0 166h182.5c0-1 .3-2 .8-2.8L273.6 6.8A49.7 49.7 0 0 0 248.7.1");
 }
 
 .y85f8kbqd {
   stop-color: var(--svg-color--e6f9fe, #e6f9fe);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGajMI2Gxo)" transform="translate(2 3.262)scale(.07671)" class="dwz8g1b8n"/><path fill="url(#SVGVE8enzjD)" transform="translate(2 3.262)scale(.07671)" class="x0hqslbnp"/><path fill="url(#SVGUi0kec3s)" transform="translate(2 3.262)scale(.07671)" class="f_rr16b-a"/><path fill="url(#SVGJIgqk7Us)" transform="translate(2 3.262)scale(.07671)" class="ltylpibej"/><path fill="url(#SVGvNDOMc3v)" transform="translate(2 3.262)scale(.07671)" class="y-wxasbih"/><path fill="url(#SVGEdbocEqq)" transform="translate(2 3.262)scale(.07671)" class="m4au074gp"/><defs><linearGradient id="SVGajMI2Gxo" x1="99.545" x2="28.425" y1="8.398" y2="121.15" gradientUnits="userSpaceOnUse"><stop offset="0" class="xfsxv3b1x"/><stop offset="1" class="ol7cejbxg"/></linearGradient><linearGradient id="SVGVE8enzjD" x1="99.546" x2="86.823" y1="166.01" y2="333.58" gradientUnits="userSpaceOnUse"><stop offset="0" class="ol7cejbxg"/><stop offset="1" class="jkq1btb-j"/></linearGradient><linearGradient id="SVGUi0kec3s" x1="197.71" x2="459.94" y1="6.77" y2="144.51" gradientUnits="userSpaceOnUse"><stop offset="0" class="jkq1btb-j"/><stop offset="1" class="az5ddbtrx"/></linearGradient><linearGradient id="SVGJIgqk7Us" x1="51.233" x2="166.71" y1="49.876" y2="180.3" gradientUnits="userSpaceOnUse"><stop offset="0" class="ey5cfuq_s"/><stop offset="1" class="y85f8kbqd"/></linearGradient><linearGradient id="SVGvNDOMc3v" x1="51.233" x2="149.65" y1="180.47" y2="307.67" gradientUnits="userSpaceOnUse"><stop offset="0" class="y85f8kbqd"/><stop offset="1" class="l59dbobvx"/></linearGradient><linearGradient id="SVGEdbocEqq" x1="215.23" x2="382.36" y1="49.876" y2="120.85" gradientUnits="userSpaceOnUse"><stop offset="0" class="l59dbobvx"/><stop offset="1" class="xfsxv3b1x"/></linearGradient></defs></g>`,
+</style><g transform="translate(2 3.26)scale(.07671)"><path fill="url(#SVGw5Tk1cef)" class="y3_v-xbpr"/><path fill="url(#SVGWuFjFcli)" class="q8ceyfbmo"/><path fill="url(#SVGFJFoNeEu)" class="sd5cucc9f"/><path fill="url(#SVGmSz5ye8C)" class="s5qzi1_4u"/><path fill="url(#SVGusIhfeOS)" class="uvvii31ve"/><path fill="url(#SVGEnunpbOU)" class="dmp3mslra"/><defs><linearGradient id="SVGw5Tk1cef" x1="100" x2="28" y1="8" y2="121" gradientUnits="userSpaceOnUse"><stop class="xfsxv3b1x"/><stop offset="1" class="ol7cejbxg"/></linearGradient><linearGradient id="SVGWuFjFcli" x1="100" x2="87" y1="166" y2="334" href="#SVGw5Tk1cef"><stop class="ol7cejbxg"/><stop offset="1" class="jkq1btb-j"/></linearGradient><linearGradient id="SVGFJFoNeEu" x1="198" x2="460" y1="7" y2="145" href="#SVGw5Tk1cef"><stop class="jkq1btb-j"/><stop offset="1" class="az5ddbtrx"/></linearGradient><linearGradient id="SVGmSz5ye8C" x1="51" x2="167" y1="50" y2="180" href="#SVGw5Tk1cef"><stop class="ey5cfuq_s"/><stop offset="1" class="y85f8kbqd"/></linearGradient><linearGradient id="SVGusIhfeOS" x1="51" x2="150" y1="180" y2="308" href="#SVGw5Tk1cef"><stop class="y85f8kbqd"/><stop offset="1" class="l59dbobvx"/></linearGradient><linearGradient id="SVGEnunpbOU" x1="215" x2="382" y1="50" y2="121" href="#SVGw5Tk1cef"><stop class="l59dbobvx"/><stop offset="1" class="xfsxv3b1x"/></linearGradient></defs></g>`,
 		"fallback": "vscode-icons:file-type-xaml",
 	});
 }

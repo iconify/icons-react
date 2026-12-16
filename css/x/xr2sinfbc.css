@@ -1,0 +1,5 @@
+.xr2sinfbc {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-92, 0.92);
+  d: path("M17.88 9.41c.45-1.84.68-2.37 2.45-3.11c-1.41.13-2.57 1.71-2.45 3.11m0 3.67c-.06.73.29 1.53.73 2.13l.02-.1l-.46-.92z");
+}

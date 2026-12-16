@@ -1,0 +1,5 @@
+.f93-duzki {
+  fill: var(--svg-color--7b4a12, #7b4a12);
+  fill-opacity: var(--svg-fill-opacity--0-31, 0.31);
+  d: path("M14.6 8.1c0 .6-.1 1.3-.1 1.8c.9-.3.9-1.3.1-1.8");
+}

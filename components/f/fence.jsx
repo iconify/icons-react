@@ -1,19 +1,19 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/u/uv1e8ccbr.css';
-import '../../css/x/xxycv-bbh.css';
-import '../../css/w/wo515og9u.css';
-import '../../css/u/uyz9ocbpw.css';
-import '../../css/h/hki6_zxxx.css';
-import '../../css/v/vx3-gdpeo.css';
-import '../../css/i/id7kz-bob.css';
-import '../../css/l/lkjgu9f4g.css';
-import '../../css/z/zrjnn3bph.css';
-import '../../css/w/wxmoh8bwb.css';
-import '../../css/u/u_slt47gv.css';
-import '../../css/f/f7xn5y3fs.css';
-import '../../css/p/pd307qb5j.css';
+import '../../css/f/fnn2qx0bs.css';
+import '../../css/p/ph2vozk2s.css';
+import '../../css/x/xx_zpybrv.css';
+import '../../css/s/s6olrfmer.css';
+import '../../css/r/r95x_1btm.css';
+import '../../css/a/axel4e3rq.css';
+import '../../css/y/yxgkzccek.css';
+import '../../css/h/hqghdobxi.css';
+import '../../css/t/tiaqkqear.css';
+import '../../css/l/lgoizgy2d.css';
+import '../../css/u/ul323tbmc.css';
+import '../../css/d/d_7wt4wvw.css';
+import '../../css/c/ca5xs7s9a.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -24,7 +24,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="uv1e8ccbr wm-shadow"/><path class="wm-k xxycv-bbh"/><path class="wm-k wo515og9u"/><path class="uyz9ocbpw wm-k"/><path class="hki6_zxxx wm-k"/><path class="vx3-gdpeo wm-k"/><path class="id7kz-bob wm-shine"/><path class="lkjgu9f4g wm-a"/><path class="wm-a zrjnn3bph"/><path class="wm-a wxmoh8bwb"/><path class="u_slt47gv wm-a"/><path class="f7xn5y3fs wm-a"/><path class="pd307qb5j wm-a"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="fnn2qx0bs wm-shadow"/><path class="ph2vozk2s wm-a"/><path class="wm-a xx_zpybrv"/><path class="s6olrfmer wm-a"/><path class="r95x_1btm wm-a"/><path class="axel4e3rq wm-a"/><path class="wm-a yxgkzccek"/><path class="hqghdobxi wm-k"/><path class="tiaqkqear wm-k"/><path class="lgoizgy2d wm-k"/><path class="ul323tbmc wm-k"/><path class="d_7wt4wvw wm-k"/><path class="ca5xs7s9a wm-shine"/></g>`,
 		"fallback": "withicons-luxe:fence",
 	});
 }

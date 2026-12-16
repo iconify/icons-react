@@ -1,19 +1,21 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/o/ow3ctgh6m.css';
-import '../../css/r/r4ufdpbkc.css';
-import '../../css/p/pvlsembsa.css';
-import '../../css/e/epng10fkz.css';
-import '../../css/c/cjley3b1e.css';
-import '../../css/r/r5zpa-bjf.css';
-import '../../css/q/q9v7kccto.css';
-import '../../css/a/a1n7r3bxj.css';
-import '../../css/x/x0p911qaq.css';
-import '../../css/f/fw4q9-8pd.css';
-import '../../css/t/tyzg_z78a.css';
-import '../../css/y/yqz-276ax.css';
-import '../../css/n/nt1vkwb1y.css';
+import '../../css/v/volqi6ogl.css';
+import '../../css/r/rcssav5mx.css';
+import '../../css/e/e5568wz6m.css';
+import '../../css/i/ixm-ubzwv.css';
+import '../../css/o/oold9fnpa.css';
+import '../../css/i/in5vjc0qh.css';
+import '../../css/z/zg48dwbam.css';
+import '../../css/e/ex2xmkbma.css';
+import '../../css/p/pli7emwvk.css';
+import '../../css/r/rkynvfx7j.css';
+import '../../css/e/eshrucc_x.css';
+import '../../css/x/xbk_2d8ut.css';
+import '../../css/j/jpc-xccfa.css';
+import '../../css/b/biomno6zh.css';
+import '../../css/u/u4isihbok.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -24,7 +26,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="ow3ctgh6m wm-shadow"/><path class="r4ufdpbkc wm-a"/><path class="pvlsembsa wm-a"/><path class="epng10fkz wm-a"/><path class="cjley3b1e wm-a"/><path class="r5zpa-bjf wm-a"/><path class="q9v7kccto wm-a"/><path class="a1n7r3bxj wm-k"/><path class="wm-k x0p911qaq"/><path class="fw4q9-8pd wm-k"/><path class="tyzg_z78a wm-k"/><path class="wm-k yqz-276ax"/><path class="nt1vkwb1y wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="volqi6ogl wm-shadow"/><path class="rcssav5mx wm-a"/><path class="e5568wz6m wm-a"/><path class="ixm-ubzwv wm-a"/><path class="oold9fnpa wm-a"/><path class="in5vjc0qh wm-a"/><path class="wm-a zg48dwbam"/><path class="ex2xmkbma wm-a"/><path class="pli7emwvk wm-k"/><path class="rkynvfx7j wm-k"/><path class="eshrucc_x wm-k"/><path class="wm-k xbk_2d8ut"/><path class="jpc-xccfa wm-k"/><path class="biomno6zh wm-k"/><path class="u4isihbok wm-shine"/></g>`,
 		"fallback": "withicons-luxe:chart-network",
 	});
 }

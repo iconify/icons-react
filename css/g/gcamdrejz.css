@@ -1,0 +1,5 @@
+.gcamdrejz {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  d: path("M6 6.01c.08-1.17-.37-2.99 1.4-2.99h4.3l.61.08c-.27-.16-.48-.28-.81-.28H7.2c-1.24 0-1.38.86-1.38 1.88c0 .48-.04.9.18 1.31");
+}

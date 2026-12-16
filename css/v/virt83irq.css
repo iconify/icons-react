@@ -1,0 +1,5 @@
+.virt83irq {
+  fill: var(--svg-color--3a3324, #3a3324);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("m20.8 13.3l-.7 2.2c.4-.6.9-1.5.7-2.2");
+}

@@ -1,0 +1,5 @@
+.ush6v3box {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-1, 0.1);
+  d: path("m16.9 3.8l-.2.3l-.1 2.7V7l.2.1l.2-.2l.1-2.8v-.3zm3.6 2.9L18.1 8l-.2.3c.1.1.2.2.3.1l2.3-1.3l.1-.2zm-2 3.2l-.1.2l.2.2l2.4 1.2l.2.1l.2-.2c-.1-.1 0-.2-.2-.3l-2.4-1.2z");
+}

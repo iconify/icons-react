@@ -1,25 +1,21 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/h/hryfq7bxq.css';
-import '../../css/h/h_dfihbod.css';
-import '../../css/t/tz2vwgqtt.css';
-import '../../css/x/x9gceb75z.css';
-import '../../css/t/t4myrt7qs.css';
-import '../../css/k/k8pikfsyb.css';
-import '../../css/f/fano31zsm.css';
-import '../../css/g/gvjdwehzt.css';
-import '../../css/s/sakgndbvn.css';
-import '../../css/g/gzfr1ubjk.css';
-import '../../css/r/rtef2w7_n.css';
-import '../../css/e/etqgmzbpu.css';
-import '../../css/z/zm5bdnbdl.css';
-import '../../css/h/hw15eacpd.css';
-import '../../css/s/sety7lb7a.css';
-import '../../css/g/g8dr-tang.css';
-import '../../css/p/p_n71fsvg.css';
-import '../../css/a/a310wp2it.css';
-import '../../css/d/dvk2u_ess.css';
+import '../../css/y/y8tzcdcxy.css';
+import '../../css/w/wum16abkh.css';
+import '../../css/s/sg-8y71hf.css';
+import '../../css/e/ecv6_mqqf.css';
+import '../../css/t/tg0l4oboi.css';
+import '../../css/j/j3uhpubfe.css';
+import '../../css/x/xl_5b2r-t.css';
+import '../../css/m/mi1zlebfu.css';
+import '../../css/q/q_apb6b8y.css';
+import '../../css/k/kwerdbq8a.css';
+import '../../css/j/jahsjidsm.css';
+import '../../css/d/duayvu9vp.css';
+import '../../css/z/z5wkv4bwt.css';
+import '../../css/y/y8izprbuf.css';
+import '../../css/t/tqax89baq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -30,7 +26,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="hryfq7bxq wm-shadow"/><path class="h_dfihbod wm-a"/><path class="tz2vwgqtt wm-a"/><path class="wm-a x9gceb75z"/><path class="t4myrt7qs wm-a"/><path class="k8pikfsyb wm-a"/><path class="fano31zsm wm-a"/><path class="gvjdwehzt wm-a"/><path class="sakgndbvn wm-a"/><path class="gzfr1ubjk wm-k"/><path class="rtef2w7_n wm-k"/><path class="etqgmzbpu wm-k"/><path class="wm-k zm5bdnbdl"/><path class="hw15eacpd wm-k"/><path class="sety7lb7a wm-k"/><path class="g8dr-tang wm-k"/><path class="p_n71fsvg wm-shine"/><path class="a310wp2it wm-k"/><path class="dvk2u_ess wm-k"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="wm-shadow y8tzcdcxy"/><path class="wm-a wum16abkh"/><path class="sg-8y71hf wm-a"/><path class="ecv6_mqqf wm-a"/><path class="tg0l4oboi wm-a"/><path class="j3uhpubfe wm-a"/><path class="wm-a xl_5b2r-t"/><path class="mi1zlebfu wm-k"/><path class="q_apb6b8y wm-k"/><path class="kwerdbq8a wm-k"/><path class="jahsjidsm wm-k"/><path class="duayvu9vp wm-k"/><path class="wm-shine z5wkv4bwt"/><path class="wm-k y8izprbuf"/><path class="tqax89baq wm-k"/></g>`,
 		"fallback": "withicons-luxe:laddoo",
 	});
 }

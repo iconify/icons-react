@@ -1,0 +1,5 @@
+.ggtu-dble {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-075, 0.075);
+  d: path("M11 3.2L9.7 8.1q.6.75 1.5.9c3.2 1 6.4-2.8 4.1-5.6l-3.1-.8c-.5-.2-1 .1-1.2.6");
+}

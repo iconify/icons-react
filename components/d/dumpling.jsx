@@ -1,19 +1,19 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/q/q6hwplbqv.css';
-import '../../css/v/vvameg9en.css';
-import '../../css/u/urhut9b8o.css';
-import '../../css/r/re_gi9-vh.css';
-import '../../css/g/gy5pzmblf.css';
-import '../../css/q/q7krv7vbi.css';
-import '../../css/b/bfxb4ab9a.css';
-import '../../css/y/yr3wdfp5b.css';
-import '../../css/g/gzwmbgbem.css';
-import '../../css/u/uxop0rfrp.css';
-import '../../css/a/advf_nbmy.css';
-import '../../css/y/yox3ltb9q.css';
-import '../../css/r/rwr995xts.css';
+import '../../css/s/snls41g1j.css';
+import '../../css/c/c05p0f5-u.css';
+import '../../css/r/r69l3zbuy.css';
+import '../../css/u/ub3b71hgr.css';
+import '../../css/v/virt83irq.css';
+import '../../css/d/d-xrorheo.css';
+import '../../css/i/i_zg93bgt.css';
+import '../../css/f/f9_0vib8b.css';
+import '../../css/m/mkzarbcpo.css';
+import '../../css/u/uisos5bnk.css';
+import '../../css/z/zw2_96v5g.css';
+import '../../css/o/ovp16jb3r.css';
+import '../../css/v/v-nt8s_ri.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -24,7 +24,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="q6hwplbqv wm-shadow"/><path class="vvameg9en wm-k"/><path class="urhut9b8o wm-k"/><path class="re_gi9-vh wm-k"/><path class="gy5pzmblf wm-k"/><path class="q7krv7vbi wm-k"/><path class="bfxb4ab9a wm-shine"/><path class="wm-a yr3wdfp5b"/><path class="gzwmbgbem wm-a"/><path class="uxop0rfrp wm-a"/><path class="advf_nbmy wm-a"/><path class="wm-a yox3ltb9q"/><path class="rwr995xts wm-a"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="snls41g1j wm-shadow"/><path class="c05p0f5-u"/><path class="r69l3zbuy"/><path class="ub3b71hgr"/><path class="virt83irq"/><path class="d-xrorheo"/><path class="i_zg93bgt"/><path class="f9_0vib8b"/><path class="mkzarbcpo"/><path class="uisos5bnk wm-shine"/><path class="wm-shine zw2_96v5g"/><path class="ovp16jb3r"/><path class="v-nt8s_ri"/></g>`,
 		"fallback": "withicons-luxe:dumpling",
 	});
 }

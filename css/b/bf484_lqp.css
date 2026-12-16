@@ -1,0 +1,5 @@
+.bf484_lqp {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-075, 0.075);
+  d: path("M3.7 2C.7 2 .9 6.9 2.5 8.5l.7.7l.8.6l.9.3l1 .2h1l1-.2l.8-.3l.9-.6l.7-.7l.6-.8l.3-.9l.2-1v-1l-.2-1l-.3-.8l-.6-.9l-.2-.1z");
+}

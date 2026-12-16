@@ -1,0 +1,5 @@
+.fuve2raps {
+  fill: var(--svg-color--0a0b26, #0a0b26);
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M9.3 5.2h2.4v3.4c0 .6 1.1.5 1.1-.1V5.2H15c1.6 0 1.6-2.7-.2-2.7c-1 0-5.1-.1-5.7.1c-1.1.5-1 2.5.2 2.6");
+}

@@ -1,23 +1,19 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/b/b1-ql8but.css';
-import '../../css/y/yz6xe_6lv.css';
-import '../../css/c/cnotf3bbj.css';
-import '../../css/f/fl02o5bhf.css';
-import '../../css/a/afp4gtwyg.css';
-import '../../css/p/p36lwubrk.css';
-import '../../css/s/sa6c2ebno.css';
-import '../../css/d/dfzdninsc.css';
-import '../../css/n/n0js1novl.css';
-import '../../css/w/whx4opb5f.css';
-import '../../css/j/jybkkgvsy.css';
-import '../../css/w/wqndl-5_t.css';
-import '../../css/r/rvafcb8rq.css';
-import '../../css/v/vq7r68bsj.css';
-import '../../css/m/myo995bra.css';
-import '../../css/h/hvf4ebctz.css';
-import '../../css/m/mnsl3zwyl.css';
+import '../../css/k/kqbf3sbdh.css';
+import '../../css/l/l3hi_459j.css';
+import '../../css/y/yxuubdc2h.css';
+import '../../css/t/tsobx9dfv.css';
+import '../../css/r/rjokupb6e.css';
+import '../../css/e/ez6hcrbqw.css';
+import '../../css/i/i_aqidgyh.css';
+import '../../css/x/xfikhkb-f.css';
+import '../../css/y/yywuhlbry.css';
+import '../../css/j/jp_eb4j4h.css';
+import '../../css/t/tnl9kcbsh.css';
+import '../../css/k/ki513wjkl.css';
+import '../../css/i/ijhb5tmgb.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -28,7 +24,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="b1-ql8but wm-shadow"/><path class="wm-k yz6xe_6lv"/><path class="cnotf3bbj wm-k"/><path class="fl02o5bhf wm-k"/><path class="afp4gtwyg wm-k"/><path class="p36lwubrk wm-k"/><path class="sa6c2ebno wm-shine"/><path class="dfzdninsc wm-k"/><path class="n0js1novl wm-k"/><path class="whx4opb5f wm-a"/><path class="jybkkgvsy wm-a"/><path class="wm-a wqndl-5_t"/><path class="rvafcb8rq wm-a"/><path class="vq7r68bsj wm-a"/><path class="myo995bra wm-a"/><path class="hvf4ebctz wm-a"/><path class="mnsl3zwyl wm-a"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="kqbf3sbdh wm-shadow"/><path class="l3hi_459j wm-k"/><path class="wm-k yxuubdc2h"/><path class="tsobx9dfv wm-k"/><path class="rjokupb6e wm-k"/><path class="ez6hcrbqw wm-k"/><path class="i_aqidgyh wm-shine"/><path class="wm-a xfikhkb-f"/><path class="wm-a yywuhlbry"/><path class="jp_eb4j4h wm-a"/><path class="tnl9kcbsh wm-a"/><path class="ki513wjkl wm-a"/><path class="ijhb5tmgb wm-a"/></g>`,
 		"fallback": "withicons-luxe:badge-dollar-sign",
 	});
 }

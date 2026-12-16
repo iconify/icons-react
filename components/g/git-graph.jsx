@@ -1,21 +1,23 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/c/c65570vei.css';
-import '../../css/r/rfa23o_qb.css';
-import '../../css/l/l0upr6wdv.css';
-import '../../css/s/skd3kvbee.css';
-import '../../css/q/qgzhd7bil.css';
-import '../../css/r/ruj32lblh.css';
-import '../../css/w/wohrnmbqp.css';
-import '../../css/b/b-1jsbc2s.css';
-import '../../css/m/midhpnb1t.css';
-import '../../css/e/e59v2r5qz.css';
-import '../../css/s/s2_aw1vql.css';
-import '../../css/c/c9prtv7hl.css';
-import '../../css/j/j7gz1x5wb.css';
-import '../../css/m/msakj2b8p.css';
-import '../../css/i/ihofzybvo.css';
+import '../../css/n/nqq3fvbzf.css';
+import '../../css/j/j5i8fj1we.css';
+import '../../css/d/dv58-_zfg.css';
+import '../../css/b/bfynjs1po.css';
+import '../../css/q/qnn-4y-kq.css';
+import '../../css/l/ljgygbcmr.css';
+import '../../css/x/xaujfz37z.css';
+import '../../css/e/ez7dl-8fh.css';
+import '../../css/k/kh086tf0i.css';
+import '../../css/s/sxf06ccov.css';
+import '../../css/v/v7eon1_se.css';
+import '../../css/t/tqf8jmb7b.css';
+import '../../css/p/pk6yy_b9z.css';
+import '../../css/c/ci67vyvak.css';
+import '../../css/d/dzexuwbum.css';
+import '../../css/x/xtop7x1xm.css';
+import '../../css/d/de6kl8bcf.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -26,7 +28,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="c65570vei wm-shadow"/><path class="rfa23o_qb wm-a"/><path class="l0upr6wdv wm-a"/><path class="skd3kvbee wm-a"/><path class="qgzhd7bil wm-a"/><path class="ruj32lblh wm-a"/><path class="wm-a wohrnmbqp"/><path class="b-1jsbc2s wm-k"/><path class="midhpnb1t wm-k"/><path class="e59v2r5qz wm-k"/><path class="s2_aw1vql wm-k"/><path class="c9prtv7hl wm-k"/><path class="j7gz1x5wb wm-k"/><path class="msakj2b8p wm-k"/><path class="ihofzybvo wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="nqq3fvbzf wm-shadow"/><path class="j5i8fj1we wm-a"/><path class="dv58-_zfg wm-a"/><path class="bfynjs1po wm-a"/><path class="qnn-4y-kq wm-a"/><path class="ljgygbcmr wm-a"/><path class="wm-a xaujfz37z"/><path class="ez7dl-8fh wm-a"/><path class="kh086tf0i wm-a"/><path class="sxf06ccov wm-k"/><path class="v7eon1_se wm-k"/><path class="tqf8jmb7b wm-k"/><path class="pk6yy_b9z wm-k"/><path class="ci67vyvak wm-k"/><path class="dzexuwbum wm-shine"/><path class="wm-k xtop7x1xm"/><path class="de6kl8bcf wm-k"/></g>`,
 		"fallback": "withicons-luxe:git-graph",
 	});
 }

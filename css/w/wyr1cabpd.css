@@ -1,0 +1,5 @@
+.wyr1cabpd {
+  fill: var(--svg-color--2e1a04, #2e1a04);
+  fill-opacity: var(--svg-fill-opacity--0-36, 0.36);
+  d: path("m9.2 8.4l-.2.4l-.4.2l.2.3l.4.1l.3-.3v-.5zm4.9 2.3c-.2.3-.3.5-.7.6l.3.3h.4l.3-.3V11z");
+}

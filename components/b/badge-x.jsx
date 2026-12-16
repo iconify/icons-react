@@ -1,19 +1,19 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/b/b1-ql8but.css';
-import '../../css/v/v9ifogb9a.css';
-import '../../css/s/s6c2otp9o.css';
-import '../../css/z/zvfiqbbti.css';
-import '../../css/r/r7333tdtk.css';
-import '../../css/p/p5rb8kbrw.css';
-import '../../css/i/i52xifb5h.css';
-import '../../css/s/so881cbep.css';
-import '../../css/r/rwbmr2b1n.css';
-import '../../css/s/sj0jlln8b.css';
-import '../../css/p/pi52tqi0o.css';
-import '../../css/s/sdowh5b5a.css';
-import '../../css/m/mcmk67vng.css';
+import '../../css/k/kqbf3sbdh.css';
+import '../../css/o/otw7t_ucg.css';
+import '../../css/s/s5q-t-b6o.css';
+import '../../css/h/h6s8sojxc.css';
+import '../../css/d/dyowt8bhq.css';
+import '../../css/n/nm6ne5bdf.css';
+import '../../css/y/yf5v524qe.css';
+import '../../css/b/bem_ctbgo.css';
+import '../../css/q/q2-w_obpj.css';
+import '../../css/n/n25jcbb5x.css';
+import '../../css/w/wxcm_cb1o.css';
+import '../../css/n/n8v08ebek.css';
+import '../../css/n/nk_nt7b2l.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -24,7 +24,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="b1-ql8but wm-shadow"/><path class="v9ifogb9a wm-k"/><path class="s6c2otp9o wm-k"/><path class="wm-k zvfiqbbti"/><path class="r7333tdtk wm-k"/><path class="p5rb8kbrw wm-k"/><path class="i52xifb5h wm-shine"/><path class="so881cbep wm-a"/><path class="rwbmr2b1n wm-a"/><path class="sj0jlln8b wm-a"/><path class="pi52tqi0o wm-a"/><path class="sdowh5b5a wm-a"/><path class="mcmk67vng wm-a"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="kqbf3sbdh wm-shadow"/><path class="otw7t_ucg wm-k"/><path class="s5q-t-b6o wm-k"/><path class="h6s8sojxc wm-k"/><path class="dyowt8bhq wm-k"/><path class="nm6ne5bdf wm-k"/><path class="wm-shine yf5v524qe"/><path class="bem_ctbgo wm-a"/><path class="q2-w_obpj wm-a"/><path class="n25jcbb5x wm-a"/><path class="wm-a wxcm_cb1o"/><path class="n8v08ebek wm-a"/><path class="nk_nt7b2l wm-a"/></g>`,
 		"fallback": "withicons-luxe:badge-x",
 	});
 }

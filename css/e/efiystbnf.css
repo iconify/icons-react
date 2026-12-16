@@ -1,0 +1,5 @@
+.efiystbnf {
+  fill: var(--svg-color--ffefc4, #ffefc4);
+  fill-opacity: var(--svg-fill-opacity--0-85, 0.85);
+  d: path("m8.81 12.4l.15-.1c.19-1.47 1.23-2.78 2.84-2.72l1.21.22c-2.01-1.13-4.38.27-4.2 2.6m3.59-.52c-.02.12-.03.26-.02.4l.11.06l.06-.14z");
+}

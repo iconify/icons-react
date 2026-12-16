@@ -2,7 +2,7 @@
 	"prefix": "lucide",
 	"info": {
 		"name": "Lucide",
-		"total": 2184,
+		"total": 2198,
 		"author": {
 			"name": "Lucide Contributors",
 			"url": "https://github.com/lucide-icons/lucide"
@@ -29,5 +29,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1797145293
+	"lastModified": 1797406061
 }

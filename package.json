@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide",
   "type": "module",
-  "version": "1.0.73",
+  "version": "1.0.74",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -1930,6 +1930,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-dollar-sign.jsx"
     },
+    "./circle-dollar-sign-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-dollar-sign-off.jsx"
+    },
     "./circle-dot": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-dot.jsx"
@@ -2146,6 +2150,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-small.jsx"
     },
+    "./circle-small-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-small-off.jsx"
+    },
     "./circle-speed-lines": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-speed-lines.jsx"
@@ -2169,6 +2177,10 @@
     "./circle-x": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-x.jsx"
+    },
+    "./circles-small": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circles-small.jsx"
     },
     "./circuit-board": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2325,6 +2337,10 @@
     "./clock-plus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clock-plus.jsx"
+    },
+    "./clock-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clock-x.jsx"
     },
     "./closed-caption": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2925,6 +2941,10 @@
     "./drumstick": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/drumstick.jsx"
+    },
+    "./duck": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/duck.jsx"
     },
     "./dumbbell": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3554,6 +3574,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-bookmark.jsx"
     },
+    "./folder-box": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-box.jsx"
+    },
     "./folder-check": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-check.jsx"
@@ -4057,6 +4081,10 @@
     "./hammer": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hammer.jsx"
+    },
+    "./hammer-ball-peen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hammer-ball-peen.jsx"
     },
     "./hand": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4637,6 +4665,10 @@
     "./leafy-green": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/leafy-green.jsx"
+    },
+    "./leather": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/leather.jsx"
     },
     "./lectern": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6938,6 +6970,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shield.jsx"
     },
+    "./shield-arrow-right-enter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-arrow-right-enter.jsx"
+    },
     "./shield-ban": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shield-ban.jsx"
@@ -8086,6 +8122,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table-columns-split.jsx"
     },
+    "./table-dictionary": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-dictionary.jsx"
+    },
     "./table-of-contents": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table-of-contents.jsx"
@@ -8490,6 +8530,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trophy.jsx"
     },
+    "./trowel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trowel.jsx"
+    },
     "./truck": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/truck.jsx"
@@ -8642,6 +8686,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user-plus.jsx"
     },
+    "./user-question-mark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-question-mark.jsx"
+    },
     "./user-round": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user-round.jsx"
@@ -8685,6 +8733,10 @@
     "./user-round-plus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user-round-plus.jsx"
+    },
+    "./user-round-question-mark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-question-mark.jsx"
     },
     "./user-round-search": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8877,6 +8929,10 @@
     "./wand-sparkles": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wand-sparkles.jsx"
+    },
+    "./wardrobe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wardrobe.jsx"
     },
     "./warehouse": {
       "types": "./types/hqrkovbr.d.ts",

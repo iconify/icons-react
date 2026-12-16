@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon-plain",
   "type": "module",
-  "version": "1.0.31",
+  "version": "1.0.32",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -2218,6 +2218,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/objectivec.jsx"
     },
+    "./obsidian": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/obsidian.jsx"
+    },
     "./ocaml": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/ocaml.jsx"
@@ -2273,6 +2277,14 @@
     "./opengl": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/opengl.jsx"
+    },
+    "./openshift": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/openshift.jsx"
+    },
+    "./openshift-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/openshift-wordmark.jsx"
     },
     "./openstack-wordmark": {
       "types": "./types/hqrkovbr.d.ts",

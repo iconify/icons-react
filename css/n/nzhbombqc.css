@@ -1,0 +1,5 @@
+.nzhbombqc {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("M13.1 5.4v.5l-.3.6l-.4.3l-.5.1H3V7l.4.4l.6.3h8.5l.8-.4l.3-.6v-.8z");
+}

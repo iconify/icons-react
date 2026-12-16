@@ -1,0 +1,5 @@
+.rv_xe20_q {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("M12.6 14.6v3l.5.1l.1-.1v-2.1L13 15zm3.6 4l-.4 1.1l-.3.3l-.5.1l-7.6-.1l.3.5l.7.3h7.2l.7-.3l.4-.6l-.1-.7z");
+}

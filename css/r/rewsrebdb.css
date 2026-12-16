@@ -1,0 +1,5 @@
+.rewsrebdb {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-13, 0.13);
+  d: path("m7.6 3.1l-1.1.2l-.9.4l-.6.5l-.2.5v.6l.2.6v5.6l.2.3l.3.2h4.8l.3-.2l.1-.4V5.9l.3-.6l-.1-.6l-.3-.7l-.9-.5l-1.2-.4zm-.7.6L8 3.6l1 .2l1 .4l.4.5l.1.5l-.3.7v5.6H5.6l-.1-.1V5.9l-.2-1l.1-.3l.4-.4z");
+}

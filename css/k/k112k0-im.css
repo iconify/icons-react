@@ -1,0 +1,8 @@
+.k112k0-im {
+  fill: none;
+  stroke: var(--svg-color--4a2c3d, #4a2c3d);
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M9.6 11.8v.8m0 .7v.8m0 .6v.8m.1.6l.7.2m.6 0h.8m.7 0h.7m.7 0l.5-.4m0-.7v-.7m0-.7V13m0-.6l-.1-.8m-.6-.1h-.8m-.6 0h-.8m-.7 0H10");
+}

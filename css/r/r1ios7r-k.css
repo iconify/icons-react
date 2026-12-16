@@ -1,0 +1,8 @@
+.r1ios7r-k {
+  fill: none;
+  stroke: var(--svg-color--ffc53d, #ffc53d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M3.75 14.75L5 15.5l1.25-.75l1.25.75l1.25-.75l1.25.75l1.25-.75l1.25.75l1.25-.75l1.25.75l1.25-.75");
+}

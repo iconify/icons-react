@@ -1,0 +1,5 @@
+.lfbpinblc {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("m17.9 8l.2 1.5v6l-.4 1.2l-.8 1l-.9.6l-1.2.2H6.6l-.7-.1l-.9-.3l.5.7l1.1.9l1.3.3h8.3l1.1-.3l.9-.6l.8-1l.4-1.2v-6.6L19 9.2l-.5-.7z");
+}

@@ -1,0 +1,8 @@
+.janeand0j {
+  fill: none;
+  stroke: var(--svg-color--fff9f0, #fff9f0);
+  stroke-linecap: round;
+  stroke-opacity: 0.92;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M13.8 8.5v.8m0 .6h.7m.6 0l.4-.4m0-.6l-.1-.7m-.5 0h-.8");
+}

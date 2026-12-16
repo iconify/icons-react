@@ -1,0 +1,9 @@
+.umcmembww {
+  fill: none;
+  stroke: var(--svg-color--4a2c3d, #4a2c3d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m10 13.6l1.25-1m1.25 3l4-.3l3.5-.9m-8 3.5l4-.3");
+}

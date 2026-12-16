@@ -1,0 +1,8 @@
+.nrc-6hb-b {
+  fill: none;
+  stroke: var(--svg-color--4a2c3d, #4a2c3d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M8.92 12.36L12 13.9l3.08-1.54M12 13.9v3.52");
+}

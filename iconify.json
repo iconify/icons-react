@@ -2,7 +2,7 @@
 	"prefix": "withicons-plush",
 	"info": {
 		"name": "with icons Plush",
-		"total": 1000,
+		"total": 1200,
 		"author": {
 			"name": "Evergrow",
 			"url": "https://github.com/withevergrow/withicons"
@@ -28,5 +28,5 @@
 		],
 		"palette": true
 	},
-	"lastModified": 1793193939
+	"lastModified": 1797407164
 }

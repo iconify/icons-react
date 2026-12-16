@@ -1,0 +1,5 @@
+.jifpuactc {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("m19.4 14.8l-.7.9l-.4 1.1V18l.5 1l.1-.9l.2-.7l.4-.7l.7-.7l-.4-.8z");
+}

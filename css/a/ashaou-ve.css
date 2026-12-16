@@ -1,0 +1,5 @@
+.ashaou-ve {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("m19.1 2.5l.1 1.2l-.1.6l-.4.6l-.7.5L4.8 7.1l-1-.2v.2l.7.7l.9.3l13.4-1.7l.8-.5l.4-1l-.2-1.5l-.3-.5z");
+}

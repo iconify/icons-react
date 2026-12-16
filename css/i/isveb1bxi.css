@@ -1,0 +1,8 @@
+.isveb1bxi {
+  fill: none;
+  stroke: var(--svg-color--fff9f0, #fff9f0);
+  stroke-linecap: round;
+  stroke-opacity: 0.92;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("m2.9 8.6l.2.8m.4.6l.4.6m.6.4l.6.4m.7.2l.8.1m.6.1H8m.7 0h.8m.7 0h.7m.7 0h.8m.7 0h.7m.7 0h.8m.7 0h.8m.6-.1l.8-.1m.7-.2l.6-.4m.6-.4l.4-.6m.4-.6l.2-.8");
+}

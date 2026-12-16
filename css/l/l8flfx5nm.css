@@ -1,0 +1,9 @@
+.l8flfx5nm {
+  fill: none;
+  stroke: var(--svg-color--4a2c3d, #4a2c3d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("m10.5 14.4l.5 2.2m2.25-2.5l.35 2.5m2.4-2.4l.1 2.1");
+}

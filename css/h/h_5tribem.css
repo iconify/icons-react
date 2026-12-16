@@ -1,0 +1,5 @@
+.h_5tribem {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("m10.9 16.4l-.2 1l-.4.3l-.5.2H2.9l.4.5l.5.2h6.6l.6-.2l.5-.8l-.1-.7z");
+}

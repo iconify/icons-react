@@ -1,0 +1,9 @@
+.bmmdz93ts {
+  fill: none;
+  stroke: var(--svg-color--4a2c3d, #4a2c3d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m15.25 4.75l2-.25L19 6.25l.75 3.25");
+}

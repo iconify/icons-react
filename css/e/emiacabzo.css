@@ -1,0 +1,5 @@
+.emiacabzo {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("m6.8 19.4l-.2.4l-.5.2l.1.5l.4.2l.5-.1l.3-.4l-.1-.5z");
+}

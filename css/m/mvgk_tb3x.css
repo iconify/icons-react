@@ -1,0 +1,8 @@
+.mvgk_tb3x {
+  fill: none;
+  stroke: var(--svg-color--fff9f0, #fff9f0);
+  stroke-linecap: round;
+  stroke-opacity: 0.92;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M13.8 7.3h.8m.4 0l.7.4m.3.3l.4.7m0 .4v.8m-6.2 6.2h-.8m-.4 0l-.7-.4m-.3-.3l-.4-.7m0-.4v-.8");
+}

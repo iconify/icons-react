@@ -1,0 +1,5 @@
+.b_a-1_cbl {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("m16.7 2.6l.1 1.1v.6l-.2.7l-.6.9l-.9.6l-.7.2h-1.1l-.8-.2l.5.7l.4.4l1.1.4h1.1l1.1-.4l.9-.9l.4-1.1v-1l-.4-1.1z");
+}

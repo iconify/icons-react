@@ -1,0 +1,8 @@
+.wl1ccbcko {
+  fill: none;
+  stroke: var(--svg-color--4a2c3d, #4a2c3d);
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M14.9 8.7v.8m0 .6l.4.4m.6 0h.7m.4-.2v-.8m0-.6l-.4-.5m-.5.1h-.8");
+}

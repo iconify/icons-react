@@ -1,0 +1,5 @@
+.bynourbck {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("M16.2 8.3L16 9l-.2.4l-4.7 4.9l-.7.3l-.9-.2l.6.6l.7.3h.5l.3-.2l4.8-5l.2-.4l.1-.6l-.2-.5z");
+}

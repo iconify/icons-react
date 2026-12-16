@@ -1,0 +1,5 @@
+.fkmtlcmax {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("m6.8 15.2l-.1.2V19l-.3.5l-.7.2l.3.5l.5.1l.6-.2l.2-.3v-4l-.1-.3z");
+}

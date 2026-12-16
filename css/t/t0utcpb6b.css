@@ -1,0 +1,9 @@
+.t0utcpb6b {
+  fill: none;
+  stroke: var(--svg-color--4a2c3d, #4a2c3d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M9.25 15.5v-2.4m.87 3.9l2.07 1.2M8.38 17l-2.07 1.2");
+}

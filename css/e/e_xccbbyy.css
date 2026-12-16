@@ -1,0 +1,8 @@
+.e_xccbbyy {
+  fill: none;
+  stroke: var(--svg-color--f4695e, #f4695e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("m16.93 15.04l-.63.41l-.67.34l-.69.29l-.71.23l-.74.16l-.74.1l-.75.03l-.75-.03l-.74-.1l-.74-.16l-.71-.23l-.69-.29l-.67-.34l-.63-.41");
+}

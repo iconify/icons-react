@@ -1,0 +1,8 @@
+.j_rdtec2k {
+  fill: none;
+  stroke: var(--svg-color--fff9f0, #fff9f0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M12 3.78v15.84m0-9.68h7.92m-3.96 0v9.68M4.08 14.34H12");
+}

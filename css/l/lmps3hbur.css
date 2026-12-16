@@ -1,0 +1,8 @@
+.lmps3hbur {
+  fill: none;
+  stroke: var(--svg-color--fff9f0, #fff9f0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M4.17 19.53L15.21 8.49M9.3 14.4l.16-4.82m2.02 2.64l4.82-.15");
+}

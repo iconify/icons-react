@@ -1,0 +1,5 @@
+.vrg-wcciu {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("M13.4 2.4v6.2l.9.6l.7-.2V5.3l.3-.5l.4-.1l1 .1l1.4.3l1.5.6v-.1l-1.1-1.2l-1.6-1.1l-1.9-.7z");
+}

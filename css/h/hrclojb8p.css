@@ -1,0 +1,8 @@
+.hrclojb8p {
+  fill: none;
+  stroke: var(--svg-color--4a2c3d, #4a2c3d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("M16.5 8.75L17 5.5L19.5 4m-1.75 5.25l1.75-2.5L22 6.5");
+}

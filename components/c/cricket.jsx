@@ -1,19 +1,23 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/efqpe_b1h.css';
-import '../../css/p/p97bt0bqa.css';
-import '../../css/h/h72bp4xjh.css';
-import '../../css/s/sp9cmxbxt.css';
-import '../../css/w/wq73zob8s.css';
-import '../../css/n/ncyexxhtp.css';
-import '../../css/z/z2y8sdbwl.css';
-import '../../css/d/dy3zkzbdz.css';
-import '../../css/p/pw34btlqf.css';
-import '../../css/p/p6rz53bpf.css';
-import '../../css/p/ph18mubur.css';
-import '../../css/u/uu3gz_lbf.css';
-import '../../css/w/wyy_jqt4e.css';
-import '../../css/v/vdovtlk3d.css';
+import '../../css/o/o9ddzabvj.css';
+import '../../css/m/mknx5u66j.css';
+import '../../css/v/vlocvevbh.css';
+import '../../css/h/he7j45bbz.css';
+import '../../css/b/b2byqacal.css';
+import '../../css/w/wfjblbbbe.css';
+import '../../css/e/ep2mczbnl.css';
+import '../../css/o/oi9bmxwmg.css';
+import '../../css/w/wy72l6bqc.css';
+import '../../css/q/qnmygsemf.css';
+import '../../css/n/nh1af3byd.css';
+import '../../css/e/egwra6jvq.css';
+import '../../css/o/onnjkrphu.css';
+import '../../css/u/uhueyieol.css';
+import '../../css/q/qgc17obwt.css';
+import '../../css/j/jz2ow7u8c.css';
+import '../../css/u/u9ufopbzl.css';
+import '../../css/a/aoa4xnboi.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -24,7 +28,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="efqpe_b1h wm-shadow"/><path class="p97bt0bqa wm-k"/><path class="h72bp4xjh wm-k"/><path class="sp9cmxbxt wm-k"/><path class="wm-k wq73zob8s"/><path class="ncyexxhtp wm-shine"/><path class="wm-k z2y8sdbwl"/><path class="dy3zkzbdz wm-a"/><path class="pw34btlqf wm-a"/><path class="p6rz53bpf wm-a"/><path class="ph18mubur wm-a"/><path class="uu3gz_lbf wm-a"/><path class="wm-a wyy_jqt4e"/><path class="vdovtlk3d wm-k"/>`,
+		"content": `<path class="o9ddzabvj wm-shadow"/><path class="mknx5u66j wm-k"/><path class="vlocvevbh wm-k"/><path class="he7j45bbz wm-k"/><path class="b2byqacal wm-shine"/><path class="wfjblbbbe wm-k"/><path class="ep2mczbnl wm-k"/><path class="oi9bmxwmg wm-k"/><path class="wm-k wy72l6bqc"/><path class="qnmygsemf wm-k"/><path class="nh1af3byd wm-shine"/><path class="egwra6jvq wm-k"/><path class="onnjkrphu wm-a"/><path class="uhueyieol wm-a"/><path class="qgc17obwt wm-a"/><path class="jz2ow7u8c wm-a"/><path class="u9ufopbzl wm-a"/><path class="aoa4xnboi wm-a"/>`,
 		"fallback": "withicons-plush:cricket",
 	});
 }

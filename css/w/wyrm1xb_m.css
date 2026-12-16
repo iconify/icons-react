@@ -1,0 +1,5 @@
+.wyrm1xb_m {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("m7.4 7.6l.1.7v3.6l-.4.5l-.5.2h-2l.2.5l.5.3l2 .1l.5-.3l.4-.5V8.9L7.9 8z");
+}

@@ -1,0 +1,5 @@
+.mvumbdcdb {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("m18.5 4.5l-.5.7l-6.5 4l-.5.1l.2.4l.4.3l.5-.1l6.6-4.1l.2-.3l.1-.3l-.2-.4z");
+}

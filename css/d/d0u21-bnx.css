@@ -1,0 +1,8 @@
+.d0u21-bnx {
+  fill: none;
+  stroke: var(--svg-color--4a2c3d, #4a2c3d);
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M5.7 7v.8m0 .7v.7m0 .7v.8m0 .7v.7m.6.2H7m.3-.4v-.8m0-.7v-.7m0-.7v-.8m.1-.7l.1-.7m-.6-.1h-.8m9.8.2l.6.5m.4.6l.4.7m.2.6v.8m-.1.7l-.2.7m-.4.6l.5.2m.7 0l.3-.5m0-.7v-.8m0-.7v-.8m0-.7v-.8m-.1-.6h-.8m-.7 0H16");
+}

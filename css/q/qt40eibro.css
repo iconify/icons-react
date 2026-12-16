@@ -1,0 +1,8 @@
+.qt40eibro {
+  fill: none;
+  stroke: var(--svg-color--fff9f0, #fff9f0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("m13.76 3.34l.01 3.25l.03.17l.14.32l.21.27l.13.12l.29.17l.34.09l3.25.01m-9.24 9.68l.01-.39l.07-.34l.13-.32l.19-.29l.24-.24l.29-.19l.32-.13l.51-.08h2.64l.34.03l.33.1l.31.17l.26.22l.31.41l.18.49l.03.56");
+}

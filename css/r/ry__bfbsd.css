@@ -1,0 +1,5 @@
+.ry__bfbsd {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("m19.7 3l.1 1.2v12.1l-.1 1.1l-.4.7l-.5.6l-1 .6l-1 .1h-3.4v.5l.2.4l.6.5l.6.1h3.3l1-.2l1.1-.6l.4-.5l.4-.8l.2-1l-.1-12.6l-.4-1.2l-.4-.6z");
+}

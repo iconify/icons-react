@@ -1,0 +1,8 @@
+.lwh5izbol {
+  fill: none;
+  stroke: var(--svg-color--4a2c3d, #4a2c3d);
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M12 16.8v.8m-.1.8l-.4.7m-.7.4l-.8.1m-.8-.3l-.5-.6");
+}

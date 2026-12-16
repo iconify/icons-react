@@ -1,0 +1,9 @@
+.nnszj014h {
+  fill: none;
+  stroke: var(--svg-color--4a2c3d, #4a2c3d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m13.5 13.75l-2 .75");
+}

@@ -1,0 +1,8 @@
+.dkrft-btg {
+  fill: none;
+  stroke: var(--svg-color--4a2c3d, #4a2c3d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m20.4 11.6l-.34.19l-.53.22l-.54.14l-.54.06l-.53-.02l-.53-.09l-.51-.16l-.48-.24");
+}

@@ -1,15 +1,18 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/y/yyjug0bwc.css';
-import '../../css/x/x5ekbfbiz.css';
-import '../../css/i/istr6qbws.css';
-import '../../css/o/o0spczbbx.css';
-import '../../css/n/ng41entrh.css';
-import '../../css/h/hiy0nt-5u.css';
-import '../../css/c/cjx9qt99l.css';
-import '../../css/t/t1jmukgrl.css';
-import '../../css/r/rb1en0b3z.css';
-import '../../css/i/in4wu4lxc.css';
+import '../../css/t/thb7qklvv.css';
+import '../../css/f/fe2vwve2d.css';
+import '../../css/x/x6uf8rbtr.css';
+import '../../css/o/oof1hgbyq.css';
+import '../../css/e/ebataxxgw.css';
+import '../../css/v/vixjqfccu.css';
+import '../../css/r/rmkwlltsm.css';
+import '../../css/f/f1obikbky.css';
+import '../../css/g/g5cmosb-n.css';
+import '../../css/t/tv24qibye.css';
+import '../../css/c/c_em44b0y.css';
+import '../../css/f/fp7wwvnmw.css';
+import '../../css/z/zkxg8nfyy.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -20,7 +23,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="wm-shadow yyjug0bwc"/><path class="x5ekbfbiz"/><path class="istr6qbws"/><path class="o0spczbbx"/><path class="ng41entrh"/><path class="hiy0nt-5u wm-shine"/><path class="cjx9qt99l"/><path class="t1jmukgrl"/><path class="rb1en0b3z"/><path class="in4wu4lxc"/>`,
+		"content": `<path class="thb7qklvv wm-shadow"/><path class="fe2vwve2d"/><path class="x6uf8rbtr"/><path class="oof1hgbyq"/><path class="ebataxxgw"/><path class="vixjqfccu"/><path class="rmkwlltsm"/><path class="f1obikbky wm-shine"/><path class="g5cmosb-n"/><path class="tv24qibye"/><path class="c_em44b0y"/><path class="fp7wwvnmw"/><path class="wm-shine zkxg8nfyy"/>`,
 		"fallback": "withicons-plush:wifi-low",
 	});
 }

@@ -1,0 +1,5 @@
+.f2m3_bbqb {
+  fill: var(--svg-color--3a1e46, #3a1e46);
+  fill-opacity: var(--svg-fill-opacity--0-17, 0.17);
+  d: path("m8 16l-.1.1l.1.8l-.1.7l-.3.7l-.6.5l-.8.4l-.6.1l-.7-.1l-.7-.2l.3.4l.4.5l1 .5l.9.1l1-.3l.6-.6l.5-1l.1-1l-.4-.9z");
+}

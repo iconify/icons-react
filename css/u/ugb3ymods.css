@@ -1,0 +1,8 @@
+.ugb3ymods {
+  fill: none;
+  stroke: var(--svg-color--4a2c3d, #4a2c3d);
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M10.9 9.3v.8m0 .6v.7m0 .7v.7m0 .6v.8m.5.1l.6-.5m.6-.3l.6-.4m.5-.4l.7-.4m.5-.4l-.1-.5m-.5-.3l-.7-.5m-.5-.3l-.6-.5m-.5-.3l-.7-.4");
+}

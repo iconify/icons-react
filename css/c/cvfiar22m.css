@@ -1,0 +1,5 @@
+.cvfiar22m {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("m6 5.3l-.4.2l-.1.5l.1.5l.4.2l.4-.5l.6-.3l-.3-.5l-.3-.2z");
+}

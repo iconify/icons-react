@@ -1,0 +1,8 @@
+.aukak2b9d {
+  fill: none;
+  stroke: var(--svg-color--fff9f0, #fff9f0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M8.04 10.82v-2.2l.01-.17l.09-.34l.17-.29l.12-.13l.27-.21l.32-.14l.34-.04h5.28l.34.04l.32.14l.27.21l.21.27l.14.32l.03.17l.01 2.37");
+}

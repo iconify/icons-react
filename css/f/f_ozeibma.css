@@ -1,0 +1,5 @@
+.f_ozeibma {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("m7.2 4.9l-.3.4v.3l.4.9l.4-.6l.7-.4l-.5-.6l-.3-.1zm4.4 0l-.2.3l-.1.3v2.7l.1.4l.4.2V6.5l.3-.6l.6-.4l-.1-.3l-.2-.3l-.4-.1zm4.5 0l-.3.3l-1.4 2.4l.1.6l.4.3L16.4 6l.7-.5l-.1-.3l-.2-.3l-.4-.1z");
+}

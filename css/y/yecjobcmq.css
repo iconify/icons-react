@@ -1,0 +1,8 @@
+.yecjobcmq {
+  fill: none;
+  stroke: var(--svg-color--fff9f0, #fff9f0);
+  stroke-linecap: round;
+  stroke-opacity: 0.92;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M8.5 13.8v.8m0 .5l.8.1m.5 0l.4-.4m0-.6l-.1-.7m-.5 0h-.8");
+}

@@ -1,0 +1,5 @@
+.upsjrezps {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("m9.2 2.6l-.4.3l-.2.5v3.9l.1.4l.3.2h.1V4.3l.4-.6l.6-.3l-.3-.6z");
+}

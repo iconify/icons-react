@@ -1,0 +1,9 @@
+.eth6etb4e {
+  fill: none;
+  stroke: var(--svg-color--173a1e, #173a1e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("m12 2.75l-1 12l1 6.5m-6-7.5l5 1l7-1.5");
+}

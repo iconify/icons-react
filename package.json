@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg-color",
   "type": "module",
-  "version": "1.0.37",
+  "version": "1.0.38",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -421,6 +421,10 @@
     "./agent-qa": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/agent-qa.jsx"
+    },
+    "./agent-skills": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/agent-skills.jsx"
     },
     "./agentz": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1270,6 +1274,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/appwrite.jsx"
     },
+    "./appwrite-legacy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/appwrite-legacy.jsx"
+    },
     "./aqua": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/aqua.jsx"
@@ -1517,6 +1525,10 @@
     "./atom": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/atom.jsx"
+    },
+    "./atomgit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/atomgit.jsx"
     },
     "./atproto": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2321,6 +2333,14 @@
     "./blockchaindotcom": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/blockchaindotcom.jsx"
+    },
+    "./blockstream-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/blockstream-dark.jsx"
+    },
+    "./blockstream-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/blockstream-light.jsx"
     },
     "./blogent": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4922,9 +4942,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/doc2x.jsx"
     },
-    "./docker": {
+    "./docker-dark": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/d/docker.jsx"
+      "default": "./components/d/docker-dark.jsx"
+    },
+    "./docker-legacy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/docker-legacy.jsx"
+    },
+    "./docker-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/docker-light.jsx"
     },
     "./docker-new-dark": {
       "types": "./types/hqrkovbr.d.ts",
@@ -7581,6 +7609,10 @@
     "./google-translate": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/google-translate.jsx"
+    },
+    "./google-translate-2026": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/google-translate-2026.jsx"
     },
     "./google-tv": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12578,9 +12610,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/netim.jsx"
     },
-    "./netlify": {
+    "./netlify-dark": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/n/netlify.jsx"
+      "default": "./components/n/netlify-dark.jsx"
+    },
+    "./netlify-legacy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/netlify-legacy.jsx"
+    },
+    "./netlify-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/netlify-light.jsx"
     },
     "./nette": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13693,6 +13733,10 @@
     "./optimism": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/optimism.jsx"
+    },
+    "./optimizely": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/optimizely.jsx"
     },
     "./optionos": {
       "types": "./types/hqrkovbr.d.ts",
@@ -15010,13 +15054,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/printables.jsx"
     },
-    "./prisma-dark": {
+    "./prisma": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/p/prisma-dark.jsx"
+      "default": "./components/p/prisma.jsx"
     },
-    "./prisma-light": {
+    "./prisma-legacy-dark": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/p/prisma-light.jsx"
+      "default": "./components/p/prisma-legacy-dark.jsx"
+    },
+    "./prisma-legacy-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/prisma-legacy-light.jsx"
     },
     "./prismic": {
       "types": "./types/hqrkovbr.d.ts",
@@ -15285,6 +15333,10 @@
     "./pydantic": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pydantic.jsx"
+    },
+    "./pydantic-legacy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pydantic-legacy.jsx"
     },
     "./pydanticai": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16450,6 +16502,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rustfs.jsx"
     },
+    "./rutube": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rutube.jsx"
+    },
     "./rwkv": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rwkv.jsx"
@@ -17521,6 +17577,14 @@
     "./spacex": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/spacex.jsx"
+    },
+    "./spacexai-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spacexai-dark.jsx"
+    },
+    "./spacexai-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spacexai-light.jsx"
     },
     "./spack": {
       "types": "./types/hqrkovbr.d.ts",
@@ -19029,6 +19093,14 @@
     "./together-ai-dark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/together-ai-dark.jsx"
+    },
+    "./together-ai-legacy-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/together-ai-legacy-dark.jsx"
+    },
+    "./together-ai-legacy-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/together-ai-legacy-light.jsx"
     },
     "./together-ai-light": {
       "types": "./types/hqrkovbr.d.ts",
@@ -20926,6 +20998,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wix.jsx"
     },
+    "./wizebot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wizebot.jsx"
+    },
     "./wizz-air": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wizz-air.jsx"
@@ -21194,6 +21270,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yabai.jsx"
     },
+    "./yadisk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/yadisk.jsx"
+    },
     "./yale": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yale.jsx"
@@ -21414,6 +21494,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zebra-technologies.jsx"
     },
+    "./zectrix": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zectrix.jsx"
+    },
     "./zed-dark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zed-dark.jsx"
@@ -21594,6 +21678,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zulip.jsx"
     },
+    "./zx": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zx.jsx"
+    },
     "./zyft": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zyft.jsx"
@@ -21609,6 +21697,10 @@
     "./customtkinter": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/customtkinter.jsx"
+    },
+    "./docker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/docker.jsx"
     },
     "./fans": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21629,6 +21721,18 @@
     "./n8n": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/n8n.jsx"
+    },
+    "./netlify": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/netlify.jsx"
+    },
+    "./prisma-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/prisma-dark.jsx"
+    },
+    "./prisma-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/prisma-light.jsx"
     },
     "./*": "./*"
   },

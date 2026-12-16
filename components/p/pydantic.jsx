@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/j/jomr-ybjk.css';
+import '../../css/k/k3ip4yvre.css';
 
-const viewBox = {"width":24,"height":24};
+const viewBox = {"width":139,"height":120};
 
 /** @param {{width?: string; height?: string;}} */
 function Component({width, height, ...props}) {
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="jomr-ybjk"/>`,
+		"content": `<path class="k3ip4yvre"/>`,
 		"fallback": "thesvg-color:pydantic",
 	});
 }

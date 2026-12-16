@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/o/o4sx8wmoh.css';
-import '../../css/d/d0osc_bpo.css';
-import '../../css/h/hpmc1obus.css';
+import '../../css/x/xi6c7_cyq.css';
+import '../../css/v/vo7lxzbjn.css';
+import '../../css/n/nxmpddcvs.css';
 
-const viewBox = {"width":2159,"height":500};
+const viewBox = {"width":484.98,"height":452.5};
 
 /** @param {{width?: string; height?: string;}} */
 function Component({width, height, ...props}) {
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="o4sx8wmoh"/><path class="d0osc_bpo"/><path class="hpmc1obus"/>`,
+		"content": `<path class="xi6c7_cyq"/><path class="vo7lxzbjn"/><path class="nxmpddcvs"/>`,
 		"fallback": "thesvg-color:together-ai-light",
 	});
 }

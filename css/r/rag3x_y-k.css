@@ -1,0 +1,6 @@
+.rag3x_y-k {
+  stroke: var(--svg-color--1a1e2a, #1a1e2a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-53px, 0.53px);
+  d: path("M13.34 7.27L11.8 5.73v4.77l1.54-1.91q1.54 1.54 3.08 0l1.54 1.54V5.5l-1.54 1.77q-1.54-1.54-3.08 0Z");
+}

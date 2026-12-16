@@ -1,0 +1,5 @@
+.bm-czubru {
+  fill: var(--svg-color--dce5f2, #dce5f2);
+  fill-opacity: var(--svg-fill-opacity--0-8, 0.8);
+  d: path("m9.32 7.98l-.34.32c.12-.04.27-.08.41-.15c.02-.05.03-.09.05-.14zm.28.41v.17l.09.1l4.2 4.2c.34.35.18.39.69.48l.02-.03l-.32-.24z");
+}

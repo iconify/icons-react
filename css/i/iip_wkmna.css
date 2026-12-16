@@ -1,0 +1,7 @@
+.iip_wkmna {
+  stroke: var(--svg-color--3e4556, #3e4556);
+  stroke-linecap: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M14 14.88h5.28");
+}

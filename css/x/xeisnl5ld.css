@@ -1,0 +1,7 @@
+.xeisnl5ld {
+  stroke: var(--svg-color--ff3e9e, #ff3e9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M19.94 6.17h1.1m0 0l.79-.79m-.79.79l.79.79");
+}

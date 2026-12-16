@@ -2,7 +2,7 @@
 	"prefix": "arcticons",
 	"info": {
 		"name": "Arcticons",
-		"total": 15457,
+		"total": 16005,
 		"author": {
 			"name": "Donnnno",
 			"url": "https://github.com/Arcticons-Team/Arcticons"
@@ -25,5 +25,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1795282991
+	"lastModified": 1797405526
 }

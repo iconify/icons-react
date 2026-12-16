@@ -26,32 +26,12 @@ function Component({width, height, ...props}) {
   d: path("M45.496 9.52c-1.69 0-3.25.62-4.43 1.66a6.73 6.73 0 0 0-2.35 5.12");
 }
 
-.q-ucqoi-d {
-  cx: 27.248px;
-  cy: 19.872px;
-  r: 1.428px;
-  fill: none;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
 .vm36x7a_k {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   d: path("M27.522 41.768c1.4.538 4.05 1.468 4.628 1.262c.773-.215.597-6.711-.303-6.926c-.734-.167-3.571 1.849-4.648 2.631a2.4 2.4 0 0 0-.127-.479c-.059-.186-.597-.245-1.252-.186m6.116-28.55c2.05 0 3.89-.91 5.13-2.34a6.75 6.75 0 0 0 1.65-4.44m-6.78 6.78a6.78 6.78 0 0 1 6.78 6.78m.003-13.559a6.78 6.78 0 0 0 6.78 6.78");
-}
-
-.vwta437by {
-  cx: 17.778px;
-  cy: 20.851px;
-  r: 1.595px;
-  fill: none;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
 }
 
 .y-2_j2bsw {
@@ -61,7 +41,7 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   d: path("M25.82 38.07c-.81.004-1.6.25-2.27.705c-1.722-.822-5.166-2.407-5.205-1.419c-.127 1.291 0 6.663.685 7.054c.519.294 3.444-1.291 4.892-2.113h.02a5.55 5.55 0 0 0 3.218-.42a.4.4 0 0 0 .167-.216l.195.068");
 }
-</style><circle class="vwta437by"/><circle class="q-ucqoi-d"/><path class="y-2_j2bsw"/><path class="vm36x7a_k"/><path class="n5obm4fxi"/><path class="hgre2oaiz"/>`,
+</style><path class="y-2_j2bsw"/><path class="vm36x7a_k"/><path class="n5obm4fxi"/><path class="hgre2oaiz"/>`,
 		"fallback": "arcticons:duckassist",
 	});
 }

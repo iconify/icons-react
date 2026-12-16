@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/arcticons",
   "type": "module",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "homepage": "https://icon-sets.iconify.design/arcticons/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC-BY-SA-4.0",
@@ -826,6 +826,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/abslmf-investor-app.jsx"
     },
+    "./absorb": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/absorb.jsx"
+    },
     "./abstruct": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/abstruct.jsx"
@@ -874,6 +878,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/acca.jsx"
     },
+    "./accent": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/accent.jsx"
+    },
     "./access": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/access.jsx"
@@ -918,6 +926,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/acecraft.jsx"
     },
+    "./acfreedom": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/acfreedom.jsx"
+    },
     "./achikaps": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/achikaps.jsx"
@@ -925,6 +937,10 @@
     "./achromatic-kwgt": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/achromatic-kwgt.jsx"
+    },
+    "./ackify": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ackify.jsx"
     },
     "./acko": {
       "types": "./types/hqrkovbr.d.ts",
@@ -945,6 +961,10 @@
     "./acode": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/acode.jsx"
+    },
+    "./acoop-nagano": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/acoop-nagano.jsx"
     },
     "./acorns": {
       "types": "./types/hqrkovbr.d.ts",
@@ -986,6 +1006,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/activebuilding.jsx"
     },
+    "./activepieces": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/activepieces.jsx"
+    },
     "./activex": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/activex.jsx"
@@ -1009,6 +1033,14 @@
     "./activobank": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/activobank.jsx"
+    },
+    "./actual": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/actual.jsx"
+    },
+    "./actual-budget": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/actual-budget.jsx"
     },
     "./acura": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1085,6 +1117,10 @@
     "./adbmanager": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/adbmanager.jsx"
+    },
+    "./adclose": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/adclose.jsx"
     },
     "./add-text": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1494,6 +1530,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/age-of-history-3.jsx"
     },
+    "./agelapse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/agelapse.jsx"
+    },
     "./agenda": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/agenda.jsx"
@@ -1870,6 +1910,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/akakce.jsx"
     },
+    "./akaunting": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/akaunting.jsx"
+    },
     "./akbank": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/akbank.jsx"
@@ -1885,6 +1929,10 @@
     "./akinator": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/akinator.jsx"
+    },
+    "./akippa": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/akippa.jsx"
     },
     "./akkoma": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1997,6 +2045,14 @@
     "./albion-online": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/albion-online.jsx"
+    },
+    "./albo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/albo.jsx"
+    },
+    "./alchemist": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alchemist.jsx"
     },
     "./alchemy-2": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2338,6 +2394,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/alpimaps.jsx"
     },
+    "./alpine-lines": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alpine-lines.jsx"
+    },
+    "./alpine-linux": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alpine-linux.jsx"
+    },
     "./alpinelinux": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/alpinelinux.jsx"
@@ -2510,6 +2574,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/amazon-visa.jsx"
     },
+    "./amazon-web-services": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/amazon-web-services.jsx"
+    },
     "./amazon-workspaces": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/amazon-workspaces.jsx"
@@ -2557,6 +2625,10 @@
     "./amc-theatres": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/amc-theatres.jsx"
+    },
+    "./amd": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/amd.jsx"
     },
     "./amd-link": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2681,6 +2753,10 @@
     "./amtrak": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/amtrak.jsx"
+    },
+    "./amway": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/amway.jsx"
     },
     "./amy-team": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3106,9 +3182,25 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/annelids.jsx"
     },
+    "./anomalous-coffee-machine-1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/anomalous-coffee-machine-1.jsx"
+    },
+    "./anomalous-coffee-machine-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/anomalous-coffee-machine-2.jsx"
+    },
+    "./anomalous-coffee-machine-3": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/anomalous-coffee-machine-3.jsx"
+    },
     "./anonymous-messenger": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/anonymous-messenger.jsx"
+    },
+    "./anonymous-overflow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/anonymous-overflow.jsx"
     },
     "./anonymousmessenger-alt": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3129,6 +3221,10 @@
     "./anotherterm": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/anotherterm.jsx"
+    },
+    "./ansible": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ansible.jsx"
     },
     "./ant-legion": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3622,6 +3718,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apple.jsx"
     },
+    "./apple-music": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apple-music.jsx"
+    },
     "./apple-photos": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apple-photos.jsx"
@@ -3678,6 +3778,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/appopsx.jsx"
     },
+    "./apprise": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apprise.jsx"
+    },
     "./apps": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apps.jsx"
@@ -3709,6 +3813,10 @@
     "./appsfree": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/appsfree.jsx"
+    },
+    "./appshare": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/appshare.jsx"
     },
     "./appsheet": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3762,6 +3870,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/aptoide.jsx"
     },
+    "./aptoide-games": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aptoide-games.jsx"
+    },
     "./aqara-home": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/aqara-home.jsx"
@@ -3769,6 +3881,10 @@
     "./aqua": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/aqua.jsx"
+    },
+    "./aqua-bsd": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aqua-bsd.jsx"
     },
     "./aqua-mail": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3838,9 +3954,9 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arccreate.jsx"
     },
-    "./arch": {
+    "./arch-linux": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/a/arch.jsx"
+      "default": "./components/a/arch-linux.jsx"
     },
     "./arch-packages": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3861,6 +3977,10 @@
     "./archive-reader-ao3": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/archive-reader-ao3.jsx"
+    },
+    "./archivebox": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/archivebox.jsx"
     },
     "./archivetune": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3933,6 +4053,10 @@
     "./ardmediathek": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/ardmediathek.jsx"
+    },
+    "./arduino": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arduino.jsx"
     },
     "./arduinodroid": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4042,6 +4166,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/armworkout.jsx"
     },
+    "./arogga": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arogga.jsx"
+    },
     "./aroma-joes": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/aroma-joes.jsx"
@@ -4061,6 +4189,10 @@
     "./arrow-escape": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arrow-escape.jsx"
+    },
+    "./arrow-escape-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrow-escape-alt.jsx"
     },
     "./arrows": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4290,6 +4422,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/aston-martin.jsx"
     },
+    "./astro-loop": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/astro-loop.jsx"
+    },
     "./astropay": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/astropay.jsx"
@@ -4457,6 +4593,10 @@
     "./atrad-stock-trading": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/atrad-stock-trading.jsx"
+    },
+    "./atrium": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/atrium.jsx"
     },
     "./attacktheblock": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4722,6 +4862,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/autenticacao-gov.jsx"
     },
+    "./authelia": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/authelia.jsx"
+    },
     "./authenticate": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/authenticate.jsx"
@@ -4733,6 +4877,10 @@
     "./authenticator-alt-1": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/authenticator-alt-1.jsx"
+    },
+    "./authentik": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/authentik.jsx"
     },
     "./authnkey": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5298,6 +5446,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/baidu-tieba.jsx"
     },
+    "./baikal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/baikal.jsx"
+    },
     "./bajaj-finserv": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bajaj-finserv.jsx"
@@ -5622,6 +5774,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/baseline.jsx"
     },
+    "./baserow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/baserow.jsx"
+    },
     "./baseus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/baseus.jsx"
@@ -5629,6 +5785,10 @@
     "./basic-fit": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/basic-fit.jsx"
+    },
+    "./basicsync": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/basicsync.jsx"
     },
     "./basit": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5641,6 +5801,10 @@
     "./basketball": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/basketball.jsx"
+    },
+    "./baskin-robbins": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/baskin-robbins.jsx"
     },
     "./batdongsancomvn": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5749,6 +5913,10 @@
     "./bazaar": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bazaar.jsx"
+    },
+    "./bazarr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bazarr.jsx"
     },
     "./bazos": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5882,6 +6050,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bctt.jsx"
     },
+    "./bd-train-tracking": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bd-train-tracking.jsx"
+    },
     "./bdo-digital-banking": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bdo-digital-banking.jsx"
@@ -5921,6 +6093,10 @@
     "./be-well": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/be-well.jsx"
+    },
+    "./beacondb": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/beacondb.jsx"
     },
     "./beaky-news": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6294,6 +6470,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bewakoof.jsx"
     },
+    "./bewcloud": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bewcloud.jsx"
+    },
     "./bewet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bewet.jsx"
@@ -6486,6 +6666,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bilibili.jsx"
     },
+    "./bilibili-comics": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bilibili-comics.jsx"
+    },
     "./bilka-plus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bilka-plus.jsx"
@@ -6565,6 +6749,10 @@
     "./bind-hosts": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bind-hosts.jsx"
+    },
+    "./bind9": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bind9.jsx"
     },
     "./bined": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6729,6 +6917,10 @@
     "./bitlife": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bitlife.jsx"
+    },
+    "./bitmagnet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bitmagnet.jsx"
     },
     "./bitmask": {
       "types": "./types/hqrkovbr.d.ts",
@@ -7026,6 +7218,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/block-puzzle-plus.jsx"
     },
+    "./block-sort": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/block-sort.jsx"
+    },
     "./block-this": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/block-this.jsx"
@@ -7101,6 +7297,10 @@
     "./bloom": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bloom.jsx"
+    },
+    "./bloom-notes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bloom-notes.jsx"
     },
     "./bloomee": {
       "types": "./types/hqrkovbr.d.ts",
@@ -7562,6 +7762,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bookshelf.jsx"
     },
+    "./bookstack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bookstack.jsx"
+    },
     "./booksy": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/booksy.jsx"
@@ -7630,6 +7834,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bootspruefungde-app.jsx"
     },
+    "./bootstrap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bootstrap.jsx"
+    },
     "./borealis": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/borealis.jsx"
@@ -7637,6 +7845,10 @@
     "./boredpanda": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/boredpanda.jsx"
+    },
+    "./borg": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/borg.jsx"
     },
     "./borrowbox": {
       "types": "./types/hqrkovbr.d.ts",
@@ -7793,6 +8005,10 @@
     "./brace": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/brace.jsx"
+    },
+    "./brack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/brack.jsx"
     },
     "./brackeyside": {
       "types": "./types/hqrkovbr.d.ts",
@@ -7985,6 +8201,10 @@
     "./brilliant": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/brilliant.jsx"
+    },
+    "./brilliant-connect": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/brilliant-connect.jsx"
     },
     "./brimo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8230,6 +8450,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/buienradar.jsx"
     },
+    "./buildcores": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/buildcores.jsx"
+    },
     "./buildings-for-minecraft-pe": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/buildings-for-minecraft-pe.jsx"
@@ -8442,6 +8666,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bxactions.jsx"
     },
+    "./byair": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/byair.jsx"
+    },
     "./bybit": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bybit.jsx"
@@ -8517,6 +8745,10 @@
     "./cache-cleaner": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cache-cleaner.jsx"
+    },
+    "./caddy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/caddy.jsx"
     },
     "./caelus-icon-pack": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9654,6 +9886,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/caliber.jsx"
     },
+    "./calibre": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calibre.jsx"
+    },
+    "./calibre-web": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calibre-web.jsx"
+    },
+    "./calibre-web-companion": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calibre-web-companion.jsx"
+    },
     "./calibrecompanion": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calibrecompanion.jsx"
@@ -9665,6 +9909,10 @@
     "./calisteniapp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calisteniapp.jsx"
+    },
+    "./calisthenics-memory": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calisthenics-memory.jsx"
     },
     "./calistree": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9901,6 +10149,14 @@
     "./cannabis-leaf": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cannabis-leaf.jsx"
+    },
+    "./cannes-agenda": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cannes-agenda.jsx"
+    },
+    "./cannes-jardin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cannes-jardin.jsx"
     },
     "./canon-print-service": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10150,6 +10406,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/casamentospt.jsx"
     },
+    "./casaos": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/casaos.jsx"
+    },
     "./casas-bahia": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/casas-bahia.jsx"
@@ -10209,6 +10469,10 @@
     "./castlevania": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/castlevania.jsx"
+    },
+    "./castopod": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/castopod.jsx"
     },
     "./castorama-france": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10422,6 +10686,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/celse.jsx"
     },
+    "./cembra": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cembra.jsx"
+    },
     "./cemiuiler": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cemiuiler.jsx"
@@ -10518,6 +10786,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cgeo.jsx"
     },
+    "./cgit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cgit.jsx"
+    },
+    "./cgit-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cgit-alt.jsx"
+    },
     "./cgv-cinemas": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cgv-cinemas.jsx"
@@ -10545,6 +10821,10 @@
     "./chai": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chai.jsx"
+    },
+    "./chalkboard": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chalkboard.jsx"
     },
     "./chalkpad": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10710,6 +10990,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/checkudvej.jsx"
     },
+    "./checkup": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/checkup.jsx"
+    },
     "./cheetah-keyboard": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cheetah-keyboard.jsx"
@@ -10830,6 +11114,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chime.jsx"
     },
+    "./chimera-linux": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chimera-linux.jsx"
+    },
     "./chimera-recollect": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chimera-recollect.jsx"
@@ -10857,6 +11145,10 @@
     "./china-mobile": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/china-mobile.jsx"
+    },
+    "./china-mobile-smart-home": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/china-mobile-smart-home.jsx"
     },
     "./china-railway": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10897,6 +11189,10 @@
     "./chmate": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chmate.jsx"
+    },
+    "./chogan": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chogan.jsx"
     },
     "./chogue": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10945,6 +11241,10 @@
     "./chorus-pro": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chorus-pro.jsx"
+    },
+    "./chotobill": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chotobill.jsx"
     },
     "./chotot": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11402,6 +11702,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/claw.jsx"
     },
+    "./clean-your-tv": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clean-your-tv.jsx"
+    },
     "./cleaner": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cleaner.jsx"
@@ -11594,9 +11898,25 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-mimedia.jsx"
     },
+    "./cloudflare": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloudflare.jsx"
+    },
+    "./cloudflare-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloudflare-alt.jsx"
+    },
+    "./cloudflare-workers": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloudflare-workers.jsx"
+    },
     "./cloudmoon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloudmoon.jsx"
+    },
+    "./cloudron": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloudron.jsx"
     },
     "./cloudstream": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11662,9 +11982,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clusterduck.jsx"
     },
+    "./cmake": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cmake.jsx"
+    },
     "./cmas": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cmas.jsx"
+    },
+    "./cmb": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cmb.jsx"
     },
     "./cmb-life": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11721,6 +12049,10 @@
     "./coca-cola": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/coca-cola.jsx"
+    },
+    "./cockpit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cockpit.jsx"
     },
     "./cocktail-with-grape": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11926,6 +12258,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/collabora-office.jsx"
     },
+    "./collabora-online": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/collabora-online.jsx"
+    },
     "./collage": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/collage.jsx"
@@ -12010,6 +12346,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/colorfulstage.jsx"
     },
+    "./colorgram": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/colorgram.jsx"
+    },
     "./coloringbook": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/coloringbook.jsx"
@@ -12089,6 +12429,10 @@
     "./comicscreen": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/comicscreen.jsx"
+    },
+    "./comilp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/comilp.jsx"
     },
     "./comixology": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12174,6 +12518,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/concordia.jsx"
     },
+    "./conduit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/conduit.jsx"
+    },
+    "./conduit-gwitko": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/conduit-gwitko.jsx"
+    },
+    "./conduwuit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/conduwuit.jsx"
+    },
+    "./conduwuit-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/conduwuit-alt.jsx"
+    },
     "./conecte-sus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/conecte-sus.jsx"
@@ -12238,6 +12598,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/consumentenbond.jsx"
     },
+    "./consumers-energy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/consumers-energy.jsx"
+    },
     "./consumidor": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/consumidor.jsx"
@@ -12274,6 +12638,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/continuum.jsx"
     },
+    "./continuwuity": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/continuwuity.jsx"
+    },
     "./control-center": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/control-center.jsx"
@@ -12297,6 +12665,10 @@
     "./conversations": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/conversations.jsx"
+    },
+    "./conversejs": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/conversejs.jsx"
     },
     "./converter": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12366,9 +12738,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/coop.jsx"
     },
+    "./coop-ch": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/coop-ch.jsx"
+    },
     "./coop-plus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/coop-plus.jsx"
+    },
+    "./coop-supercard": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/coop-supercard.jsx"
     },
     "./cooper": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12381,6 +12761,14 @@
     "./coppel": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/coppel.jsx"
+    },
+    "./copyparty": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/copyparty.jsx"
+    },
+    "./copyparty-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/copyparty-alt.jsx"
     },
     "./cora": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12458,6 +12846,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cosmosdirekt.jsx"
     },
+    "./cosmovisor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cosmovisor.jsx"
+    },
     "./costa": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/costa.jsx"
@@ -12481,6 +12873,10 @@
     "./countdown": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/countdown.jsx"
+    },
+    "./counter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/counter.jsx"
     },
     "./countries-been": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12653,6 +13049,10 @@
     "./creality-cloud": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/creality-cloud.jsx"
+    },
+    "./create-shortcut": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/create-shortcut.jsx"
     },
     "./creative": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12870,6 +13270,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/crumbl.jsx"
     },
+    "./crun": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/crun.jsx"
+    },
     "./crunchyroll": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/crunchyroll.jsx"
@@ -12902,6 +13306,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cryptomator.jsx"
     },
+    "./cryptpad": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cryptpad.jsx"
+    },
+    "./crystal-lang": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/crystal-lang.jsx"
+    },
     "./crystal-para-samsung-internet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/crystal-para-samsung-internet.jsx"
@@ -12925,6 +13337,18 @@
     "./csr-racing-2": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/csr-racing-2.jsx"
+    },
+    "./css-active365": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/css-active365.jsx"
+    },
+    "./css-coin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/css-coin.jsx"
+    },
+    "./css-enjoy365": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/css-enjoy365.jsx"
     },
     "./ct-magazin": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13550,9 +13974,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/daserste.jsx"
     },
+    "./dasharr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dasharr.jsx"
+    },
     "./dashboard": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dashboard.jsx"
+    },
+    "./dashdot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dashdot.jsx"
     },
     "./dasher": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13565,6 +13997,14 @@
     "./dashwallet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dashwallet.jsx"
+    },
+    "./dashy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dashy.jsx"
+    },
+    "./data-card-pass": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/data-card-pass.jsx"
     },
     "./data-monitor": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13605,6 +14045,10 @@
     "./daviplata": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/daviplata.jsx"
+    },
+    "./dawarich": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dawarich.jsx"
     },
     "./dawdle": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13722,6 +14166,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/ddccare.jsx"
     },
+    "./ddclient": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/ddclient.jsx"
+    },
     "./ddf-guide": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/ddf-guide.jsx"
@@ -13781,6 +14229,10 @@
     "./debeka-meine-gesundheit": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/debeka-meine-gesundheit.jsx"
+    },
+    "./debian": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/debian.jsx"
     },
     "./debiandroid": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14066,6 +14518,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/democracy.jsx"
     },
+    "./demodulate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/demodulate.jsx"
+    },
     "./den-danske-ordbog": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/den-danske-ordbog.jsx"
@@ -14081,6 +14537,10 @@
     "./denns-bio": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/denns-bio.jsx"
+    },
+    "./denwa-relay-service": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/denwa-relay-service.jsx"
     },
     "./departures-live": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14109,6 +14569,10 @@
     "./descomplica-faculdade-digital": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/descomplica-faculdade-digital.jsx"
+    },
+    "./desec": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/desec.jsx"
     },
     "./desh-japanese-keyboard": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14289,6 +14753,10 @@
     "./dfv": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dfv.jsx"
+    },
+    "./dg-lab": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dg-lab.jsx"
     },
     "./dhaaga": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14570,6 +15038,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/digital-yuan.jsx"
     },
+    "./digitalocean": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/digitalocean.jsx"
+    },
     "./digitalsignage": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/digitalsignage.jsx"
@@ -14577,6 +15049,10 @@
     "./digitap": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/digitap.jsx"
+    },
+    "./digitec": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/digitec.jsx"
     },
     "./digitox": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14722,6 +15198,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/discord-alt-9.jsx"
     },
+    "./discourse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/discourse.jsx"
+    },
     "./discover": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/discover.jsx"
@@ -14801,6 +15281,10 @@
     "./ditzo-zorg": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/ditzo-zorg.jsx"
+    },
+    "./diun": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/diun.jsx"
     },
     "./divar": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14998,6 +15482,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/doc-scanner.jsx"
     },
+    "./dockcheck": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dockcheck.jsx"
+    },
+    "./docker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/docker.jsx"
+    },
     "./dockwalls": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dockwalls.jsx"
@@ -15041,6 +15533,10 @@
     "./docus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/docus.jsx"
+    },
+    "./docuseal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/docuseal.jsx"
     },
     "./docusign": {
       "types": "./types/hqrkovbr.d.ts",
@@ -15234,6 +15730,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/douban.jsx"
     },
+    "./doubao-input-method": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/doubao-input-method.jsx"
+    },
     "./double-tap": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/double-tap.jsx"
@@ -15249,6 +15749,10 @@
     "./douglas": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/douglas.jsx"
+    },
+    "./doushengsheng": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/doushengsheng.jsx"
     },
     "./doutor-value-card": {
       "types": "./types/hqrkovbr.d.ts",
@@ -15374,6 +15878,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dragonml.jsx"
     },
+    "./dragynfruit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dragynfruit.jsx"
+    },
     "./drama-player": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/drama-player.jsx"
@@ -15413,6 +15921,10 @@
     "./drawer-alt-3": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/drawer-alt-3.jsx"
+    },
+    "./drc": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/drc.jsx"
     },
     "./dream": {
       "types": "./types/hqrkovbr.d.ts",
@@ -15506,6 +16018,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/drm-info.jsx"
     },
+    "./drofus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/drofus.jsx"
+    },
     "./drogasil": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/drogasil.jsx"
@@ -15541,6 +16057,10 @@
     "./droidcam-obs": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/droidcam-obs.jsx"
+    },
+    "./droiddeck": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/droiddeck.jsx"
     },
     "./droidedit": {
       "types": "./types/hqrkovbr.d.ts",
@@ -15609,6 +16129,10 @@
     "./drone-alerts": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/drone-alerts.jsx"
+    },
+    "./drone-ci": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/drone-ci.jsx"
     },
     "./dronecast": {
       "types": "./types/hqrkovbr.d.ts",
@@ -15789,6 +16313,14 @@
     "./duckassist": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/duckassist.jsx"
+    },
+    "./duckassist-1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/duckassist-1.jsx"
+    },
+    "./duckassist-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/duckassist-alt.jsx"
     },
     "./duckduckgo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16298,6 +16830,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/echosos.jsx"
     },
+    "./ecinet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/ecinet.jsx"
+    },
     "./ecoflow": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/ecoflow.jsx"
@@ -16337,6 +16873,10 @@
     "./ecovacs": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/ecovacs.jsx"
+    },
+    "./ecricket": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/ecricket.jsx"
     },
     "./edadeal": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16502,6 +17042,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/egg-ns.jsx"
     },
+    "./egg-timer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/egg-timer.jsx"
+    },
     "./ego-cepte": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/ego-cepte.jsx"
@@ -16546,6 +17090,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eitaa.jsx"
     },
+    "./ejabberd": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/ejabberd.jsx"
+    },
     "./eka2l1": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eka2l1.jsx"
@@ -16585,6 +17133,14 @@
     "./elapse": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/elapse.jsx"
+    },
+    "./elasticsearch": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/elasticsearch.jsx"
+    },
+    "./elasticsearch-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/elasticsearch-alt.jsx"
     },
     "./elden-ring-map": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16686,6 +17242,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/elisa.jsx"
     },
+    "./elixir": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/elixir.jsx"
+    },
     "./ella": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/ella.jsx"
@@ -16717,6 +17277,10 @@
     "./emag": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/emag.jsx"
+    },
+    "./embargo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/embargo.jsx"
     },
     "./emblem": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18522,6 +19086,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/epos.jsx"
     },
+    "./epos-connect": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/epos-connect.jsx"
+    },
+    "./epos-connect-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/epos-connect-alt.jsx"
+    },
     "./eppo": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eppo.jsx"
@@ -18562,9 +19134,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/equalizer314.jsx"
     },
+    "./equals": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/equals.jsx"
+    },
     "./equate": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/equate.jsx"
+    },
+    "./equidroid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/equidroid.jsx"
     },
     "./ereader-prestigio": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18577,6 +19157,10 @@
     "./ereolen": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/ereolen.jsx"
+    },
+    "./ersatztv": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/ersatztv.jsx"
     },
     "./eruda": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18690,6 +19274,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/espejo.jsx"
     },
+    "./esphome": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/esphome.jsx"
+    },
     "./espn": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/espn.jsx"
@@ -18753,6 +19341,10 @@
     "./etchdroid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/etchdroid.jsx"
+    },
+    "./etebase": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/etebase.jsx"
     },
     "./eternity-for-lemmy": {
       "types": "./types/hqrkovbr.d.ts",
@@ -19110,6 +19702,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/exodus.jsx"
     },
+    "./exodus-90": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/exodus-90.jsx"
+    },
     "./exodusprivacy": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/exodusprivacy.jsx"
@@ -19177,6 +19773,10 @@
     "./expressvpn": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/expressvpn.jsx"
+    },
+    "./extend": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/extend.jsx"
     },
     "./exteragram": {
       "types": "./types/hqrkovbr.d.ts",
@@ -19330,6 +19930,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/facetune.jsx"
     },
+    "./factor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/factor.jsx"
+    },
     "./factory-balls": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/factory-balls.jsx"
@@ -19409,6 +20013,10 @@
     "./falou": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/falou.jsx"
+    },
+    "./famelack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/famelack.jsx"
     },
     "./famileo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -19718,6 +20326,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/feast-kwgt.jsx"
     },
+    "./fed-login-access": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fed-login-access.jsx"
+    },
     "./fedex": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fedex.jsx"
@@ -19785,6 +20397,10 @@
     "./feinstaubwidget": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/feinstaubwidget.jsx"
+    },
+    "./feishin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/feishin.jsx"
     },
     "./feit-electric": {
       "types": "./types/hqrkovbr.d.ts",
@@ -20050,6 +20666,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-shortcut.jsx"
     },
+    "./filebrowser": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/filebrowser.jsx"
+    },
     "./fileee": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fileee.jsx"
@@ -20062,13 +20682,25 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/filepipe.jsx"
     },
+    "./filerun": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/filerun.jsx"
+    },
     "./files": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/files.jsx"
     },
+    "./filestash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/filestash.jsx"
+    },
     "./filester": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/filester.jsx"
+    },
+    "./filimo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/filimo.jsx"
     },
     "./fillibri": {
       "types": "./types/hqrkovbr.d.ts",
@@ -20233,6 +20865,10 @@
     "./finshots": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/finshots.jsx"
+    },
+    "./finst": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/finst.jsx"
     },
     "./firefish": {
       "types": "./types/hqrkovbr.d.ts",
@@ -20490,6 +21126,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/flare-social-alt.jsx"
     },
+    "./flaresolverr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flaresolverr.jsx"
+    },
+    "./flarum": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flarum.jsx"
+    },
     "./flash": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/flash.jsx"
@@ -20505,6 +21149,10 @@
     "./flash-deck": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/flash-deck.jsx"
+    },
+    "./flash-intensity": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flash-intensity.jsx"
     },
     "./flash-morse-code": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21142,6 +21790,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-home.jsx"
     },
+    "./folder-icon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-icon.jsx"
+    },
     "./folder-idea": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-idea.jsx"
@@ -21297,6 +21949,10 @@
     "./follow": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/follow.jsx"
+    },
+    "./followmyhealth": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/followmyhealth.jsx"
     },
     "./fomz": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21481,6 +22137,10 @@
     "./fortnite": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fortnite.jsx"
+    },
+    "./fortran": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fortran.jsx"
     },
     "./fortuneo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21714,6 +22374,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/frankfurter-buchmesse-app.jsx"
     },
+    "./frankly": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/frankly.jsx"
+    },
     "./frases-diarias": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/frases-diarias.jsx"
@@ -21790,6 +22454,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/freebox2.jsx"
     },
+    "./freebsd": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/freebsd.jsx"
+    },
     "./freecell": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/freecell.jsx"
@@ -21822,6 +22490,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/freedombox.jsx"
     },
+    "./freeipa": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/freeipa.jsx"
+    },
     "./freelancer": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/freelancer.jsx"
@@ -21837,6 +22509,10 @@
     "./freemobilenetstat": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/freemobilenetstat.jsx"
+    },
+    "./freenet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/freenet.jsx"
     },
     "./freenet-funk": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21922,6 +22598,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fridgefriend.jsx"
     },
+    "./friendica": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/friendica.jsx"
+    },
     "./friendiqa": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/friendiqa.jsx"
@@ -21957,6 +22637,10 @@
     "./front": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/front.jsx"
+    },
+    "./frontier": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/frontier.jsx"
     },
     "./frontiers": {
       "types": "./types/hqrkovbr.d.ts",
@@ -22250,6 +22934,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gaijin-pass.jsx"
     },
+    "./gakumas": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gakumas.jsx"
+    },
     "./gakumasu": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gakumasu.jsx"
@@ -22386,6 +23074,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gamesir.jsx"
     },
+    "./gamesir-boy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gamesir-boy.jsx"
+    },
     "./gamesir-gamehub": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gamesir-gamehub.jsx"
@@ -22486,6 +23178,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gasflow.jsx"
     },
+    "./gashacoco": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gashacoco.jsx"
+    },
     "./gasoil-now": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gasoil-now.jsx"
@@ -22517,6 +23213,10 @@
     "./gauthmath": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gauthmath.jsx"
+    },
+    "./gazoo-racing": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gazoo-racing.jsx"
     },
     "./gazprombank": {
       "types": "./types/hqrkovbr.d.ts",
@@ -22642,6 +23342,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gelli.jsx"
     },
+    "./geluidshuis": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/geluidshuis.jsx"
+    },
     "./gemini": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gemini.jsx"
@@ -22689,6 +23393,10 @@
     "./genskill": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/genskill.jsx"
+    },
+    "./gentoo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gentoo.jsx"
     },
     "./geo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -22797,6 +23505,10 @@
     "./get-icon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/get-icon.jsx"
+    },
+    "./get-mobile": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/get-mobile.jsx"
     },
     "./getapps": {
       "types": "./types/hqrkovbr.d.ts",
@@ -22914,6 +23626,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gigsmart-get-gigs.jsx"
     },
+    "./gimp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gimp.jsx"
+    },
     "./ginkgo-art": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/ginkgo-art.jsx"
@@ -22933,6 +23649,10 @@
     "./gitbook": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gitbook.jsx"
+    },
+    "./gitea": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gitea.jsx"
     },
     "./gitfox": {
       "types": "./types/hqrkovbr.d.ts",
@@ -22961,6 +23681,10 @@
     "./gitnex": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gitnex.jsx"
+    },
+    "./gitpod": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gitpod.jsx"
     },
     "./gitsync": {
       "types": "./types/hqrkovbr.d.ts",
@@ -22993,6 +23717,10 @@
     "./glady": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/glady.jsx"
+    },
+    "./glance": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/glance.jsx"
     },
     "./glass-widgets": {
       "types": "./types/hqrkovbr.d.ts",
@@ -23094,6 +23822,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/glovo-couriers.jsx"
     },
+    "./glow-hockey": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/glow-hockey.jsx"
+    },
     "./glowline": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/glowline.jsx"
@@ -23110,9 +23842,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/glsbank.jsx"
     },
+    "./gluetun": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gluetun.jsx"
+    },
     "./glxy": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/glxy.jsx"
+    },
+    "./glyph-museum": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/glyph-museum.jsx"
     },
     "./glyph-notifications": {
       "types": "./types/hqrkovbr.d.ts",
@@ -23202,6 +23942,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/goblin-tools.jsx"
     },
+    "./goblog": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/goblog.jsx"
+    },
+    "./goboult-fit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/goboult-fit.jsx"
+    },
     "./goca": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/goca.jsx"
@@ -23226,6 +23974,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/godsdjsradio.jsx"
     },
+    "./godsvg": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/godsvg.jsx"
+    },
     "./godtsmil": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/godtsmil.jsx"
@@ -23245,6 +23997,10 @@
     "./gogh": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gogh.jsx"
+    },
+    "./gogs": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gogs.jsx"
     },
     "./goguma": {
       "types": "./types/hqrkovbr.d.ts",
@@ -23910,6 +24666,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gozayaan.jsx"
     },
+    "./gpai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gpai.jsx"
+    },
     "./gps-emulator": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gps-emulator.jsx"
@@ -23994,6 +24754,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/graded.jsx"
     },
+    "./grafana": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/grafana.jsx"
+    },
     "./gramly": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gramly.jsx"
@@ -24041,6 +24805,10 @@
     "./graphionica": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/graphionica.jsx"
+    },
+    "./graphwar-ii": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/graphwar-ii.jsx"
     },
     "./grasshopper": {
       "types": "./types/hqrkovbr.d.ts",
@@ -24398,6 +25166,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gymrun.jsx"
     },
+    "./gymshark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gymshark.jsx"
+    },
     "./gymtrainer": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gymtrainer.jsx"
@@ -24626,6 +25398,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hanju-tv.jsx"
     },
+    "./hankyu": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hankyu.jsx"
+    },
+    "./hankyu-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hankyu-alt.jsx"
+    },
     "./hannanmaxig": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hannanmaxig.jsx"
@@ -24678,6 +25458,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/happyshort.jsx"
     },
+    "./haproxy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/haproxy.jsx"
+    },
     "./haqibat-elmomen": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/haqibat-elmomen.jsx"
@@ -24693,6 +25477,10 @@
     "./hard-dance": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hard-dance.jsx"
+    },
+    "./hardcover": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hardcover.jsx"
     },
     "./hardoff": {
       "types": "./types/hqrkovbr.d.ts",
@@ -24733,6 +25521,10 @@
     "./hasheasily": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hasheasily.jsx"
+    },
+    "./hashicorp-terraform": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hashicorp-terraform.jsx"
     },
     "./hashtagdating": {
       "types": "./types/hqrkovbr.d.ts",
@@ -24838,6 +25630,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/heads-up.jsx"
     },
+    "./headscale": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/headscale.jsx"
+    },
     "./headspace": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/headspace.jsx"
@@ -24886,6 +25682,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/healthy-living.jsx"
     },
+    "./hearapy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hearapy.jsx"
+    },
     "./hearoes": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hearoes.jsx"
@@ -24905,6 +25705,14 @@
     "./hearthstone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hearthstone.jsx"
+    },
+    "./hearts": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hearts.jsx"
+    },
+    "./heartscan": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heartscan.jsx"
     },
     "./heat-it": {
       "types": "./types/hqrkovbr.d.ts",
@@ -24933,6 +25741,10 @@
     "./hedgecam-2": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hedgecam-2.jsx"
+    },
+    "./hedgedoc": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hedgedoc.jsx"
     },
     "./heetch": {
       "types": "./types/hqrkovbr.d.ts",
@@ -25110,6 +25922,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hexviewer.jsx"
     },
+    "./hey-banco": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hey-banco.jsx"
+    },
     "./heyfun": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/heyfun.jsx"
@@ -25213,6 +26029,10 @@
     "./hiface": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hiface.jsx"
+    },
+    "./highest-aviate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/highest-aviate.jsx"
     },
     "./hihonor-systemmanager": {
       "types": "./types/hqrkovbr.d.ts",
@@ -25438,6 +26258,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hollow-knight-silksong-alt.jsx"
     },
+    "./homarr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/homarr.jsx"
+    },
     "./hombli": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hombli.jsx"
@@ -25501,6 +26325,14 @@
     "./homematic-ip": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/homematic-ip.jsx"
+    },
+    "./homeo-repertory": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/homeo-repertory.jsx"
+    },
+    "./homepage": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/homepage.jsx"
     },
     "./homepass": {
       "types": "./types/hqrkovbr.d.ts",
@@ -25646,6 +26478,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hot-stuff.jsx"
     },
+    "./hot-topic": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hot-topic.jsx"
+    },
     "./hotdeath": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hotdeath.jsx"
@@ -25681,6 +26517,10 @@
     "./hourlyreminder": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hourlyreminder.jsx"
+    },
+    "./house": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/house.jsx"
     },
     "./housesigma": {
       "types": "./types/hqrkovbr.d.ts",
@@ -25813,6 +26653,10 @@
     "./huantai-toolbox": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/huantai-toolbox.jsx"
+    },
+    "./huashijie-pro": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/huashijie-pro.jsx"
     },
     "./huawaihealth": {
       "types": "./types/hqrkovbr.d.ts",
@@ -26014,6 +26858,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hue-essentials.jsx"
     },
+    "./hue-sort": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hue-sort.jsx"
+    },
+    "./hue-spill": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hue-spill.jsx"
+    },
     "./hue2": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hue2.jsx"
@@ -26029,6 +26881,10 @@
     "./huggingassist": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/huggingassist.jsx"
+    },
+    "./hugo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hugo.jsx"
     },
     "./hugogame": {
       "types": "./types/hqrkovbr.d.ts",
@@ -26810,6 +27666,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/indianrail.jsx"
     },
+    "./indiapolls": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/indiapolls.jsx"
+    },
     "./indie": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/indie.jsx"
@@ -26938,6 +27798,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/infosec.jsx"
     },
+    "./infrared": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/infrared.jsx"
+    },
     "./infraredremote": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/infraredremote.jsx"
@@ -26973,6 +27837,10 @@
     "./inkredible-pro": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/inkredible-pro.jsx"
+    },
+    "./inkscape": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/inkscape.jsx"
     },
     "./inmage": {
       "types": "./types/hqrkovbr.d.ts",
@@ -27082,6 +27950,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/instagram-downloader.jsx"
     },
+    "./instagram-instants": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/instagram-instants.jsx"
+    },
     "./instagram-lite": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/instagram-lite.jsx"
@@ -27145,6 +28017,10 @@
     "./intact": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/intact.jsx"
+    },
+    "./intel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/intel.jsx"
     },
     "./intel-unison": {
       "types": "./types/hqrkovbr.d.ts",
@@ -27262,6 +28138,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/investown.jsx"
     },
+    "./invidious": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/invidious.jsx"
+    },
     "./invisible-widget": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/invisible-widget.jsx"
@@ -27358,6 +28238,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/iprint-and-scan-alt.jsx"
     },
+    "./ipsos-isay": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ipsos-isay.jsx"
+    },
     "./iptv-pro": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/iptv-pro.jsx"
@@ -27422,6 +28306,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/iris-go.jsx"
     },
+    "./iris-ohyama": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/iris-ohyama.jsx"
+    },
     "./iriunwebcam": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/iriunwebcam.jsx"
@@ -27465,6 +28353,10 @@
     "./iserv": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/iserv.jsx"
+    },
+    "./ishredder": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ishredder.jsx"
     },
     "./ishtar-commander": {
       "types": "./types/hqrkovbr.d.ts",
@@ -27561,6 +28453,10 @@
     "./itel-launcher": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/itel-launcher.jsx"
+    },
+    "./iticket": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/iticket.jsx"
     },
     "./itiita": {
       "types": "./types/hqrkovbr.d.ts",
@@ -27758,6 +28654,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jal-card.jsx"
     },
+    "./jalan": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jalan.jsx"
+    },
     "./jamba": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jamba.jsx"
@@ -27885,6 +28785,10 @@
     "./jefit": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jefit.jsx"
+    },
+    "./jekyll": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jekyll.jsx"
     },
     "./jelbi": {
       "types": "./types/hqrkovbr.d.ts",
@@ -28042,6 +28946,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jiten.jsx"
     },
+    "./jitsi-meet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jitsi-meet.jsx"
+    },
     "./jitsimeet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jitsimeet.jsx"
@@ -28153,6 +29061,10 @@
     "./jottacloud": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jottacloud.jsx"
+    },
+    "./jotter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jotter.jsx"
     },
     "./journal": {
       "types": "./types/hqrkovbr.d.ts",
@@ -28282,6 +29194,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jujutsu-kaisen-phantom-parade-alt.jsx"
     },
+    "./julia-lang": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/julia-lang.jsx"
+    },
     "./julians-editor": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/julians-editor.jsx"
@@ -28337,6 +29253,10 @@
     "./just-eat": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/just-eat.jsx"
+    },
+    "./just-social": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/just-social.jsx"
     },
     "./just24hours": {
       "types": "./types/hqrkovbr.d.ts",
@@ -28429,6 +29349,10 @@
     "./k-shop": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/k-shop.jsx"
+    },
+    "./k3s": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/k3s.jsx"
     },
     "./k9mail": {
       "types": "./types/hqrkovbr.d.ts",
@@ -28602,6 +29526,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kanapkaman.jsx"
     },
+    "./kanboard": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kanboard.jsx"
+    },
     "./kancionl": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kancionl.jsx"
@@ -28609,6 +29537,10 @@
     "./kangaride": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kangaride.jsx"
+    },
+    "./kanidm": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kanidm.jsx"
     },
     "./kanji-dojo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -28721,6 +29653,10 @@
     "./kate-mobile": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kate-mobile.jsx"
+    },
+    "./katsuya": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/katsuya.jsx"
     },
     "./katwarn": {
       "types": "./types/hqrkovbr.d.ts",
@@ -28862,6 +29798,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/keeta.jsx"
     },
+    "./keikyu-store": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keikyu-store.jsx"
+    },
     "./keio": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/keio.jsx"
@@ -28869,6 +29809,10 @@
     "./keio-atman": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/keio-atman.jsx"
+    },
+    "./keiyo-bank": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keiyo-bank.jsx"
     },
     "./keks-pay": {
       "types": "./types/hqrkovbr.d.ts",
@@ -28961,6 +29905,10 @@
     "./keycip": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/keycip.jsx"
+    },
+    "./keycloak": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keycloak.jsx"
     },
     "./keylimba": {
       "types": "./types/hqrkovbr.d.ts",
@@ -29142,6 +30090,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kilog.jsx"
     },
+    "./kilter-board": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kilter-board.jsx"
+    },
     "./kimi": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kimi.jsx"
@@ -29245,6 +30197,10 @@
     "./kitchen-stories": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kitchen-stories.jsx"
+    },
+    "./kitchencraft": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kitchencraft.jsx"
     },
     "./kitchenowl": {
       "types": "./types/hqrkovbr.d.ts",
@@ -29422,6 +30378,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/knowyourlemons.jsx"
     },
+    "./koan": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/koan.jsx"
+    },
     "./kobo-books": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kobo-books.jsx"
@@ -29486,6 +30446,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/komeda-coffee.jsx"
     },
+    "./komga": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/komga.jsx"
+    },
     "./komikku": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/komikku.jsx"
@@ -29521,6 +30485,10 @@
     "./koober": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/koober.jsx"
+    },
+    "./koodos-shelf": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/koodos-shelf.jsx"
     },
     "./koofr": {
       "types": "./types/hqrkovbr.d.ts",
@@ -29625,6 +30593,10 @@
     "./kpn-zorg-messenger": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kpn-zorg-messenger.jsx"
+    },
+    "./kpt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kpt.jsx"
     },
     "./kptncook": {
       "types": "./types/hqrkovbr.d.ts",
@@ -29822,6 +30794,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kubenav.jsx"
     },
+    "./kubernetes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kubernetes.jsx"
+    },
     "./kucoin": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kucoin.jsx"
@@ -29957,6 +30933,10 @@
     "./kyivdigital": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kyivdigital.jsx"
+    },
+    "./kyoto-shinkin-bank": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kyoto-shinkin-bank.jsx"
     },
     "./l-speed": {
       "types": "./types/hqrkovbr.d.ts",
@@ -30190,6 +31170,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lastpass-authenticator.jsx"
     },
+    "./lastwave": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lastwave.jsx"
+    },
     "./latern": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/latern.jsx"
@@ -30373,6 +31357,10 @@
     "./lean-remote": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lean-remote.jsx"
+    },
+    "./leantime": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/leantime.jsx"
     },
     "./leap-day": {
       "types": "./types/hqrkovbr.d.ts",
@@ -31082,6 +32070,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/letters-icon-pack.jsx"
     },
+    "./letual": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/letual.jsx"
+    },
     "./leumiwallet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/leumiwallet.jsx"
@@ -31238,6 +32230,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/libremtunnel.jsx"
     },
+    "./libreoffice": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/libreoffice.jsx"
+    },
     "./libreoffice-impress-remote": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/libreoffice-impress-remote.jsx"
@@ -31246,6 +32242,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/libreofficeviewer.jsx"
     },
+    "./librephotos": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/librephotos.jsx"
+    },
     "./librephotosmobile": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/librephotosmobile.jsx"
@@ -31253,6 +32253,10 @@
     "./librerapro": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/librerapro.jsx"
+    },
+    "./librerax": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/librerax.jsx"
     },
     "./librescore": {
       "types": "./types/hqrkovbr.d.ts",
@@ -31282,6 +32286,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/libretube.jsx"
     },
+    "./librewolf": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/librewolf.jsx"
+    },
     "./librivox": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/librivox.jsx"
@@ -31305,6 +32313,10 @@
     "./lichess": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lichess.jsx"
+    },
+    "./lidarr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lidarr.jsx"
     },
     "./lidentit-numrique": {
       "types": "./types/hqrkovbr.d.ts",
@@ -31350,6 +32362,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/life.jsx"
     },
+    "./life-card": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/life-card.jsx"
+    },
     "./life-fitness": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/life-fitness.jsx"
@@ -31377,6 +32393,10 @@
     "./lifecounter": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lifecounter.jsx"
+    },
+    "./lifelenz": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lifelenz.jsx"
     },
     "./lifelinker": {
       "types": "./types/hqrkovbr.d.ts",
@@ -31694,6 +32714,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/linex.jsx"
     },
+    "./linga": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/linga.jsx"
+    },
     "./lingodeer": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lingodeer.jsx"
@@ -31793,6 +32817,10 @@
     "./linterna": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/linterna.jsx"
+    },
+    "./linux": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/linux.jsx"
     },
     "./linux-deploy": {
       "types": "./types/hqrkovbr.d.ts",
@@ -31934,6 +32962,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/livedv.jsx"
     },
+    "./livekit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/livekit.jsx"
+    },
     "./livelo": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/livelo.jsx"
@@ -31981,6 +33013,10 @@
     "./llcroplossless": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/llcroplossless.jsx"
+    },
+    "./lldap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lldap.jsx"
     },
     "./llolu": {
       "types": "./types/hqrkovbr.d.ts",
@@ -32041,6 +33077,10 @@
     "./localsend": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/localsend.jsx"
+    },
+    "./location-changer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/location-changer.jsx"
     },
     "./location-share": {
       "types": "./types/hqrkovbr.d.ts",
@@ -32162,6 +33202,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/logseq.jsx"
     },
+    "./logstash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/logstash.jsx"
+    },
     "./lokas": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lokas.jsx"
@@ -32274,6 +33318,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/loqed.jsx"
     },
+    "./lorien": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lorien.jsx"
+    },
     "./lose-weight-men": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lose-weight-men.jsx"
@@ -32285,6 +33333,10 @@
     "./loterija-slovenije": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/loterija-slovenije.jsx"
+    },
+    "./lotte-mart": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lotte-mart.jsx"
     },
     "./lottoland": {
       "types": "./types/hqrkovbr.d.ts",
@@ -32381,6 +33433,14 @@
     "./ltecleaner": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/ltecleaner.jsx"
+    },
+    "./lua": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lua.jsx"
+    },
+    "./lubelogger": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lubelogger.jsx"
     },
     "./luca": {
       "types": "./types/hqrkovbr.d.ts",
@@ -32541,6 +33601,10 @@
     "./lws": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lws.jsx"
+    },
+    "./lxc": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lxc.jsx"
     },
     "./lxreader": {
       "types": "./types/hqrkovbr.d.ts",
@@ -32842,9 +33906,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mail-com.jsx"
     },
+    "./mail-in-a-box": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mail-in-a-box.jsx"
+    },
     "./mailchimp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mailchimp.jsx"
+    },
+    "./mailu": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mailu.jsx"
     },
     "./maingau": {
       "types": "./types/hqrkovbr.d.ts",
@@ -32861,6 +33933,10 @@
     "./make-by-kbank": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/make-by-kbank.jsx"
+    },
+    "./make-it-mandala": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/make-it-mandala.jsx"
     },
     "./make-me-healthy": {
       "types": "./types/hqrkovbr.d.ts",
@@ -33005,6 +34081,10 @@
     "./manman-alt-1": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/manman-alt-1.jsx"
+    },
+    "./manman-buy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/manman-buy.jsx"
     },
     "./manoramamax": {
       "types": "./types/hqrkovbr.d.ts",
@@ -33202,9 +34282,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/martins-groceries-to-go.jsx"
     },
+    "./marugame-seimen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/marugame-seimen.jsx"
+    },
     "./marugen-ramen": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/marugen-ramen.jsx"
+    },
+    "./maruhachi": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/maruhachi.jsx"
     },
     "./marumori": {
       "types": "./types/hqrkovbr.d.ts",
@@ -33442,9 +34530,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/maxima.jsx"
     },
+    "./maximize": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/maximize.jsx"
+    },
     "./maya": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/maya.jsx"
+    },
+    "./maya-personal-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/maya-personal-ai.jsx"
     },
     "./maybank": {
       "types": "./types/hqrkovbr.d.ts",
@@ -33545,6 +34641,10 @@
     "./mclaren": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mclaren.jsx"
+    },
+    "./mcloud": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mcloud.jsx"
     },
     "./mcm-axess": {
       "types": "./types/hqrkovbr.d.ts",
@@ -33998,6 +35098,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/meny.jsx"
     },
+    "./meowdoku": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/meowdoku.jsx"
+    },
     "./meowstodon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/meowstodon.jsx"
@@ -34158,9 +35262,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/meta-edits.jsx"
     },
+    "./meta-muse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/meta-muse.jsx"
+    },
     "./meta-viewpoints": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/meta-viewpoints.jsx"
+    },
+    "./metabase": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/metabase.jsx"
     },
     "./metadataremover": {
       "types": "./types/hqrkovbr.d.ts",
@@ -35086,6 +36198,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/miniflutt.jsx"
     },
+    "./miniflux": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/miniflux.jsx"
+    },
     "./minima-kwgt": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/minima-kwgt.jsx"
@@ -35218,6 +36334,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/miro.jsx"
     },
+    "./mirror": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mirror.jsx"
+    },
     "./mirroring": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mirroring.jsx"
@@ -35281,6 +36401,10 @@
     "./mitoza": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mitoza.jsx"
+    },
+    "./mitra": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mitra.jsx"
     },
     "./mitsubishi": {
       "types": "./types/hqrkovbr.d.ts",
@@ -35362,6 +36486,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mj-pdf-reader.jsx"
     },
+    "./mjlauncher": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mjlauncher.jsx"
+    },
     "./mju-mobile": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mju-mobile.jsx"
@@ -35369,6 +36497,14 @@
     "./mjweather": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mjweather.jsx"
+    },
+    "./mkdocs-material": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mkdocs-material.jsx"
+    },
+    "./mkdocs-material-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mkdocs-material-alt.jsx"
     },
     "./mlauncher": {
       "types": "./types/hqrkovbr.d.ts",
@@ -35574,6 +36710,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mobywatel.jsx"
     },
+    "./mochy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mochy.jsx"
+    },
     "./moco": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/moco.jsx"
@@ -35766,6 +36906,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/money-forward-ic-reader.jsx"
     },
+    "./money-forward-me": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/money-forward-me.jsx"
+    },
     "./money-lover": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/money-lover.jsx"
@@ -35834,6 +36978,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/monitormix.jsx"
     },
+    "./monizze": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/monizze.jsx"
+    },
     "./monk": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/monk.jsx"
@@ -35861,6 +37009,10 @@
     "./monochrome": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/monochrome.jsx"
+    },
+    "./monochrome-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/monochrome-2.jsx"
     },
     "./monocles-browser": {
       "types": "./types/hqrkovbr.d.ts",
@@ -36034,6 +37186,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/morhipo.jsx"
     },
+    "./mornye": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mornye.jsx"
+    },
     "./morphe-manager": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/morphe-manager.jsx"
@@ -36134,6 +37290,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/moto-secure.jsx"
     },
+    "./moto-sound-flow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/moto-sound-flow.jsx"
+    },
     "./moto-tag": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/moto-tag.jsx"
@@ -36161,6 +37321,30 @@
     "./motonotifications": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/motonotifications.jsx"
+    },
+    "./motorola-global-connect": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/motorola-global-connect.jsx"
+    },
+    "./motorola-image-studio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/motorola-image-studio.jsx"
+    },
+    "./motorola-mobile-assistant": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/motorola-mobile-assistant.jsx"
+    },
+    "./motorola-qira": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/motorola-qira.jsx"
+    },
+    "./motorola-quick-drop": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/motorola-quick-drop.jsx"
+    },
+    "./motorola-signature-club": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/motorola-signature-club.jsx"
     },
     "./motorsport-com": {
       "types": "./types/hqrkovbr.d.ts",
@@ -36686,6 +37870,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/musixmatch.jsx"
     },
+    "./musl-libc": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/musl-libc.jsx"
+    },
     "./muslim-pro": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/muslim-pro.jsx"
@@ -36794,6 +37982,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/my-data-manager.jsx"
     },
+    "./my-day": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/my-day.jsx"
+    },
     "./my-desktop-iscreen": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/my-desktop-iscreen.jsx"
@@ -36890,6 +38082,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/my-link-manager.jsx"
     },
+    "./my-little-pomodoro": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/my-little-pomodoro.jsx"
+    },
     "./my-magenta": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/my-magenta.jsx"
@@ -36901,6 +38097,10 @@
     "./my-mobifone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/my-mobifone.jsx"
+    },
+    "./my-mobiliar": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/my-mobiliar.jsx"
     },
     "./my-mts": {
       "types": "./types/hqrkovbr.d.ts",
@@ -37209,6 +38409,10 @@
     "./mycricket": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mycricket.jsx"
+    },
+    "./mycss": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mycss.jsx"
     },
     "./myctu": {
       "types": "./types/hqrkovbr.d.ts",
@@ -37542,6 +38746,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mysports.jsx"
     },
+    "./mysql": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mysql.jsx"
+    },
     "./mystc": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mystc.jsx"
@@ -37562,9 +38770,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mysudo.jsx"
     },
+    "./myswica": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/myswica.jsx"
+    },
     "./myswordforandroid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/myswordforandroid.jsx"
+    },
+    "./mysympany": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mysympany.jsx"
     },
     "./mysynchrony": {
       "types": "./types/hqrkovbr.d.ts",
@@ -37714,6 +38930,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/n26.jsx"
     },
+    "./n8n": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/n8n.jsx"
+    },
     "./nab": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nab.jsx"
@@ -37738,9 +38958,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nafath.jsx"
     },
+    "./nafco": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nafco.jsx"
+    },
     "./nagad": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nagad.jsx"
+    },
+    "./nagarik-app": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nagarik-app.jsx"
     },
     "./nagopy-aplin": {
       "types": "./types/hqrkovbr.d.ts",
@@ -37929,6 +39157,10 @@
     "./navicon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/navicon.jsx"
+    },
+    "./navidrome": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navidrome.jsx"
     },
     "./navigate": {
       "types": "./types/hqrkovbr.d.ts",
@@ -38270,6 +39502,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nerdcalci.jsx"
     },
+    "./nerdsteam": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nerdsteam.jsx"
+    },
+    "./neriplayer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/neriplayer.jsx"
+    },
     "./nerv": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nerv.jsx"
@@ -38310,6 +39550,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/net-generation.jsx"
     },
+    "./net-mo-tv-tokyo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/net-mo-tv-tokyo.jsx"
+    },
     "./netbenefits": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/netbenefits.jsx"
@@ -38322,6 +39566,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/netcraze.jsx"
     },
+    "./netdata": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/netdata.jsx"
+    },
+    "./netease-dashen": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/netease-dashen.jsx"
+    },
     "./netease-mail": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/netease-mail.jsx"
@@ -38333,6 +39585,10 @@
     "./netease-open-class": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/netease-open-class.jsx"
+    },
+    "./netease-uu-remote": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/netease-uu-remote.jsx"
     },
     "./neteasecloudmusic": {
       "types": "./types/hqrkovbr.d.ts",
@@ -38437,6 +39693,10 @@
     "./network-speed": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/network-speed.jsx"
+    },
+    "./network-switch": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/network-switch.jsx"
     },
     "./network-tools": {
       "types": "./types/hqrkovbr.d.ts",
@@ -38610,9 +39870,21 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nextcloud-cookbook.jsx"
     },
+    "./nextcloud-deck": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nextcloud-deck.jsx"
+    },
+    "./nextcloud-dev": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nextcloud-dev.jsx"
+    },
     "./nextcloud-news": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nextcloud-news.jsx"
+    },
+    "./nextcloud-notes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nextcloud-notes.jsx"
     },
     "./nextcloud-services": {
       "types": "./types/hqrkovbr.d.ts",
@@ -38622,6 +39894,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nextcloud-tables.jsx"
     },
+    "./nextcloud-talk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nextcloud-talk.jsx"
+    },
     "./nextcloudbookmarks": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nextcloudbookmarks.jsx"
@@ -38629,10 +39905,6 @@
     "./nextclouddev": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nextclouddev.jsx"
-    },
-    "./nextcloudnotes": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/n/nextcloudnotes.jsx"
     },
     "./nextcloudsms": {
       "types": "./types/hqrkovbr.d.ts",
@@ -38709,6 +39981,14 @@
     "./nga-client": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nga-client.jsx"
+    },
+    "./nginx": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nginx.jsx"
+    },
+    "./nginx-proxy-manager": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nginx-proxy-manager.jsx"
     },
     "./ngl": {
       "types": "./types/hqrkovbr.d.ts",
@@ -38966,6 +40246,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nitro-nation.jsx"
     },
+    "./nixos": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nixos.jsx"
+    },
     "./niyox": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/niyox.jsx"
@@ -39033,6 +40317,18 @@
     "./nocria": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nocria.jsx"
+    },
+    "./nodebb": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nodebb.jsx"
+    },
+    "./nodejs": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nodejs.jsx"
+    },
+    "./nodemon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nodemon.jsx"
     },
     "./nodevideo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -39106,6 +40402,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nomad-sculpt.jsx"
     },
+    "./nonius": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nonius.jsx"
+    },
+    "./nonius-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nonius-alt.jsx"
+    },
     "./nonocross": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nonocross.jsx"
@@ -39113,6 +40417,10 @@
     "./nonogram": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nonogram.jsx"
+    },
+    "./nonogram-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nonogram-alt.jsx"
     },
     "./nonton-anime": {
       "types": "./types/hqrkovbr.d.ts",
@@ -39350,9 +40658,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nothing-camera.jsx"
     },
+    "./nothing-dot-hub": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nothing-dot-hub.jsx"
+    },
     "./nothing-gallery": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nothing-gallery.jsx"
+    },
+    "./nothing-glyph": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nothing-glyph.jsx"
     },
     "./nothing-icon-pack": {
       "types": "./types/hqrkovbr.d.ts",
@@ -39369,6 +40685,10 @@
     "./nothing-material-icon-pack": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nothing-material-icon-pack.jsx"
+    },
+    "./nothing-recorder": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nothing-recorder.jsx"
     },
     "./nothing-recorder-alt": {
       "types": "./types/hqrkovbr.d.ts",
@@ -39397,6 +40717,10 @@
     "./noti": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/noti.jsx"
+    },
+    "./notifiarr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/notifiarr.jsx"
     },
     "./notification-dictionary": {
       "types": "./types/hqrkovbr.d.ts",
@@ -39626,6 +40950,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/novelworld.jsx"
     },
+    "./novig": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/novig.jsx"
+    },
     "./novolumeslider": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/novolumeslider.jsx"
@@ -39797,6 +41125,10 @@
     "./nudge-card": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nudge-card.jsx"
+    },
+    "./nuget": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nuget.jsx"
     },
     "./nuinvest": {
       "types": "./types/hqrkovbr.d.ts",
@@ -40014,6 +41346,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nzz.jsx"
     },
+    "./nzz-e-paper": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nzz-e-paper.jsx"
+    },
     "./o-boticario": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/o-boticario.jsx"
@@ -40041,6 +41377,10 @@
     "./oasth-bus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/oasth-bus.jsx"
+    },
+    "./oauth2-proxy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/oauth2-proxy.jsx"
     },
     "./obb": {
       "types": "./types/hqrkovbr.d.ts",
@@ -40354,6 +41694,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/okolightmeter.jsx"
     },
+    "./oksigenia": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/oksigenia.jsx"
+    },
     "./okta-verify": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/okta-verify.jsx"
@@ -40558,6 +41902,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/one-second-diary.jsx"
     },
+    "./one-tap-away": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/one-tap-away.jsx"
+    },
     "./one-ui-icon-pack": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/one-ui-icon-pack.jsx"
@@ -40601,6 +41949,10 @@
     "./oned": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/oned.jsx"
+    },
+    "./onedot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/onedot.jsx"
     },
     "./onefootball": {
       "types": "./types/hqrkovbr.d.ts",
@@ -40710,6 +42062,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/onlyfans.jsx"
     },
+    "./onlyoffice": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/onlyoffice.jsx"
+    },
     "./onlyoffice-documents": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/onlyoffice-documents.jsx"
@@ -40745,6 +42101,10 @@
     "./ooniprobe": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/ooniprobe.jsx"
+    },
+    "./ooono": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/ooono.jsx"
     },
     "./oopz": {
       "types": "./types/hqrkovbr.d.ts",
@@ -40798,6 +42158,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/open-note.jsx"
     },
+    "./open-streaming-platform": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/open-streaming-platform.jsx"
+    },
     "./open-video-editor": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/open-video-editor.jsx"
@@ -40850,6 +42214,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/opencloud.jsx"
     },
+    "./opencode": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/opencode.jsx"
+    },
     "./opencomicvine": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/opencomicvine.jsx"
@@ -40861,6 +42229,10 @@
     "./opencontacts": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/opencontacts.jsx"
+    },
+    "./opencv": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/opencv.jsx"
     },
     "./opencvmanager": {
       "types": "./types/hqrkovbr.d.ts",
@@ -40921,6 +42293,10 @@
     "./openmaps": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/openmaps.jsx"
+    },
+    "./openmediavault": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/openmediavault.jsx"
     },
     "./openmensa": {
       "types": "./types/hqrkovbr.d.ts",
@@ -40994,9 +42370,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/openstop.jsx"
     },
+    "./openstreetmap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/openstreetmap.jsx"
+    },
     "./opensudoku": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/opensudoku.jsx"
+    },
+    "./opensuse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/opensuse.jsx"
     },
     "./opensuse-leap": {
       "types": "./types/hqrkovbr.d.ts",
@@ -41037,6 +42421,10 @@
     "./opentodolist": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/opentodolist.jsx"
+    },
+    "./opentofu": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/opentofu.jsx"
     },
     "./opentopomap": {
       "types": "./types/hqrkovbr.d.ts",
@@ -41098,6 +42486,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/openwrt-manager.jsx"
     },
+    "./openzfs": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/openzfs.jsx"
+    },
     "./opera": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/opera.jsx"
@@ -41137,6 +42529,14 @@
     "./opn2-midi-player": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/opn2-midi-player.jsx"
+    },
+    "./opnsense": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/opnsense.jsx"
+    },
+    "./opnsense-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/opnsense-alt.jsx"
     },
     "./oppo-community": {
       "types": "./types/hqrkovbr.d.ts",
@@ -41246,6 +42646,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/oreilly.jsx"
     },
+    "./orell-fussli": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/orell-fussli.jsx"
+    },
     "./orf-teletext": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/orf-teletext.jsx"
@@ -41257,6 +42661,10 @@
     "./organicmaps": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/organicmaps.jsx"
+    },
+    "./organizr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/organizr.jsx"
     },
     "./organizze": {
       "types": "./types/hqrkovbr.d.ts",
@@ -41714,6 +43122,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/packlist.jsx"
     },
+    "./packmate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/packmate.jsx"
+    },
     "./pacman": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pacman.jsx"
@@ -41946,6 +43358,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/paper-loop.jsx"
     },
+    "./paper-loop-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paper-loop-2.jsx"
+    },
     "./paperkarma": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/paperkarma.jsx"
@@ -41961,6 +43377,10 @@
     "./paperless": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/paperless.jsx"
+    },
+    "./paperless-ngx": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paperless-ngx.jsx"
     },
     "./paperless-ngx-uploader": {
       "types": "./types/hqrkovbr.d.ts",
@@ -42150,6 +43570,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/part-time-ufo.jsx"
     },
+    "./particle-news": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/particle-news.jsx"
+    },
     "./partiful": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/partiful.jsx"
@@ -42245,6 +43669,10 @@
     "./pastebin": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pastebin.jsx"
+    },
+    "./path": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/path.jsx"
     },
     "./path-to-nowhere": {
       "types": "./types/hqrkovbr.d.ts",
@@ -42610,6 +44038,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/peercoin.jsx"
     },
+    "./peergos": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/peergos.jsx"
+    },
     "./peertube": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/peertube.jsx"
@@ -42621,6 +44053,10 @@
     "./peggleclassic": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/peggleclassic.jsx"
+    },
+    "./peglin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/peglin.jsx"
     },
     "./pelisbox": {
       "types": "./types/hqrkovbr.d.ts",
@@ -42649,6 +44085,14 @@
     "./penny": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/penny.jsx"
+    },
+    "./penpot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/penpot.jsx"
+    },
+    "./pensum": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pensum.jsx"
     },
     "./pentagram": {
       "types": "./types/hqrkovbr.d.ts",
@@ -42938,6 +44382,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/phira.jsx"
     },
+    "./phitron": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/phitron.jsx"
+    },
     "./phocid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/phocid.jsx"
@@ -43170,9 +44618,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pi-browser.jsx"
     },
+    "./pi-hole": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pi-hole.jsx"
+    },
     "./pi-hole-connect": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pi-hole-connect.jsx"
+    },
+    "./pia-vpn": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pia-vpn.jsx"
     },
     "./piano": {
       "types": "./types/hqrkovbr.d.ts",
@@ -43225,6 +44681,10 @@
     "./picnic": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/picnic.jsx"
+    },
+    "./pico-8": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pico-8.jsx"
     },
     "./picooc": {
       "types": "./types/hqrkovbr.d.ts",
@@ -43289,6 +44749,10 @@
     "./pikminbloom": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pikminbloom.jsx"
+    },
+    "./pikpak": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pikpak.jsx"
     },
     "./pilfershush-jammer": {
       "types": "./types/hqrkovbr.d.ts",
@@ -43398,6 +44862,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pivo.jsx"
     },
+    "./piwigo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/piwigo.jsx"
+    },
     "./piwigo-ng": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/piwigo-ng.jsx"
@@ -43505,6 +44973,14 @@
     "./pixeldungeon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pixeldungeon.jsx"
+    },
+    "./pixelfed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixelfed.jsx"
+    },
+    "./pixelfed-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pixelfed-alt.jsx"
     },
     "./pixelify-gphotos": {
       "types": "./types/hqrkovbr.d.ts",
@@ -43706,6 +45182,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/plattino.jsx"
     },
+    "./plausible": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/plausible.jsx"
+    },
     "./play-deals": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/play-deals.jsx"
@@ -43713,6 +45193,10 @@
     "./play-integrity-api-checker": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/play-integrity-api-checker.jsx"
+    },
+    "./play-maker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/play-maker.jsx"
     },
     "./play-now": {
       "types": "./types/hqrkovbr.d.ts",
@@ -43950,6 +45434,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pocket-fm.jsx"
     },
+    "./pocket-id": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pocket-id.jsx"
+    },
     "./pocket-league-of-legends": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pocket-league-of-legends.jsx"
@@ -43994,6 +45482,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pocketsign.jsx"
     },
+    "./pockettube": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pockettube.jsx"
+    },
     "./poco-community": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/poco-community.jsx"
@@ -44037,6 +45529,14 @@
     "./podlisten": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/podlisten.jsx"
+    },
+    "./podman": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/podman.jsx"
+    },
+    "./podslink": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/podslink.jsx"
     },
     "./podverse": {
       "types": "./types/hqrkovbr.d.ts",
@@ -44302,6 +45802,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/poppy-hills.jsx"
     },
+    "./portainer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/portainer.jsx"
+    },
     "./portaphone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/portaphone.jsx"
@@ -44374,6 +45878,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/postfinance.jsx"
     },
+    "./postgresql": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/postgresql.jsx"
+    },
     "./postid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/postid.jsx"
@@ -44401,6 +45909,10 @@
     "./posture-reminder": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/posture-reminder.jsx"
+    },
+    "./potable": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/potable.jsx"
     },
     "./poteau": {
       "types": "./types/hqrkovbr.d.ts",
@@ -44609,6 +46121,10 @@
     "./presto": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/presto.jsx"
+    },
+    "./presto-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/presto-alt.jsx"
     },
     "./pretend-youre-xyzzy": {
       "types": "./types/hqrkovbr.d.ts",
@@ -44894,6 +46410,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/prom.jsx"
     },
+    "./prometheus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/prometheus.jsx"
+    },
     "./promocatalogues": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/promocatalogues.jsx"
@@ -44937,6 +46457,10 @@
     "./proshot": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/proshot.jsx"
+    },
+    "./prosody": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/prosody.jsx"
     },
     "./proto": {
       "types": "./types/hqrkovbr.d.ts",
@@ -45006,6 +46530,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/provo-water.jsx"
     },
+    "./prowlarr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/prowlarr.jsx"
+    },
     "./proxdroid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/proxdroid.jsx"
@@ -45017,6 +46545,10 @@
     "./proxima": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/proxima.jsx"
+    },
+    "./proxmox": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/proxmox.jsx"
     },
     "./proxmox-virtual-environment": {
       "types": "./types/hqrkovbr.d.ts",
@@ -45150,6 +46682,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pubtran.jsx"
     },
+    "./puffco": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/puffco.jsx"
+    },
     "./puffer": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/puffer.jsx"
@@ -45173,6 +46709,10 @@
     "./pulsar-plus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pulsar-plus.jsx"
+    },
+    "./pulsarr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pulsarr.jsx"
     },
     "./pulsatrix": {
       "types": "./types/hqrkovbr.d.ts",
@@ -45362,13 +46902,13 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/qbitconnect.jsx"
     },
+    "./qbittorrent": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/q/qbittorrent.jsx"
+    },
     "./qbittorrent-manager": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/qbittorrent-manager.jsx"
-    },
-    "./qbittorrent-remote": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/q/qbittorrent-remote.jsx"
     },
     "./qcc": {
       "types": "./types/hqrkovbr.d.ts",
@@ -45401,6 +46941,10 @@
     "./qidian-reader": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/qidian-reader.jsx"
+    },
+    "./qimao-free-novel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/q/qimao-free-novel.jsx"
     },
     "./qiwi": {
       "types": "./types/hqrkovbr.d.ts",
@@ -45562,6 +47106,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/queens.jsx"
     },
+    "./quelproduit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/q/quelproduit.jsx"
+    },
     "./questionai": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/questionai.jsx"
@@ -45617,6 +47165,10 @@
     "./quick-share": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/quick-share.jsx"
+    },
+    "./quickbuds": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/q/quickbuds.jsx"
     },
     "./quickcollage": {
       "types": "./types/hqrkovbr.d.ts",
@@ -45822,6 +47374,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rabbitescape.jsx"
     },
+    "./rabbitmq": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rabbitmq.jsx"
+    },
     "./rabble-cachebook": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rabble-cachebook.jsx"
@@ -45862,6 +47418,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/radarbot.jsx"
     },
+    "./radarr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/radarr.jsx"
+    },
+    "./radarr-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/radarr-alt.jsx"
+    },
     "./radarscope": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/radarscope.jsx"
@@ -45869,6 +47433,10 @@
     "./radiant-defense": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/radiant-defense.jsx"
+    },
+    "./radicale": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/radicale.jsx"
     },
     "./radiko": {
       "types": "./types/hqrkovbr.d.ts",
@@ -45957,6 +47525,10 @@
     "./rail-planner": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rail-planner.jsx"
+    },
+    "./railway-12306": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/railway-12306.jsx"
     },
     "./railways-uz": {
       "types": "./types/hqrkovbr.d.ts",
@@ -46106,6 +47678,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rakuten-recipe.jsx"
     },
+    "./rakuten-room": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rakuten-room.jsx"
+    },
     "./rakuten-sps": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rakuten-sps.jsx"
@@ -46134,6 +47710,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/ramuchan.jsx"
     },
+    "./rancher": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rancher.jsx"
+    },
     "./randochat": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/randochat.jsx"
@@ -46157,6 +47737,10 @@
     "./rank-my-favs": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rank-my-favs.jsx"
+    },
+    "./rapid-pass": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rapid-pass.jsx"
     },
     "./rapido": {
       "types": "./types/hqrkovbr.d.ts",
@@ -46286,6 +47870,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/read-you.jsx"
     },
+    "./readarr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/readarr.jsx"
+    },
     "./readawrite": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/readawrite.jsx"
@@ -46325,6 +47913,10 @@
     "./ready-for": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/ready-for.jsx"
+    },
+    "./real": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/real.jsx"
     },
     "./real-drum": {
       "types": "./types/hqrkovbr.d.ts",
@@ -46394,6 +47986,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/reburger.jsx"
     },
+    "./rebuy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rebuy.jsx"
+    },
     "./rec-room": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rec-room.jsx"
@@ -46441,6 +48037,10 @@
     "./recon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/recon.jsx"
+    },
+    "./record-club": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/record-club.jsx"
     },
     "./record-club-alt": {
       "types": "./types/hqrkovbr.d.ts",
@@ -46522,6 +48122,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rediffmail.jsx"
     },
+    "./redis": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/redis.jsx"
+    },
+    "./redlib": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/redlib.jsx"
+    },
     "./redmoi": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/redmoi.jsx"
@@ -46537,6 +48145,10 @@
     "./redotpay": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/redotpay.jsx"
+    },
+    "./redox-os": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/redox-os.jsx"
     },
     "./redreader-alpha": {
       "types": "./types/hqrkovbr.d.ts",
@@ -46617,6 +48229,10 @@
     "./regex": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/regex.jsx"
+    },
+    "./regex-crossword-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/regex-crossword-alt.jsx"
     },
     "./regexcrossword": {
       "types": "./types/hqrkovbr.d.ts",
@@ -46934,6 +48550,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rethink-dns-alt.jsx"
     },
+    "./retone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/retone.jsx"
+    },
     "./retouche-photo": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/retouche-photo.jsx"
@@ -46997,6 +48617,10 @@
     "./reuters": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/reuters.jsx"
+    },
+    "./rev": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rev.jsx"
     },
     "./revanced-extended": {
       "types": "./types/hqrkovbr.d.ts",
@@ -47174,6 +48798,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/ringcentral.jsx"
     },
+    "./ringconn": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/ringconn.jsx"
+    },
     "./ringdroid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/ringdroid.jsx"
@@ -47189,6 +48817,10 @@
     "./ringtone-maker": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/ringtone-maker.jsx"
+    },
+    "./rio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rio.jsx"
     },
     "./riot": {
       "types": "./types/hqrkovbr.d.ts",
@@ -47330,6 +48962,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/robotfindskitten-alt.jsx"
     },
+    "./rocinante": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rocinante.jsx"
+    },
     "./rock-identifier": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rock-identifier.jsx"
@@ -47410,6 +49046,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/ronin-wallet.jsx"
     },
+    "./rool": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rool.jsx"
+    },
     "./roole-map": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/roole-map.jsx"
@@ -47421,6 +49061,10 @@
     "./roomsort": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/roomsort.jsx"
+    },
+    "./roost": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/roost.jsx"
     },
     "./root-checker-basic": {
       "types": "./types/hqrkovbr.d.ts",
@@ -47473,6 +49117,10 @@
     "./round-sync": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/round-sync.jsx"
+    },
+    "./roundcube": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/roundcube.jsx"
     },
     "./routematic": {
       "types": "./types/hqrkovbr.d.ts",
@@ -47581,6 +49229,10 @@
     "./rss": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rss.jsx"
+    },
+    "./rss-bridge": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rss-bridge.jsx"
     },
     "./rssreader": {
       "types": "./types/hqrkovbr.d.ts",
@@ -47721,6 +49373,10 @@
     "./rustdesk": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rustdesk.jsx"
+    },
+    "./rustdesk-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rustdesk-alt.jsx"
     },
     "./rusted-warfare": {
       "types": "./types/hqrkovbr.d.ts",
@@ -47977,6 +49633,10 @@
     "./sams-club": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sams-club.jsx"
+    },
+    "./samsclub": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/samsclub.jsx"
     },
     "./samsung-321": {
       "types": "./types/hqrkovbr.d.ts",
@@ -48422,9 +50082,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sc-mobile.jsx"
     },
+    "./scala": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scala.jsx"
+    },
     "./scalable": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/scalable.jsx"
+    },
+    "./scalingo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scalingo.jsx"
     },
     "./scam-shield": {
       "types": "./types/hqrkovbr.d.ts",
@@ -48570,6 +50238,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/score-sheets.jsx"
     },
+    "./score-table-tennis": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/score-table-tennis.jsx"
+    },
     "./scoreboard": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/scoreboard.jsx"
@@ -48581,6 +50253,10 @@
     "./scotiabank": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/scotiabank.jsx"
+    },
+    "./scottish-power": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scottish-power.jsx"
     },
     "./scoupy": {
       "types": "./types/hqrkovbr.d.ts",
@@ -48670,6 +50346,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/screeps.jsx"
     },
+    "./screw-jam": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/screw-jam.jsx"
+    },
     "./screwfix": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/screwfix.jsx"
@@ -48754,6 +50434,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/searchbar-ex.jsx"
     },
+    "./searxng": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/searxng.jsx"
+    },
     "./seasoncalendar": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/seasoncalendar.jsx"
@@ -48765,6 +50449,10 @@
     "./seats": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/seats.jsx"
+    },
+    "./secanda": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/secanda.jsx"
     },
     "./secom-safety-check-report": {
       "types": "./types/hqrkovbr.d.ts",
@@ -48962,6 +50650,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/send-files-to-tv.jsx"
     },
+    "./sendgrid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sendgrid.jsx"
+    },
     "./sendit": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sendit.jsx"
@@ -49082,6 +50774,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/seriesguide-x.jsx"
     },
+    "./servarr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/servarr.jsx"
+    },
     "./serveit": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/serveit.jsx"
@@ -49190,9 +50886,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sf-cinema.jsx"
     },
+    "./sf-express": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sf-express.jsx"
+    },
     "./sfgo": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sfgo.jsx"
+    },
+    "./sftpgo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sftpgo.jsx"
     },
     "./sg": {
       "types": "./types/hqrkovbr.d.ts",
@@ -49430,6 +51134,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shihuo.jsx"
     },
+    "./shijima": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shijima.jsx"
+    },
     "./shimeji": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shimeji.jsx"
@@ -49466,6 +51174,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shizuku.jsx"
     },
+    "./shizuoka-yaizu-shinkin-bank": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shizuoka-yaizu-shinkin-bank.jsx"
+    },
+    "./shizustore": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shizustore.jsx"
+    },
     "./shizutools": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shizutools.jsx"
@@ -49477,6 +51193,10 @@
     "./shkolo": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shkolo.jsx"
+    },
+    "./shlink": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shlink.jsx"
     },
     "./shmuapp": {
       "types": "./types/hqrkovbr.d.ts",
@@ -49625,6 +51345,10 @@
     "./shshow": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shshow.jsx"
+    },
+    "./shttps": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shttps.jsx"
     },
     "./shuffles": {
       "types": "./types/hqrkovbr.d.ts",
@@ -49917,6 +51641,10 @@
     "./simplex": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/simplex.jsx"
+    },
+    "./simplex-chat": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/simplex-chat.jsx"
     },
     "./simplicon": {
       "types": "./types/hqrkovbr.d.ts",
@@ -50302,9 +52030,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/slackware.jsx"
     },
+    "./slate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/slate.jsx"
+    },
     "./slay-the-spire": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/slay-the-spire.jsx"
+    },
+    "./slay-the-spire-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/slay-the-spire-2.jsx"
     },
     "./sleep-sounds": {
       "types": "./types/hqrkovbr.d.ts",
@@ -50590,6 +52326,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/smartq.jsx"
     },
+    "./smartrss": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/smartrss.jsx"
+    },
     "./smartscan": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/smartscan.jsx"
@@ -50734,6 +52474,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/smzdm.jsx"
     },
+    "./snabbit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/snabbit.jsx"
+    },
     "./snack-bar": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/snack-bar.jsx"
@@ -50794,6 +52538,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/snapenhance.jsx"
     },
+    "./snapfade": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/snapfade.jsx"
+    },
+    "./snapmaker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/snapmaker.jsx"
+    },
     "./snapmint": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/snapmint.jsx"
@@ -50813,6 +52565,10 @@
     "./snapseed": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/snapseed.jsx"
+    },
+    "./snapshot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/snapshot.jsx"
     },
     "./snaptick": {
       "types": "./types/hqrkovbr.d.ts",
@@ -50930,6 +52686,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/social-gamebox.jsx"
     },
+    "./socialhome": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/socialhome.jsx"
+    },
     "./socitgnrale": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/socitgnrale.jsx"
@@ -50937,6 +52697,10 @@
     "./sock8": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sock8.jsx"
+    },
+    "./socket-io": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/socket-io.jsx"
     },
     "./socratic": {
       "types": "./types/hqrkovbr.d.ts",
@@ -51005,6 +52769,10 @@
     "./sokxay-plus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sokxay-plus.jsx"
+    },
+    "./sol-pay": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sol-pay.jsx"
     },
     "./solar-manager": {
       "types": "./types/hqrkovbr.d.ts",
@@ -51097,6 +52865,10 @@
     "./somtoday": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/somtoday.jsx"
+    },
+    "./sonarr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sonarr.jsx"
     },
     "./songkick": {
       "types": "./types/hqrkovbr.d.ts",
@@ -51321,6 +53093,10 @@
     "./source-engine": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/source-engine.jsx"
+    },
+    "./sourcenext-supersecurity": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sourcenext-supersecurity.jsx"
     },
     "./south-park-phone-destroyer": {
       "types": "./types/hqrkovbr.d.ts",
@@ -51670,6 +53446,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/spooks.jsx"
     },
+    "./spoon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/spoon.jsx"
+    },
     "./sporcle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sporcle.jsx"
@@ -51801,6 +53581,10 @@
     "./sq4you": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sq4you.jsx"
+    },
+    "./sqlite": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sqlite.jsx"
     },
     "./sqlite-editor": {
       "types": "./types/hqrkovbr.d.ts",
@@ -51974,13 +53758,21 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/stagecoach.jsx"
     },
+    "./stalwart-mail": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stalwart-mail.jsx"
+    },
+    "./standard-notes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/standard-notes.jsx"
+    },
+    "./standard-notes-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/standard-notes-alt.jsx"
+    },
     "./standardnotes": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/standardnotes.jsx"
-    },
-    "./standardnotes-alt": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/s/standardnotes-alt.jsx"
     },
     "./standby-mode-pro": {
       "types": "./types/hqrkovbr.d.ts",
@@ -52097,6 +53889,10 @@
     "./starz": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/starz.jsx"
+    },
+    "./stash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stash.jsx"
     },
     "./state-connect-traffic-control": {
       "types": "./types/hqrkovbr.d.ts",
@@ -52266,9 +54062,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/stid.jsx"
     },
+    "./stimuler": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stimuler.jsx"
+    },
     "./stingle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/stingle.jsx"
+    },
+    "./stirling-pdf": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stirling-pdf.jsx"
     },
     "./stirnraten": {
       "types": "./types/hqrkovbr.d.ts",
@@ -52402,6 +54206,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/strava.jsx"
     },
+    "./strawberry": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/strawberry.jsx"
+    },
     "./stream-pi-client": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/stream-pi-client.jsx"
@@ -52474,6 +54282,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/strong.jsx"
     },
+    "./stronger": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/stronger.jsx"
+    },
     "./stronglifts": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/stronglifts.jsx"
@@ -52525,6 +54337,10 @@
     "./studo": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/studo.jsx"
+    },
+    "./studocu": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/studocu.jsx"
     },
     "./studygo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -52670,6 +54486,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sudoku-alt.jsx"
     },
+    "./sudoku-you": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sudoku-you.jsx"
+    },
     "./sudokufree": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sudokufree.jsx"
@@ -52701,6 +54521,10 @@
     "./sughool": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sughool.jsx"
+    },
+    "./sugi-pharmacy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sugi-pharmacy.jsx"
     },
     "./sugoi-jikanwari": {
       "types": "./types/hqrkovbr.d.ts",
@@ -52810,6 +54634,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sunup.jsx"
     },
+    "./suomi-fi": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/suomi-fi.jsx"
+    },
     "./super-backup": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/super-backup.jsx"
@@ -52825,6 +54653,10 @@
     "./super-mario-64": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/super-mario-64.jsx"
+    },
+    "./super-mario-bros-remastered": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/super-mario-bros-remastered.jsx"
     },
     "./super-mario-run": {
       "types": "./types/hqrkovbr.d.ts",
@@ -52885,6 +54717,10 @@
     "./supermarket-management-simulator": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/supermarket-management-simulator.jsx"
+    },
+    "./supermarket-mandai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/supermarket-mandai.jsx"
     },
     "./supermemo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -52998,6 +54834,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/suzuri.jsx"
     },
+    "./svelte": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/svelte.jsx"
+    },
     "./sverigesradioplay": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sverigesradioplay.jsx"
@@ -53078,6 +54918,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/swi-plus.jsx"
     },
+    "./swica-benecura": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/swica-benecura.jsx"
+    },
     "./swift-backup": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/swift-backup.jsx"
@@ -53089,6 +54933,10 @@
     "./swiftkey": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/swiftkey.jsx"
+    },
+    "./swiftslate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/swiftslate.jsx"
     },
     "./swiggy": {
       "types": "./types/hqrkovbr.d.ts",
@@ -53141,6 +54989,10 @@
     "./swissid": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/swissid.jsx"
+    },
+    "./swissquote": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/swissquote.jsx"
     },
     "./swisstopo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -53618,6 +55470,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tandem.jsx"
     },
+    "./tandoor-recipes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tandoor-recipes.jsx"
+    },
     "./tangerine": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tangerine.jsx"
@@ -53802,6 +55658,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tatilbudur.jsx"
     },
+    "./tautulli": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tautulli.jsx"
+    },
     "./tautulli-remote": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tautulli-remote.jsx"
@@ -53962,6 +55822,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/technical-support.jsx"
     },
+    "./technitium": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/technitium.jsx"
+    },
     "./technogym": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/technogym.jsx"
@@ -54097,6 +55961,14 @@
     "./tellurium": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tellurium.jsx"
+    },
+    "./tellyscope": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tellyscope.jsx"
+    },
+    "./tellyscope-1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tellyscope-1.jsx"
     },
     "./telmex": {
       "types": "./types/hqrkovbr.d.ts",
@@ -54338,6 +56210,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tetris.jsx"
     },
+    "./texslate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/texslate.jsx"
+    },
     "./text-launcher": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-launcher.jsx"
@@ -54369,6 +56245,10 @@
     "./textfairy": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/textfairy.jsx"
+    },
+    "./textlog": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/textlog.jsx"
     },
     "./textnow": {
       "types": "./types/hqrkovbr.d.ts",
@@ -54914,6 +56794,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tiddloid.jsx"
     },
+    "./tiddlywiki": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tiddlywiki.jsx"
+    },
     "./tides": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tides.jsx"
@@ -54925,6 +56809,10 @@
     "./tidypanel": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tidypanel.jsx"
+    },
+    "./tieba-lite": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tieba-lite.jsx"
     },
     "./tiendamia": {
       "types": "./types/hqrkovbr.d.ts",
@@ -55166,6 +57054,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tiny-room.jsx"
     },
+    "./tiny-tiny-rss": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tiny-tiny-rss.jsx"
+    },
     "./tinybit": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tinybit.jsx"
@@ -55181,10 +57073,6 @@
     "./tinyscanner": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tinyscanner.jsx"
-    },
-    "./tinytinyrss": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/t/tinytinyrss.jsx"
     },
     "./tinytraveltracker": {
       "types": "./types/hqrkovbr.d.ts",
@@ -55269,6 +57157,10 @@
     "./tltsimply": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tltsimply.jsx"
+    },
+    "./tmall": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tmall.jsx"
     },
     "./tmd-forecast": {
       "types": "./types/hqrkovbr.d.ts",
@@ -55426,6 +57318,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tokenpocket.jsx"
     },
+    "./tokio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tokio.jsx"
+    },
     "./tokodon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tokodon.jsx"
@@ -55510,6 +57406,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/toneprint.jsx"
     },
+    "./tongcheng-travel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tongcheng-travel.jsx"
+    },
+    "./tonghuashun": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tonghuashun.jsx"
+    },
     "./tonhub": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tonhub.jsx"
@@ -55590,6 +57494,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/toqla.jsx"
     },
+    "./tor-browser": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tor-browser.jsx"
+    },
     "./tor-browser-alpha": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tor-browser-alpha.jsx"
@@ -55662,6 +57570,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tortoise.jsx"
     },
+    "./torumiru": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/torumiru.jsx"
+    },
     "./tos-dr": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tos-dr.jsx"
@@ -55729,6 +57641,10 @@
     "./totemo": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/totemo.jsx"
+    },
+    "./touch-portal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/touch-portal.jsx"
     },
     "./touch-protector": {
       "types": "./types/hqrkovbr.d.ts",
@@ -55910,6 +57826,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tractor.jsx"
     },
+    "./tradeinn": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tradeinn.jsx"
+    },
     "./trademe": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trademe.jsx"
@@ -55941,6 +57861,14 @@
     "./traditional-t9": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/traditional-t9.jsx"
+    },
+    "./traefik": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/traefik.jsx"
+    },
+    "./traefik-mesh": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/traefik-mesh.jsx"
     },
     "./traffic-light": {
       "types": "./types/hqrkovbr.d.ts",
@@ -56001,6 +57929,10 @@
     "./training-peaks": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/training-peaks.jsx"
+    },
+    "./trainkothai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trainkothai.jsx"
     },
     "./trainline": {
       "types": "./types/hqrkovbr.d.ts",
@@ -56198,6 +58130,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trendyol.jsx"
     },
+    "./trenes-argentinos": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trenes-argentinos.jsx"
+    },
     "./trenit": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trenit.jsx"
@@ -56233,6 +58169,10 @@
     "./tribit": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tribit.jsx"
+    },
+    "./trickcal-chibi-go": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trickcal-chibi-go.jsx"
     },
     "./tricount": {
       "types": "./types/hqrkovbr.d.ts",
@@ -56385,6 +58325,10 @@
     "./truemoney-biz-connect": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/truemoney-biz-connect.jsx"
+    },
+    "./truenas-core": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/truenas-core.jsx"
     },
     "./truevisions": {
       "types": "./types/hqrkovbr.d.ts",
@@ -56810,6 +58754,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tvtime.jsx"
     },
+    "./tweakers": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tweakers.jsx"
+    },
     "./twenty": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/twenty.jsx"
@@ -57010,6 +58958,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/ubs-banking.jsx"
     },
+    "./ubs-mobilepass": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/ubs-mobilepass.jsx"
+    },
+    "./ubs-my-hub": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/ubs-my-hub.jsx"
+    },
     "./ubuntu": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/ubuntu.jsx"
@@ -57037,6 +58993,10 @@
     "./uchealth": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/uchealth.jsx"
+    },
+    "./ucll": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/ucll.jsx"
     },
     "./uco-mbanking-plus": {
       "types": "./types/hqrkovbr.d.ts",
@@ -57174,6 +59134,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/ultralink.jsx"
     },
+    "./ultrapool": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/ultrapool.jsx"
+    },
     "./ultrasonic": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/ultrasonic.jsx"
@@ -57229,6 +59193,10 @@
     "./unblock-jam": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/unblock-jam.jsx"
+    },
+    "./unbound": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unbound.jsx"
     },
     "./unchained": {
       "types": "./types/hqrkovbr.d.ts",
@@ -57293,6 +59261,10 @@
     "./unifiednlp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/unifiednlp.jsx"
+    },
+    "./uniflow-online": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/uniflow-online.jsx"
     },
     "./unimainz": {
       "types": "./types/hqrkovbr.d.ts",
@@ -57381,6 +59353,10 @@
     "./univlorraine": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/univlorraine.jsx"
+    },
+    "./unix": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unix.jsx"
     },
     "./unlauncher": {
       "types": "./types/hqrkovbr.d.ts",
@@ -57526,6 +59502,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/uplive.jsx"
     },
+    "./upload-labs": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/upload-labs.jsx"
+    },
+    "./upload-simulator-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/upload-simulator-2.jsx"
+    },
     "./uploadgram": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/uploadgram.jsx"
@@ -57569,6 +59553,10 @@
     "./upstox": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/upstox.jsx"
+    },
+    "./uptime-kuma": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/uptime-kuma.jsx"
     },
     "./uptimerobot": {
       "types": "./types/hqrkovbr.d.ts",
@@ -57734,6 +59722,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/uts.jsx"
     },
+    "./uu-bus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/uu-bus.jsx"
+    },
     "./uuid0xfd6fscanner": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/uuid0xfd6fscanner.jsx"
@@ -57777,6 +59769,10 @@
     "./v-coloring": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/v-coloring.jsx"
+    },
+    "./v-lang": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/v-lang.jsx"
     },
     "./v-launcher": {
       "types": "./types/hqrkovbr.d.ts",
@@ -57830,9 +59826,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vale-bonus.jsx"
     },
+    "./valenced-manager": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/valenced-manager.jsx"
+    },
     "./valetudocompanion": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/valetudocompanion.jsx"
+    },
+    "./valkey": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/valkey.jsx"
     },
     "./valkyrie-connect": {
       "types": "./types/hqrkovbr.d.ts",
@@ -57925,6 +59929,10 @@
     "./vattenfall": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vattenfall.jsx"
+    },
+    "./vaultwarden": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vaultwarden.jsx"
     },
     "./vaulty": {
       "types": "./types/hqrkovbr.d.ts",
@@ -58058,6 +60066,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/verbs.jsx"
     },
+    "./vercel": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vercel.jsx"
+    },
     "./verge": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/verge.jsx"
@@ -58065,6 +60077,10 @@
     "./vergiftungsunfaelle-bei-kindern": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vergiftungsunfaelle-bei-kindern.jsx"
+    },
+    "./verified-apps": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/verified-apps.jsx"
     },
     "./verifit": {
       "types": "./types/hqrkovbr.d.ts",
@@ -58086,6 +60102,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/verkehr-nrw.jsx"
     },
+    "./vern": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vern.jsx"
+    },
     "./vernet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vernet.jsx"
@@ -58097,6 +60117,10 @@
     "./versta": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/versta.jsx"
+    },
+    "./versus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/versus.jsx"
     },
     "./vertical-life": {
       "types": "./types/hqrkovbr.d.ts",
@@ -58225,6 +60249,10 @@
     "./vicare": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vicare.jsx"
+    },
+    "./victoria-launcher": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/victoria-launcher.jsx"
     },
     "./victory-plus": {
       "types": "./types/hqrkovbr.d.ts",
@@ -58766,6 +60794,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vocaloid-collection.jsx"
     },
+    "./vodafone-m-pesa": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vodafone-m-pesa.jsx"
+    },
+    "./vodafone-mytone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vodafone-mytone.jsx"
+    },
     "./vodafonepay": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vodafonepay.jsx"
@@ -58801,6 +60837,14 @@
     "./voicemod-controller": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/voicemod-controller.jsx"
+    },
+    "./void-linux": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/void-linux.jsx"
+    },
+    "./void-linux-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/void-linux-alt.jsx"
     },
     "./voidpet-garden": {
       "types": "./types/hqrkovbr.d.ts",
@@ -59010,6 +61054,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vsco.jsx"
     },
+    "./vscodium": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vscodium.jsx"
+    },
     "./vsim": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vsim.jsx"
@@ -59149,6 +61197,10 @@
     "./wakeonlan": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wakeonlan.jsx"
+    },
+    "./wakeup-course-schedule": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wakeup-course-schedule.jsx"
     },
     "./waking-up": {
       "types": "./types/hqrkovbr.d.ts",
@@ -59542,6 +61594,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/weapon-master.jsx"
     },
+    "./wear": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wear.jsx"
+    },
     "./wear-flashlight": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wear-flashlight.jsx"
@@ -59605,6 +61661,10 @@
     "./webapps": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/webapps.jsx"
+    },
+    "./webassembly": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/webassembly.jsx"
     },
     "./webde-mail": {
       "types": "./types/hqrkovbr.d.ts",
@@ -59741,6 +61801,10 @@
     "./welcia": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/welcia.jsx"
+    },
+    "./weldkit-pro": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/weldkit-pro.jsx"
     },
     "./welife": {
       "types": "./types/hqrkovbr.d.ts",
@@ -59950,6 +62014,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/whisker.jsx"
     },
+    "./white-noise": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/white-noise.jsx"
+    },
     "./white-risk": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/white-risk.jsx"
@@ -59993,6 +62061,10 @@
     "./whph": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/whph.jsx"
+    },
+    "./why": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/why.jsx"
     },
     "./wi-fi-ar": {
       "types": "./types/hqrkovbr.d.ts",
@@ -60142,6 +62214,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wikihow.jsx"
     },
+    "./wikiless": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wikiless.jsx"
+    },
     "./wikiloc": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wikiloc.jsx"
@@ -60161,6 +62237,10 @@
     "./wikwok": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wikwok.jsx"
+    },
+    "./wild-hive": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wild-hive.jsx"
     },
     "./wild-ksu": {
       "types": "./types/hqrkovbr.d.ts",
@@ -60198,6 +62278,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/windfinder.jsx"
     },
+    "./windows-10": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/windows-10.jsx"
+    },
+    "./windows-11": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/windows-11.jsx"
+    },
+    "./windscribe-vpn": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/windscribe-vpn.jsx"
+    },
     "./windscribevpn": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/windscribevpn.jsx"
@@ -60229,6 +62321,18 @@
     "./winlator": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/winlator.jsx"
+    },
+    "./winx-launcher": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/winx-launcher.jsx"
+    },
+    "./winx-launcher-foldable": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/winx-launcher-foldable.jsx"
+    },
+    "./winx-launcher-ultimate": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/winx-launcher-ultimate.jsx"
     },
     "./winzip": {
       "types": "./types/hqrkovbr.d.ts",
@@ -60297,6 +62401,10 @@
     "./wiz-v2": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wiz-v2.jsx"
+    },
+    "./wizefiles": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wizefiles.jsx"
     },
     "./wizestream": {
       "types": "./types/hqrkovbr.d.ts",
@@ -60406,6 +62514,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/woodoku.jsx"
     },
+    "./woodpecker-ci": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/woodpecker-ci.jsx"
+    },
     "./woodturning": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/woodturning.jsx"
@@ -60429,6 +62541,10 @@
     "./wooribank": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wooribank.jsx"
+    },
+    "./woot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/woot.jsx"
     },
     "./word-maker": {
       "types": "./types/hqrkovbr.d.ts",
@@ -60477,6 +62593,10 @@
     "./wordreference": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wordreference.jsx"
+    },
+    "./words-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/words-2.jsx"
     },
     "./words-of-wonders-crossword": {
       "types": "./types/hqrkovbr.d.ts",
@@ -60597,6 +62717,10 @@
     "./wow": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wow.jsx"
+    },
+    "./woz": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/woz.jsx"
     },
     "./wpgen": {
       "types": "./types/hqrkovbr.d.ts",
@@ -61258,6 +63382,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yapi-kredi.jsx"
     },
+    "./yarr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/yarr.jsx"
+    },
     "./yasnac": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yasnac.jsx"
@@ -61494,6 +63622,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yourlocalweather.jsx"
     },
+    "./yourls": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/yourls.jsx"
+    },
     "./yourwallet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yourwallet.jsx"
@@ -61517,6 +63649,14 @@
     "./youtube": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/youtube.jsx"
+    },
+    "./youtube-alt-1": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/youtube-alt-1.jsx"
+    },
+    "./youtube-alt-2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/youtube-alt-2.jsx"
     },
     "./youtube-create": {
       "types": "./types/hqrkovbr.d.ts",
@@ -61618,6 +63758,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yubo.jsx"
     },
+    "./yuh": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/y/yuh.jsx"
+    },
     "./yuito": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yuito.jsx"
@@ -61653,6 +63797,10 @@
     "./yuzu": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yuzu.jsx"
+    },
+    "./z-sync": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/z-sync.jsx"
     },
     "./zachtronics": {
       "types": "./types/hqrkovbr.d.ts",
@@ -61846,6 +63994,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zenwatchmanager.jsx"
     },
+    "./zenwell": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zenwell.jsx"
+    },
     "./zepeto": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zepeto.jsx"
@@ -61873,6 +64025,10 @@
     "./zeronet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zeronet.jsx"
+    },
+    "./zerotier": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zerotier.jsx"
     },
     "./zerotier-one": {
       "types": "./types/hqrkovbr.d.ts",
@@ -61922,9 +64078,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zhihuishu-treenity.jsx"
     },
+    "./zhipu-qingyan": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zhipu-qingyan.jsx"
+    },
     "./zhuan-zhuan": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zhuan-zhuan.jsx"
+    },
+    "./zig": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zig.jsx"
     },
     "./ziggo-go": {
       "types": "./types/hqrkovbr.d.ts",
@@ -62082,6 +64246,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zohomail.jsx"
     },
+    "./zola": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zola.jsx"
+    },
     "./zomato": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zomato.jsx"
@@ -62145,6 +64313,10 @@
     "./zoopla": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zoopla.jsx"
+    },
+    "./zoraxy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zoraxy.jsx"
     },
     "./zorin": {
       "types": "./types/hqrkovbr.d.ts",
@@ -62397,6 +64569,10 @@
     "./appfinder": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/appfinder.jsx"
+    },
+    "./arch": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arch.jsx"
     },
     "./asnbankieren": {
       "types": "./types/hqrkovbr.d.ts",
@@ -63194,6 +65370,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nextcloudcookbook.jsx"
     },
+    "./nextcloudnotes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nextcloudnotes.jsx"
+    },
     "./nfctasks": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nfctasks.jsx"
@@ -63201,10 +65381,6 @@
     "./normal-app": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/normal-app.jsx"
-    },
-    "./nothing-recorder": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/n/nothing-recorder.jsx"
     },
     "./novaposhtaa": {
       "types": "./types/hqrkovbr.d.ts",
@@ -63294,6 +65470,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/puzzle-red-1.jsx"
     },
+    "./qbittorrent-remote": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/q/qbittorrent-remote.jsx"
+    },
     "./quilpad": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/quilpad.jsx"
@@ -63301,10 +65481,6 @@
     "./reactiontraining": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/reactiontraining.jsx"
-    },
-    "./record-club": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/r/record-club.jsx"
     },
     "./redditsync": {
       "types": "./types/hqrkovbr.d.ts",
@@ -63370,6 +65546,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/soulknight.jsx"
     },
+    "./standardnotes-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/standardnotes-alt.jsx"
+    },
     "./svtplay": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/svtplay.jsx"
@@ -63389,6 +65569,10 @@
     "./thuisbezorgd": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/thuisbezorgd.jsx"
+    },
+    "./tinytinyrss": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tinytinyrss.jsx"
     },
     "./todolist": {
       "types": "./types/hqrkovbr.d.ts",

@@ -1,0 +1,6 @@
+.ite92vbax {
+  stroke: var(--svg-color--14182b, #14182b);
+  stroke-opacity: 0.12;
+  stroke-width: var(--svg-stroke-width--1-57px, 1.57px);
+  d: path("M7.06 14.92a3.31 3.31 0 1 1 6.63 0a3.31 3.31 0 1 1-6.63 0Z");
+}

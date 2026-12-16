@@ -1,0 +1,9 @@
+.xh-fi4npa {
+  fill: var(--svg-color--118237, #118237);
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  stroke: var(--svg-color--118237, #118237);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M8.39 8.33h7.22a1.33 1.33 0 0 1 1.33 1.33v3.61a1.33 1.33 0 0 1-1.33 1.33H8.39a1.33 1.33 0 0 1-1.33-1.33V9.66a1.33 1.33 0 0 1 1.33-1.33ZM6.3 15.36h11.4a1.52 1.52 0 0 1 1.52 1.52a1.52 1.52 0 0 1-1.52 1.52H6.3a1.52 1.52 0 0 1-1.52-1.52a1.52 1.52 0 0 1 1.52-1.52Z");
+}

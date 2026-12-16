@@ -1,0 +1,7 @@
+.kym3erbmw {
+  stroke: var(--svg-color--5e1fb0, #5e1fb0);
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M9.53 5.74a1.63 1.63 0 1 1 3.27 0a1.63 1.63 0 1 1-3.27 0Zm0 .34a1.63 1.63 0 1 1 3.27 0a1.63 1.63 0 1 1-3.27 0Z");
+}

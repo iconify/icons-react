@@ -1,0 +1,8 @@
+.icrg32bic {
+  stroke: var(--svg-color--2c29b4, #2c29b4);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--2-96px, 2.96px);
+  d: path("m15.8 6.86l-.64 4.64m.64-4.3l-.64 4.64");
+}

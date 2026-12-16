@@ -1,0 +1,8 @@
+.kc9eikbsc {
+  stroke: var(--svg-color--118237, #118237);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--1-79px, 1.79px);
+  d: path("M4.98 9.98q.47 1.64 2.11 1.64h9.82q1.64 0 2.11-1.64");
+}

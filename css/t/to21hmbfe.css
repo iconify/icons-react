@@ -1,0 +1,7 @@
+.to21hmbfe {
+  stroke: var(--svg-color--ff8d24, #ff8d24);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("m12.85 6.85l1.59-.43l.74 1.47");
+}

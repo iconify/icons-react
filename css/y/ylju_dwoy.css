@@ -1,0 +1,8 @@
+.ylju_dwoy {
+  stroke: var(--svg-color--118237, #118237);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M10.54 7.15q.9 1.05 1.26 2.36m2.17-2.83q.13 1.24-.34 2.36m3.29-.75q-.51.96-1.43 1.48m2.81 1.47q-.8.45-1.69.3m1.09 2.79q-.76-.03-1.23-.6m-.85 2.59q-.52-.3-.52-.88");
+}

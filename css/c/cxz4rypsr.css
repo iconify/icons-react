@@ -1,0 +1,7 @@
+.cxz4rypsr {
+  stroke: var(--svg-color--ffd166, #ffd166);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-99px, 0.99px);
+  d: path("M10.29 7.91V6.77a.95.95 0 0 1 .95-.95h1.52a.95.95 0 0 1 .95.95v1.14");
+}

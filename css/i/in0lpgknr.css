@@ -1,0 +1,5 @@
+.in0lpgknr {
+  fill: var(--svg-color--0a5a2e, #0a5a2e);
+  fill-opacity: var(--svg-fill-opacity--0-75, 0.75);
+  d: path("M7.29 11.61h2.27v.58H7.29Zm0 3.09h2.27v.58H7.29Zm3.51-6.18h2.4v.59h-2.4Zm0 3.25h2.4v.59h-2.4Zm0 3.09h2.4v.58h-2.4Zm3.64-1.79h2.27v.58h-2.27Zm0 2.6h2.27v.58h-2.27Z");
+}

@@ -1,0 +1,8 @@
+.v-ek-4bad {
+  stroke: var(--svg-color--22262f, #22262f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M7.72 12.7v.84c0 3.45 4.2 3.45 4.2-1.26c0-4.7 4.2-4.7 4.2-1.26v.84");
+}

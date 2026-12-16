@@ -1,0 +1,9 @@
+.mp1jg1b1r {
+  fill: var(--svg-color--cc4a08, #cc4a08);
+  fill-opacity: var(--svg-fill-opacity--0-1, 0.1);
+  stroke: var(--svg-color--cc4a08, #cc4a08);
+  stroke-linejoin: round;
+  stroke-opacity: 0.1;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("m9.56 6.21l3.09 1.56v3.42l-3.09 1.56l-3.09-1.56V7.77Z");
+}

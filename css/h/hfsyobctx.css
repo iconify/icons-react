@@ -1,0 +1,7 @@
+.hfsyobctx {
+  stroke: var(--svg-color--c9500a, #c9500a);
+  stroke-linecap: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--1-02px, 1.02px);
+  d: path("m7.13 5.98l6.17 4.39m3.58-4.39l-6.18 4.39");
+}

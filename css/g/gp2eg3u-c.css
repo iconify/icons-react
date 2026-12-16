@@ -1,0 +1,8 @@
+.gp2eg3u-c {
+  stroke: var(--svg-color--08716f, #08716f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--1-27px, 1.27px);
+  d: path("M9.72 14.07c-1.63 2.06-3.27 3.89-5.65 5.32");
+}

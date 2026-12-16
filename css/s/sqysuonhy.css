@@ -1,0 +1,8 @@
+.sqysuonhy {
+  fill: var(--svg-color--ae1a1d, #ae1a1d);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  stroke: var(--svg-color--ae1a1d, #ae1a1d);
+  stroke-opacity: 0.12;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M11.52 5.24c2.48-.12 4.4 1.08 5.68 2.92c1.6 2.16 2.08 4.88.8 7.2c-1.2 2.32-3.36 3.76-6.08 3.88c-2.88.12-5.44-1.08-6.48-3.48s-.56-4.8.72-6.92c1.2-2.04 3.04-3.48 5.36-3.6Z");
+}

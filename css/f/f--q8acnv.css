@@ -1,0 +1,7 @@
+.f--q8acnv {
+  stroke: var(--svg-color--ffd60a, #ffd60a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M12 16.99v1.1m-2.99-1.82l-.85.91m6.83-.91l.84.91");
+}

@@ -1,0 +1,9 @@
+.jx23dobcs {
+  fill: var(--svg-color--08716f, #08716f);
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  stroke: var(--svg-color--08716f, #08716f);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M6.3 12.7V9a1.43 1.43 0 0 1 2.85 0v3.7Zm2.85 0V8.05a1.43 1.43 0 0 1 2.85 0v4.65Zm2.85 0V8.43a1.43 1.43 0 0 1 2.85 0v4.27Zm2.85 0V9.57a1.43 1.43 0 0 1 2.85 0v3.13Zm-6.08-2.28h6.46a2.47 2.47 0 0 1 2.47 2.47v2.66a2.47 2.47 0 0 1-2.47 2.47H8.77a2.47 2.47 0 0 1-2.47-2.47v-2.66a2.47 2.47 0 0 1 2.47-2.47Z");
+}

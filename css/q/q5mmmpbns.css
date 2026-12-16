@@ -1,0 +1,7 @@
+.q5mmmpbns {
+  fill: var(--svg-color--9be7ff, #9be7ff);
+  stroke: var(--svg-color--9be7ff, #9be7ff);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-25px, 0.25px);
+  d: path("m10.4 6.02l.76-1.01h1.68l.76 1.01l-1.6 2.1Z");
+}

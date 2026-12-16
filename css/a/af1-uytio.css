@@ -1,0 +1,9 @@
+.af1-uytio {
+  fill: var(--svg-color--12131c, #12131c);
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  stroke: var(--svg-color--12131c, #12131c);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m12 4.37l4 8.99l-4 6.92l-4-6.92Z");
+}

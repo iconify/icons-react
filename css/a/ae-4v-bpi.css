@@ -1,0 +1,8 @@
+.ae-4v-bpi {
+  stroke: var(--svg-color--ae1a1d, #ae1a1d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("m13.74 5.94l-2.84 8.28m5.76-6.6l-5.76 6.6");
+}

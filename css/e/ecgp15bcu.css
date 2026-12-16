@@ -1,0 +1,5 @@
+.ecgp15bcu {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
+  d: path("M16.88 5.46q.26 1.16 1.41 1.41q-1.15.25-1.41 1.4q-.25-1.15-1.4-1.4q1.15-.25 1.4-1.41");
+}

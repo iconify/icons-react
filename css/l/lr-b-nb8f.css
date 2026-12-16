@@ -1,0 +1,8 @@
+.lr-b-nb8f {
+  stroke: var(--svg-color--14182b, #14182b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-28px, 0.28px);
+  d: path("M16.96 9.02v5.76");
+}

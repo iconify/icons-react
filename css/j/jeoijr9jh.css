@@ -1,0 +1,8 @@
+.jeoijr9jh {
+  stroke: var(--svg-color--08716f, #08716f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M12 12c.16 2.6.97 4.87 2.6 6.01");
+}

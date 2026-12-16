@@ -1,0 +1,7 @@
+.wn-0wackg {
+  fill: var(--svg-color--ffebd6, #ffebd6);
+  stroke: var(--svg-color--ffebd6, #ffebd6);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("m9.56 6.21l3.09 1.56v3.42l-3.09 1.56l-3.09-1.56V7.77Z");
+}

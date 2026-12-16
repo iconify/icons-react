@@ -1,0 +1,7 @@
+.ck1bb5k2j {
+  stroke: var(--svg-color--ffe1de, #ffe1de);
+  stroke-linecap: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M12.32 9.46c1.14.33 2.12.98 3.42.65m-4.23 4.23c1.14-.81 2.44-.16 3.58-.98");
+}

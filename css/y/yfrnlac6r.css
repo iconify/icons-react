@@ -1,0 +1,9 @@
+.yfrnlac6r {
+  fill: var(--svg-color--2c29b4, #2c29b4);
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  stroke: var(--svg-color--2c29b4, #2c29b4);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M7.4 11.12h8.96v4c0 2.44-1.76 4.08-4.16 4.08h-.64c-2.4 0-4.16-1.64-4.16-4.08Z");
+}

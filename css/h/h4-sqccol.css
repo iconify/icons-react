@@ -1,0 +1,10 @@
+.h4-sqccol {
+  fill: var(--svg-color--cc4a08, #cc4a08);
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--cc4a08, #cc4a08);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m13.7 6.3l-1.8.4l-1 .4l-1 .6l-.9.7l-.8.7l-1.1 1.5l-.5 1.1l-.4 1l-.2 1.9v1.2l.2 1l.2.8l.3.3l1.3.3l1.7.1l1.3-.1l1.6-.5l1.5-.8l1.1-.7l.8-.9l.9-1.3l.7-1.6l.4-1.7V8.9l-.4-1.8l-.3-.3l-.8-.3l-1.6-.2zm-1.6.9l.3-.1l.3.2l4.3 4.3l.2.4l-.1.3l-.4.2l-.3-.2L12 8l-.1-.5zm-5 5h.3l.2.1l4.4 4.4l.1.4l-.1.3l-.3.1l-.4-.1L7 13l-.2-.4l.1-.2z");
+}

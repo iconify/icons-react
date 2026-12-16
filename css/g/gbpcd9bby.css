@@ -1,0 +1,6 @@
+.gbpcd9bby {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M7.72 12.36v.84c0 3.45 4.2 3.45 4.2-1.26c0-4.7 4.2-4.7 4.2-1.26v.84");
+}

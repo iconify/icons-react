@@ -1,0 +1,7 @@
+.kltc4-bpe {
+  stroke: var(--svg-color--ffd60a, #ffd60a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-59px, 0.59px);
+  d: path("m10.77 11.08l.33-1.27m3.97.56l.27-.93m-7.6 2.68l.35-.81m4.24-.7l-.05-.85");
+}

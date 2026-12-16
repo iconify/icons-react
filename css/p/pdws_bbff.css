@@ -1,0 +1,7 @@
+.pdws_bbff {
+  stroke: var(--svg-color--5a2e22, #5a2e22);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-92px, 0.92px);
+  d: path("M11.2 13.66c.32-1.6 0-3.04-.96-4.48m3.84 2.48c1.6.4 2.96 1.36 3.84 2.72");
+}

@@ -1,0 +1,8 @@
+.a0hvc2lpt {
+  stroke: var(--svg-color--08716f, #08716f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--1-69px, 1.69px);
+  d: path("M12 6.92v2.93");
+}

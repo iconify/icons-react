@@ -1,0 +1,8 @@
+.p_t-csbtg {
+  stroke: var(--svg-color--22262f, #22262f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--2-22px, 2.22px);
+  d: path("m5.54 5.86l12.92 12.92");
+}

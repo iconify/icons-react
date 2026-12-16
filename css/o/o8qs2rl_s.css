@@ -1,0 +1,7 @@
+.o8qs2rl_s {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M7.97 10.11v7.15m3.51-10.23v10.23m3.64-5.85v5.85");
+}

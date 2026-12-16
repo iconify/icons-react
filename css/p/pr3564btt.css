@@ -1,0 +1,8 @@
+.pr3564btt {
+  stroke: var(--svg-color--c9500a, #c9500a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("m6.96 12.22l2.5 4.55L12 12.22l2.54 4.55l2.5-4.55M6.96 16.77l2.5-4.55L12 16.77l2.54-4.55l2.5 4.55");
+}

@@ -1,0 +1,7 @@
+.mygk11ntk {
+  stroke: var(--svg-color--1db7a5, #1db7a5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-25px, 3.25px);
+  d: path("m10.86 10.44l.33 2.27");
+}

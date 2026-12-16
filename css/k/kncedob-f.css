@@ -1,0 +1,8 @@
+.kncedob-f {
+  stroke: var(--svg-color--14182b, #14182b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-89px, 0.89px);
+  d: path("m16.33 13.86l2.77 1.11m-.74-.18v1.85");
+}

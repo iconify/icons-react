@@ -1,0 +1,9 @@
+.nust2gb3q {
+  fill: var(--svg-color--118237, #118237);
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  stroke: var(--svg-color--118237, #118237);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m6.54 17.85l3.12-7.22q.32-.65.97-.39l.66.39q.71.39 1.42 0l.66-.39q.65-.26.97.39l3.12 7.22Z");
+}

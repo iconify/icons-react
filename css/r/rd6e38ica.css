@@ -1,0 +1,7 @@
+.rd6e38ica {
+  stroke: var(--svg-color--08716f, #08716f);
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M15.44 10.01a2.14 2.14 0 1 1 4.29 0a2.14 2.14 0 1 1-4.29 0Zm0 .34a2.14 2.14 0 1 1 4.29 0a2.14 2.14 0 1 1-4.29 0Z");
+}

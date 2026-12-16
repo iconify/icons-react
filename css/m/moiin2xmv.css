@@ -1,0 +1,9 @@
+.moiin2xmv {
+  fill: var(--svg-color--08716f, #08716f);
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  stroke: var(--svg-color--08716f, #08716f);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M8.58 9.66h6.84a1.9 1.9 0 0 1 1.9 1.9v5.32a1.9 1.9 0 0 1-1.9 1.9H8.58a1.9 1.9 0 0 1-1.9-1.9v-5.32a1.9 1.9 0 0 1 1.9-1.9Z");
+}

@@ -1,0 +1,8 @@
+.p-4cptb-g {
+  stroke: var(--svg-color--ae1a1d, #ae1a1d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-91px, 0.91px);
+  d: path("m10.31 7.17l3.38-.84M9.66 8.08l-1.82.46");
+}

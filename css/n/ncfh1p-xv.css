@@ -1,0 +1,7 @@
+.ncfh1p-xv {
+  fill: var(--svg-color--e3262e, #e3262e);
+  stroke: var(--svg-color--965b00, #965b00);
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-25px, 0.25px);
+  d: path("M11.06 8.81a.94.94 0 1 1 1.88 0a.94.94 0 1 1-1.88 0Z");
+}

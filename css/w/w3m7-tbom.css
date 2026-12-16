@@ -1,0 +1,9 @@
+.w3m7-tbom {
+  fill: var(--svg-color--0a5a2e, #0a5a2e);
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  stroke: var(--svg-color--0a5a2e, #0a5a2e);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M7.48 18.5V9.96q0-.57.95-.57q.94 0 .94.57v8.54Zm3.51 0V6.91q0-.6 1.01-.6t1.01.6V18.5Zm3.64 0v-7.24q0-.56.94-.56q.95 0 .95.56v7.24Zm-1.82-9.27q2.89.04 4.39-2.44q-2.89-.03-4.39 2.44Zm-5.2 3.09q.33-2.49-1.62-4.06q-.33 2.49 1.62 4.06Zm8.78 1.46q1.78-.92 1.79-2.92q-1.79.92-1.79 2.92Z");
+}

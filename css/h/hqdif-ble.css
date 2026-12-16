@@ -1,0 +1,8 @@
+.hqdif-ble {
+  stroke: var(--svg-color--2c29b4, #2c29b4);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--2-86px, 2.86px);
+  d: path("m15.8 7.28l-.64 4.64");
+}

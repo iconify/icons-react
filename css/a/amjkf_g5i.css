@@ -1,0 +1,9 @@
+.amjkf_g5i {
+  fill: var(--svg-color--cc4a08, #cc4a08);
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  stroke: var(--svg-color--cc4a08, #cc4a08);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M6.12 13.69c-.53-1.23.2-2.18 1.17-1.98c-.1-1.11 1.02-1.75 1.87-1.2c.17-1.1 1.38-1.62 2.14-.86c.39-1 1.71-1.02 2.31-.09c.49-.83 1.78-.7 2.08.36c.8-.57 1.85.01 1.87 1.33Zm.17-.44q5.27-2.05 10.94-2.33a5.59 5.46-12 0 1-10.94 2.33Z");
+}

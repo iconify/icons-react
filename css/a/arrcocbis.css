@@ -1,0 +1,6 @@
+.arrcocbis {
+  stroke: var(--svg-color--e3262e, #e3262e);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-65px, 0.65px);
+  d: path("M12 13.91v2.38");
+}

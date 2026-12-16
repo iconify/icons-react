@@ -1,0 +1,8 @@
+.horymyb0e {
+  stroke: var(--svg-color--14182b, #14182b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M16.16 9.58v5.6m1.6-6.48v5.6");
+}

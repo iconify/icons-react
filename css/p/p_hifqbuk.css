@@ -1,0 +1,7 @@
+.p_hifqbuk {
+  stroke: var(--svg-color--b3175a, #b3175a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-65px, 0.65px);
+  d: path("m8.88 8.02l1.3 7.83l1.29-8.13L12.76 16l1.29-8.05l1.29 7.6");
+}

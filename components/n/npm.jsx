@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/p/ptj-h9xbd.css';
+import '../../css/j/jek4hmbhs.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ptj-h9xbd"/>`,
+		"content": `<path class="jek4hmbhs"/>`,
 		"fallback": "meteor-icons:npm",
 	});
 }

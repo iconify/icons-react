@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/o/o-7rrlbce.css';
+import '../../css/b/bi3_pkbgn.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="o-7rrlbce"/>`,
+		"content": `<path class="bi3_pkbgn"/>`,
 		"fallback": "meteor-icons:backward",
 	});
 }

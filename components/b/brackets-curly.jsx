@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/i/i4hqp1bjq.css';
+import '../../css/m/mj9plably.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="i4hqp1bjq"/>`,
+		"content": `<path class="mj9plably"/>`,
 		"fallback": "meteor-icons:brackets-curly",
 	});
 }

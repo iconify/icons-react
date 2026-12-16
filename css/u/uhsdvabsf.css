@@ -1,0 +1,8 @@
+.uhsdvabsf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m14 5.8l4.5 2.5m0 5L14 10.8m9-5l-4.5-2.5L14 5.8v5l-8.5 4.7m0 0V6L10 3.5L5.5 1L1 3.5V18l9 5l8.5-4.72V8.3L23 5.8v5L10 18zm0-9.5L1 3.5m9 0V13m0 5v5");
+}

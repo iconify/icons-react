@@ -1,0 +1,8 @@
+.yfi4j_bxl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 8v8m3 7l-9.5-5.5v-11L12 1l9.5 5.5v11zm3-7V8m0 4H9");
+}

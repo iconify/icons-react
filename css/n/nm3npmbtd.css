@@ -1,0 +1,8 @@
+.nm3npmbtd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 2v2a3 3 0 0 0 3 3h2v2a3 3 0 0 0 3 3h2V2zM7 7v2a3 3 0 0 0 3 3h2v2a3 3 0 0 0 3 3h2V7zm5 5H2v2a3 3 0 0 0 3 3h2v2a3 3 0 0 0 3 3h2z");
+}

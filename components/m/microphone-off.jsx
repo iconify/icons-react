@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/dsqkc3b9f.css';
+import '../../css/y/yt70gaczl.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="dsqkc3b9f"/>`,
+		"content": `<path class="yt70gaczl"/>`,
 		"fallback": "meteor-icons:microphone-off",
 	});
 }

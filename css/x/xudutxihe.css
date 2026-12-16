@@ -1,0 +1,8 @@
+.xudutxihe {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 7H4.5a1 1 0 0 0 0 5m5-5A2.5 2.5 0 1 1 12 4.5v15a1 1 0 0 1-5 0V12m5 5h7.5a1 1 0 0 0 0-5h-15A2.5 2.5 0 1 0 7 14.5m5 5a2.5 2.5 0 1 0 2.5-2.5m5-5A2.5 2.5 0 1 0 17 9.5m-5-5a1 1 0 0 1 5 0V12");
+}

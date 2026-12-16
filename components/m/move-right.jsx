@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/c/c86_q-b0l.css';
+import '../../css/s/sz4xtnbel.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="c86_q-b0l"/>`,
+		"content": `<path class="sz4xtnbel"/>`,
 		"fallback": "meteor-icons:move-right",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/r/rf377qkme.css';
+import '../../css/m/m3twuibmz.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="rf377qkme"/>`,
+		"content": `<path class="m3twuibmz"/>`,
 		"fallback": "meteor-icons:badge-percent",
 	});
 }

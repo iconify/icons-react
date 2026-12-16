@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/o/odebrrbbo.css';
+import '../../css/o/oufo_-9-u.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="odebrrbbo"/>`,
+		"content": `<path class="oufo_-9-u"/>`,
 		"fallback": "meteor-icons:gmail",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/dty-tgb8k.css';
+import '../../css/o/osghigqwn.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="dty-tgb8k"/>`,
+		"content": `<path class="osghigqwn"/>`,
 		"fallback": "meteor-icons:file-code",
 	});
 }

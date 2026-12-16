@@ -1,0 +1,8 @@
+.gr70k1bwd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18 4c4 2 3.2 8.4-2 7.5S10 0 18 4m3 8q2 0 2 3t-2 3q-9 6-18 0m0 0q-2 0-2-3t2-3m0 6v-6q0-1 1-2m6 5v2m4-2v2m6-7q1 1 1 2v6M6 4c8-4 7.2 6.6 2 7.5S2 6 6 4");
+}

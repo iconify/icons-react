@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/n/nhqy-ubny.css';
+import '../../css/o/opeu9ilcz.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="nhqy-ubny"/>`,
+		"content": `<path class="opeu9ilcz"/>`,
 		"fallback": "meteor-icons:shield-exclamation",
 	});
 }

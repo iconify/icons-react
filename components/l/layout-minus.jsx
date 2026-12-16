@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/q/qc3rm6i6m.css';
+import '../../css/c/cpzu-xbyv.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="qc3rm6i6m"/>`,
+		"content": `<path class="cpzu-xbyv"/>`,
 		"fallback": "meteor-icons:layout-minus",
 	});
 }

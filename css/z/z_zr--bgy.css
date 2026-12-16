@@ -1,8 +1,0 @@
-.z_zr--bgy {
-  fill: none;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("m2 3l4 4l16-1M6 7v15M18 2L2 3v15l4 4l16-1V6Zm-7 15.7v-7l6 6.6v-7");
-}

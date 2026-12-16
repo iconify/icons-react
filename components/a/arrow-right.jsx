@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/g/ggn_p2b7u.css';
+import '../../css/p/pbegxu37v.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ggn_p2b7u"/>`,
+		"content": `<path class="pbegxu37v"/>`,
 		"fallback": "meteor-icons:arrow-right",
 	});
 }

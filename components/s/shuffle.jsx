@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/e-ftrm2ut.css';
+import '../../css/o/oy5f4bcso.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="e-ftrm2ut"/>`,
+		"content": `<path class="oy5f4bcso"/>`,
 		"fallback": "meteor-icons:shuffle",
 	});
 }

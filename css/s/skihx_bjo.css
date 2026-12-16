@@ -1,0 +1,8 @@
+.skihx_bjo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 3v15m6 3V6m0 0L9 3L3 6v15l6-3l6 3l6-3V3z");
+}

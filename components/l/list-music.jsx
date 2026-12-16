@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/s/s_vv--byy.css';
+import '../../css/o/o6md3og9o.css';
 import '../../css/o/oruz1_utz.css';
 
 const viewBox = {"width":24,"height":24};
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="s_vv--byy"/><circle class="oruz1_utz"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="o6md3og9o"/><circle class="oruz1_utz"/></g>`,
 		"fallback": "meteor-icons:list-music",
 	});
 }

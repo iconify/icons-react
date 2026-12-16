@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/j/j75yg9dkz.css';
+import '../../css/l/l-_vdgqcm.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="j75yg9dkz"/>`,
+		"content": `<path class="l-_vdgqcm"/>`,
 		"fallback": "meteor-icons:hard-drive",
 	});
 }

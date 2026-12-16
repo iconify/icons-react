@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/t/tysy9demy.css';
+import '../../css/u/uhsdvabsf.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="tysy9demy"/>`,
+		"content": `<path class="uhsdvabsf"/>`,
 		"fallback": "meteor-icons:laravel",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/xits50bku.css';
+import '../../css/l/lze7sq5sq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="xits50bku"/>`,
+		"content": `<path class="lze7sq5sq"/>`,
 		"fallback": "meteor-icons:cloud-rain",
 	});
 }

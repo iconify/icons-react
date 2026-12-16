@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/a/aui-y0e3t.css';
+import '../../css/g/gt833nblu.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="aui-y0e3t"/>`,
+		"content": `<path class="gt833nblu"/>`,
 		"fallback": "meteor-icons:triangle-exclamation",
 	});
 }

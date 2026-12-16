@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/y/y4etpy67f.css';
+import '../../css/s/s4wfklk2e.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="y4etpy67f"/>`,
+		"content": `<path class="s4wfklk2e"/>`,
 		"fallback": "meteor-icons:soundcloud",
 	});
 }

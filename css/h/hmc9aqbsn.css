@@ -1,0 +1,8 @@
+.hmc9aqbsn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M1 20q1-3 4-3m0 0a5 5 90 0 1 5-5h4a5 5 90 0 1 5 5l-4 4H9zm0 6q0-3 3-3M1 8h3a4 4 90 0 0 4-4H5V1a4 4 90 0 0-4 4v5q0 2 2 2.8L6 14m4-5h.01m4 0H14m9-1h-3a4 4 90 0 1-4-4h3V1a4 4 90 0 1 4 4v5q0 2-2 2.8L18 14m1 9q0-3-3-3m3-3q3 0 4 3");
+}

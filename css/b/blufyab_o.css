@@ -1,0 +1,8 @@
+.blufyab_o {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 3a4 4 0 0 1 4 4a4 4 0 0 1 4-4h6v15H2V3zm4 4v14");
+}

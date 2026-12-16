@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/l/l6935kbuc.css';
+import '../../css/y/yfi4j_bxl.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="l6935kbuc"/>`,
+		"content": `<path class="yfi4j_bxl"/>`,
 		"fallback": "meteor-icons:gohugo",
 	});
 }

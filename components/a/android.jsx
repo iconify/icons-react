@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/n/nkw32-94x.css';
+import '../../css/g/g7h54uu_u.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="nkw32-94x"/>`,
+		"content": `<path class="g7h54uu_u"/>`,
 		"fallback": "meteor-icons:android",
 	});
 }

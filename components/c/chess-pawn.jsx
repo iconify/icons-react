@@ -2,7 +2,7 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/d/dtl23o_xq.css';
-import '../../css/w/w9rqjacqy.css';
+import '../../css/j/jxmk7yzig.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><circle class="dtl23o_xq"/><path class="w9rqjacqy"/></g>`,
+		"content": `<g class="nrj6p8qat"><circle class="dtl23o_xq"/><path class="jxmk7yzig"/></g>`,
 		"fallback": "meteor-icons:chess-pawn",
 	});
 }

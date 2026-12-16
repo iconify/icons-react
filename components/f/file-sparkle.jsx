@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/z/ze76wrcrp.css';
+import '../../css/y/y3vg1-b5h.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ze76wrcrp"/>`,
+		"content": `<path class="y3vg1-b5h"/>`,
 		"fallback": "meteor-icons:file-sparkle",
 	});
 }

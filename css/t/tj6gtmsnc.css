@@ -1,0 +1,8 @@
+.tj6gtmsnc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 5v7q0 6 8 10q8-4 8-10V5l-8-3zm5 7h6");
+}

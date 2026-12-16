@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/k/ks64ptb7n.css';
+import '../../css/n/n0bklbcan.css';
 import '../../css/b/bf9hqaclw.css';
 import '../../css/e/ec_xsy4gs.css';
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="ks64ptb7n"/><circle class="bf9hqaclw"/><circle class="ec_xsy4gs"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="n0bklbcan"/><circle class="bf9hqaclw"/><circle class="ec_xsy4gs"/></g>`,
 		"fallback": "meteor-icons:truck",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/t/t5bk54xuz.css';
+import '../../css/l/lua48flmn.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="t5bk54xuz"/>`,
+		"content": `<path class="lua48flmn"/>`,
 		"fallback": "meteor-icons:list-checks",
 	});
 }

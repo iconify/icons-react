@@ -1,0 +1,8 @@
+.i7boolbam {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m8.5 3l7 12m7 0h-14m-7 0l7-12h7l7 12l-3.5 6H5zM12 9L5 21");
+}

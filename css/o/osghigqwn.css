@@ -1,0 +1,8 @@
+.osghigqwn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 2v6h6M9 16l3 3l-3 3m6 0h3a2 2 0 0 0 2-2V8l-6-6H6a2 2 0 0 0-2 2v8m1 4l-3 3l3 3");
+}

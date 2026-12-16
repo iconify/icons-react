@@ -1,0 +1,8 @@
+.yt70gaczl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 23h8m7 0L1 1m4 9v2a7 7 0 0 0 11.95 4.95M9 9v3a3 3 0 0 0 5.12 2.12M9.13 3.13A3 3 0 0 1 15 4v5m4 1v3m-7 6v4");
+}

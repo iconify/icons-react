@@ -2,7 +2,7 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/s/shu3xdl9q.css';
-import '../../css/l/llcnwraqn.css';
+import '../../css/o/or2dlx1ib.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><circle class="shu3xdl9q"/><path class="llcnwraqn"/></g>`,
+		"content": `<g class="nrj6p8qat"><circle class="shu3xdl9q"/><path class="or2dlx1ib"/></g>`,
 		"fallback": "meteor-icons:alarm-exclamation",
 	});
 }

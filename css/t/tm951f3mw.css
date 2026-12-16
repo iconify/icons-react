@@ -1,0 +1,8 @@
+.tm951f3mw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 12a3 3 0 0 0-3 3v2m0 0A4 4 0 0 0 1 7v2a3 3 0 0 0 3 3h2m0 0a8.96 8.96 0 0 0 17 0a8.96 8.96 0 0 0-17 0m7 6l-4 4h4a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3H9l4 4m6 6h.01");
+}

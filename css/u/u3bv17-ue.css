@@ -1,0 +1,8 @@
+.u3bv17-ue {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m2 18l6.47-6.47A7 7 0 0 1 18.2 2.8L14 7v3h3l4.2-4.2a7 7 0 0 1-8.73 9.73L6 22z");
+}

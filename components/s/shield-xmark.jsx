@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/x0gx8_bno.css';
+import '../../css/l/llgvzry_x.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="x0gx8_bno"/>`,
+		"content": `<path class="llgvzry_x"/>`,
 		"fallback": "meteor-icons:shield-xmark",
 	});
 }

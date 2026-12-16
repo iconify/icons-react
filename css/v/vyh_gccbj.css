@@ -1,8 +1,0 @@
-.vyh_gccbj {
-  fill: none;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M18 11q4 0 4-4V2H2v5q0 4 4 4m12-9v9a1 1 0 0 1-12 0V2m6 15v5m5 0H7");
-}

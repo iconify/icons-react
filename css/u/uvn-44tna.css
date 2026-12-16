@@ -1,0 +1,8 @@
+.uvn-44tna {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 21a2 2 0 0 1-2-2v-9a2 2 0 0 1 .7-1.52l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2zm4 0v-8h6v8");
+}

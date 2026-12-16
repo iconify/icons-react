@@ -1,0 +1,8 @@
+.oeyidssah {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 15v1m0 4a2 2 0 0 0 2 2m4 0h1m4 0a2 2 0 0 0 2-2m0-5v1M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1m4-4a2 2 0 0 1 2-2m4 0h1m4 0a2 2 0 0 1 2 2");
+}

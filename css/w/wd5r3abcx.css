@@ -1,0 +1,8 @@
+.wd5r3abcx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 11q8 6 16 1m2 4q2-3 2-7q-2-1-5-1");
+}

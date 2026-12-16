@@ -2,7 +2,7 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/j/jhxi-trnl.css';
-import '../../css/e/e1hbs9wui.css';
+import '../../css/p/p6o6e3bta.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><rect class="jhxi-trnl"/><path class="e1hbs9wui"/></g>`,
+		"content": `<g class="nrj6p8qat"><rect class="jhxi-trnl"/><path class="p6o6e3bta"/></g>`,
 		"fallback": "meteor-icons:table-cells",
 	});
 }

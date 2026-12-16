@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/mmcn32kxk.css';
+import '../../css/i/i7boolbam.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="mmcn32kxk"/>`,
+		"content": `<path class="i7boolbam"/>`,
 		"fallback": "meteor-icons:google-drive",
 	});
 }

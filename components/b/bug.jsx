@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/o/owa-ps1ok.css';
+import '../../css/d/d4dg06b6y.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="owa-ps1ok"/>`,
+		"content": `<path class="d4dg06b6y"/>`,
 		"fallback": "meteor-icons:bug",
 	});
 }

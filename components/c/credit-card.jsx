@@ -2,7 +2,7 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/o/oj_k5ubru.css';
-import '../../css/s/sgg_i_qmu.css';
+import '../../css/p/p5kgl0lwe.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><rect class="oj_k5ubru"/><path class="sgg_i_qmu"/></g>`,
+		"content": `<g class="nrj6p8qat"><rect class="oj_k5ubru"/><path class="p5kgl0lwe"/></g>`,
 		"fallback": "meteor-icons:credit-card",
 	});
 }

@@ -1,0 +1,8 @@
+.vsblbvdwu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.4 4.6L7 10a1 1 0 0 0 5 5l5.4-5.4M2 10l7.9-7.9a1 1 0 0 1 5 5m-5.4 5.4l5.4-5.4a1 1 0 0 1 5 5L13 19q-1 1 0 2l2 2");
+}

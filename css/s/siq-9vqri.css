@@ -1,0 +1,8 @@
+.siq-9vqri {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 2v6m6-6v3m6 9H3v4h7v2a1 1 0 0 0 4 0v-2h7zm-1 0V2H4v12");
+}

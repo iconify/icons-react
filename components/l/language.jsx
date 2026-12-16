@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/l/lr-mobb_t.css';
+import '../../css/f/f__n_fh8c.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="lr-mobb_t"/>`,
+		"content": `<path class="f__n_fh8c"/>`,
 		"fallback": "meteor-icons:language",
 	});
 }

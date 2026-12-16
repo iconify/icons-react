@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/a/anyfb0g-p.css';
+import '../../css/t/ty87qbcab.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="anyfb0g-p"/>`,
+		"content": `<path class="ty87qbcab"/>`,
 		"fallback": "meteor-icons:turn-right-up",
 	});
 }

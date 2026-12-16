@@ -1,0 +1,8 @@
+.vlmv-wi7k {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 21q3-4 3-8m6.4-6.8A8 8 0 0 0 4 11q0 2-1 4m3 3q2-3 2-6a1 1 0 0 1 8 0q0 3-1 6m5-3q.5-3.5-.1-5.2");
+}

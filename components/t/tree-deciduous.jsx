@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/mgfwo7b5f.css';
+import '../../css/d/d0w0lccpo.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="mgfwo7b5f"/>`,
+		"content": `<path class="d0w0lccpo"/>`,
 		"fallback": "meteor-icons:tree-deciduous",
 	});
 }

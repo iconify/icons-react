@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/w/wntc1qbek.css';
+import '../../css/x/xy3hc57fk.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="wntc1qbek"/>`,
+		"content": `<path class="xy3hc57fk"/>`,
 		"fallback": "meteor-icons:chess-bishop",
 	});
 }

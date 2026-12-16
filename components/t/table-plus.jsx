@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/a/axw7n_bsr.css';
+import '../../css/b/brpkbzbhk.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="axw7n_bsr"/>`,
+		"content": `<path class="brpkbzbhk"/>`,
 		"fallback": "meteor-icons:table-plus",
 	});
 }

@@ -1,0 +1,8 @@
+.jcolrdl_j {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 3H8a7 7 0 0 0-7 7v10q0 1 1 1h3q1 0 1-1v-3h4v3q0 1 1 1h3q1 0 1-1v-3a1 1 0 0 0 8 0v-7a7 7 0 0 0-7-7h-1a5 5 0 1 0 0 8m0 6a1 1 0 0 1 4 0m0-7h.01");
+}

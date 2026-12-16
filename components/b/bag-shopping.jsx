@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/v/vu2b1hbwt.css';
+import '../../css/a/azgye9bdr.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="vu2b1hbwt"/>`,
+		"content": `<path class="azgye9bdr"/>`,
 		"fallback": "meteor-icons:bag-shopping",
 	});
 }

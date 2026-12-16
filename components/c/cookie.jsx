@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/k/koa_j88nb.css';
+import '../../css/y/y6e58pbjp.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="koa_j88nb"/>`,
+		"content": `<path class="y6e58pbjp"/>`,
 		"fallback": "meteor-icons:cookie",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/eqnpr0esm.css';
+import '../../css/b/bimuqebus.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="eqnpr0esm"/>`,
+		"content": `<path class="bimuqebus"/>`,
 		"fallback": "meteor-icons:brain",
 	});
 }

@@ -1,0 +1,8 @@
+.y1-176bpo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m2 22l1.51-5.76L16.95 2.81a1 1 0 0 1 4.24 4.24L7.76 20.49zm11-1h8");
+}

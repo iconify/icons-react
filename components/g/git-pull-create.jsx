@@ -3,7 +3,7 @@ import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/o/og_9js9al.css';
 import '../../css/t/tke4h5b0x.css';
-import '../../css/l/l4lx3bbae.css';
+import '../../css/n/nftcykxie.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><circle class="og_9js9al"/><circle class="tke4h5b0x"/><path class="l4lx3bbae"/></g>`,
+		"content": `<g class="nrj6p8qat"><circle class="og_9js9al"/><circle class="tke4h5b0x"/><path class="nftcykxie"/></g>`,
 		"fallback": "meteor-icons:git-pull-create",
 	});
 }

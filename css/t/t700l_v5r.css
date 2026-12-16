@@ -1,0 +1,8 @@
+.t700l_v5r {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.3 12.8A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3q0 3-5.54 4.1m3.81 5.63A18 18 0 0 0 20 22a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2h-3q-3 0-4.1 5.54M1 23L23 1");
+}

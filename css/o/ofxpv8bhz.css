@@ -1,0 +1,8 @@
+.ofxpv8bhz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 12H4.5L12 2l7.5 10H16l6 8H2zm4 2v9");
+}

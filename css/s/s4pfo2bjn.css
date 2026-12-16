@@ -1,0 +1,8 @@
+.s4pfo2bjn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 4V2m5 4v4m-.6 4A8 8 0 1 1 9.2 3.2M13 3h2m2 5h4m0 13l-4.3-4.3");
+}

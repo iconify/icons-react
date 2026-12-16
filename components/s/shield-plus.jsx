@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/n/nkcc36pvv.css';
+import '../../css/h/h7d-tbbea.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="nkcc36pvv"/>`,
+		"content": `<path class="h7d-tbbea"/>`,
 		"fallback": "meteor-icons:shield-plus",
 	});
 }

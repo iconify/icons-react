@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/e02-_leca.css';
+import '../../css/a/aql-_cc2y.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="e02-_leca"/>`,
+		"content": `<path class="aql-_cc2y"/>`,
 		"fallback": "meteor-icons:italic",
 	});
 }

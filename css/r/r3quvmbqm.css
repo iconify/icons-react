@@ -1,0 +1,8 @@
+.r3quvmbqm {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 6H4m0 6h16m0 6H4");
+}

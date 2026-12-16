@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/i/i43fogrkg.css';
+import '../../css/n/ntmq36bit.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="i43fogrkg"/>`,
+		"content": `<path class="ntmq36bit"/>`,
 		"fallback": "meteor-icons:strikethrough",
 	});
 }

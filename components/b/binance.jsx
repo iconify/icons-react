@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/ezeyjpbnp.css';
+import '../../css/r/r4s0wkbbc.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ezeyjpbnp"/>`,
+		"content": `<path class="r4s0wkbbc"/>`,
 		"fallback": "meteor-icons:binance",
 	});
 }

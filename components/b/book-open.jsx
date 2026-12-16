@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/i/ik7tlkp_y.css';
+import '../../css/b/blufyab_o.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ik7tlkp_y"/>`,
+		"content": `<path class="blufyab_o"/>`,
 		"fallback": "meteor-icons:book-open",
 	});
 }

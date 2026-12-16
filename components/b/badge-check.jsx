@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/n/n1kfg9b6l.css';
+import '../../css/i/i8qp7bbnh.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="n1kfg9b6l"/>`,
+		"content": `<path class="i8qp7bbnh"/>`,
 		"fallback": "meteor-icons:badge-check",
 	});
 }

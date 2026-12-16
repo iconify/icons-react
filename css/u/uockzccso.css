@@ -1,0 +1,8 @@
+.uockzccso {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m1.05 11.05l11.9 11.9m6.83-3.17A1 1 0 0 0 4.22 4.22zM2.44 17.44l4.12 4.12m10.3.3L2.14 7.14");
+}

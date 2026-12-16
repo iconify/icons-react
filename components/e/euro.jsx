@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/z/zbpp1pked.css';
+import '../../css/p/pxqg0kb-s.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="zbpp1pked"/>`,
+		"content": `<path class="pxqg0kb-s"/>`,
 		"fallback": "meteor-icons:euro",
 	});
 }

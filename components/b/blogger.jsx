@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/e-vca3eje.css';
+import '../../css/f/fzn58fb1i.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="e-vca3eje"/>`,
+		"content": `<path class="fzn58fb1i"/>`,
 		"fallback": "meteor-icons:blogger",
 	});
 }

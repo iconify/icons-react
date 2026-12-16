@@ -1,0 +1,7 @@
+.jjnhvdbdp {
+  stroke: var(--svg-color--ffb52e, #ffb52e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M7.5 13c1.5 2.5 2.75 4.25 1 6.25c-1 1.15-2.75 1.5-4.25 1");
+}

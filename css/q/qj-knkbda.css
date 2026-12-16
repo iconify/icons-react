@@ -1,0 +1,7 @@
+.qj-knkbda {
+  stroke: var(--svg-color--8b55e0, #8b55e0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.5 10.5c0 6.5 11-3.5 11 3");
+}

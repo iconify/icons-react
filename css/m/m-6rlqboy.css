@@ -1,0 +1,7 @@
+.m-6rlqboy {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-77px, 1.77px);
+  d: path("M12 4.75v5.5m0 0L8.1 14.1m3.9-3.85l3.9 3.85");
+}

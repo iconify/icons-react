@@ -1,0 +1,7 @@
+.j-80k-sww {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M12 2.25v14.5m5.13-12.38L6.87 14.63M19.25 9.5H4.75m12.38 5.13L6.87 4.37");
+}

@@ -1,0 +1,8 @@
+.o2r_jmb4t {
+  stroke: var(--svg-color--2a1642, #2a1642);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("m6.21 18.79l-1.98 1.98M18.09 6.91l1.98-1.98");
+}

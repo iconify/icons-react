@@ -1,0 +1,7 @@
+.vprdrxzte {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-12px, 3.12px);
+  d: path("m6.06 17.94l-1.98 1.98");
+}

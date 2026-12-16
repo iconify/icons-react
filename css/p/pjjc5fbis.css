@@ -1,0 +1,7 @@
+.pjjc5fbis {
+  stroke: var(--svg-color--e5530f, #e5530f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M15 13.6h4.6M15 15h4.6");
+}

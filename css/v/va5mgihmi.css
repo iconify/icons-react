@@ -1,0 +1,7 @@
+.va5mgihmi {
+  stroke: var(--svg-color--e5530f, #e5530f);
+  stroke-linecap: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("m7.54 8.03l-.13.72l-.11.72l-.08.73l-.06.72l-.03.72m9.74.72l-.03.72l-.05.73l-.09.72l-.11.72l-.13.72");
+}

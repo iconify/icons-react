@@ -2,7 +2,7 @@
 	"prefix": "withicons-halloween",
 	"info": {
 		"name": "with icons Halloween",
-		"total": 1000,
+		"total": 1200,
 		"author": {
 			"name": "Evergrow",
 			"url": "https://github.com/withevergrow/withicons"
@@ -21,12 +21,12 @@
 			"music-note"
 		],
 		"height": 24,
-		"category": "UI Multicolor",
+		"category": "Holiday / Seasonal",
 		"tags": [
 			"Has Padding",
 			"Uses Stroke"
 		],
 		"palette": true
 	},
-	"lastModified": 1793211050
+	"lastModified": 1797407089
 }

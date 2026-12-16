@@ -1,0 +1,7 @@
+.h2akikbup {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("m22.25 19.1l-.02-.63l-.13-.22l-.22-.13l-3.98-.02l-.01-6.11l-.11-.17l-.17-.11l-.61-.01l-.2.05l-.15.15l-.05.2v7.1l.05.2l.15.15l.2.05h4.75l.13-.02l.22-.13l.13-.22Z");
+}

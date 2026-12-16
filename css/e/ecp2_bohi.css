@@ -1,0 +1,6 @@
+.ecp2_bohi {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M14 11V6.22c-.56-.2-.6-1.32.13-1.59c.7-.23 1.16.07 1.62.07s.92-.3 1.62-.07c.73.27.69 1.39.13 1.59V11Z");
+}

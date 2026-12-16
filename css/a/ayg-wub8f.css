@@ -1,0 +1,8 @@
+.ayg-wub8f {
+  stroke: var(--svg-color--2a1642, #2a1642);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--3-3px, 3.3px);
+  d: path("M6.35 3.45v15.2h15.2M2.75 7.05h15.2v15.2");
+}

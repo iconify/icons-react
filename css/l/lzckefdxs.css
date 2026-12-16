@@ -1,0 +1,7 @@
+.lzckefdxs {
+  stroke: var(--svg-color--fff1b8, #fff1b8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5.25 5.25v-2.5m2.5 2.5v-2.5");
+}

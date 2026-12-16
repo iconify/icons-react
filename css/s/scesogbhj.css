@@ -1,0 +1,7 @@
+.scesogbhj {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M11.4 10.6v3.8m1.7-4.1v4.1m1.7-3.8v3.8");
+}

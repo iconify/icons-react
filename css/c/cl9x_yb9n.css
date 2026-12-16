@@ -1,0 +1,7 @@
+.cl9x_yb9n {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m4 14.65l3.2-1.1m.4 2.55l.6 3M20 14.65l-3.2-1.1m-.4 2.55l-.6 3");
+}

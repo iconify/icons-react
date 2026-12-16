@@ -1,0 +1,7 @@
+.jvc51_bje {
+  fill-rule: evenodd;
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M21.1 20v-1.6l-.04-.26l-.1-.24l-.25-.29l-.35-.17l-.4-.03l-.36.13l-.21.15l-.15.21l-.13.36L19.1 20l.04.27l.1.23l.25.29l.22.13l.39.08l.26-.04l.24-.1l.29-.25l.17-.34Z");
+}

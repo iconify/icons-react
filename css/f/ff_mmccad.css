@@ -1,0 +1,8 @@
+.ff_mmccad {
+  fill: var(--svg-color--8b55e0, #8b55e0);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("m14.32 3.6l-.96.3l-.89.5l-.67.56l-.44.48l-.36.48l-.5.88l-.3.72l-.26.8l-.28 1.44l.02.09l.16.15l.64.08l.88.21l.16-.05l.06-.08l.31-1.36l.18-.56l.27-.64l.27-.48l.35-.47l.48-.48l.36-.25l.68-.31l.1-.09l.04-.16l-.12-.88l.11-.64l-.07-.16z");
+}

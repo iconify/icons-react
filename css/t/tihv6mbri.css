@@ -1,0 +1,7 @@
+.tihv6mbri {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m15.85 10.75l-.93.83m1.28 1.19l-1.24.04m.22 1.74l-.98-.77");
+}

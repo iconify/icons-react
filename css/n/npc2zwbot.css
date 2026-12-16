@@ -1,0 +1,6 @@
+.npc2zwbot {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M17.35 11h3.5a.5.5 0 0 1 .5.5v.4a.5.5 0 0 1-.5.5h-3.5a.5.5 0 0 1-.5-.5v-.4a.5.5 0 0 1 .5-.5Z");
+}

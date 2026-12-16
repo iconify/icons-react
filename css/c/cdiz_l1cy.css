@@ -1,0 +1,6 @@
+.cdiz_l1cy {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M13.25 9.5h2v3.75h4v2h-5a1 1 0 0 1-1-1Z");
+}

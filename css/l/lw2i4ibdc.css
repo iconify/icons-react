@@ -1,0 +1,7 @@
+.lw2i4ibdc {
+  stroke: var(--svg-color--fff6e2, #fff6e2);
+  stroke-linecap: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M6.9 9.1a5.4 5.4 0 0 1 4-4");
+}

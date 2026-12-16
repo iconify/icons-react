@@ -1,0 +1,7 @@
+.v8f1auyny {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("M12 9.1V4.4m2.76 6.7l4.47-1.45m-5.53 4.7l2.77 3.8m-6.17-3.8l-2.77 3.8m1.71-7.05L4.77 9.65");
+}

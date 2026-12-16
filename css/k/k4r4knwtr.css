@@ -1,0 +1,6 @@
+.k4r4knwtr {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M12 6.6q.95 2.7 3.6 3.65q-2.65.95-3.6 3.65q-.95-2.7-3.6-3.65Q11.05 9.3 12 6.6Z");
+}

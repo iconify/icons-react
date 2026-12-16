@@ -1,0 +1,6 @@
+.a-pn3ybut {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M3.4 12.75h12.45a.4.4 0 0 1 .4.4v7.45a.4.4 0 0 1-.4.4H3.4a.4.4 0 0 1-.4-.4v-7.45a.4.4 0 0 1 .4-.4Z");
+}

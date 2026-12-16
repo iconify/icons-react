@@ -1,0 +1,6 @@
+.mnm271b4x {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M5.6 10h12.8a.85.85 0 0 1 .85.85v.05a.85.85 0 0 1-.85.85H5.6a.85.85 0 0 1-.85-.85v-.05A.85.85 0 0 1 5.6 10Z");
+}

@@ -1,0 +1,8 @@
+.wb38hs23h {
+  stroke: var(--svg-color--2a1642, #2a1642);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("M6.15 5.45v14.8m0-3c6.5 0 12-2.8 12-8.8");
+}

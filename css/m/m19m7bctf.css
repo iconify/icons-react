@@ -1,0 +1,7 @@
+.m19m7bctf {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-22px, 2.22px);
+  d: path("M4.75 4.75L19.5 19.5");
+}

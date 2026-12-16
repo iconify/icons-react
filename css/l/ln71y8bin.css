@@ -1,0 +1,6 @@
+.ln71y8bin {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M3.2 19.6h17.6a.9.9 0 0 1 0 1.8H3.2a.9.9 0 0 1 0-1.8Z");
+}

@@ -1,0 +1,6 @@
+.h-cebobiu {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M12 13.6c-1.4 0-3.1.7-3.1 2.3c0 1.5 1.4 2.3 3.1 2.3s3.1-.8 3.1-2.3c0-1.6-1.7-2.3-3.1-2.3Z");
+}

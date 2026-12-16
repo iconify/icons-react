@@ -1,0 +1,6 @@
+.vp-npim4a {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M7.6 13.25h8.8a.6.6 0 0 1 .6.6v2.8a.6.6 0 0 1-.6.6H7.6a.6.6 0 0 1-.6-.6v-2.8a.6.6 0 0 1 .6-.6Z");
+}

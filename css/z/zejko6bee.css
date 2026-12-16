@@ -1,0 +1,6 @@
+.zejko6bee {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M8.25 16.25h7.5l2.85 3.65a1 1 0 0 1-.8 1.6H6.2a1 1 0 0 1-.8-1.6Z");
+}

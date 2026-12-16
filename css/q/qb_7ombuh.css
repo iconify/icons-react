@@ -1,0 +1,6 @@
+.qb_7ombuh {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M4 9.8h16V11a1.33 1.33 0 0 1-2.67 0a1.33 1.33 0 0 1-2.66 0A1.33 1.33 0 0 1 12 11a1.33 1.33 0 0 1-2.67 0a1.33 1.33 0 0 1-2.66 0A1.33 1.33 0 0 1 4 11Z");
+}

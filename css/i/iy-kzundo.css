@@ -1,0 +1,6 @@
+.iy-kzundo {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M14.7 6a3.3 3.3 0 1 1 6.6 0a3.3 3.3 0 1 1-6.6 0Z");
+}

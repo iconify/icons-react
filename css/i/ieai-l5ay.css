@@ -1,0 +1,7 @@
+.ieai-l5ay {
+  fill: var(--svg-color--fff1b8, #fff1b8);
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("m4.5 16.28l2.13-1.49l.91 1.31l-2.13 1.49Z");
+}

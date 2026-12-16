@@ -1,0 +1,7 @@
+.kr04_2bmn {
+  fill: var(--svg-color--7344c9, #7344c9);
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m20.75 3.21l.24-.59l.17.59l.61-.59l.88-.14l.54.63q-.35.44-.83.39q-.25.49-.64.29q-.39.54-.68.2l-.29.29q-.29-.29-.58.05q-.39-.54-.78-.34q-.25-.49-.73-.44l-.35-.44l.54-.63l.88.14l.61.59l.17-.59z");
+}

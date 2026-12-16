@@ -1,0 +1,7 @@
+.rzu4pdu4e {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M7.2 16.8c1.6-1.4 3-2.9 4.4-4.4m-2.2.8l-.8-1m2 3.2l1 .8m.2-5.6l-.9-1.2m2.3 4.2l1.2.6");
+}

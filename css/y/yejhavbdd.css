@@ -1,0 +1,7 @@
+.yejhavbdd {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-92px, 1.92px);
+  d: path("M3.6 19.1h11.8");
+}

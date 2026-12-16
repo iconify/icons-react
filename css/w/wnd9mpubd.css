@@ -1,0 +1,6 @@
+.wnd9mpubd {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M6.94 9.97a2.15 1.7-24 1 1 3.92-1.74a2.15 1.7-24 1 1-3.92 1.74Z");
+}

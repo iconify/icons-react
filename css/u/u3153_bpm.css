@@ -1,0 +1,6 @@
+.u3153_bpm {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m12 9.1l2.76 2l-1.06 3.25h-3.4L9.24 11.1Z");
+}

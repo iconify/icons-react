@@ -1,0 +1,7 @@
+.kxqpuc7sh {
+  fill: var(--svg-color--fff1b8, #fff1b8);
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M11 2.6a1 1 0 1 0 2 0a1 1 0 1 0-2 0Z");
+}

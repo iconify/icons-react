@@ -1,0 +1,6 @@
+.v8753-b8c {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M8.25 21v-3.6a1.75 1.75 0 0 1 3.5 0V21Z");
+}

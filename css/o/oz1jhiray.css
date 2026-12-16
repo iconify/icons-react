@@ -1,0 +1,7 @@
+.oz1jhiray {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-95px, 0.95px);
+  d: path("M4.9 7.8c.7-2.2 2-3.9 3.8-4.9M10 8.8c-.2-2.2-.7-4.2-1.3-5.9");
+}

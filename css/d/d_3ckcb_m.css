@@ -1,0 +1,6 @@
+.d_3ckcb_m {
+  stroke: var(--svg-color--1d1029, #1d1029);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M4.65 9.6h5.2a.65.65 0 0 1 .65.65a.65.65 0 0 1-.65.65h-5.2a.65.65 0 0 1-.65-.65a.65.65 0 0 1 .65-.65Z");
+}

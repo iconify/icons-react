@@ -11,6 +11,11 @@ Browse all icons: [preview Unicons Thin Line on Iconify](https://icon-sets.iconi
 ## Installation
 
 ```bash
+npm install gitlab:iconify-icons/react#uit
+```
+
+or
+```bash
 npm install github:iconify/icons-react#uit
 ```
 

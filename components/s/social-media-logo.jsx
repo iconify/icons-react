@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/o/o1yjti6ts.css';
+import '../../css/f/fmq30xb4y.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="o1yjti6ts"/>`,
+		"content": `<path class="fmq30xb4y"/>`,
 		"fallback": "uit:social-media-logo",
 	});
 }

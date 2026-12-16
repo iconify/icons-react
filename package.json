@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/openmoji",
   "type": "module",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "homepage": "https://icon-sets.iconify.design/openmoji/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC-BY-SA-4.0",
@@ -14097,6 +14097,10 @@
     "./shushing-face": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shushing-face.jsx"
+    },
+    "./sicily-flag": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sicily-flag.jsx"
     },
     "./sign-of-the-horns": {
       "types": "./types/hqrkovbr.d.ts",

@@ -1,9 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/n/n1lsf0bnc.css';
-import '../../css/c/c8j_n0b7j.css';
-import '../../css/w/wepkbcchs.css';
-import '../../css/r/rc36gxb1s.css';
+import '../../css/c/cuyn6tgcc.css';
+import '../../css/f/fy1hcdcoz.css';
+import '../../css/f/f1i6vv6jb.css';
+import '../../css/y/yq9dcnvqc.css';
+import '../../css/z/z1xd2qbug.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="n1lsf0bnc"><path class="c8j_n0b7j"/><path class="wepkbcchs wm-a"/><path class="rc36gxb1s wm-s"/></g>`,
+		"content": `<g class="cuyn6tgcc"><ellipse class="fy1hcdcoz wm-k"/><path class="f1i6vv6jb wm-k"/><path class="wm-a yq9dcnvqc"/><circle class="wm-a z1xd2qbug"/></g>`,
 		"fallback": "withicons:lunar-drum-solid",
 	});
 }

@@ -1,9 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/t/tczw_hbsg.css';
-import '../../css/r/r-bsq-m3v.css';
-import '../../css/k/kqraa7qvj.css';
-import '../../css/r/r0m-rx3lk.css';
+import '../../css/u/ujez7nbam.css';
+import '../../css/b/brbundbdm.css';
+import '../../css/i/is63x-bjx.css';
+import '../../css/m/mx-c9klpe.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="tczw_hbsg"><path class="r-bsq-m3v wm-k"/><path class="kqraa7qvj wm-k"/><path class="r0m-rx3lk wm-a"/></g>`,
+		"content": `<g class="tczw_hbsg"><path class="ujez7nbam"/><path class="brbundbdm wm-k"/><path class="is63x-bjx wm-k"/><path class="mx-c9klpe wm-a"/></g>`,
 		"fallback": "withicons:piano-sketch",
 	});
 }

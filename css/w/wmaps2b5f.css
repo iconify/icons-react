@@ -1,0 +1,6 @@
+.wmaps2b5f {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M5.5 23H18M5.5 21.7v1.6M18 21.7v1.6");
+  color: currentColor;
+}

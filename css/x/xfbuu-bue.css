@@ -1,0 +1,6 @@
+.xfbuu-bue {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M4.5 23h15m-15-1.8v2.1m15-2.1v2.1M12 .8v1.4m0 20.1v.9m-1.9-9.7h.6");
+  color: currentColor;
+}

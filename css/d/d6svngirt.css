@@ -1,0 +1,6 @@
+.d6svngirt {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M12 5.5c2.97 3.3 2.42 10.5 0 15c-2.42-4.5-2.97-11.7 0-15");
+  stroke: none;
+}

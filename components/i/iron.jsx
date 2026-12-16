@@ -1,0 +1,21 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/s/s5sye-bjc.css';
+import '../../css/h/h1mnvkdfh.css';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<g class="dt0cm9dhy"><path class="s5sye-bjc wm-k"/><path class="h1mnvkdfh wm-a"/></g>`,
+		"fallback": "withicons:iron",
+	});
+}
+
+export default Component;

@@ -1,0 +1,6 @@
+.lana_weph {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M3.5 23h16.98M3.5 21.06v2.15m16.98-2.15v2.15M5.68 12.36h1.1m10.5 0h1.8m-7.1-7.1v.9m0 2.9v1.4m0 7.4v1.6");
+  color: currentColor;
+}

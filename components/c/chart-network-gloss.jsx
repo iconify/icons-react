@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/n1lsf0bnc.css';
-import '../../css/h/htu7u4tng.css';
 import '../../css/h/h8-xogl2u.css';
+import '../../css/w/w4tqw_bij.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="n1lsf0bnc"><path class="htu7u4tng wm-k"/><path class="h8-xogl2u wm-a"/></g>`,
+		"content": `<g class="n1lsf0bnc"><path class="h8-xogl2u wm-a"/><path class="w4tqw_bij wm-k"/></g>`,
 		"fallback": "withicons:chart-network-gloss",
 	});
 }

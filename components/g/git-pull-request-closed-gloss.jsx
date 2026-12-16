@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/n1lsf0bnc.css';
-import '../../css/t/tcp4efbwu.css';
-import '../../css/l/l2s7eabqo.css';
+import '../../css/b/b_o35o1ht.css';
+import '../../css/v/v9-7gcbgj.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="n1lsf0bnc"><path class="tcp4efbwu wm-k"/><path class="l2s7eabqo wm-s"/></g>`,
+		"content": `<g class="n1lsf0bnc"><path class="b_o35o1ht wm-k"/><path class="v9-7gcbgj wm-s"/></g>`,
 		"fallback": "withicons:git-pull-request-closed-gloss",
 	});
 }

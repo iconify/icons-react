@@ -1,15 +1,22 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/t/tczw_hbsg.css';
-import '../../css/q/qit8uhbvr.css';
-import '../../css/i/i6o2gh9jr.css';
-import '../../css/g/g57pb1-tv.css';
-import '../../css/p/pyldh9-2r.css';
-import '../../css/h/h1js73brr.css';
-import '../../css/k/k2p9idmnc.css';
-import '../../css/c/cv62qmlrj.css';
-import '../../css/b/buidcqb7h.css';
-import '../../css/g/gpn_a8bru.css';
+import '../../css/d/dq2qv1dye.css';
+import '../../css/q/q32z6ibxq.css';
+import '../../css/p/p_zcyz-pe.css';
+import '../../css/h/hbpgddbgh.css';
+import '../../css/q/qhp9-sb2d.css';
+import '../../css/j/jpjg6m21o.css';
+import '../../css/e/ew2hxpb6y.css';
+import '../../css/g/gpbpq0b4i.css';
+import '../../css/g/goe9u9bhp.css';
+import '../../css/t/txm4ecb2h.css';
+import '../../css/n/nhynnr4xn.css';
+import '../../css/x/xoc1hiwsn.css';
+import '../../css/w/ww0_c1bod.css';
+import '../../css/l/lfu6eb5om.css';
+import '../../css/f/feex5zqgl.css';
+import '../../css/j/jyr_krbki.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -20,7 +27,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="tczw_hbsg"><path class="qit8uhbvr wm-k"/><path class="i6o2gh9jr wm-a"/><path class="g57pb1-tv wm-shadow"/><path class="pyldh9-2r wm-k"/><path class="h1js73brr wm-a"/><circle class="k2p9idmnc wm-a"/><circle class="cv62qmlrj wm-a"/><circle class="buidcqb7h wm-a"/><circle class="gpn_a8bru wm-a"/></g>`,
+		"content": `<g class="tczw_hbsg"><path class="dq2qv1dye wm-k"/><path class="q32z6ibxq wm-a"/><path class="p_zcyz-pe wm-shadow"/><path class="hbpgddbgh wm-k"/><path class="qhp9-sb2d wm-k"/><path class="jpjg6m21o wm-a"/><path class="ew2hxpb6y wm-k"/><path class="gpbpq0b4i wm-a"/><path class="goe9u9bhp wm-k"/><path class="txm4ecb2h wm-a"/><path class="nhynnr4xn wm-k"/><path class="wm-a xoc1hiwsn"/><path class="wm-k ww0_c1bod"/><path class="lfu6eb5om wm-a"/><path class="feex5zqgl wm-k"/><path class="jyr_krbki wm-a"/></g>`,
 		"fallback": "withicons:alpana-engrave",
 	});
 }

@@ -1,10 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/t/tczw_hbsg.css';
-import '../../css/h/h44oajipe.css';
-import '../../css/e/ezdj7qokr.css';
-import '../../css/a/a__iqxtux.css';
-import '../../css/m/mxgtmybcd.css';
+import '../../css/e/e282uuxui.css';
+import '../../css/v/vk86y5pxk.css';
+import '../../css/k/komqgq6oy.css';
+import '../../css/u/uqow6-bbe.css';
+import '../../css/x/xpns48clx.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="tczw_hbsg"><path class="h44oajipe"/><path class="ezdj7qokr wm-k"/><path class="a__iqxtux wm-k"/><path class="mxgtmybcd wm-a"/></g>`,
+		"content": `<g class="tczw_hbsg"><path class="e282uuxui wm-k"/><path class="vk86y5pxk wm-k"/><path class="komqgq6oy wm-a"/><path class="uqow6-bbe wm-a"/><path class="wm-s xpns48clx"/></g>`,
 		"fallback": "withicons:avatar-monster-fluffy-sketch",
 	});
 }

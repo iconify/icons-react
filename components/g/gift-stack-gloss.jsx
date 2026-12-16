@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/c/czkks7lgd.css';
+import '../../css/n/n1lsf0bnc.css';
+import '../../css/v/v17_q4_-l.css';
+import '../../css/f/fh0_-7bzb.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="czkks7lgd"/>`,
+		"content": `<g class="n1lsf0bnc"><path class="v17_q4_-l wm-k"/><path class="fh0_-7bzb wm-a"/></g>`,
 		"fallback": "withicons:gift-stack-gloss",
 	});
 }

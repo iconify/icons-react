@@ -1,0 +1,6 @@
+.tukcchbki {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M2 21.5h20m-20-.7v1.3m20-1.3v1.3");
+  color: currentColor;
+}

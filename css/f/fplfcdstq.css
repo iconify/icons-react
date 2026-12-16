@@ -1,0 +1,6 @@
+.fplfcdstq {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M2.5 23H21m-18.5-.65v1.3m18.5-1.3v1.3");
+  color: currentColor;
+}

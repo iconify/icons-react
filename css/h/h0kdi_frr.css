@@ -1,0 +1,5 @@
+.h0kdi_frr {
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M3.3 8a.8.8 0 1 0-1.6 0a.8.8 0 1 0 1.6 0m7.5-.25a.8.8 0 1 0-1.6 0a.8.8 0 1 0 1.6 0");
+  color: currentColor;
+}

@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/n1lsf0bnc.css';
-import '../../css/y/yt64u8bvw.css';
+import '../../css/y/yqm49bcgy.css';
 import '../../css/z/z0fu1xbhy.css';
 import '../../css/x/xnodzworh.css';
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="n1lsf0bnc"><path class="wm-k yt64u8bvw"/><path class="wm-a z0fu1xbhy"/><path class="wm-s xnodzworh"/></g>`,
+		"content": `<g class="n1lsf0bnc"><path class="wm-k yqm49bcgy"/><path class="wm-a z0fu1xbhy"/><path class="wm-s xnodzworh"/></g>`,
 		"fallback": "withicons:bot-off-gloss",
 	});
 }

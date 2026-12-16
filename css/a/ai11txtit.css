@@ -1,0 +1,7 @@
+.ai11txtit {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M3 16v5.5m5-13v13m4.5-8.5v8.5m5.5-5v5m3.75-5v5m-20.25 0h21");
+}

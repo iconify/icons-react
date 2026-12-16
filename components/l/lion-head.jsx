@@ -1,9 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/a/aozp2s1mk.css';
-import '../../css/e/ewbtvpc_j.css';
-import '../../css/w/w9p-5cc-x.css';
+import '../../css/k/k51khmjah.css';
+import '../../css/x/xjbv0y2_d.css';
+import '../../css/w/wz9fm9b4o.css';
+import '../../css/k/kyjrakseb.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="aozp2s1mk"/><path class="ewbtvpc_j wm-a"/><path class="w9p-5cc-x wm-s"/></g>`,
+		"content": `<g class="dt0cm9dhy"><path class="k51khmjah"/><circle class="xjbv0y2_d"/><path class="wm-a wz9fm9b4o"/><path class="kyjrakseb"/></g>`,
 		"fallback": "withicons:lion-head",
 	});
 }

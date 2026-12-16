@@ -1,0 +1,8 @@
+.ds8y8wc8f {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M21 6.5h1.25l1-1m-1 1l1 1");
+}

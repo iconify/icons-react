@@ -1,0 +1,6 @@
+.d8tpkcbic {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("m12.75 8l-1.5 5.5M12.5 9l3.25-1L18 4.5M12.5 9l-3 2l-3-.75m4.75 3.25L10.5 17l-1.25 3.75m2-7.25L15 15.25L16 19");
+}

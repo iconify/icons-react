@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/t/tczw_hbsg.css';
-import '../../css/a/al-1xhl-e.css';
-import '../../css/g/gwdlllr-j.css';
+import '../../css/c/c8hx79opt.css';
+import '../../css/x/xzh1k16ew.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="tczw_hbsg"><path class="al-1xhl-e wm-k"/><path class="gwdlllr-j"/></g>`,
+		"content": `<g class="tczw_hbsg"><path class="c8hx79opt wm-k"/><path class="wm-k xzh1k16ew"/></g>`,
 		"fallback": "withicons:stop-sketch",
 	});
 }

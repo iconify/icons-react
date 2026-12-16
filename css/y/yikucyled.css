@@ -1,0 +1,4 @@
+.yikucyled {
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("m7.75 6.55l2 10.9l2-11.15l2 11.4l2-11.4l2 11.15l1.75-10.6");
+}

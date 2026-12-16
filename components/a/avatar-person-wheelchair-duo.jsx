@@ -1,14 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/y/yl_mu4b1o.css';
-import '../../css/w/w6e2zkbwg.css';
-import '../../css/f/fx41sqb4j.css';
-import '../../css/i/ivkn1_o3k.css';
-import '../../css/a/ad7u_vrxt.css';
-import '../../css/r/r8kz99blj.css';
-import '../../css/k/k2_ouvben.css';
-import '../../css/f/fwh__yjbc.css';
+import '../../css/c/cj4w7vp6a.css';
+import '../../css/o/obojnqbxf.css';
+import '../../css/j/j7ev9func.css';
+import '../../css/y/y9mv460wt.css';
+import '../../css/p/pft5enzrx.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -19,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="yl_mu4b1o"/><path class="w6e2zkbwg"/><path class="fx41sqb4j"/><path class="ivkn1_o3k"/><path class="ad7u_vrxt wm-a"/><path class="r8kz99blj"/><path class="k2_ouvben wm-a"/><path class="fwh__yjbc wm-a"/></g>`,
+		"content": `<g class="dt0cm9dhy"><circle class="cj4w7vp6a wm-k"/><circle class="obojnqbxf wm-k"/><circle class="j7ev9func wm-a"/><path class="wm-a y9mv460wt"/><path class="pft5enzrx wm-k"/></g>`,
 		"fallback": "withicons:avatar-person-wheelchair-duo",
 	});
 }

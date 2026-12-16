@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/t/tczw_hbsg.css';
-import '../../css/s/sswb-xb6m.css';
-import '../../css/x/xtwfm-rnu.css';
-import '../../css/o/oj9xnhw5p.css';
+import '../../css/l/l7zx4zbpi.css';
+import '../../css/b/bwbpdef7g.css';
+import '../../css/k/kinup9bkr.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="tczw_hbsg"><path class="sswb-xb6m wm-a"/><path class="wm-k xtwfm-rnu"/><path class="oj9xnhw5p wm-a"/></g>`,
+		"content": `<g class="tczw_hbsg"><path class="l7zx4zbpi wm-k"/><path class="bwbpdef7g wm-k"/><path class="kinup9bkr wm-a"/></g>`,
 		"fallback": "withicons:cupid-bow-sketch",
 	});
 }

@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/h/h7-ed80pt.css';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/e/e7v2dobdp.css';
+import '../../css/e/exv7awtjp.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="h7-ed80pt"/>`,
+		"content": `<g class="dt0cm9dhy"><path class="e7v2dobdp wm-k"/><path class="exv7awtjp wm-k"/></g>`,
 		"fallback": "withicons:spider-web",
 	});
 }

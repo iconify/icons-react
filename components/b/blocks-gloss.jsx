@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/bl_xb-aqu.css';
+import '../../css/x/x7vmc2vfg.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="bl_xb-aqu"/>`,
+		"content": `<path class="wm-k x7vmc2vfg"/>`,
 		"fallback": "withicons:blocks-gloss",
 	});
 }

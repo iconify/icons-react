@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/s9nmekbvz.css';
-import '../../css/n/nrlirxy2k.css';
-import '../../css/y/yxavwr9yf.css';
-import '../../css/f/fle9zy2qg.css';
-import '../../css/m/mn3s37b7a.css';
-import '../../css/n/n4g7kqb8z.css';
+import '../../css/r/r4275_kup.css';
+import '../../css/y/yknhombwv.css';
+import '../../css/o/oe0qopjjj.css';
+import '../../css/b/bfjykzbtv.css';
+import '../../css/j/jcwwa8lfs.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="s9nmekbvz"><path class="nrlirxy2k wm-deco"/><path class="wm-deco yxavwr9yf"/><path class="fle9zy2qg wm-deco"/><path class="mn3s37b7a"/><path class="n4g7kqb8z"/></g>`,
+		"content": `<g class="s9nmekbvz"><path class="r4275_kup wm-deco"/><path class="wm-deco yknhombwv"/><path class="oe0qopjjj wm-deco"/><path class="bfjykzbtv wm-k"/><path class="jcwwa8lfs wm-k"/></g>`,
 		"fallback": "withicons:wifi-low-blueprint",
 	});
 }

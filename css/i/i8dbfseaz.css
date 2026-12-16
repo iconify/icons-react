@@ -1,0 +1,6 @@
+.i8dbfseaz {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M21.5 20.43v1.67m1.78-2.1h-1.35M2.07 20H.72m1.78 2.1v-1.67m0-10.54V7.9M.72 10h1.67m19.22 0h1.67M21.5 7.9v1.99M2.5 22.4h19m-19-2v2.7m19-2.7v2.7M7.4 6h1.2M8 5.4v2.4m0 .7v.2M15.4 6h1.2m-.6-.6v2.4m0 .7v.2");
+  color: currentColor;
+}

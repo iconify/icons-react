@@ -1,0 +1,7 @@
+.ra3v-3bip {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  fill-rule: evenodd;
+  d: path("M4.5 19.5a12 12 0 0 1 15-15a12 12 0 0 1-15 15");
+  stroke: none;
+}

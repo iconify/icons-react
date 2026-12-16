@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/u/urlwdxbzt.css';
+import '../../css/n/n1lsf0bnc.css';
+import '../../css/p/pca8ybc7s.css';
+import '../../css/t/tliykgscy.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="urlwdxbzt"/>`,
+		"content": `<g class="n1lsf0bnc"><path class="pca8ybc7s wm-k"/><path class="tliykgscy wm-a"/></g>`,
 		"fallback": "withicons:marigold-gloss",
 	});
 }

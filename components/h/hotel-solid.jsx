@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/h/hki1y3bkk.css';
+import '../../css/c/cuyn6tgcc.css';
+import '../../css/t/trkk-szlm.css';
+import '../../css/x/xgx9nac6r.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="hki1y3bkk"/>`,
+		"content": `<g class="cuyn6tgcc"><path class="trkk-szlm wm-k"/><path class="wm-a xgx9nac6r"/></g>`,
 		"fallback": "withicons:hotel-solid",
 	});
 }

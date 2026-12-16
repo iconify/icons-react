@@ -1,0 +1,5 @@
+.s7_c7cbia {
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M20.3 17a.8.8 0 1 0-1.6 0a.8.8 0 1 0 1.6 0m-4 0a.8.8 0 1 0-1.6 0a.8.8 0 1 0 1.6 0m1 4.5a.8.8 0 1 0-1.6 0a.8.8 0 1 0 1.6 0m2-9a.8.8 0 1 0-1.6 0a.8.8 0 1 0 1.6 0");
+  color: currentColor;
+}

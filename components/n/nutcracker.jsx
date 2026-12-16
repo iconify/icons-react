@@ -1,11 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/o/oh_l5zboi.css';
-import '../../css/v/v75sa1w2n.css';
-import '../../css/h/h2n_qzb7f.css';
-import '../../css/v/vw14m8m2s.css';
-import '../../css/r/r2uk4ib7z.css';
+import '../../css/o/odugac55m.css';
+import '../../css/z/znkuk125a.css';
+import '../../css/w/wo6ozbb-l.css';
+import '../../css/c/ci-74n2wv.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="oh_l5zboi"/><path class="v75sa1w2n wm-a"/><path class="h2n_qzb7f"/><path class="vw14m8m2s"/><path class="r2uk4ib7z wm-a"/></g>`,
+		"content": `<g class="dt0cm9dhy"><path class="odugac55m"/><circle class="znkuk125a"/><circle class="wo6ozbb-l"/><path class="ci-74n2wv"/></g>`,
 		"fallback": "withicons:nutcracker",
 	});
 }

@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/v/vh4_jvb7b.css';
-import '../../css/j/jofkexr8t.css';
-import '../../css/y/y4nh-g7yf.css';
+import '../../css/f/fxpay4bqw.css';
+import '../../css/k/kr1oxxbws.css';
+import '../../css/q/qc1hcsf0g.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="vh4_jvb7b"/><path class="jofkexr8t"/><path class="wm-a y4nh-g7yf"/></g>`,
+		"content": `<g class="dt0cm9dhy"><path class="fxpay4bqw wm-k"/><path class="kr1oxxbws wm-a"/><circle class="qc1hcsf0g wm-a"/></g>`,
 		"fallback": "withicons:mehndi-hand",
 	});
 }

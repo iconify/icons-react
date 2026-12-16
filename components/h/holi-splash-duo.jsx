@@ -1,11 +1,12 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/w/wfb39hufs.css';
-import '../../css/n/n__wmhw9a.css';
-import '../../css/k/k6dkddbtm.css';
-import '../../css/e/ea8z-ybmv.css';
-import '../../css/i/ievz6-bgp.css';
+import '../../css/o/oopcznbsk.css';
+import '../../css/x/xnnvc-b5p.css';
+import '../../css/n/nbps47b1j.css';
+import '../../css/b/b_u37ccff.css';
+import '../../css/m/mvf3ujpwf.css';
+import '../../css/i/i8eeiac5l.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +17,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="wfb39hufs"/><path class="n__wmhw9a wm-s"/><path class="k6dkddbtm wm-s"/><path class="ea8z-ybmv"/><path class="ievz6-bgp wm-a"/></g>`,
+		"content": `<g class="dt0cm9dhy"><path class="oopcznbsk wm-k"/><path class="wm-k xnnvc-b5p"/><path class="nbps47b1j wm-a"/><circle class="b_u37ccff wm-s"/><circle class="mvf3ujpwf wm-s"/><circle class="i8eeiac5l wm-s"/></g>`,
 		"fallback": "withicons:holi-splash-duo",
 	});
 }

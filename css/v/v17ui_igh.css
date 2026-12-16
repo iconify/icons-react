@@ -1,0 +1,6 @@
+.v17ui_igh {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m22.38 15.12l.86.59m0-1.92l-.86.59M3 21.3h18.06M3 20.8V22m18.06-2.9V22");
+  color: currentColor;
+}

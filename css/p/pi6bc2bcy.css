@@ -1,0 +1,7 @@
+.pi6bc2bcy {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  fill-rule: evenodd;
+  d: path("M9 8h11.5a1 1 0 0 1 1 1v1.5a1 1 0 0 1-1 1h-6A6 6 0 1 1 9 8");
+  stroke: none;
+}

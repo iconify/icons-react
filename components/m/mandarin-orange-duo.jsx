@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/u/u_-t_-0bv.css';
-import '../../css/g/g7mb8abgs.css';
-import '../../css/r/r-nr70vpq.css';
-import '../../css/f/f24-gqbst.css';
-import '../../css/m/m31z5l3iz.css';
+import '../../css/k/kc2thfv1a.css';
+import '../../css/p/p39lz-b4f.css';
+import '../../css/t/tq9jqde3i.css';
+import '../../css/s/s4fz-jb8j.css';
+import '../../css/x/xm7c2vdzw.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="u_-t_-0bv"/><path class="g7mb8abgs wm-a"/><path class="r-nr70vpq wm-a"/><path class="f24-gqbst"/><path class="m31z5l3iz"/></g>`,
+		"content": `<g class="dt0cm9dhy"><path class="kc2thfv1a"/><path class="p39lz-b4f"/><path class="tq9jqde3i wm-shine"/><path class="s4fz-jb8j wm-a"/><path class="wm-a xm7c2vdzw"/></g>`,
 		"fallback": "withicons:mandarin-orange-duo",
 	});
 }

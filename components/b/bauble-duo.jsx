@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/k/kmwml-5pk.css';
-import '../../css/g/gz5q0zrux.css';
-import '../../css/l/ln4xjrx4e.css';
-import '../../css/x/x4e1woonj.css';
-import '../../css/o/oobzc-77t.css';
+import '../../css/d/d6ovf7gsf.css';
+import '../../css/d/drk_w7zsk.css';
+import '../../css/h/h1xs4-ama.css';
+import '../../css/y/y0ejhwbvh.css';
+import '../../css/x/xk-i_fb4i.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="kmwml-5pk"/><path class="gz5q0zrux wm-a"/><path class="ln4xjrx4e wm-a"/><path class="x4e1woonj"/><path class="oobzc-77t wm-a"/></g>`,
+		"content": `<g class="dt0cm9dhy"><circle class="d6ovf7gsf"/><path class="drk_w7zsk"/><path class="h1xs4-ama wm-deco"/><path class="y0ejhwbvh"/><path class="wm-shine xk-i_fb4i"/></g>`,
 		"fallback": "withicons:bauble-duo",
 	});
 }

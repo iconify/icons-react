@@ -1,0 +1,8 @@
+.p43h3f-fm {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M6 13.5h4.5l3.25-3.75c.75-.75 2-.25 1.75.75l-1.25 3h5.5c1.25 0 2 .75 2 1.75S21 17 19.75 17H14.5c-1.5 1.75-3.5 2.75-6 2.75H6M3 12.5h3v8.25H3Z");
+}

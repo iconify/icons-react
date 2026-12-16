@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/s/srlkkvlds.css';
+import '../../css/f/f8vns12sy.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="srlkkvlds"/>`,
+		"content": `<path class="f8vns12sy wm-k"/>`,
 		"fallback": "withicons:fence-gloss",
 	});
 }

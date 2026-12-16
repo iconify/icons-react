@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/n1lsf0bnc.css';
-import '../../css/q/q6pmzgb0n.css';
-import '../../css/h/hk3krbs0f.css';
+import '../../css/g/g50dpxbrg.css';
+import '../../css/k/kj-hf5w4f.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="n1lsf0bnc"><path class="q6pmzgb0n wm-k"/><path class="hk3krbs0f wm-a"/></g>`,
+		"content": `<g class="n1lsf0bnc"><path class="g50dpxbrg wm-k"/><path class="kj-hf5w4f wm-a"/></g>`,
 		"fallback": "withicons:dental-chair-gloss",
 	});
 }

@@ -1,9 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/r/r8kz99blj.css';
-import '../../css/k/k2_ouvben.css';
-import '../../css/o/obop-kb6d.css';
+import '../../css/n/nwj6c3bpp.css';
+import '../../css/q/qkxnnni1k.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="r8kz99blj"/><path class="k2_ouvben wm-a"/><path class="obop-kb6d wm-a"/></g>`,
+		"content": `<g class="dt0cm9dhy"><circle class="nwj6c3bpp"/><path class="qkxnnni1k"/></g>`,
 		"fallback": "withicons:avatar-person-wheelchair",
 	});
 }

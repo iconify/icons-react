@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/n/n1lsf0bnc.css';
-import '../../css/r/rlz4gzoop.css';
-import '../../css/b/b45ce9wja.css';
-import '../../css/n/njgrfi92d.css';
+import '../../css/c/cuyn6tgcc.css';
+import '../../css/s/s3jff5zrr.css';
+import '../../css/e/exr3o9cqw.css';
+import '../../css/j/j_hxqgh5l.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="n1lsf0bnc"><path class="rlz4gzoop"/><path class="b45ce9wja wm-a"/><path class="njgrfi92d wm-s"/></g>`,
+		"content": `<g class="cuyn6tgcc"><path class="s3jff5zrr wm-k"/><path class="exr3o9cqw wm-k"/><circle class="j_hxqgh5l wm-s"/></g>`,
 		"fallback": "withicons:rakhi-solid",
 	});
 }

@@ -1,0 +1,6 @@
+.r4275_kup {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M2.25 21.75h19.5m-19.5-1.5v2.25m19.5-2.25v2.25");
+  color: currentColor;
+}

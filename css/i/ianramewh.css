@@ -1,0 +1,5 @@
+.ianramewh {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M12.5 14.9q-.1 2.3-.2 3.5t-.2 3.5m-5-.3q1.9-.4 2.9-.5q.9-.2 1.9-.3q.9-.1 1.9-.2t3 .3");
+}

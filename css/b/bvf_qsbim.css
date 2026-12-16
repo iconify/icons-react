@@ -1,0 +1,5 @@
+.bvf_qsbim {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5.8 13.3L7.4 12m-2 4.4l2.7-2.1");
+}

@@ -1,10 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/b/b3_b6jb_f.css';
-import '../../css/h/h8bbbszdv.css';
-import '../../css/a/a6ey7sbng.css';
-import '../../css/c/ci5_d5hwo.css';
+import '../../css/d/d5cj46yoc.css';
+import '../../css/v/vz9cn8ayh.css';
+import '../../css/n/njqwu2ymy.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="b3_b6jb_f"/><path class="h8bbbszdv wm-a"/><path class="a6ey7sbng"/><path class="ci5_d5hwo wm-a"/></g>`,
+		"content": `<g class="dt0cm9dhy"><path class="d5cj46yoc"/><path class="vz9cn8ayh"/><path class="njqwu2ymy"/></g>`,
 		"fallback": "withicons:face-mask-duo",
 	});
 }

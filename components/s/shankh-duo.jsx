@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/m/mvbkdybul.css';
-import '../../css/z/zsv0x98ph.css';
-import '../../css/j/jr5oamekb.css';
-import '../../css/l/l0_d9_beu.css';
-import '../../css/p/pq4u4ksec.css';
+import '../../css/o/oqpnnqpwd.css';
+import '../../css/b/bdu7wcc4t.css';
+import '../../css/w/w9m-j3bhv.css';
+import '../../css/b/b9sq96bhm.css';
+import '../../css/o/orre0otpt.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="mvbkdybul"/><path class="zsv0x98ph"/><path class="jr5oamekb wm-a"/><path class="l0_d9_beu"/><path class="pq4u4ksec"/></g>`,
+		"content": `<g class="dt0cm9dhy"><path class="oqpnnqpwd wm-k"/><path class="bdu7wcc4t wm-k"/><path class="w9m-j3bhv wm-k"/><path class="b9sq96bhm wm-a"/><path class="orre0otpt wm-a"/></g>`,
 		"fallback": "withicons:shankh-duo",
 	});
 }

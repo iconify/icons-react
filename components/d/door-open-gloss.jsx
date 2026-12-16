@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/n1lsf0bnc.css';
-import '../../css/q/qbglx958f.css';
-import '../../css/m/mqu_ic34j.css';
+import '../../css/i/ilrjbebbo.css';
+import '../../css/l/lkk59pbvb.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="n1lsf0bnc"><path class="qbglx958f wm-k"/><path class="mqu_ic34j wm-a"/></g>`,
+		"content": `<g class="n1lsf0bnc"><path class="ilrjbebbo wm-k"/><path class="lkk59pbvb wm-a"/></g>`,
 		"fallback": "withicons:door-open-gloss",
 	});
 }

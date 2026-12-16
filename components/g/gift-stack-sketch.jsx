@@ -1,11 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/t/tczw_hbsg.css';
-import '../../css/t/tbzm2gqcw.css';
-import '../../css/w/w_jb_zbpr.css';
-import '../../css/l/lr0oojb-x.css';
-import '../../css/s/sciz89bxj.css';
-import '../../css/v/v8bcv9g6a.css';
+import '../../css/l/l386-pjui.css';
+import '../../css/k/kjcsnsbyq.css';
+import '../../css/c/cyq64fbts.css';
+import '../../css/x/xrobvhbst.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="tczw_hbsg"><path class="tbzm2gqcw"/><path class="w_jb_zbpr wm-k"/><path class="lr0oojb-x wm-a"/><path class="sciz89bxj wm-k"/><path class="v8bcv9g6a wm-a"/></g>`,
+		"content": `<g class="tczw_hbsg"><path class="l386-pjui"/><path class="kjcsnsbyq wm-k"/><path class="cyq64fbts wm-k"/><path class="wm-a xrobvhbst"/></g>`,
 		"fallback": "withicons:gift-stack-sketch",
 	});
 }

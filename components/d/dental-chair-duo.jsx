@@ -1,10 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/f/fcetjhbki.css';
-import '../../css/p/pqtufebet.css';
-import '../../css/i/i0a_nyk6o.css';
-import '../../css/m/mv4mpebft.css';
+import '../../css/l/l10qo0b4a.css';
+import '../../css/m/m_d1bjabk.css';
+import '../../css/y/ytxtiybit.css';
+import '../../css/m/mtreugqse.css';
+import '../../css/o/o827bbcav.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="fcetjhbki"/><path class="pqtufebet wm-a"/><path class="i0a_nyk6o wm-a"/><path class="mv4mpebft"/></g>`,
+		"content": `<g class="dt0cm9dhy"><path class="l10qo0b4a"/><path class="m_d1bjabk wm-a"/><path class="ytxtiybit"/><path class="mtreugqse wm-a"/><path class="o827bbcav wm-a"/></g>`,
 		"fallback": "withicons:dental-chair-duo",
 	});
 }

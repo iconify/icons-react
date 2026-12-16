@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/i/i4yt_rbsq.css';
+import '../../css/y/ytetl8sfs.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="i4yt_rbsq"/>`,
+		"content": `<path class="wm-k ytetl8sfs"/>`,
 		"fallback": "withicons:hexagon-gloss",
 	});
 }

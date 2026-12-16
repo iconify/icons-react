@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/l/lfddx0u7v.css';
-import '../../css/x/xq8xli58z.css';
+import '../../css/y/yz5t_lfzs.css';
+import '../../css/z/z46hwabmi.css';
 import '../../css/h/hooc3vbcx.css';
 
 const viewBox = {"width":24,"height":24};
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="lfddx0u7v"/><path class="wm-a xq8xli58z"/><path class="hooc3vbcx"/></g>`,
+		"content": `<g class="dt0cm9dhy"><path class="wm-k yz5t_lfzs"/><path class="wm-a z46hwabmi"/><path class="hooc3vbcx wm-k"/></g>`,
 		"fallback": "withicons:badge-info-duo",
 	});
 }

@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/n1lsf0bnc.css';
-import '../../css/u/ur49xrbnh.css';
-import '../../css/h/hhjjwiuln.css';
+import '../../css/s/sy--6_b9i.css';
+import '../../css/r/rk373r0ts.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="n1lsf0bnc"><path class="ur49xrbnh"/><path class="hhjjwiuln wm-s"/></g>`,
+		"content": `<g class="n1lsf0bnc"><path class="sy--6_b9i wm-k"/><path class="rk373r0ts wm-k"/></g>`,
 		"fallback": "withicons:lion-head-solid",
 	});
 }

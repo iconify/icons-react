@@ -1,0 +1,5 @@
+.ve3i-c-od {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M15.69 2.16q1.41 1.28 2.83 2.76m-1.97 2.83q.17-2.5 2.27-2.63q2.2.07 2.43 2.57q-2.35.13-4.7.06");
+}

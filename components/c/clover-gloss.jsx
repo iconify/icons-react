@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/xlka2hb1t.css';
+import '../../css/n/nkbe0hbjr.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="xlka2hb1t"/>`,
+		"content": `<path class="nkbe0hbjr wm-k"/>`,
 		"fallback": "withicons:clover-gloss",
 	});
 }

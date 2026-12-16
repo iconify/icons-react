@@ -1,11 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/t/tczw_hbsg.css';
-import '../../css/u/ukwaa1bgs.css';
-import '../../css/j/jq_nbg_-b.css';
-import '../../css/s/seygyos_t.css';
-import '../../css/n/neu8gqbky.css';
-import '../../css/m/mqjsavxui.css';
+import '../../css/o/o549mhbmf.css';
+import '../../css/x/x4avexb5z.css';
+import '../../css/m/m0rzqfbsp.css';
+import '../../css/q/q7tjekyuu.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="tczw_hbsg"><path class="ukwaa1bgs"/><path class="jq_nbg_-b wm-a"/><path class="seygyos_t wm-k"/><path class="neu8gqbky wm-a"/><path class="mqjsavxui wm-s"/></g>`,
+		"content": `<g class="tczw_hbsg"><path class="o549mhbmf"/><path class="wm-k x4avexb5z"/><path class="m0rzqfbsp wm-k"/><path class="q7tjekyuu wm-s"/></g>`,
 		"fallback": "withicons:red-envelope-sketch",
 	});
 }

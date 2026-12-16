@@ -1,0 +1,6 @@
+.zc1xx2vkb {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M5.75 2.5h2v1.25h5v.75c0 .7-.55 1.25-1.25 1.25H7c-.7 0-1.25-.55-1.25-1.25Z");
+  stroke: none;
+}

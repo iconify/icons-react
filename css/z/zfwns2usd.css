@@ -1,0 +1,5 @@
+.zfwns2usd {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M5.6 7.8h3q1 0 2 .1h2q1 0 2-.1t2-.3t1.9-.3q1-.1 2.8 0m-2.9 9.5q-2-.2-3-.2t-2.1.1h-2q-1 0-2-.1t-1.9-.2t-1.7-.1q-.9 0-2.5.1");
+}

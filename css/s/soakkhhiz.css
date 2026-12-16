@@ -1,0 +1,5 @@
+.soakkhhiz {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M6.2 16.4L9 14.2m-2.6 4.4L9 16.5m6.6-4.8l2.6-2.1");
+}

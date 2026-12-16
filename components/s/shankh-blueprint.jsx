@@ -3,10 +3,9 @@ import { createElement } from 'react';
 import '../../css/s/s9nmekbvz.css';
 import '../../css/x/xj-07jblj.css';
 import '../../css/o/o7-ag87sb.css';
-import '../../css/i/i-jd_pb6u.css';
-import '../../css/x/xmdcamjdi.css';
-import '../../css/w/wnsnzr7ee.css';
-import '../../css/w/wpckjl5vw.css';
+import '../../css/c/cgx6c4big.css';
+import '../../css/s/sjq5o4b7n.css';
+import '../../css/u/uo4uakboo.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -17,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="s9nmekbvz"><path class="wm-deco xj-07jblj"/><path class="o7-ag87sb wm-deco"/><path class="i-jd_pb6u wm-k"/><path class="wm-k xmdcamjdi"/><path class="wm-a wnsnzr7ee"/><path class="wm-a wpckjl5vw"/></g>`,
+		"content": `<g class="s9nmekbvz"><path class="wm-deco xj-07jblj"/><path class="o7-ag87sb wm-deco"/><path class="cgx6c4big wm-k"/><path class="sjq5o4b7n wm-k"/><path class="uo4uakboo wm-a"/></g>`,
 		"fallback": "withicons:shankh-blueprint",
 	});
 }

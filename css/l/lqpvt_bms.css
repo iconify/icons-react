@@ -1,0 +1,6 @@
+.lqpvt_bms {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M4.75 23.25h12.5m-12.5-1.3v1.6m12.5-1.6v1.6");
+  color: currentColor;
+}

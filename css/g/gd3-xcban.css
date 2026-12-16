@@ -1,0 +1,7 @@
+.gd3-xcban {
+  stroke-dasharray: 1.2 1.2;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m2.5 2.5l7.5 17m11.5-17l-7.5 17");
+  color: currentColor;
+}

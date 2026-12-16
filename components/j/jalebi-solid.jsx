@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/w/wvphuy7cx.css';
+import '../../css/c/cuyn6tgcc.css';
+import '../../css/t/tza3rabww.css';
+import '../../css/d/dyx9qmb4q.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="wvphuy7cx"/>`,
+		"content": `<g class="cuyn6tgcc"><path class="tza3rabww wm-k"/><path class="dyx9qmb4q wm-deco"/></g>`,
 		"fallback": "withicons:jalebi-solid",
 	});
 }

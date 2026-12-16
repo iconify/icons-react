@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/p/prthrmbng.css';
-import '../../css/y/ym55n8biq.css';
-import '../../css/v/v826tbcka.css';
-import '../../css/v/v7oxsddra.css';
+import '../../css/v/vy25bznog.css';
+import '../../css/l/l888ssy_d.css';
+import '../../css/y/ydj9ilbxo.css';
+import '../../css/f/f9yhj6bhg.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="prthrmbng"/><path class="wm-a ym55n8biq"/><path class="v826tbcka wm-s"/><path class="v7oxsddra wm-s"/></g>`,
+		"content": `<g class="dt0cm9dhy"><path class="vy25bznog"/><circle class="l888ssy_d wm-s"/><circle class="wm-s ydj9ilbxo"/><circle class="f9yhj6bhg wm-s"/></g>`,
 		"fallback": "withicons:mistletoe",
 	});
 }

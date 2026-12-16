@@ -1,0 +1,6 @@
+.ti52f007s {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M.25 13H1m22 0h.75");
+  color: currentColor;
+}

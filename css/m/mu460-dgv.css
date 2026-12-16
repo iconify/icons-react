@@ -1,0 +1,7 @@
+.mu460-dgv {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  fill-rule: evenodd;
+  d: path("M4.5 10c4.5 2 10.5 2 15 0l-1.75 10A1.75 1.75 0 0 1 16 21.5H8A1.75 1.75 0 0 1 6.25 20Z");
+  stroke: none;
+}

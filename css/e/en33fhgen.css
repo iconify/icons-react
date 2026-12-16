@@ -1,0 +1,6 @@
+.en33fhgen {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M2.32 3H.9M3 .9v1.42m0 19.36v1.42M.9 21h1.42M21.68 3h1.42M21 .9v1.42m0 19.36v1.42m2.1-2.1h-1.42M23 2v20M21.2 2h2.1m-2.1 20h2.1M.8 12h.9m2.7 0h2.4m.7 0h.4m.7 0h2.1m2.6 0h2.4m.7 0h.4m.7 0h2.2m2.6 0h.9");
+  color: currentColor;
+}

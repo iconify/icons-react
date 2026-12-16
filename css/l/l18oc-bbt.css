@@ -1,0 +1,6 @@
+.l18oc-bbt {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M7.75 13.25C6 12 5.5 10.5 5.5 9c0-3.75 3-6.5 6.5-6.5s6.5 2.75 6.5 6.5c0 1.5-.5 3-2.25 4.25Z");
+  stroke: none;
+}

@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/c/cjaxhhrrf.css';
-import '../../css/b/bcc9m6h1q.css';
+import '../../css/g/g2ax4vbzb.css';
+import '../../css/v/v0vtqsbkp.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="cjaxhhrrf"/><path class="bcc9m6h1q wm-a"/></g>`,
+		"content": `<g class="dt0cm9dhy"><path class="g2ax4vbzb wm-k"/><path class="v0vtqsbkp wm-a"/></g>`,
 		"fallback": "withicons:mithai-box",
 	});
 }

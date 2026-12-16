@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/d/dt0cm9dhy.css';
-import '../../css/g/gv5fj_e6f.css';
-import '../../css/z/zb6mz35nb.css';
+import '../../css/r/rrkeadcpt.css';
+import '../../css/d/d5i62xbti.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="dt0cm9dhy"><path class="gv5fj_e6f"/><path class="wm-a zb6mz35nb"/></g>`,
+		"content": `<g class="dt0cm9dhy"><path class="rrkeadcpt wm-k"/><path class="d5i62xbti wm-a"/></g>`,
 		"fallback": "withicons:vr-headset",
 	});
 }

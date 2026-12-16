@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/n1lsf0bnc.css';
-import '../../css/r/r_p6g6b5e.css';
-import '../../css/i/i7-8_6n_p.css';
+import '../../css/l/l577wnbzf.css';
+import '../../css/m/m6fogwijw.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="n1lsf0bnc"><path class="r_p6g6b5e wm-k"/><path class="i7-8_6n_p wm-a"/></g>`,
+		"content": `<g class="n1lsf0bnc"><path class="l577wnbzf wm-k"/><path class="m6fogwijw wm-a"/></g>`,
 		"fallback": "withicons:avatar-monster-fluffy-gloss",
 	});
 }

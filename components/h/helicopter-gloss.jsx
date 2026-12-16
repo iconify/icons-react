@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/r/r_qlrgyny.css';
+import '../../css/c/c6e7qm-_h.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="r_qlrgyny"/>`,
+		"content": `<path class="c6e7qm-_h wm-k"/>`,
 		"fallback": "withicons:helicopter-gloss",
 	});
 }

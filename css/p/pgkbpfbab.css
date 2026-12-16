@@ -1,0 +1,6 @@
+.pgkbpfbab {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M3 22.75h18m-18-1.3V24m18-2.55V24");
+  color: currentColor;
+}

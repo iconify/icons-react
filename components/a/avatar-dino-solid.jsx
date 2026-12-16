@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/y/yxpz8lb6r.css';
+import '../../css/x/x5adh4b1x.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="yxpz8lb6r"/>`,
+		"content": `<path class="wm-k x5adh4b1x"/>`,
 		"fallback": "withicons:avatar-dino-solid",
 	});
 }

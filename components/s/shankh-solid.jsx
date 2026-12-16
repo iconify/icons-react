@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/w/w3180ni1u.css';
+import '../../css/z/z9wcsrcug.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="w3180ni1u"/>`,
+		"content": `<path class="wm-k z9wcsrcug"/>`,
 		"fallback": "withicons:shankh-solid",
 	});
 }

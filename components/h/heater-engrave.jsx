@@ -1,13 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/t/tczw_hbsg.css';
-import '../../css/q/qi88hzuzf.css';
-import '../../css/e/eupplh-1m.css';
-import '../../css/a/a-l-cnbiy.css';
-import '../../css/d/dlwidbcql.css';
-import '../../css/s/sy0e_abrq.css';
-import '../../css/e/eio_anrbs.css';
-import '../../css/g/gq4vx_bqt.css';
+import '../../css/k/kc8k4qb4s.css';
+import '../../css/s/s2t7svbej.css';
+import '../../css/d/d86ec77mw.css';
+import '../../css/m/mvmbodbxg.css';
+import '../../css/y/ycd9ybchc.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -18,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="tczw_hbsg"><path class="qi88hzuzf wm-k"/><path class="eupplh-1m wm-s"/><path class="a-l-cnbiy wm-shadow"/><path class="dlwidbcql wm-k"/><path class="sy0e_abrq wm-a"/><path class="eio_anrbs wm-k"/><path class="gq4vx_bqt wm-s"/></g>`,
+		"content": `<g class="tczw_hbsg"><path class="kc8k4qb4s wm-k"/><path class="s2t7svbej wm-s"/><path class="d86ec77mw wm-shadow"/><path class="mvmbodbxg wm-k"/><path class="wm-s ycd9ybchc"/></g>`,
 		"fallback": "withicons:heater-engrave",
 	});
 }

@@ -1,0 +1,4 @@
+.m-x-o-bft {
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M6.5 6.75H8v3.5H6.5Zm0 6.5H8v4H6.5Zm4.75-6.5h1.5v5.5h-1.5Zm4.75 0h1.5v2.5H16Zm0 5.5h1.5v2.5H16Z");
+}

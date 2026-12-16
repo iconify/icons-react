@@ -1,0 +1,6 @@
+.cunyitbme {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M19 20.43v1.67m2.1-2.1h-1.67M4.57 20H2.9M5 22.1v-1.67M19.43 8.5h1.67M19 6.4v1.67m-14 0V6.8M2.9 8.5h1.67M2 22.4h20M2 20.2v2.9m20-2.9v2.9");
+  color: currentColor;
+}

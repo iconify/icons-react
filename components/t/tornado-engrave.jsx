@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/t/tczw_hbsg.css';
-import '../../css/m/mtnf7jb6m.css';
-import '../../css/z/zue4gj4kf.css';
-import '../../css/f/fvb1lyf-c.css';
-import '../../css/p/px2fxif7e.css';
-import '../../css/b/bfe3j1boz.css';
+import '../../css/a/av8jtybud.css';
+import '../../css/t/tblqdxbdi.css';
+import '../../css/t/tdr4iibgq.css';
+import '../../css/m/m3e7ysbww.css';
+import '../../css/o/o-831lb1q.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="tczw_hbsg"><path class="mtnf7jb6m wm-k"/><path class="wm-a zue4gj4kf"/><path class="fvb1lyf-c wm-shadow"/><path class="px2fxif7e wm-k"/><path class="bfe3j1boz wm-a"/></g>`,
+		"content": `<g class="tczw_hbsg"><path class="av8jtybud wm-k"/><path class="tblqdxbdi wm-a"/><path class="tdr4iibgq wm-shadow"/><path class="m3e7ysbww wm-k"/><path class="o-831lb1q wm-a"/></g>`,
 		"fallback": "withicons:tornado-engrave",
 	});
 }

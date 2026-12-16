@@ -1,0 +1,8 @@
+.d6306ccpm {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("m19 10.25l1-2.5l2.5-1m-3.5 7l1 2.5l2.5 1");
+}

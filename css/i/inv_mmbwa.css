@@ -1,0 +1,5 @@
+.inv_mmbwa {
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.7 16.8L6 15.7m1 2l2.2-1.6m6.7-5.3l2.6-2m-8.3 9.3l1.2-.9m6.7-5.2l1.1-1m-5.9 7.5l3.8-3m-.6 3.3l2.8-2.3");
+}

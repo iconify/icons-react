@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/x8t7d-2_e.css';
+import '../../css/e/eb75-pbpd.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="x8t7d-2_e"/>`,
+		"content": `<path class="eb75-pbpd wm-k"/>`,
 		"fallback": "withicons:beef-gloss",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/bg5oj4n1g.css';
+import '../../css/q/qhikcgi1x.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="bg5oj4n1g"/>`,
+		"content": `<path class="qhikcgi1x"/>`,
 		"fallback": "cbi:chromecast",
 	});
 }

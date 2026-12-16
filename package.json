@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/cbi",
   "type": "module",
-  "version": "1.0.57",
+  "version": "1.0.58",
   "homepage": "https://icon-sets.iconify.design/cbi/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -3058,6 +3058,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ikea-kallax8.jsx"
     },
+    "./ikea-lampan": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-lampan.jsx"
+    },
     "./ikea-musik-horizontal": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ikea-musik-horizontal.jsx"
@@ -3069,6 +3073,10 @@
     "./ikea-myggbett": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ikea-myggbett.jsx"
+    },
+    "./ikea-navlinge": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ikea-navlinge.jsx"
     },
     "./ikea-paparlamp": {
       "types": "./types/hqrkovbr.d.ts",

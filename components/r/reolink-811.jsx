@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/dfsbn3c_h.css';
+import '../../css/l/ldd0578jk.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="dfsbn3c_h"/>`,
+		"content": `<path class="ldd0578jk"/>`,
 		"fallback": "cbi:reolink-811",
 	});
 }

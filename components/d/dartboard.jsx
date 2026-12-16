@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/t/tulw3dyve.css';
+import '../../css/l/lit2nkb-h.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="tulw3dyve"/>`,
+		"content": `<path class="lit2nkb-h"/>`,
 		"fallback": "cbi:dartboard",
 	});
 }

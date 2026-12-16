@@ -2,7 +2,7 @@
 	"prefix": "k8s",
 	"info": {
 		"name": "Kubernetes Icons",
-		"total": 38,
+		"total": 41,
 		"author": {
 			"name": "The Kubernetes Authors",
 			"url": "https://kubernetes.io"
@@ -23,5 +23,5 @@
 		],
 		"palette": true
 	},
-	"lastModified": 1792510545
+	"lastModified": 1797405930
 }

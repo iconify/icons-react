@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/k8s",
   "type": "module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "homepage": "https://icon-sets.iconify.design/k8s/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "Apache-2.0",
@@ -14,6 +14,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-controller-manager.jsx"
     },
+    "./cluster-autoscaler": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cluster-autoscaler.jsx"
+    },
     "./clusterrole": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clusterrole.jsx"
@@ -25,6 +29,10 @@
     "./configmap": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/configmap.jsx"
+    },
+    "./control-plane-node": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/control-plane-node.jsx"
     },
     "./controller-manager": {
       "types": "./types/hqrkovbr.d.ts",
@@ -149,6 +157,10 @@
     "./user": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user.jsx"
+    },
+    "./vertical-pod-autoscaler": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vertical-pod-autoscaler.jsx"
     },
     "./volume": {
       "types": "./types/hqrkovbr.d.ts",

@@ -1,0 +1,6 @@
+.fh15eibpf {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("m4.5 4.5l15 15");
+}

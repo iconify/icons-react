@@ -1,0 +1,6 @@
+.qe_1ccsup {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M16.75 7.25c-.85 1.75-.85 4.25 1 6m.85-5.1c-.6 1.25-.5 2.95.6 4.4m1.15-3.5c-.35.8-.3 1.8.25 2.8");
+}

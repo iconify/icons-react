@@ -1,0 +1,7 @@
+.jzuljonsr {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-24px, 2.24px);
+  d: path("M3.75 3v18.25M8.75 3v18.25m-5-7.25h5m-5 4h5");
+}

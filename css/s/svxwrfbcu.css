@@ -1,0 +1,7 @@
+.svxwrfbcu {
+  stroke: var(--svg-color--0f766e, #0f766e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m14.5 11.5l2.25-2");
+}

@@ -1,0 +1,9 @@
+.v_gt2mbgo {
+  cx: 16.75px;
+  cy: 16.5px;
+  r: 2.25px;
+  fill: var(--svg-color--e11d74, #e11d74);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+}

@@ -1,0 +1,6 @@
+.ctgjhacml {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M8 3h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z");
+}

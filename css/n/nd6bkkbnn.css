@@ -1,0 +1,7 @@
+.nd6bkkbnn {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-14px, 2.14px);
+  d: path("M12 7a9.25 7.25 0 1 0 0 14.5A9.25 7.25 0 1 0 12 7");
+}

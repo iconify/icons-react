@@ -1,0 +1,7 @@
+.phsxunclb {
+  fill: var(--svg-color--fff4dc, #fff4dc);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M16.85 2.85a.75.75 0 1 0 1.5 0a.75.75 0 1 0-1.5 0zm2.1-.75a.55.55 0 1 0 1.1 0a.55.55 0 1 0-1.1 0z");
+}

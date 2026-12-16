@@ -1,0 +1,6 @@
+.i7bcgvgqz {
+  stroke: var(--svg-color--fff4dc, #fff4dc);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M9 15v5m-2.5-2.5h5m-4.25-1.75l3.5 3.5m0-3.5l-3.5 3.5");
+}

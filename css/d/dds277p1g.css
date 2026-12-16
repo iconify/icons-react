@@ -1,0 +1,7 @@
+.dds277p1g {
+  fill: var(--svg-color--fff4dc, #fff4dc);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M14.5 11.25q-.32-4.08-2.75-6.5q.04 3.43 2.75 6.5Zm.75 0q1.57-4.32.5-8q-1.52 3.52-.5 8Zm.75 0q3.05-2.64 3.5-6q-2.7 2.04-3.5 6Z");
+}

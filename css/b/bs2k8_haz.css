@@ -1,0 +1,6 @@
+.bs2k8_haz {
+  stroke: var(--svg-color--f4c95d, #f4c95d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m14.08 4.77l-1.51 1.47l-.09.32l.07.24l4.57 4.59l.32.13l.31-.08L19.19 10l.07-.24l-.06-.31l-4.56-4.58l-.24-.13z");
+}

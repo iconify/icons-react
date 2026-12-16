@@ -1,0 +1,6 @@
+.walntr2rc {
+  fill: var(--svg-color--fff4dc, #fff4dc);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M4.95 6a.55.55 0 1 0 1.1 0a.55.55 0 1 0-1.1 0zm0 12a.55.55 0 1 0 1.1 0a.55.55 0 1 0-1.1 0zm13-12a.55.55 0 1 0 1.1 0a.55.55 0 1 0-1.1 0zm0 12a.55.55 0 1 0 1.1 0a.55.55 0 1 0-1.1 0zm-6.4-12a.45.45 0 1 0 .9 0a.45.45 0 1 0-.9 0zm0 12a.45.45 0 1 0 .9 0a.45.45 0 1 0-.9 0z");
+}

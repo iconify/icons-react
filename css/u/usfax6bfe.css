@@ -1,0 +1,6 @@
+.usfax6bfe {
+  stroke: var(--svg-color--f4c95d, #f4c95d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m12.96 8.23l-6.01 6.01l-.03.24l.17.32l2.11 2.11l.24.14l.24.03l.24-.13l5.85-5.91l.01-.32l-.18-.29l-2.11-2.11l-.29-.12z");
+}

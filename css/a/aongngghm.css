@@ -1,0 +1,5 @@
+.aongngghm {
+  stroke: var(--svg-color--e11d74, #e11d74);
+  stroke-linecap: round;
+  d: path("m3.5 3.5l17 17");
+}

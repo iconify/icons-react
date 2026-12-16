@@ -1,0 +1,7 @@
+.xoes2l2xc {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-99px, 1.99px);
+  d: path("M20 8.5h2.25");
+}

@@ -1,0 +1,7 @@
+.aulw15-rt {
+  fill: var(--svg-color--e11d74, #e11d74);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M8.05 17.5a.95.95 0 1 0 1.9 0a.95.95 0 1 0-1.9 0z");
+}

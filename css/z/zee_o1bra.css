@@ -1,0 +1,7 @@
+.zee_o1bra {
+  fill: var(--svg-color--fff4dc, #fff4dc);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M11.2 21.5a.8.8 0 1 0 1.6 0a.8.8 0 1 0-1.6 0zm2.5 0a.8.8 0 1 0 1.6 0a.8.8 0 1 0-1.6 0z");
+}

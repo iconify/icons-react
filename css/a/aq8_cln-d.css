@@ -1,0 +1,9 @@
+.aq8_cln-d {
+  cx: 8.6px;
+  cy: 15.4px;
+  r: 0.75px;
+  fill: var(--svg-color--fff4dc, #fff4dc);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+}

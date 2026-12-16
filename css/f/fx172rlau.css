@@ -1,0 +1,6 @@
+.fx172rlau {
+  stroke: var(--svg-color--e11d74, #e11d74);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M8.6 8.6c2.15.8 4.9 1 7.65.15");
+}

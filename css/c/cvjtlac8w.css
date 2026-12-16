@@ -1,0 +1,6 @@
+.cvjtlac8w {
+  stroke: var(--svg-color--e11d74, #e11d74);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M18.5 9.5H20M18.5 12H20m-1.5 2.5H20");
+}

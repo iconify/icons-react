@@ -1,0 +1,7 @@
+.ctn08kbvx {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-34px, 2.34px);
+  d: path("M18.25 8.5c4.5-1 4.75 8.25 0 6.5");
+}

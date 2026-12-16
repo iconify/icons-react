@@ -1,0 +1,7 @@
+.evi12299r {
+  fill: var(--svg-color--e11d74, #e11d74);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("m7.5 15.39l-2.51-1.32l.71 2.74Zm2.99-2.51l-2.54-1.9l.36 3.15Zm2.37-2.46l-2.82-.4l1.6 2.36Z");
+}

@@ -1,0 +1,7 @@
+.vxccpbcbv {
+  stroke: var(--svg-color--f4c95d, #f4c95d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M17.7 18.48q-.38-1.51 1.18-1.49");
+}

@@ -1,0 +1,7 @@
+.k_gewacrp {
+  stroke: var(--svg-color--f4c95d, #f4c95d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m6 10.9l1.25-1.15L8.5 10.9l1.25-1.15L11 10.9l1.25-1.15l1.25 1.15l1.25-1.15L16 10.9l1.25-1.15l1.25 1.15");
+}

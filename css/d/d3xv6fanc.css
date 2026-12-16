@@ -1,0 +1,6 @@
+.d3xv6fanc {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M3 10.5h18v3H3Z");
+}

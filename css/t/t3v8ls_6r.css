@@ -1,0 +1,7 @@
+.t3v8ls_6r {
+  fill: var(--svg-color--e11d74, #e11d74);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M17 6.5h2.25l.75.75v2.5l-.75.75H17Z");
+}

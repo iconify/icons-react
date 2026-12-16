@@ -1,0 +1,6 @@
+.nu2bl8muq {
+  stroke: var(--svg-color--e11d74, #e11d74);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M3.75 3v18.25M8.75 3v18.25m-5-7.25h5m-5 4h5");
+}

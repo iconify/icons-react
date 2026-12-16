@@ -1,0 +1,6 @@
+.b5tustbtf {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M5.5 7.75c3.75-1.5 9.25-1.5 13 0v7.5c-2.75 3-10.25 3-13 0Z");
+}

@@ -1,0 +1,6 @@
+.cqbl1ybjz {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M3 13h18v6.5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z");
+}

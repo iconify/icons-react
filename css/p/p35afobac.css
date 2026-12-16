@@ -1,0 +1,6 @@
+.p35afobac {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M7 16.4c2.5 1.1 5.75.85 8.25-.8");
+}

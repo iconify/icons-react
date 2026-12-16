@@ -1,0 +1,6 @@
+.pc95zlk8t {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M4.25 3.25A.75.75 0 0 1 5 2.5h2a.75.75 0 0 1 .75.75V21.5h-3.5Z");
+}

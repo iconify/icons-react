@@ -1,0 +1,7 @@
+.pdazbb-9a {
+  fill: var(--svg-color--0f766e, #0f766e);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M16.25 14.5h4.5a1 1 0 0 1 1 1v4.75a1 1 0 0 1-1 1h-4.5a1 1 0 0 1-1-1V15.5a1 1 0 0 1 1-1Z");
+}

@@ -1,0 +1,7 @@
+.yk7mgsysk {
+  fill: var(--svg-color--fff4dc, #fff4dc);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M11 12a1 1 0 1 0 2 0a1 1 0 1 0-2 0z");
+}

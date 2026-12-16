@@ -1,0 +1,7 @@
+.u5hm9_brc {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-95px, 0.95px);
+  d: path("M6 16.25h8.5M6 18.5h5.5");
+}

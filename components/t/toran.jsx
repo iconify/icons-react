@@ -3,11 +3,12 @@ import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/f/fqk8mibcy.css';
 import '../../css/y/yfymn2bvd.css';
-import '../../css/h/hopurmb_u.css';
-import '../../css/b/b750tjb7v.css';
-import '../../css/l/ljpaalbpn.css';
-import '../../css/f/fwvy0ebow.css';
-import '../../css/k/k012-s1rl.css';
+import '../../css/h/hhkb-fveu.css';
+import '../../css/c/cpwakxbdh.css';
+import '../../css/r/r30qnwxzm.css';
+import '../../css/s/slooqyb9q.css';
+import '../../css/x/xm3mdgbah.css';
+import '../../css/q/q40ru0phc.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -18,7 +19,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGVn3OGdrg" x1="9" x2="15" y1="3" y2="20.49" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path fill="url(#SVGVn3OGdrg)" class="hopurmb_u"/><path class="b750tjb7v wm-a"/><path class="ljpaalbpn wm-shine"/><path class="fwvy0ebow wm-deco"/><path class="k012-s1rl wm-deco"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGeq33lcTH" x1="12" x2="12" y1="3" y2="6" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path class="hhkb-fveu wm-a"/><path class="cpwakxbdh wm-a"/><path fill="url(#SVGeq33lcTH)" class="r30qnwxzm wm-k"/><path class="slooqyb9q wm-shine"/><path class="wm-a xm3mdgbah"/><path class="q40ru0phc wm-a"/></g>`,
 		"fallback": "withicons-utsav:toran",
 	});
 }

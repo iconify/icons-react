@@ -1,0 +1,6 @@
+.nsj6-ssql {
+  stroke: var(--svg-color--fff4dc, #fff4dc);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M18.1 6.35q.05-.85.65-1.55");
+}

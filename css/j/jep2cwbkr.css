@@ -1,0 +1,7 @@
+.jep2cwbkr {
+  stroke: var(--svg-color--0f766e, #0f766e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M9 7.5V3");
+}

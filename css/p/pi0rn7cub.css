@@ -1,0 +1,7 @@
+.pi0rn7cub {
+  stroke: var(--svg-color--0f766e, #0f766e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M6.5 5.8q0-2.2 2.25-2.9");
+}

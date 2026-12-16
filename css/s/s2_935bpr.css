@@ -1,0 +1,6 @@
+.s2_935bpr {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M10.25 13c0-1.1.85-1.75 2-1.75s2 .65 2 1.65c0 1.1-.85 1.7-2 1.7s-2-.5-2-1.6Z");
+}

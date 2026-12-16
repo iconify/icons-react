@@ -1,0 +1,6 @@
+.pd_zybcmy {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m11.1 9.9l1.05.3m-.4-2.1l1 .45m-.15-2l.85.65m.3-1.8l.6.85");
+}

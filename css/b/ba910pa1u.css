@@ -1,0 +1,6 @@
+.ba910pa1u {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M2.75 14.2c1.75.55 3.75.4 5.25-.45m4-.5c.75 1 1.75 1.25 2.5 1");
+}

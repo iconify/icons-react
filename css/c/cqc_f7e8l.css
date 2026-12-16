@@ -1,0 +1,7 @@
+.cqc_f7e8l {
+  stroke: var(--svg-color--e11d74, #e11d74);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("m18.75 8.4l1-2.65l2.25-.5M17.25 8.2V4.75l2-1.75");
+}

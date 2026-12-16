@@ -1,0 +1,7 @@
+.pdced-7lu {
+  fill: var(--svg-color--d4a017, #d4a017);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M13.5 5.4h1.4a.6.6 0 0 1 0 1.2h-1.4Z");
+}

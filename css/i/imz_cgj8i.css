@@ -1,0 +1,7 @@
+.imz_cgj8i {
+  fill: var(--svg-color--f97316, #f97316);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M6.25 5h5.5v5.25h-5.5Zm0 9h5.5v5h-5.5Z");
+}

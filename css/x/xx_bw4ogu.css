@@ -1,0 +1,6 @@
+.xx_bw4ogu {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M12 5c5.5 0 7.25 3 7.25 6S17 16.75 12 16.75S4.75 14 4.75 11S6.5 5 12 5Z");
+}

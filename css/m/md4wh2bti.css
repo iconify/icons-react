@@ -1,0 +1,6 @@
+.md4wh2bti {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M3.5 5a2 2 0 1 0 4 0a2 2 0 1 0-4 0zm0 14a2 2 0 1 0 4 0a2 2 0 1 0-4 0z");
+}

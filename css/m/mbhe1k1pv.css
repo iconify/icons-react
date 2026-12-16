@@ -1,0 +1,6 @@
+.mbhe1k1pv {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M4.75 7C9 5.6 15 5.6 19.25 7v10C15 18.4 9 18.4 4.75 17Z");
+}

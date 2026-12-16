@@ -1,0 +1,6 @@
+.gdy_x8bet {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
+  d: path("m3.5 3.5l17 17");
+}

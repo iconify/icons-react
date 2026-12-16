@@ -1,0 +1,6 @@
+.kphbldb-i {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M3.75 10.25C3.5 6.5 6.5 4.25 10 4.5c2.25.15 3.5 1.25 5.5 1c3-.4 5.25 1.75 5 5c-.25 3-2 4-2.5 6c-.6 2.5-2.75 4-5.5 3.5c-2.5-.4-3.25-2-5.25-2.75c-2.25-.85-3.25-4-3.5-7Z");
+}

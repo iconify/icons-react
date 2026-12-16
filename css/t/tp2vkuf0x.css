@@ -1,0 +1,7 @@
+.tp2vkuf0x {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M18.75 8.75v8.75m1.75-10v8.75");
+}

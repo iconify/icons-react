@@ -3,11 +3,10 @@ import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/f/fqk8mibcy.css';
 import '../../css/y/yfymn2bvd.css';
-import '../../css/q/q451swbci.css';
-import '../../css/x/xja7ebbny.css';
-import '../../css/z/za5z40b3r.css';
-import '../../css/g/gg8ezacwh.css';
-import '../../css/c/c44ombxdd.css';
+import '../../css/a/a2xdfb1wa.css';
+import '../../css/l/luamh2n5n.css';
+import '../../css/k/k99pjwbpb.css';
+import '../../css/r/rjr5vibld.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -18,7 +17,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGGyGKNnCQ" x1="8.7" x2="14.7" y1="2.54" y2="22.07" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path fill="url(#SVGGyGKNnCQ)" class="q451swbci"/><path class="wm-a xja7ebbny"/><path class="wm-shine za5z40b3r"/><path class="gg8ezacwh wm-shine"/><path class="c44ombxdd wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGXp94WqOw" x1="12" x2="16" y1="4" y2="16.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path class="a2xdfb1wa wm-k"/><path fill="url(#SVGXp94WqOw)" class="luamh2n5n wm-k"/><path class="k99pjwbpb wm-shine"/><path class="rjr5vibld wm-shine"/></g>`,
 		"fallback": "withicons-utsav:drumstick",
 	});
 }

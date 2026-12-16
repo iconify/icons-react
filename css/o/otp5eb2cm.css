@@ -1,0 +1,6 @@
+.otp5eb2cm {
+  stroke: var(--svg-color--f4c95d, #f4c95d);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("m8.75 9.25l2 2m.5-3l2.5 2.5m-.25 0l1.75 1.75");
+}

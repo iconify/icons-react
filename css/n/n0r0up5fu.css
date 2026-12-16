@@ -1,0 +1,7 @@
+.n0r0up5fu {
+  stroke: var(--svg-color--f4c95d, #f4c95d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M4.33 13.07q1.24.96 0 1.92m6.07 4.19q.96-1.24 1.92 0q.96-1.24 1.92 0m5.43-4.84q-1.24-.96 0-1.92");
+}

@@ -1,0 +1,7 @@
+.oaasnibva {
+  stroke: var(--svg-color--0f766e, #0f766e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M5.5 2.5v19");
+}

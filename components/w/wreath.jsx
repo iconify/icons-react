@@ -3,9 +3,17 @@ import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/f/fqk8mibcy.css';
 import '../../css/y/yfymn2bvd.css';
-import '../../css/i/iscc6zblx.css';
-import '../../css/i/i-koiwbwa.css';
-import '../../css/m/mkdyessck.css';
+import '../../css/a/apy7c199y.css';
+import '../../css/b/bzhim4vax.css';
+import '../../css/f/fusvxfbab.css';
+import '../../css/e/ewpvwjbqe.css';
+import '../../css/u/up7lkjk-i.css';
+import '../../css/r/rlvyju2jx.css';
+import '../../css/v/vle_dvvva.css';
+import '../../css/c/cdhp5zhsp.css';
+import '../../css/k/kmirg9bpo.css';
+import '../../css/k/k_t7k4baq.css';
+import '../../css/q/q2eev9g0j.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +24,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVG7ScGTmeB" x1="9" x2="15" y1="1.12" y2="21.82" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path fill="url(#SVG7ScGTmeB)" class="iscc6zblx"/><path class="i-koiwbwa wm-a"/><path class="mkdyessck wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGqoyqXdVA" x1="9" x2="15" y1="16" y2="22.75" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path class="apy7c199y wm-k"/><path class="bzhim4vax wm-shine"/><path class="fusvxfbab wm-shine"/><path class="ewpvwjbqe wm-shine"/><path class="up7lkjk-i wm-shine"/><path class="rlvyju2jx wm-shine"/><path class="vle_dvvva wm-shine"/><path class="cdhp5zhsp wm-shine"/><path fill="url(#SVGqoyqXdVA)" class="kmirg9bpo wm-a"/><path fill="url(#SVGqoyqXdVA)" class="k_t7k4baq wm-a"/><path class="q2eev9g0j wm-a"/></g>`,
 		"fallback": "withicons-utsav:wreath",
 	});
 }

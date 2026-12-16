@@ -1,0 +1,7 @@
+.abs34k1ah {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-24px, 2.24px);
+  d: path("m2.5 3.5l3.75 5.75");
+}

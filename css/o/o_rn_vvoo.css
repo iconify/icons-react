@@ -1,0 +1,7 @@
+.o_rn_vvoo {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-79px, 1.79px);
+  d: path("M15.75 3.25c0-2.15 3.35-2.15 3.35 0C19.1 4.4 18.25 5 17 5");
+}

@@ -1,0 +1,7 @@
+.menh4bnmu {
+  fill: var(--svg-color--e11d74, #e11d74);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M16.18 6a.42.42 0 1 0 .84 0a.42.42 0 1 0-.84 0zm1.72-.1a.5.5 0 1 0 1 0a.5.5 0 1 0-1 0zm1.18-1a.42.42 0 1 0 .84 0a.42.42 0 1 0-.84 0zM20 6a.5.5 0 1 0 1 0a.5.5 0 1 0-1 0zm1.08 1.9a.42.42 0 1 0 .84 0a.42.42 0 1 0-.84 0z");
+}

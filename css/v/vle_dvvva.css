@@ -1,0 +1,7 @@
+.vle_dvvva {
+  fill: var(--svg-color--e11d74, #e11d74);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M17.9 12.55a.75.75 0 1 0 1.5 0a.75.75 0 1 0-1.5 0zm1.5 0a.75.75 0 1 0 1.5 0a.75.75 0 1 0-1.5 0zm-.75-1.05a.75.75 0 1 0 1.5 0a.75.75 0 1 0-1.5 0z");
+}

@@ -1,0 +1,6 @@
+.fmngtnvum {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m6.4 4.1l1.7-.8m-.7 2.6l2.1-.95");
+}

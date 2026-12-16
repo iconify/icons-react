@@ -1,0 +1,7 @@
+.q2iadstet {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M15 11.25h3.25M15 13.75h3.25m-8.5 3h8.5");
+}

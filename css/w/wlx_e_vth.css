@@ -1,0 +1,6 @@
+.wlx_e_vth {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M5.5 7.25v2.5m1.75-2.5v2.5");
+}

@@ -1,0 +1,7 @@
+.hbmde6bjp {
+  stroke: var(--svg-color--fff4dc, #fff4dc);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M6 8.5c2.25-1.1 4.5-1.25 6.75-.9M9.6 7.4c.5 3 1.15 5.85 1.65 9.6");
+}

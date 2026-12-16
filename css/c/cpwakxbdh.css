@@ -1,0 +1,6 @@
+.cpwakxbdh {
+  stroke: var(--svg-color--f4c95d, #f4c95d);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M4 8.25V13m4-4.75V16m4-7.75V19.5m4-11.25V16m4-7.75V13");
+}

@@ -1,0 +1,7 @@
+.rvscgsb9h {
+  fill: var(--svg-color--e11d74, #e11d74);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("m6.1 12.5l-.5-7.1a.85.85 0 0 1 .85-.9h11.1a.85.85 0 0 1 .85.9l-.5 7.1Z");
+}

@@ -1,0 +1,6 @@
+.dk5lhebkn {
+  stroke: var(--svg-color--d4a017, #d4a017);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M4 20.75h2.5m2.5 0h6m2.5 0H20");
+}

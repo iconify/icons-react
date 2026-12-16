@@ -1,0 +1,7 @@
+.nter86bru {
+  stroke: var(--svg-color--f4c95d, #f4c95d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M15.75 3.25c0-2.15 3.35-2.15 3.35 0C19.1 4.4 18.25 5 17 5");
+}

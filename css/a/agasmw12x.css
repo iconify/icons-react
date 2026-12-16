@@ -1,0 +1,6 @@
+.agasmw12x {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M2.95 17.09c3.11-5.37 8.91-10.89 17-13.04c-2.15 8.09-7.67 13.89-13.04 17q-.78.5-1.38-.11l-2.47-2.47q-.61-.6-.11-1.38Z");
+}

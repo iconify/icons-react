@@ -3,13 +3,16 @@ import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/f/fqk8mibcy.css';
 import '../../css/y/yfymn2bvd.css';
-import '../../css/s/sba4x3bii.css';
-import '../../css/h/hf1ypobmr.css';
-import '../../css/s/shao5ac3k.css';
-import '../../css/f/fm1f0abaf.css';
-import '../../css/s/sqfx-ibtk.css';
-import '../../css/o/ohbf-kb4p.css';
-import '../../css/c/c-y_04_oc.css';
+import '../../css/x/xjau3qmgw.css';
+import '../../css/o/ovjja3okh.css';
+import '../../css/k/kdut2hfsh.css';
+import '../../css/b/b8y-jpt6m.css';
+import '../../css/g/goj06cciv.css';
+import '../../css/j/jeb3_vb2o.css';
+import '../../css/r/rikkz1bzb.css';
+import '../../css/k/kqrhhobht.css';
+import '../../css/k/ko433p1bl.css';
+import '../../css/h/hboeh0bxw.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -20,7 +23,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGWNkVNbWu" x1="8.81" x2="14.81" y1="3.01" y2="22.57" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path fill="url(#SVGWNkVNbWu)" class="sba4x3bii"/><path class="hf1ypobmr wm-a"/><path class="shao5ac3k wm-shine"/><path class="fm1f0abaf wm-shine"/><path class="sqfx-ibtk wm-shine"/><path class="ohbf-kb4p wm-shine"/><path class="c-y_04_oc wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGDx2Fjdif" x1="8" x2="10" y1="7" y2="14" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path class="wm-k xjau3qmgw"/><path class="ovjja3okh wm-k"/><path class="kdut2hfsh wm-k"/><path fill="url(#SVGDx2Fjdif)" class="b8y-jpt6m wm-k"/><path class="goj06cciv wm-shine"/><path class="jeb3_vb2o wm-k"/><path class="rikkz1bzb wm-k"/><path class="kqrhhobht wm-k"/><circle class="ko433p1bl wm-shine"/><path class="hboeh0bxw wm-deco"/></g>`,
 		"fallback": "withicons-utsav:cctv",
 	});
 }

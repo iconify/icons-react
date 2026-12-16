@@ -1,0 +1,7 @@
+.odd3471sd {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-84px, 3.84px);
+  d: path("m3.5 9.25l5.25 4.25h6.5l4.75 3");
+}

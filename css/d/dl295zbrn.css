@@ -1,0 +1,7 @@
+.dl295zbrn {
+  fill: var(--svg-color--e11d74, #e11d74);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M4.5 8.75h15A1.25 1.25 0 0 1 20.75 10v.25a1.25 1.25 0 0 1-1.25 1.25h-15a1.25 1.25 0 0 1-1.25-1.25V10A1.25 1.25 0 0 1 4.5 8.75Z");
+}

@@ -1,0 +1,7 @@
+.rikkz1bzb {
+  fill: var(--svg-color--0f766e, #0f766e);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M3 5h17.5A1.5 1.5 0 0 1 22 6.5v.25H3.75A.75.75 0 0 1 3 6Zm12.8 5.5a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0-4.6 0z");
+}

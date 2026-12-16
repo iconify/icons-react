@@ -1,0 +1,7 @@
+.ym6aul_ks {
+  fill: var(--svg-color--d4a017, #d4a017);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M5.5 4q0 2 2 2q-2 0-2 2q0-2-2-2q2 0 2-2Z");
+}

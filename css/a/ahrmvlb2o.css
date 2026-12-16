@@ -1,0 +1,6 @@
+.ahrmvlb2o {
+  stroke: var(--svg-color--f4c95d, #f4c95d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("M11.76 4.06L6.24 7.54l-.2.3l.06.32l.3.24l.24.03h10.72l.24-.03l.3-.24l.06-.32l-.2-.3l-5.44-3.44l-.32-.09z");
+}

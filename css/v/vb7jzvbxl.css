@@ -1,0 +1,7 @@
+.vb7jzvbxl {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-84px, 1.84px);
+  d: path("M8 16.5v2.75m5-2.75v2.75");
+}

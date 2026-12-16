@@ -1,0 +1,6 @@
+.d0ggwtbxb {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M5.5 21v-8H7v-1.5h1.5V13h7v-1.5H17V13h1.5v8Z");
+}

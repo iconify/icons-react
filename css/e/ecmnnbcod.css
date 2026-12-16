@@ -1,0 +1,6 @@
+.ecmnnbcod {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M5 11h14c1.5 1.25 2 2.75 2 4.25c0 3.25-3.5 5.25-9 5.25s-9-2-9-5.25c0-1.5.5-3 2-4.25Z");
+}

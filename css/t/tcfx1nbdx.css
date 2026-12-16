@@ -1,0 +1,8 @@
+.tcfx1nbdx {
+  fill: var(--svg-color--e11d74, #e11d74);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("m8.88 1.51l-.24.06l-.24.13l-.21.22l-.13.24l-.05.24l.02.32l.09.24l.17.24l.27.19l.32.1l2.08.02l.08.37l.24.12l1.52-.01l.18-.15l.06-.33l2-.01l.24-.04l.24-.11l.24-.21l.16-.26l.07-.24l-.03-.4l-.15-.32l-.29-.27l-.4-.14z");
+}

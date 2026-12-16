@@ -1,0 +1,7 @@
+.sqom_486t {
+  stroke: var(--svg-color--d4a017, #d4a017);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.83 9.17L4.75 19.25");
+}

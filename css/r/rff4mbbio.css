@@ -1,0 +1,5 @@
+.rff4mbbio {
+  stroke: var(--svg-color--e11d74, #e11d74);
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("M4.25 13.25H15m4.5 0h1.75");
+}

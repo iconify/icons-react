@@ -1,0 +1,7 @@
+.lz197pbdb {
+  fill: var(--svg-color--fff4dc, #fff4dc);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M14.25 12c0-.7-.65-.9-1.25-.9h-2.4L8 7.5H6.9l1.5 3.6H6.2L5.1 9.75h-.8L5 12l-.7 2.25h.8l1.1-1.35h2.2l-1.5 3.6H8l2.6-3.6H13c.6 0 1.25-.2 1.25-.9Z");
+}

@@ -1,0 +1,6 @@
+.gzou7-bhf {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M5 12c0-4 2.25-6.5 5.25-6.5h3.5C16.75 5.5 19 8 19 12Z");
+}

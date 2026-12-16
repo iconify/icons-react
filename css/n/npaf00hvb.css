@@ -1,0 +1,7 @@
+.npaf00hvb {
+  fill: var(--svg-color--3b0a45, #3b0a45);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M16.5 18.25h.9V20h-.9Zm2.6 0h.9V20h-.9Z");
+}

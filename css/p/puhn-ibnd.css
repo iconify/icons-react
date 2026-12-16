@@ -1,0 +1,7 @@
+.puhn-ibnd {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-74px, 2.74px);
+  d: path("M14.9 4.05L15.75 7");
+}

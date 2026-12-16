@@ -1,0 +1,6 @@
+.syd0obbkm {
+  stroke: var(--svg-color--fff4dc, #fff4dc);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M12 7.75v.65");
+}

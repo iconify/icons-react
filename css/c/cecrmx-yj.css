@@ -1,0 +1,7 @@
+.cecrmx-yj {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-19px, 2.19px);
+  d: path("M7.5 7.25V5m0 0c-.6-1.4-1.9-2-3.25-1.6M7.5 5c.6-1.4 1.9-2 3.25-1.6");
+}

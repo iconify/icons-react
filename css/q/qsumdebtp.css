@@ -1,0 +1,6 @@
+.qsumdebtp {
+  fill: var(--svg-color--fff4dc, #fff4dc);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M9.45 17.35h1.1a.4.4 0 0 1 0 .8h-1.1a.4.4 0 0 1 0-.8Zm2 0h1.1a.4.4 0 0 1 0 .8h-1.1a.4.4 0 0 1 0-.8Zm2 0h1.1a.4.4 0 0 1 0 .8h-1.1a.4.4 0 0 1 0-.8Zm-4 2.25h1.1a.4.4 0 0 1 0 .8h-1.1a.4.4 0 0 1 0-.8Zm2 0h1.1a.4.4 0 0 1 0 .8h-1.1a.4.4 0 0 1 0-.8Zm2 0h1.1a.4.4 0 0 1 0 .8h-1.1a.4.4 0 0 1 0-.8Z");
+}

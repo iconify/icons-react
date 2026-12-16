@@ -1,0 +1,7 @@
+.vsy6a-bvu {
+  stroke: var(--svg-color--f59e0b, #f59e0b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("M16.75 3L9.5 16.5");
+}

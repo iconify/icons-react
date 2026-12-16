@@ -1,0 +1,7 @@
+.ksb1icciu {
+  fill: var(--svg-color--e11d74, #e11d74);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m8.25 15.75l2.75-4.5l1.75 2.25L14 12l1.75 3.75Z");
+}

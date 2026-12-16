@@ -1,0 +1,7 @@
+.x3wn--bhm {
+  stroke: var(--svg-color--d4a017, #d4a017);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M14.25 10.25Q11.5 12 8.75 12");
+}

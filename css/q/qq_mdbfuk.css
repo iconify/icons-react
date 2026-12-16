@@ -1,0 +1,6 @@
+.qq_mdbfuk {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M19.1 14.6q.65.6 1.4 0");
+}

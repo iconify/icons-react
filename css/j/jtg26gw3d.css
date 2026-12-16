@@ -1,0 +1,7 @@
+.jtg26gw3d {
+  fill: var(--svg-color--fff4dc, #fff4dc);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M12 7.5c2.75 0 3.75 1.75 3.75 3.5S14.5 14.25 12 14.25S8.25 12.75 8.25 11s1-3.5 3.75-3.5Z");
+}

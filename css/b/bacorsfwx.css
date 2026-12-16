@@ -1,0 +1,7 @@
+.bacorsfwx {
+  fill: var(--svg-color--e11d74, #e11d74);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("m6.2 10.7l2.4-.5a.9.9 0 0 1 1 .8l.15 1.2a.9.9 0 0 1-.75 1l-2.4.4a.9.9 0 0 1-1-.8l-.15-1.2a.9.9 0 0 1 .75-.9Z");
+}

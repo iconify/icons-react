@@ -3,13 +3,18 @@ import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/f/fqk8mibcy.css';
 import '../../css/y/yfymn2bvd.css';
-import '../../css/x/x7ygcubyi.css';
-import '../../css/x/x33gkblup.css';
-import '../../css/c/c01p0d5hr.css';
-import '../../css/u/uspj4q6jq.css';
-import '../../css/v/v5ryavbbu.css';
-import '../../css/t/t2pv35b8w.css';
-import '../../css/j/jmt9wdbgr.css';
+import '../../css/v/vss26kbtx.css';
+import '../../css/e/ecmnnbcod.css';
+import '../../css/y/ysj75ccmz.css';
+import '../../css/o/ogy0zcbot.css';
+import '../../css/d/dl295zbrn.css';
+import '../../css/f/fpy8mwbun.css';
+import '../../css/u/uvwdd82hl.css';
+import '../../css/h/hljo4ubxe.css';
+import '../../css/e/e9h2wvbxz.css';
+import '../../css/c/cizyvbbih.css';
+import '../../css/t/tma5azdlx.css';
+import '../../css/v/vfu21sy6v.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -20,7 +25,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGy55zzeDv" x1="9.01" x2="15.01" y1="1.01" y2="23" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path class="wm-s x7ygcubyi"/><path fill="url(#SVGy55zzeDv)" class="x33gkblup"/><path class="c01p0d5hr wm-a"/><path class="uspj4q6jq wm-s"/><path class="v5ryavbbu wm-shine"/><path class="t2pv35b8w wm-shine"/><path class="jmt9wdbgr wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGBCu4VOJO" x1="9" x2="15" y1="11" y2="20.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path class="vss26kbtx wm-k"/><path fill="url(#SVGBCu4VOJO)" class="ecmnnbcod wm-k"/><path class="wm-shine ysj75ccmz"/><path class="ogy0zcbot wm-k"/><path class="dl295zbrn wm-k"/><path class="fpy8mwbun wm-k"/><path class="uvwdd82hl wm-shine"/><path class="hljo4ubxe wm-shine"/><path class="e9h2wvbxz wm-s"/><circle class="cizyvbbih wm-s"/><path class="tma5azdlx wm-s"/><circle class="vfu21sy6v wm-s"/></g>`,
 		"fallback": "withicons-utsav:cauldron",
 	});
 }

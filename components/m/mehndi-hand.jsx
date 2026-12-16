@@ -3,10 +3,13 @@ import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/f/fqk8mibcy.css';
 import '../../css/y/yfymn2bvd.css';
-import '../../css/z/z2kfigbjr.css';
-import '../../css/u/uwf5b17un.css';
-import '../../css/r/r1pb3hbtm.css';
-import '../../css/g/gh6indbdd.css';
+import '../../css/i/iygkabc8u.css';
+import '../../css/a/aopg2wb0k.css';
+import '../../css/y/y81s7sjcy.css';
+import '../../css/v/v3ptembxq.css';
+import '../../css/u/uxsdiibvo.css';
+import '../../css/w/wkadb-bfv.css';
+import '../../css/o/o06ri6bju.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -17,7 +20,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGpakL4djy" x1="8.99" x2="14.99" y1="2" y2="22.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path fill="url(#SVGpakL4djy)" class="z2kfigbjr"/><path class="uwf5b17un wm-shine"/><path class="r1pb3hbtm wm-shine"/><path class="gh6indbdd wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGB8SnPiva" x1="9" x2="15" y1="4" y2="21.5" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path fill="url(#SVGB8SnPiva)" class="iygkabc8u wm-k"/><path class="aopg2wb0k wm-a"/><path class="wm-k y81s7sjcy"/><path class="v3ptembxq wm-a"/><circle class="uxsdiibvo wm-a"/><path class="wkadb-bfv wm-a"/><path class="o06ri6bju wm-a"/></g>`,
 		"fallback": "withicons-utsav:mehndi-hand",
 	});
 }

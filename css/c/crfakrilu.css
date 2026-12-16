@@ -1,0 +1,6 @@
+.crfakrilu {
+  stroke: var(--svg-color--fff4dc, #fff4dc);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M5.4 3.75v3m0 2.5v3.5m0 2.5v5m6.75-12v3m0 2.5V16m0 2.5v1.75");
+}

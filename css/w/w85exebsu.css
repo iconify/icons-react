@@ -1,0 +1,6 @@
+.w85exebsu {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M3.5 20.5c.71-2.83 1.41-7.07 2.83-9.9L8.8 9.19l6.01 6.01l-1.41 2.47c-2.83 1.42-7.07 2.12-9.9 2.83Z");
+}

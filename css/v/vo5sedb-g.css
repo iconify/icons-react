@@ -1,0 +1,6 @@
+.vo5sedb-g {
+  stroke: var(--svg-color--e11d74, #e11d74);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("M2.6 10.25q-1.35.25-1.35 2.5m1.5-2.15q-.75.9-.5 2.65");
+}

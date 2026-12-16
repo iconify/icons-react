@@ -1,0 +1,6 @@
+.hcuqyub_s {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M3.5 12.75c0-3.25 2.75-5.25 6-5.25H12c2.5 0 3.75 1.5 3.75 3.75v3.25a2 2 0 0 1-2 2h-6.5c-2 0-3.75-1.75-3.75-3.75Z");
+}

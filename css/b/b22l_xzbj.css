@@ -1,0 +1,7 @@
+.b22l_xzbj {
+  fill: var(--svg-color--fff4dc, #fff4dc);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M5.5 11.25a2.4 5 0 1 1 0 10a2.4 5 0 1 1 0-10Z");
+}

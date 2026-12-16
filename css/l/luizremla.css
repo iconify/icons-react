@@ -1,0 +1,6 @@
+.luizremla {
+  stroke: var(--svg-color--f4c95d, #f4c95d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m10.32 7.52l-.96.1l-1.52.27l-1.2.33l-.24.21l-.08.29v5.92l.05.24l.1.16l.49.36l.72.4l1.36.5l1.52.29l1.68.09l1.6-.14l1.52-.36l1.2-.5l.96-.63l.11-.17l.05-.24V8.72l-.16-.4l-.16-.1l-1.12-.31l-1.68-.3l-2.48-.16z");
+}

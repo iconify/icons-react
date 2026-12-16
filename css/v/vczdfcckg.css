@@ -1,0 +1,7 @@
+.vczdfcckg {
+  stroke: var(--svg-color--e11d74, #e11d74);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M5.75 8.5c-4.5-1-4.75 8.25 0 6.5");
+}

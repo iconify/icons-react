@@ -1,0 +1,6 @@
+.prd33-bjs {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M6.17 4.05c8.84-2.83 16.61 4.94 13.78 13.78c-1.06-5.65-8.13-12.72-13.78-13.78Z");
+}

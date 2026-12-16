@@ -1,0 +1,7 @@
+.ru-bkgkrc {
+  stroke: var(--svg-color--fff4dc, #fff4dc);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M6.3 9.1q.6 2.5 2.3 4");
+  opacity: var(--svg-opacity--0-85, 0.85);
+}

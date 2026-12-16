@@ -1,0 +1,7 @@
+.lbo-vej1f {
+  stroke: var(--svg-color--d4a017, #d4a017);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M4.25 10.5v9.25m15.5-9.25v9.25");
+}

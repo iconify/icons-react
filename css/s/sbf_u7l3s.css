@@ -1,0 +1,7 @@
+.sbf_u7l3s {
+  stroke: var(--svg-color--e11d74, #e11d74);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M4.5 18.25c.25.75.75 1 1.5 1h11");
+}

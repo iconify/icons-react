@@ -1,0 +1,7 @@
+.o-ipkb7ae {
+  fill: var(--svg-color--fff4dc, #fff4dc);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M12 14.42a1.65 1.65 0 1 0 0 2.16a1.65 1.65 0 1 0 0-2.16Z");
+}

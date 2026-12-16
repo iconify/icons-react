@@ -1,0 +1,7 @@
+.din_o6qta {
+  fill: var(--svg-color--e11d74, #e11d74);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M7 9H4.5A1.5 1.5 0 0 0 3 10.5v7A2.5 2.5 0 0 0 4.5 20Z");
+}

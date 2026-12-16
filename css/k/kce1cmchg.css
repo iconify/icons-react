@@ -1,0 +1,7 @@
+.kce1cmchg {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-94px, 2.94px);
+  d: path("m2.4 7.6l1.2.9");
+}

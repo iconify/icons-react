@@ -1,0 +1,7 @@
+.sukr3zbja {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M3.5 10.5H15M3.5 18.25H15");
+}

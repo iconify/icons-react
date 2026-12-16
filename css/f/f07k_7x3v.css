@@ -1,0 +1,6 @@
+.f07k_7x3v {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M7.25 7.5h8v5.75c0 1 .75 1.75 1.75 1.75h.5a3.25 3.25 0 0 1 0 6.5h-5c-3.25 0-5.25-2.4-5.25-5.5Z");
+}

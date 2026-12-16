@@ -1,0 +1,6 @@
+.njmwm-bze {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("m12.25 7.1l1.15-4.2l1.85 4.7Z");
+}

@@ -1,0 +1,6 @@
+.uyfka3box {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M4.9 13.25c-.5-2.75 1.35-4.4 3.35-5.4c.7-.35 1.1-.85 1.25-1.45c.15.6.55 1.1 1.25 1.45c2 1 3.85 2.65 3.35 5.4Z");
+}

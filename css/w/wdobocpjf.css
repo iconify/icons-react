@@ -1,0 +1,7 @@
+.wdobocpjf {
+  fill: var(--svg-color--e11d74, #e11d74);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M7 17.75a2.75 2.75 0 1 0 5.5 0a2.75 2.75 0 1 0-5.5 0z");
+}

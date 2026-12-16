@@ -1,0 +1,7 @@
+.islns2bko {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-79px, 1.79px);
+  d: path("M8.75 1.75a4.75 4.75 0 0 1 6.5 0");
+}

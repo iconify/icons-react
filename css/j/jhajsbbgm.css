@@ -1,0 +1,7 @@
+.jhajsbbgm {
+  fill: var(--svg-color--f4c95d, #f4c95d);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("m1.75 9l4-4h16.5l-5.5 4Z");
+}

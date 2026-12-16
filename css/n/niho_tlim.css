@@ -1,0 +1,7 @@
+.niho_tlim {
+  fill: var(--svg-color--e89e6a, #e89e6a);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M11.15 13.1a.95.95 0 1 0 1.9 0a.95.95 0 1 0-1.9 0z");
+}

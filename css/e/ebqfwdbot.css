@@ -1,0 +1,7 @@
+.ebqfwdbot {
+  fill: var(--svg-color--e11d74, #e11d74);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M4.85 17.75h14.3v.5a2.4 2.4 0 0 1-2.4 2.4h-9.5a2.4 2.4 0 0 1-2.4-2.4Z");
+}

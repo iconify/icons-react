@@ -1,0 +1,6 @@
+.jzsfswbku {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-62px, 0.62px);
+  d: path("M2.5 9.5H6V21H2.5Zm15.5 0h3.5V21H18ZM9.5 8h5v13h-5Z");
+}

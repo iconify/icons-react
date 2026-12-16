@@ -1,0 +1,7 @@
+.udltmacsd {
+  stroke: var(--svg-color--f97316, #f97316);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("m13.75 13.4l3.75.5l2.75 2.6m-7.5-2.75l1.75 2.75l.25 3m-3.25-6l-1 2.75L9.25 19");
+}

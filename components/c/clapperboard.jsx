@@ -3,13 +3,17 @@ import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/f/fqk8mibcy.css';
 import '../../css/y/yfymn2bvd.css';
-import '../../css/y/ysdq4sckz.css';
-import '../../css/d/d5xmltb1p.css';
-import '../../css/c/cv1njdbrc.css';
-import '../../css/a/a9szracfb.css';
-import '../../css/p/ped7s9bvf.css';
-import '../../css/b/bgvvgzbqn.css';
-import '../../css/h/h0m18kbmj.css';
+import '../../css/p/pdt8ey65p.css';
+import '../../css/z/z-ymtmbtn.css';
+import '../../css/u/u5hm9_brc.css';
+import '../../css/m/mpyq7_b8w.css';
+import '../../css/f/fibf5dj7m.css';
+import '../../css/y/y6jhv8fgn.css';
+import '../../css/d/d3xv6fanc.css';
+import '../../css/p/ped11nrng.css';
+import '../../css/t/ts63l1bnc.css';
+import '../../css/g/gw53x0v1i.css';
+import '../../css/s/s63zazs_d.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -20,7 +24,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGReu5weqV" x1="8.63" x2="14.63" y1="2.5" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path fill="url(#SVGReu5weqV)" class="ysdq4sckz"/><path class="d5xmltb1p wm-a"/><path class="cv1njdbrc wm-shine"/><path class="a9szracfb wm-shine"/><path class="ped7s9bvf wm-shine"/><path class="bgvvgzbqn wm-shine"/><path class="h0m18kbmj wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGQDV4Bbfg" x1="9" x2="14" y1="13.5" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" class="fqk8mibcy"/><stop offset="1" class="yfymn2bvd"/></linearGradient></defs><path fill="url(#SVGQDV4Bbfg)" class="pdt8ey65p wm-k"/><path class="wm-shine z-ymtmbtn"/><path class="u5hm9_brc wm-k"/><path class="mpyq7_b8w wm-k"/><path class="fibf5dj7m wm-k"/><path class="wm-k y6jhv8fgn"/><path class="d3xv6fanc wm-k"/><path class="ped11nrng wm-a"/><path class="ts63l1bnc wm-a"/><path class="gw53x0v1i wm-a"/><path class="s63zazs_d wm-a"/></g>`,
 		"fallback": "withicons-utsav:clapperboard",
 	});
 }

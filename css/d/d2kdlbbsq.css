@@ -1,0 +1,7 @@
+.d2kdlbbsq {
+  fill: var(--svg-color--f97316, #f97316);
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M3.8 7.45h4.4v1.1H3.8Zm0 6h4.4v1.1H3.8Zm6.75-1.5h4.4v1.1h-4.4Zm0 4.75h4.4v1.1h-4.4Z");
+}

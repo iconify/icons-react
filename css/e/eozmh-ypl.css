@@ -1,0 +1,7 @@
+.eozmh-ypl {
+  stroke: var(--svg-color--3b0a45, #3b0a45);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-74px, 1.74px);
+  d: path("M9 1.25V9");
+}

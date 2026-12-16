@@ -1,0 +1,7 @@
+.lga4hkvvl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 9H20A1 1 0 0 1 21 10V14A1 1 0 0 1 20 15H14");
+}

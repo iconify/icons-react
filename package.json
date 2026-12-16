@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/kubai-line",
   "type": "module",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "homepage": "https://icon-sets.iconify.design/kubai-line/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -1462,6 +1462,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/comb.jsx"
     },
+    "./combination-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/combination-lock.jsx"
+    },
     "./command": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/command.jsx"
@@ -2830,6 +2834,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/italic.jsx"
     },
+    "./item-tracker": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/item-tracker.jsx"
+    },
     "./iteration-ccw": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/iteration-ccw.jsx"
@@ -3742,6 +3750,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/panorama.jsx"
     },
+    "./paper-shredder": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paper-shredder.jsx"
+    },
     "./paperclip": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/paperclip.jsx"
@@ -4302,6 +4314,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/scan-face.jsx"
     },
+    "./scan-fingerprint": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scan-fingerprint.jsx"
+    },
     "./scan-line": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/scan-line.jsx"
@@ -4385,6 +4401,10 @@
     "./section": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/section.jsx"
+    },
+    "./security-key": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/security-key.jsx"
     },
     "./semicircle": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4649,6 +4669,10 @@
     "./slideshow": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/slideshow.jsx"
+    },
+    "./smart-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/smart-lock.jsx"
     },
     "./smart-speaker": {
       "types": "./types/hqrkovbr.d.ts",

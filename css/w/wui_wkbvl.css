@@ -1,0 +1,5 @@
+.wui_wkbvl {
+  fill: var(--svg-color--ec8da6, #ec8da6);
+  fill-opacity: var(--svg-fill-opacity--0-28, 0.28);
+  d: path("M11.1 11.7c.03.1.05.2.08.3l.32.23c1 .07-.24.02.5-.05c.44-.5.46-.5.1-1.1c-.54 0-.72.19-1 .62");
+}

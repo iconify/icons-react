@@ -1,0 +1,5 @@
+.lo_nutbxm {
+  fill: var(--svg-color--ec8da6, #ec8da6);
+  fill-opacity: var(--svg-fill-opacity--0-62, 0.62);
+  d: path("M13.5 16.72c-.2 1.19-.61 2.81-.85 3.78c-.18.75-.81.8-1.42.6c.38.65 1.37.79 1.56 0l.81-3.4c.09-.35-.01-.64-.1-.98");
+}

@@ -1,0 +1,5 @@
+.hrih1-a_m {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
+  d: path("M11.42 3.9v16.3c0 .14.05.27.08.41c.03-.14.09-.27.09-.41v-16c0-.33.35-.46.58-.6L12 3.46a.45.45 0 0 0-.58.44");
+}

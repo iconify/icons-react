@@ -1,0 +1,5 @@
+.bworsebfp {
+  fill: var(--svg-color--7e2443, #7e2443);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("m7.1 7.44l-.1.07l-.3 1.01l.1.03l.1-.14l.28-.91z");
+}

@@ -1,0 +1,5 @@
+.alot-obup {
+  fill: var(--svg-color--fffbf6, #fffbf6);
+  fill-opacity: var(--svg-fill-opacity--0-47, 0.47);
+  d: path("M10 11.64c-.01.27-.01.76 0 1.01c1.08 0 2.15-.03 3.23-.05l-.03-.94z");
+}

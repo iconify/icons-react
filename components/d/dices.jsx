@@ -1,38 +1,29 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/k/k_hcw0ipa.css';
-import '../../css/q/qmpn279_z.css';
-import '../../css/s/sy9a7fb-o.css';
-import '../../css/z/z1p301bgw.css';
-import '../../css/g/g0fj1yb_y.css';
-import '../../css/e/epcuh870e.css';
-import '../../css/x/xt8-qvu7g.css';
-import '../../css/n/nhk2f5ftf.css';
-import '../../css/o/o2p89z6-f.css';
-import '../../css/n/nhemxfbst.css';
-import '../../css/w/wrw0zra-l.css';
-import '../../css/i/ihqtlomhm.css';
-import '../../css/x/x95slfbdk.css';
-import '../../css/y/y1ygklbau.css';
-import '../../css/m/mzw6cpbml.css';
-import '../../css/y/y-3c2fbtx.css';
-import '../../css/q/q_ox2bcum.css';
-import '../../css/i/iso7kd_0v.css';
-import '../../css/t/t54isyi_d.css';
-import '../../css/c/cxt7-t18r.css';
-import '../../css/a/adnkotbgg.css';
-import '../../css/k/k55k2nmpj.css';
-import '../../css/v/v3gmcuj4h.css';
-import '../../css/h/hfg9z5kmh.css';
-import '../../css/w/wrmewabvf.css';
-import '../../css/w/whod-9bxi.css';
-import '../../css/m/mx9_-8e8g.css';
-import '../../css/d/dopeksbzy.css';
-import '../../css/f/fp3_09bbi.css';
-import '../../css/h/hfdsc-olv.css';
-import '../../css/v/v2thqh3jx.css';
-import '../../css/h/hd2ww0bhu.css';
+import '../../css/e/eh5y_ibnl.css';
+import '../../css/r/rz4oxjb7k.css';
+import '../../css/o/o2iza5_go.css';
+import '../../css/a/aaeqynurv.css';
+import '../../css/j/jwynidc9o.css';
+import '../../css/m/m351buonj.css';
+import '../../css/a/a89dmtz0d.css';
+import '../../css/r/ry6vm_8ae.css';
+import '../../css/m/mbhdnsdtl.css';
+import '../../css/a/azxjt5a1h.css';
+import '../../css/f/f9j9zpfmc.css';
+import '../../css/b/bqkde_8gw.css';
+import '../../css/y/yyz24fbon.css';
+import '../../css/k/k3ul1nwhl.css';
+import '../../css/t/t4went1ex.css';
+import '../../css/b/bbywcuvsv.css';
+import '../../css/i/ibbklxbqd.css';
+import '../../css/t/t5mo4bumo.css';
+import '../../css/z/zgrvae5zn.css';
+import '../../css/m/m2obsjbry.css';
+import '../../css/j/j60t9bb3f.css';
+import '../../css/d/dx0s7xxyi.css';
+import '../../css/s/sbv_cebyq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -43,7 +34,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="k_hcw0ipa wm-shadow"/><path class="qmpn279_z wm-shadow"/><path class="sy9a7fb-o wm-a"/><path class="wm-a z1p301bgw"/><path class="g0fj1yb_y wm-a"/><path class="epcuh870e wm-a"/><path class="wm-shine xt8-qvu7g"/><path class="nhk2f5ftf wm-k"/><path class="o2p89z6-f wm-k"/><path class="nhemxfbst wm-k"/><path class="wm-k wrw0zra-l"/><path class="ihqtlomhm wm-shine"/><path class="wm-k x95slfbdk"/><path class="wm-k y1ygklbau"/><path class="mzw6cpbml wm-k"/><path class="wm-a y-3c2fbtx"/><path class="q_ox2bcum wm-a"/><path class="iso7kd_0v wm-a"/><path class="t54isyi_d wm-a"/><path class="cxt7-t18r wm-shine"/><path class="adnkotbgg wm-deco"/><path class="k55k2nmpj wm-deco"/><path class="v3gmcuj4h wm-deco"/><path class="hfg9z5kmh wm-deco"/><path class="wm-deco wrmewabvf"/><path class="whod-9bxi wm-deco"/><path class="mx9_-8e8g wm-deco"/><path class="dopeksbzy wm-shine"/><path class="fp3_09bbi wm-deco"/><path class="hfdsc-olv wm-deco"/><path class="v2thqh3jx wm-deco"/><path class="hd2ww0bhu wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="eh5y_ibnl wm-shadow"/><path class="rz4oxjb7k wm-shadow"/><path class="o2iza5_go wm-k"/><path class="aaeqynurv wm-k"/><path class="jwynidc9o wm-k"/><path class="m351buonj wm-k"/><path class="a89dmtz0d wm-shine"/><path class="ry6vm_8ae wm-k"/><path class="mbhdnsdtl wm-k"/><path class="azxjt5a1h wm-k"/><path class="f9j9zpfmc wm-k"/><path class="bqkde_8gw wm-shine"/><path class="wm-k yyz24fbon"/><path class="k3ul1nwhl wm-deco"/><path class="t4went1ex wm-deco"/><path class="bbywcuvsv wm-deco"/><path class="ibbklxbqd wm-deco"/><path class="t5mo4bumo wm-deco"/><path class="wm-deco zgrvae5zn"/><path class="m2obsjbry wm-shine"/><path class="j60t9bb3f wm-deco"/><path class="dx0s7xxyi wm-deco"/><path class="sbv_cebyq wm-deco"/></g>`,
 		"fallback": "withicons-coquette:dices",
 	});
 }

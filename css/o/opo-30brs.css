@@ -1,0 +1,5 @@
+.opo-30brs {
+  fill: var(--svg-color--ec8da6, #ec8da6);
+  fill-opacity: var(--svg-fill-opacity--0-28, 0.28);
+  d: path("m14.31 14.2l-.01 5.1c0 .58.61.94 1.1.61l3.9-2.61c.41-.27.26-.87-.08-1.1l-3.92-2.61c-.36-.24-.99.21-.99.61");
+}

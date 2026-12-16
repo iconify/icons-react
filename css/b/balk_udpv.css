@@ -1,0 +1,5 @@
+.balk_udpv {
+  fill: var(--svg-color--d7385f, #d7385f);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("m18.4 7.06l-.1.04v1.5c0 .28-.28.68-.6.69l-.9.01l-.1.1l.01.2l.09.09h1.1c.39 0 .6-.48.6-.79V7.4z");
+}

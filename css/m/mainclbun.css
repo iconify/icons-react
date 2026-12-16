@@ -1,0 +1,5 @@
+.mainclbun {
+  fill: var(--svg-color--ffe4eb, #ffe4eb);
+  fill-opacity: var(--svg-fill-opacity--0-41, 0.41);
+  d: path("m11.11 13.6l.94 3.8l-.73 3.3c.31.16.74.37.87-.2L13 17l-1.04-4l-.16-.09c-.29.06-.8.27-.69.69");
+}

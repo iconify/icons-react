@@ -1,0 +1,5 @@
+.ctxlrobsx {
+  fill: var(--svg-color--ffe4eb, #ffe4eb);
+  fill-opacity: var(--svg-fill-opacity--0-41, 0.41);
+  d: path("m3.73 4.6l-.01 4.1c0 .63.45 1.08 1.08 1.08h4c.63 0 1.08-.46 1.08-1.08v-4c0-.55-.4-1.07-.98-1.07l-4.1-.01c-.47 0-1.07.49-1.07.98");
+}

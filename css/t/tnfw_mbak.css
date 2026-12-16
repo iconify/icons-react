@@ -1,0 +1,5 @@
+.tnfw_mbak {
+  fill: var(--svg-color--ec8da6, #ec8da6);
+  fill-opacity: var(--svg-fill-opacity--0-28, 0.28);
+  d: path("M7.7 19.91c2.02.45 4.3.67 6.11-.11l.07-.3v-7.6c0-3.73-6.33-3.58-6.36 0c-.07 9.8-.98 5.33.18 8.01");
+}

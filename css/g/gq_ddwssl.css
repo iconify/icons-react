@@ -1,0 +1,5 @@
+.gq_ddwssl {
+  fill: var(--svg-color--fffbf6, #fffbf6);
+  fill-opacity: var(--svg-fill-opacity--0-21, 0.21);
+  d: path("M15.2 4.5c-1.41.15-2.66 1.29-3.28 2.5c-.17.35-.17.75-.22 1.08l.8-.12l1-.31l.9-.48l.69-.57c.64-.52.9-1.34 1.09-2.1l-.08-.1z");
+}

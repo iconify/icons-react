@@ -1,0 +1,5 @@
+.modtl-bpb {
+  fill: var(--svg-color--f8bccb, #f8bccb);
+  fill-opacity: var(--svg-fill-opacity--0-85, 0.85);
+  d: path("M13.8 12.34c0 .06-.09.1-.09.16l-.03 3.7l-.18.06H9.7l-.11.04l.03.5l.18.06h4.1l.18-.06l.03-4.3l-.11-.15z");
+}

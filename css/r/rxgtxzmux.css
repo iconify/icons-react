@@ -1,0 +1,5 @@
+.rxgtxzmux {
+  fill: var(--svg-color--ec8da6, #ec8da6);
+  fill-opacity: var(--svg-fill-opacity--0-5, 0.5);
+  d: path("M13.1 9.31c-.21 1.62-1.18 2.4-2.7 1.49l-.03.1c1.14 2.11 3.98.51 2.73-1.59");
+}

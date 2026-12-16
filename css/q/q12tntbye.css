@@ -1,0 +1,5 @@
+.q12tntbye {
+  fill: var(--svg-color--f8bccb, #f8bccb);
+  fill-opacity: var(--svg-fill-opacity--0-85, 0.85);
+  d: path("m8.6 12.15l-.2.3l-.32.05l.12.24l.2.07c.1-.05.2-.11.3-.16l.06-.25zm6.9.01l-.2.27l-.31.07l-.02.1l.13.15l.3.04c.13-.21.11-.08.24-.39z");
+}

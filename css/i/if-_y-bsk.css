@@ -1,0 +1,5 @@
+.if-_y-bsk {
+  fill: var(--svg-color--ffe4eb, #ffe4eb);
+  fill-opacity: var(--svg-fill-opacity--0-41, 0.41);
+  d: path("m8 15.59l-4.3 1.56c-.04.27-.08.26-.12.75l.22.27h5c.64-1.7.51-1.23.64-2.37c-.56.05-.92.07-1.44-.21");
+}

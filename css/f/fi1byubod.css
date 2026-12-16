@@ -1,0 +1,5 @@
+.fi1byubod {
+  fill: var(--svg-color--7e2443, #7e2443);
+  fill-opacity: var(--svg-fill-opacity--0-26, 0.26);
+  d: path("M12.8 3.06c-.06 1.11-.76 1.65-1.8 1.1c.72 1.54 2.77.4 1.8-1.1");
+}

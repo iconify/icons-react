@@ -1,0 +1,5 @@
+.w0sec1bin {
+  fill: var(--svg-color--7e2443, #7e2443);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("m3.6 4.15l-.16.15l-.15 1.1v.1l.11.03l.1-.07c.05-.44.07-.88.1-1.31");
+}

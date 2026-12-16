@@ -1,0 +1,5 @@
+.dedlysbml {
+  fill: var(--svg-color--fffbf6, #fffbf6);
+  fill-opacity: var(--svg-fill-opacity--0-47, 0.47);
+  d: path("M8.2 9.29c-1.42.11-1.55 2.06-.1 2.11c1.37.04 1.38-2.21.1-2.11m6.9 0c-1.38.08-1.65 2.06-.1 2.11c1.32.04 1.38-2.2.1-2.11");
+}

@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/g/gt83y5bri.css';
-import '../../css/s/sq05rk26a.css';
-import '../../css/o/o54drfbmd.css';
+import '../../css/v/vq3li5b7t.css';
+import '../../css/c/c3w5sb5ax.css';
+import '../../css/m/mrlhe95xq.css';
+import '../../css/e/eqcrn6w1m.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="gt83y5bri"/><path class="sq05rk26a"/><path class="o54drfbmd"/></g>`,
+		"content": `<path class="vq3li5b7t wm-k"/><path class="c3w5sb5ax wm-k"/><path class="mrlhe95xq wm-a"/><path class="eqcrn6w1m wm-a"/>`,
 		"fallback": "withicons-bauhaus:firecracker",
 	});
 }

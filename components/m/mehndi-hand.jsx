@@ -1,10 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/c/cofdlhb9e.css';
-import '../../css/i/iawhcvb9q.css';
-import '../../css/n/nqv3_-b2b.css';
-import '../../css/x/xfzl-hl3i.css';
+import '../../css/h/hw2k2bplc.css';
+import '../../css/l/l5wjrq8uc.css';
+import '../../css/h/htlo1syct.css';
+import '../../css/p/p--ddabxi.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="cofdlhb9e"/><path class="iawhcvb9q"/><path class="nqv3_-b2b"/><path class="xfzl-hl3i"/></g>`,
+		"content": `<path class="hw2k2bplc wm-k"/><path class="l5wjrq8uc wm-a"/><path class="htlo1syct wm-a"/><path class="p--ddabxi wm-a"/>`,
 		"fallback": "withicons-bauhaus:mehndi-hand",
 	});
 }

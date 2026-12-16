@@ -1,10 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/o/o3y722rod.css';
-import '../../css/n/n9ti5j9_g.css';
-import '../../css/y/y57d06b0a.css';
-import '../../css/r/r_u39dbfu.css';
+import '../../css/q/q_l53347i.css';
+import '../../css/g/geycy00vi.css';
+import '../../css/g/gu8rvobpd.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="o3y722rod wm-k"/><path class="n9ti5j9_g wm-a"/><path class="y57d06b0a"/><path class="r_u39dbfu"/></g>`,
+		"content": `<path class="q_l53347i wm-k"/><path class="geycy00vi wm-a"/><path class="gu8rvobpd wm-a"/>`,
 		"fallback": "withicons-bauhaus:wreath",
 	});
 }

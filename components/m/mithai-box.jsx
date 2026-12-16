@@ -1,10 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/w/wz48u0_ot.css';
-import '../../css/e/eszh_ubmk.css';
-import '../../css/y/y5yshqqba.css';
-import '../../css/w/wasqyguql.css';
+import '../../css/v/v-uztsbpi.css';
+import '../../css/m/mgixbwgrt.css';
+import '../../css/w/wkh5xxb1v.css';
+import '../../css/a/ab875pbeu.css';
+import '../../css/v/v9kczybuy.css';
+import '../../css/w/w7fscxbeb.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="wm-k wz48u0_ot"/><path class="eszh_ubmk wm-a"/><path class="y5yshqqba"/><path class="wasqyguql"/></g>`,
+		"content": `<path class="v-uztsbpi wm-a"/><path class="mgixbwgrt wm-a"/><path class="wkh5xxb1v wm-a"/><path class="ab875pbeu wm-a"/><path class="v9kczybuy wm-k"/><path class="w7fscxbeb wm-k"/>`,
 		"fallback": "withicons-bauhaus:mithai-box",
 	});
 }

@@ -1,9 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/b/bf1x81e-m.css';
-import '../../css/i/icagbhbcb.css';
-import '../../css/e/eq8k4cc-q.css';
+import '../../css/j/j1hlz_4ng.css';
+import '../../css/g/gzt2fym2j.css';
+import '../../css/p/pzzvdv3nt.css';
+import '../../css/s/ssbemsxmg.css';
+import '../../css/t/t-4qeipvq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="bf1x81e-m wm-k"/><path class="icagbhbcb wm-a"/><path class="eq8k4cc-q"/></g>`,
+		"content": `<path class="j1hlz_4ng wm-a"/><path class="gzt2fym2j wm-k"/><path class="pzzvdv3nt wm-k"/><path class="ssbemsxmg wm-a"/><path class="t-4qeipvq wm-a"/>`,
 		"fallback": "withicons-bauhaus:thandai",
 	});
 }

@@ -1,9 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/d/d251t1b5x.css';
-import '../../css/q/q5lhk3y4v.css';
-import '../../css/e/e4siog3nn.css';
+import '../../css/s/s-srr_bap.css';
+import '../../css/k/kjaq6w4et.css';
+import '../../css/g/gnr__7b4k.css';
+import '../../css/v/v_gnnn-1f.css';
+import '../../css/h/hw75gbejg.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="d251t1b5x wm-k"/><path class="q5lhk3y4v wm-a"/><path class="e4siog3nn wm-s"/></g>`,
+		"content": `<path class="s-srr_bap wm-k"/><path class="kjaq6w4et wm-k"/><path class="gnr__7b4k wm-k"/><path class="v_gnnn-1f wm-k"/><path class="hw75gbejg wm-s"/>`,
 		"fallback": "withicons-bauhaus:cauldron",
 	});
 }

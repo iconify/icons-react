@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/f/fpglqv-gs.css';
-import '../../css/t/t9pcyccbw.css';
-import '../../css/j/jy8q_ab6y.css';
-import '../../css/d/dnk0jsb5i.css';
+import '../../css/c/cq4h1bh_z.css';
+import '../../css/n/n82-tz0uv.css';
+import '../../css/i/ifrj-tf1r.css';
+import '../../css/m/m9gezur_u.css';
+import '../../css/x/xq4ofz_ay.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="fpglqv-gs"/><path class="t9pcyccbw"/><path class="jy8q_ab6y"/><path class="dnk0jsb5i"/></g>`,
+		"content": `<path class="cq4h1bh_z wm-k"/><path class="n82-tz0uv wm-k"/><path class="ifrj-tf1r wm-k"/><path class="m9gezur_u wm-a"/><path class="wm-a xq4ofz_ay"/>`,
 		"fallback": "withicons-bauhaus:flag-checkered",
 	});
 }

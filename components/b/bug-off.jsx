@@ -1,10 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/j/jhua228yh.css';
-import '../../css/q/qshbrhxgm.css';
-import '../../css/m/mnpe1pxkt.css';
-import '../../css/o/ohtj0i3jo.css';
+import '../../css/r/rdtn29k2f.css';
+import '../../css/f/fmy6iebug.css';
+import '../../css/l/lyg3ibcbj.css';
+import '../../css/f/foipgeybq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="jhua228yh wm-k"/><path class="qshbrhxgm"/><path class="mnpe1pxkt"/><path class="ohtj0i3jo wm-s"/></g>`,
+		"content": `<path class="rdtn29k2f wm-k"/><path class="fmy6iebug wm-k"/><path class="lyg3ibcbj wm-k"/><path class="foipgeybq wm-s"/>`,
 		"fallback": "withicons-bauhaus:bug-off",
 	});
 }

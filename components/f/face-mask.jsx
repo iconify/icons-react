@@ -1,9 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/b/bibpy9bpq.css';
-import '../../css/r/rs77v00pn.css';
-import '../../css/i/i5ws0vb4s.css';
+import '../../css/i/ix2s5bczc.css';
+import '../../css/s/sowafqbmy.css';
+import '../../css/p/pfme5vm0v.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="bibpy9bpq"/><path class="rs77v00pn"/><path class="i5ws0vb4s"/></g>`,
+		"content": `<path class="ix2s5bczc wm-k"/><path class="sowafqbmy wm-k"/><path class="pfme5vm0v wm-k"/>`,
 		"fallback": "withicons-bauhaus:face-mask",
 	});
 }

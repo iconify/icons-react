@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/p/phbjf-bgp.css';
-import '../../css/j/jm835gb6f.css';
-import '../../css/t/tjcbo_urs.css';
-import '../../css/p/pl2kjdbfh.css';
-import '../../css/z/z5hcg5bqv.css';
+import '../../css/d/dt15z0b_w.css';
+import '../../css/e/ev461vzij.css';
+import '../../css/a/atzly-bhe.css';
+import '../../css/b/bh5enqlta.css';
+import '../../css/t/tjc8ubc2b.css';
+import '../../css/k/kay18mbsi.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="phbjf-bgp wm-k"/><path class="jm835gb6f wm-a"/><path class="tjcbo_urs wm-k"/><path class="pl2kjdbfh"/><path class="wm-s z5hcg5bqv"/></g>`,
+		"content": `<path class="dt15z0b_w wm-k"/><path class="ev461vzij wm-k"/><path class="atzly-bhe wm-k"/><path class="bh5enqlta wm-k"/><path class="tjc8ubc2b wm-k"/><path class="kay18mbsi wm-s"/>`,
 		"fallback": "withicons-bauhaus:mosque",
 	});
 }

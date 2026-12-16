@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/u/unl3agsie.css';
-import '../../css/u/uztpbxahe.css';
-import '../../css/k/kmf2obczo.css';
-import '../../css/x/xgzbdsjfp.css';
-import '../../css/t/tjd70lztj.css';
+import '../../css/s/s0z2s_gib.css';
+import '../../css/b/bhudab6od.css';
+import '../../css/s/sg4selbes.css';
+import '../../css/q/qa__89b5h.css';
+import '../../css/t/t2wcmcb_r.css';
+import '../../css/s/s_nvuqbyt.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="unl3agsie wm-k"/><path class="uztpbxahe wm-a"/><path class="kmf2obczo wm-k"/><path class="xgzbdsjfp"/><path class="tjd70lztj"/></g>`,
+		"content": `<path class="s0z2s_gib wm-k"/><path class="bhudab6od wm-k"/><path class="sg4selbes wm-k"/><path class="qa__89b5h wm-a"/><path class="t2wcmcb_r wm-a"/><path class="s_nvuqbyt wm-a"/>`,
 		"fallback": "withicons-bauhaus:chinese-knot",
 	});
 }

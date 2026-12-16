@@ -1,11 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/i/irxw7rpvu.css';
-import '../../css/l/la-19z7wp.css';
-import '../../css/c/cvr27pfvm.css';
-import '../../css/q/qs-2l-_ei.css';
-import '../../css/a/ahyp6uv4j.css';
+import '../../css/c/cs8_o4jlt.css';
+import '../../css/z/zfsa18tkk.css';
+import '../../css/z/zzn09-b2c.css';
+import '../../css/e/ex-szfm7q.css';
+import '../../css/x/x7b9rrbez.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="irxw7rpvu wm-k"/><path class="la-19z7wp wm-a"/><path class="cvr27pfvm wm-k"/><path class="qs-2l-_ei"/><path class="ahyp6uv4j"/></g>`,
+		"content": `<path class="cs8_o4jlt wm-k"/><path class="wm-k zfsa18tkk"/><path class="wm-k zzn09-b2c"/><path class="ex-szfm7q wm-a"/><path class="wm-k x7b9rrbez"/>`,
 		"fallback": "withicons-bauhaus:dhak",
 	});
 }

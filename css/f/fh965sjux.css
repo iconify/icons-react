@@ -1,0 +1,8 @@
+.fh965sjux {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21 3L14.5 3A5.5 5.5 0 0 0 9 8.5L9 21M14.5 15.5L9 21L3.5 15.5");
+}

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/e4lrfmbsh.css';
+import '../../css/b/b8p67sbmc.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="e4lrfmbsh"/>`,
+		"content": `<path class="b8p67sbmc"/>`,
 		"fallback": "kubai-line:cursor",
 	});
 }

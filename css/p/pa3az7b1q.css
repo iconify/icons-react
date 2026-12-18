@@ -1,0 +1,7 @@
+.pa3az7b1q {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 7.5A3 3 0 1 1 9 7.5A3 3 0 1 1 3 7.5Z");
+}

@@ -1,0 +1,7 @@
+.sg-0zov0x {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 18A9 3 0 1 0 21 18A9 3 0 1 0 3 18Z");
+}

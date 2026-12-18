@@ -1,0 +1,7 @@
+.j0rikc5zl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 18A4 4 0 1 1 10 18A4 4 0 1 1 2 18Z");
+}

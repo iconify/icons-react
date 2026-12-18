@@ -1,0 +1,7 @@
+.ppmbk1b_r {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13.762 20H6.714A4.714 4.714 0 1 1 11.25 14H13.762A3 3 0 0 1 13.762 20Z");
+}

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/s/s5_wc605i.css';
+import '../../css/b/b8_tcmpaw.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="s5_wc605i"/>`,
+		"content": `<path class="b8_tcmpaw"/>`,
 		"fallback": "kubai-line:badge",
 	});
 }

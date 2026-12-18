@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/h/hknw9kfcf.css';
-import '../../css/i/iqgaiyb4g.css';
+import '../../css/k/kniavfsth.css';
+import '../../css/g/gsn_rabla.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="hknw9kfcf"/><path class="iqgaiyb4g"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="kniavfsth"/><path class="gsn_rabla"/></g>`,
 		"fallback": "kubai-line:frame",
 	});
 }

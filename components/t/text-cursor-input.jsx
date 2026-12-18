@@ -2,9 +2,9 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/q/qsc5b6jii.css';
-import '../../css/y/y6stoyw0f.css';
-import '../../css/r/r609bnbrv.css';
-import '../../css/w/wx32c0c1n.css';
+import '../../css/p/p4x45kwcs.css';
+import '../../css/a/arzy0ccdy.css';
+import '../../css/s/sd9l6ac6u.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><mask id="SVGuaewnb1v" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="y6stoyw0f"/></mask></defs><g mask="url(#SVGuaewnb1v)"><path class="r609bnbrv"/></g><path class="wx32c0c1n"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><mask id="SVGYVDvSWXe" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="p4x45kwcs"/></mask></defs><g mask="url(#SVGYVDvSWXe)"><path class="arzy0ccdy"/></g><path class="sd9l6ac6u"/></g>`,
 		"fallback": "kubai-line:text-cursor-input",
 	});
 }

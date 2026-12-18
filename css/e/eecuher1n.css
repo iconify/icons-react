@@ -1,0 +1,7 @@
+.eecuher1n {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.304 4.504L9.88 4.08M14.9 2.6L14.9 2M19.496 4.504L19.92 4.08M21.4 9.1L22 9.1");
+}

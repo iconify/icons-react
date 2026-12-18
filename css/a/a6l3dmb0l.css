@@ -1,0 +1,7 @@
+.a6l3dmb0l {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 21V19A2 2 0 0 1 14 19V21");
+}

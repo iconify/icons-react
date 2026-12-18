@@ -1,0 +1,8 @@
+.q32fc-b8r {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 3L9.5 3A5.5 5.5 0 0 1 15 8.5L15 21M9.5 15.5L15 21L20.5 15.5");
+}

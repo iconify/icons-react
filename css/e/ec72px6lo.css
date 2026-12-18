@@ -1,0 +1,7 @@
+.ec72px6lo {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 6L15 13.35");
+}

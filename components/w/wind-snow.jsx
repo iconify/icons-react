@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/s/sbn-xzs_i.css';
-import '../../css/v/vzfryobmx.css';
-import '../../css/g/gsfwp0b3h.css';
-import '../../css/l/lhco68b0z.css';
-import '../../css/y/y8z4jrboc.css';
+import '../../css/x/xj4krkpwh.css';
+import '../../css/i/i44hv6kjt.css';
+import '../../css/b/bgm-dbbgc.css';
+import '../../css/c/c7h1ko16w.css';
+import '../../css/c/cewwupbzu.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="sbn-xzs_i"/><path class="vzfryobmx"/><path class="gsfwp0b3h"/><path class="lhco68b0z"/><path class="y8z4jrboc"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="xj4krkpwh"/><path class="i44hv6kjt"/><path class="bgm-dbbgc"/><path class="c7h1ko16w"/><path class="cewwupbzu"/></g>`,
 		"fallback": "kubai-line:wind-snow",
 	});
 }

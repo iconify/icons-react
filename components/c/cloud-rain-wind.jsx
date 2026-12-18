@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/k/kh8j08bag.css';
-import '../../css/h/h6165ccio.css';
-import '../../css/r/r_1iz0gqi.css';
-import '../../css/q/qohddvb3z.css';
+import '../../css/z/zgznnvbya.css';
+import '../../css/o/o_wjx4k8s.css';
+import '../../css/f/f39zf45re.css';
+import '../../css/s/sgovrqx4f.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="kh8j08bag"/><path class="h6165ccio"/><path class="r_1iz0gqi"/><path class="qohddvb3z"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="zgznnvbya"/><path class="o_wjx4k8s"/><path class="f39zf45re"/><path class="sgovrqx4f"/></g>`,
 		"fallback": "kubai-line:cloud-rain-wind",
 	});
 }

@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/g/gourn36wf.css';
-import '../../css/q/qngq0ab4a.css';
-import '../../css/x/x2fl_2yag.css';
+import '../../css/c/cjukycbdp.css';
+import '../../css/p/pncuz-bji.css';
+import '../../css/y/ylxodbhng.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="gourn36wf"/><path class="qngq0ab4a"/><path class="x2fl_2yag"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="cjukycbdp"/><path class="pncuz-bji"/><path class="ylxodbhng"/></g>`,
 		"fallback": "kubai-line:doorbell",
 	});
 }

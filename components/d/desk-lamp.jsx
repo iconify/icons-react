@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/z/zazra-ber.css';
-import '../../css/q/qjji8l0gi.css';
-import '../../css/s/se9zr0hof.css';
+import '../../css/i/i--fpj3jz.css';
+import '../../css/c/cd6n7obgt.css';
+import '../../css/d/d9jm4geeb.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="zazra-ber"/><path class="qjji8l0gi"/><path class="se9zr0hof"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="i--fpj3jz"/><path class="cd6n7obgt"/><path class="d9jm4geeb"/></g>`,
 		"fallback": "kubai-line:desk-lamp",
 	});
 }

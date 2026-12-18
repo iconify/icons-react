@@ -1,0 +1,7 @@
+.qa_hil1hx {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2.007 7.295A16.8 16.8 0 0 1 21.993 7.295");
+}

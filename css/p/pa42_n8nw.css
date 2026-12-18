@@ -1,0 +1,7 @@
+.pa42_n8nw {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 8.5C6 6.643 6 5.464 6.732 4.732C7.464 4 8.643 4 10.5 4L17.5 4C19.357 4 20.536 4 21.268 4.732C22 5.464 22 6.643 22 8.5L22 11.5C22 13.357 22 14.536 21.268 15.268C20.536 16 19.357 16 17.5 16L10.5 16C8.643 16 7.464 16 6.732 15.268C6 14.536 6 13.357 6 11.5Z");
+}

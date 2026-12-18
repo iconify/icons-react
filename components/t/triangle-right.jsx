@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/l/ljcv30dal.css';
+import '../../css/c/cw6afcc2r.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ljcv30dal"/>`,
+		"content": `<path class="cw6afcc2r"/>`,
 		"fallback": "kubai-line:triangle-right",
 	});
 }

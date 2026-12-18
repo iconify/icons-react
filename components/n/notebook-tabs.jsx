@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/t/tho3qmv7w.css';
-import '../../css/m/m1hjpnbmu.css';
-import '../../css/h/hg3g36d6p.css';
-import '../../css/f/frgl2of1h.css';
-import '../../css/f/fi9a_0ciw.css';
+import '../../css/o/o73zni5xg.css';
+import '../../css/j/jle-35tdx.css';
+import '../../css/t/tc0cj0bpj.css';
+import '../../css/i/i-j34sb8f.css';
+import '../../css/k/k-oo49v0o.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="tho3qmv7w"/><path class="m1hjpnbmu"/><path class="hg3g36d6p"/><path class="frgl2of1h"/><path class="fi9a_0ciw"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="o73zni5xg"/><path class="jle-35tdx"/><path class="tc0cj0bpj"/><path class="i-j34sb8f"/><path class="k-oo49v0o"/></g>`,
 		"fallback": "kubai-line:notebook-tabs",
 	});
 }

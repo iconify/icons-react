@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/r/r77uihbbb.css';
-import '../../css/j/jfzfspbwx.css';
-import '../../css/t/tp0sckcnv.css';
-import '../../css/t/tpshu1lpz.css';
-import '../../css/g/g60s734fk.css';
+import '../../css/o/oz2is3b7q.css';
+import '../../css/f/ff5_ldb1o.css';
+import '../../css/a/anlao_byq.css';
+import '../../css/j/j6ue3abjl.css';
+import '../../css/w/w2hlntw8t.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="r77uihbbb"/><path class="jfzfspbwx"/><path class="tp0sckcnv"/><path class="tpshu1lpz"/><path class="g60s734fk"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="oz2is3b7q"/><path class="ff5_ldb1o"/><path class="anlao_byq"/><path class="j6ue3abjl"/><path class="w2hlntw8t"/></g>`,
 		"fallback": "kubai-line:motorcycle",
 	});
 }

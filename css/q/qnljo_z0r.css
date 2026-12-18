@@ -1,0 +1,7 @@
+.qnljo_z0r {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.818 8.818L3 3M15.182 8.818L21 3M15.182 15.182L21 21M8.818 15.182L3 21");
+}

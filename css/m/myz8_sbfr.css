@@ -1,0 +1,7 @@
+.myz8_sbfr {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2.893 13.119A10.4 3.5 -18 0 1 20.025 7.552");
+}

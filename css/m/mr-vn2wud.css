@@ -1,0 +1,8 @@
+.mr-vn2wud {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18 3H8A5 5 0 0 0 8 13H13M13 3L13 21M18 3L18 21");
+}

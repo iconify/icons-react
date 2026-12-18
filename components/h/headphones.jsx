@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/a/a7x2mkb7t.css';
-import '../../css/n/ntvba5vqt.css';
-import '../../css/p/p0cwi0hrn.css';
+import '../../css/p/pn8s0lbla.css';
+import '../../css/g/g-h828y2l.css';
+import '../../css/p/pfioo9bzj.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="a7x2mkb7t"/><path class="ntvba5vqt"/><path class="p0cwi0hrn"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="pn8s0lbla"/><path class="g-h828y2l"/><path class="pfioo9bzj"/></g>`,
 		"fallback": "kubai-line:headphones",
 	});
 }

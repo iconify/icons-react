@@ -1,0 +1,7 @@
+.cz_vf-b5a {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5.75 12A6.545923913043478 6.545923913043478 0 0 1 18.25 12A6.545923913043478 6.545923913043478 0 0 1 5.75 12Z");
+}

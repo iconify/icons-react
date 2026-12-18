@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/m/mbqz1jbek.css';
-import '../../css/m/mqlkbqb4l.css';
-import '../../css/f/fvhicfb-f.css';
+import '../../css/w/wvhw-9ben.css';
+import '../../css/f/fw6yvccdg.css';
+import '../../css/d/d2stz4bqv.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="mbqz1jbek"/><path class="mqlkbqb4l"/><path class="fvhicfb-f"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="wvhw-9ben"/><path class="fw6yvccdg"/><path class="d2stz4bqv"/></g>`,
 		"fallback": "kubai-line:pill-bottle",
 	});
 }

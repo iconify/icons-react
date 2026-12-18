@@ -1,0 +1,7 @@
+.s2-r1ibpn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 8.8C8 8.057 8 7.586 8.293 7.293C8.586 7 9.057 7 9.8 7L14.2 7C14.943 7 15.414 7 15.707 7.293C16 7.586 16 8.057 16 8.8L16 15.2C16 15.943 16 16.414 15.707 16.707C15.414 17 14.943 17 14.2 17L9.8 17C9.057 17 8.586 17 8.293 16.707C8 16.414 8 15.943 8 15.2Z");
+}

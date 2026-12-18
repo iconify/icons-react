@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/e/etspeac7a.css';
-import '../../css/r/rr-rg2m7r.css';
-import '../../css/d/dj60qxbop.css';
-import '../../css/m/mvxi0cuic.css';
+import '../../css/j/jt4omzmtj.css';
+import '../../css/z/zktovinbx.css';
+import '../../css/n/n1v3uubeg.css';
+import '../../css/x/x5-6csbbm.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="etspeac7a"/><path class="rr-rg2m7r"/><path class="dj60qxbop"/><path class="mvxi0cuic"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="jt4omzmtj"/><path class="zktovinbx"/><path class="n1v3uubeg"/><path class="x5-6csbbm"/></g>`,
 		"fallback": "kubai-line:gift-bag",
 	});
 }

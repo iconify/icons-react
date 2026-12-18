@@ -1,0 +1,7 @@
+.wqbtornyx {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 14Q7.8 6.5 13.3 2.6M18 12.4Q15.8 6.5 13.3 2.6");
+}

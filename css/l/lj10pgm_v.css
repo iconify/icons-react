@@ -1,0 +1,7 @@
+.lj10pgm_v {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.84 13.65A4.4 4.4 0 0 1 16.908 9.919");
+}

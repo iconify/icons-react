@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/r/rz9hcwijy.css';
-import '../../css/m/mbhc3dbbi.css';
-import '../../css/q/qgywqhn8u.css';
-import '../../css/d/dr6nyhb0u.css';
+import '../../css/m/m5ltyogum.css';
+import '../../css/m/mhd8bbcpk.css';
+import '../../css/z/zh-j8upro.css';
+import '../../css/k/ktghfzbgf.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="rz9hcwijy"/><path class="mbhc3dbbi"/><path class="qgywqhn8u"/><path class="dr6nyhb0u"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="m5ltyogum"/><path class="mhd8bbcpk"/><path class="zh-j8upro"/><path class="ktghfzbgf"/></g>`,
 		"fallback": "kubai-line:hotel",
 	});
 }

@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/g/gp_8x1bzb.css';
-import '../../css/i/ilqv3bb0i.css';
-import '../../css/a/ar6q_hbxa.css';
-import '../../css/i/i58dq7vfd.css';
-import '../../css/j/jv9_y8bbs.css';
+import '../../css/z/zfuma910l.css';
+import '../../css/f/f1rjn5n9d.css';
+import '../../css/o/of52wgbuj.css';
+import '../../css/c/ck7l1rbex.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="gp_8x1bzb"><path class="ilqv3bb0i"/><path class="ar6q_hbxa"/><path class="i58dq7vfd"/><path class="jv9_y8bbs"/></g>`,
+		"content": `<g class="gp_8x1bzb"><path class="zfuma910l"/><path class="f1rjn5n9d"/><path class="of52wgbuj"/><path class="ck7l1rbex"/></g>`,
 		"fallback": "kubai-line:chart-bar-increasing",
 	});
 }

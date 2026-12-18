@@ -1,0 +1,7 @@
+.r3juiybus {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M2 20A6.5 6.5 0 0 1 15 20");
+}

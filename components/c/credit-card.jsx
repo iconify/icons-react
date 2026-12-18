@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/p/pb-ggwbdw.css';
-import '../../css/w/whl4dtb6n.css';
-import '../../css/d/d1e0zi2-e.css';
+import '../../css/w/wugtiwm7n.css';
+import '../../css/e/enkhqobha.css';
+import '../../css/e/e-2dyu25m.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="pb-ggwbdw"/><path class="whl4dtb6n"/><path class="d1e0zi2-e"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="wugtiwm7n"/><path class="enkhqobha"/><path class="e-2dyu25m"/></g>`,
 		"fallback": "kubai-line:credit-card",
 	});
 }

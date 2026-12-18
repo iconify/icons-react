@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/u/u4lxtbc0w.css';
-import '../../css/y/yisdr-bxs.css';
-import '../../css/x/xye74vbbc.css';
-import '../../css/v/vbnkdtbyn.css';
+import '../../css/q/qna3lz_ju.css';
+import '../../css/s/s-xpyac_b.css';
+import '../../css/y/y5tcg2b8f.css';
+import '../../css/p/pfr8btbpg.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="u4lxtbc0w"/><path class="yisdr-bxs"/><path class="xye74vbbc"/><path class="vbnkdtbyn"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="qna3lz_ju"/><path class="s-xpyac_b"/><path class="y5tcg2b8f"/><path class="pfr8btbpg"/></g>`,
 		"fallback": "kubai-line:database-backup",
 	});
 }

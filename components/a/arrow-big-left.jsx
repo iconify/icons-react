@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/e92cbm0ll.css';
+import '../../css/h/hh7tztbtn.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="e92cbm0ll"/>`,
+		"content": `<path class="hh7tztbtn"/>`,
 		"fallback": "kubai-line:arrow-big-left",
 	});
 }

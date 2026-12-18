@@ -1,0 +1,7 @@
+.ghahqmbje {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M21.891 8.786A10.4 3.5 -18 0 1 13.082 15.329A10.4 3.5 -18 0 1 2.109 15.214");
+}

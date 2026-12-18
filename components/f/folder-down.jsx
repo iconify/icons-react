@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/f/fokaiccrt.css';
-import '../../css/x/xnsvfbbzp.css';
-import '../../css/f/f9dpzdwrg.css';
+import '../../css/y/ygi16sbka.css';
+import '../../css/p/pv165b9hq.css';
+import '../../css/v/vymnc9bed.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="fokaiccrt"/><path class="xnsvfbbzp"/><path class="f9dpzdwrg"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="ygi16sbka"/><path class="pv165b9hq"/><path class="vymnc9bed"/></g>`,
 		"fallback": "kubai-line:folder-down",
 	});
 }

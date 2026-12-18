@@ -1,0 +1,7 @@
+.fpb12m68j {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17 9.5A2.5 2.5 0 1 1 22 9.5A2.5 2.5 0 1 1 17 9.5Z");
+}

@@ -1,0 +1,7 @@
+.m-hh-gbwn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-704px, 3.704px);
+  d: path("M5.852 10C5.852 6.604 8.604 3.852 12 3.852L12 3.852C15.396 3.852 18.148 6.604 18.148 10L18.148 16L5.852 16Z");
+}

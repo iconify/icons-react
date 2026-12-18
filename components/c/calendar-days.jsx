@@ -1,14 +1,14 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/e/eozz8yb6f.css';
-import '../../css/w/wy_vpedxn.css';
-import '../../css/t/tm4rbwbkp.css';
+import '../../css/e/e6bi-eb6z.css';
+import '../../css/l/lywhrp4mm.css';
+import '../../css/a/azwka_erb.css';
 import '../../css/m/mmdd8pgjg.css';
-import '../../css/v/v24hdjbyi.css';
-import '../../css/m/my489ebah.css';
+import '../../css/r/rxkndkbot.css';
+import '../../css/n/n3me2kbus.css';
 import '../../css/d/d78jit-ts.css';
-import '../../css/i/ial32bccb.css';
+import '../../css/d/dmv2fcbmp.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -19,7 +19,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="eozz8yb6f"/><path class="wy_vpedxn"/><path class="tm4rbwbkp"/><path class="mmdd8pgjg"/><path class="v24hdjbyi"/><path class="my489ebah"/><path class="d78jit-ts"/><path class="ial32bccb"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="e6bi-eb6z"/><path class="lywhrp4mm"/><path class="azwka_erb"/><path class="mmdd8pgjg"/><path class="rxkndkbot"/><path class="n3me2kbus"/><path class="d78jit-ts"/><path class="dmv2fcbmp"/></g>`,
 		"fallback": "kubai-line:calendar-days",
 	});
 }

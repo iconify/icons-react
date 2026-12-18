@@ -2,15 +2,15 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/q/qsc5b6jii.css';
-import '../../css/c/cu19z5b_j.css';
-import '../../css/a/ar7z_y3wi.css';
-import '../../css/h/h_9egyfok.css';
-import '../../css/x/xx-7akc2w.css';
-import '../../css/e/ezwzf_buy.css';
-import '../../css/u/um-p1pldi.css';
-import '../../css/p/pun20ib0v.css';
-import '../../css/h/hipgg1mas.css';
-import '../../css/d/d6mynewtb.css';
+import '../../css/m/mzh3lcajw.css';
+import '../../css/v/vsb9v3xdz.css';
+import '../../css/e/ei7y6bcch.css';
+import '../../css/e/e4h30ybcs.css';
+import '../../css/e/e2b_pnbwp.css';
+import '../../css/p/pwasoub2w.css';
+import '../../css/a/ap4f54btw.css';
+import '../../css/v/vyg6c3bgh.css';
+import '../../css/v/v2kaexb7n.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -21,7 +21,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><mask id="SVGzNserdKh" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="cu19z5b_j"/><path class="ar7z_y3wi"/></mask></defs><g mask="url(#SVGzNserdKh)"><path class="h_9egyfok"/></g><g mask="url(#SVGzNserdKh)"><path class="xx-7akc2w"/></g><g mask="url(#SVGzNserdKh)"><path class="ezwzf_buy"/></g><g mask="url(#SVGzNserdKh)"><path class="um-p1pldi"/></g><g mask="url(#SVGzNserdKh)"><path class="pun20ib0v"/></g><path class="hipgg1mas"/><path class="d6mynewtb"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><mask id="SVGy6jrueRs" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="mzh3lcajw"/><path class="vsb9v3xdz"/></mask></defs><g mask="url(#SVGy6jrueRs)"><path class="ei7y6bcch"/></g><g mask="url(#SVGy6jrueRs)"><path class="e4h30ybcs"/></g><g mask="url(#SVGy6jrueRs)"><path class="e2b_pnbwp"/></g><g mask="url(#SVGy6jrueRs)"><path class="pwasoub2w"/></g><g mask="url(#SVGy6jrueRs)"><path class="ap4f54btw"/></g><path class="vyg6c3bgh"/><path class="v2kaexb7n"/></g>`,
 		"fallback": "kubai-line:smart-lock",
 	});
 }

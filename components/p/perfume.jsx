@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/v/vsodfwwip.css';
-import '../../css/a/am3ju2bji.css';
-import '../../css/z/zvuwq8dgw.css';
-import '../../css/x/xt7rz4b6e.css';
+import '../../css/q/q9bkbyb2f.css';
+import '../../css/h/hzs4v9b1y.css';
+import '../../css/b/bmho23b5m.css';
+import '../../css/f/fbf2_sbwq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="vsodfwwip"/><path class="am3ju2bji"/><path class="zvuwq8dgw"/><path class="xt7rz4b6e"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="q9bkbyb2f"/><path class="hzs4v9b1y"/><path class="bmho23b5m"/><path class="fbf2_sbwq"/></g>`,
 		"fallback": "kubai-line:perfume",
 	});
 }

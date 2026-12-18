@@ -1,0 +1,7 @@
+.ilkoscc2g {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 10.95C4 8.907 4 7.611 4.805 6.805C5.611 6 6.907 6 8.95 6L15.05 6C17.093 6 18.389 6 19.195 6.805C20 7.611 20 8.907 20 10.95L20 14.05C20 16.093 20 17.389 19.195 18.195C18.389 19 17.093 19 15.05 19L8.95 19C6.907 19 5.611 19 4.805 18.195C4 17.389 4 16.093 4 14.05Z");
+}

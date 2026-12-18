@@ -1,0 +1,7 @@
+.xfr2fkd_z {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M4.25 12A7.75 7.75 0 1 1 19.75 12A7.75 7.75 0 1 1 4.25 12Z");
+}

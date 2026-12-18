@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/p/pd9an3sgv.css';
-import '../../css/b/b0dk7kbij.css';
-import '../../css/d/d0m78ub6l.css';
+import '../../css/b/b70k-gblt.css';
+import '../../css/n/nuoshtb8p.css';
+import '../../css/d/dmaqr_bzc.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="pd9an3sgv"/><path class="b0dk7kbij"/><path class="d0m78ub6l"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="b70k-gblt"/><path class="nuoshtb8p"/><path class="dmaqr_bzc"/></g>`,
 		"fallback": "kubai-line:chart-donut",
 	});
 }

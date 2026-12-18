@@ -1,0 +1,7 @@
+.vsfxfgbhl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 3.35C9 2.793 9 2.439 9.22 2.22C9.439 2 9.793 2 10.35 2L13.65 2C14.207 2 14.561 2 14.78 2.22C15 2.439 15 2.793 15 3.35L15 8.65C15 9.207 15 9.561 14.78 9.78C14.561 10 14.207 10 13.65 10L10.35 10C9.793 10 9.439 10 9.22 9.78C9 9.561 9 9.207 9 8.65Z");
+}

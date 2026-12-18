@@ -1,0 +1,7 @@
+.ci91f-b5l {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M16.466 15.351L7.05 2.5");
+}

@@ -1,0 +1,7 @@
+.m2eeltb9v {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 16L12 19M7.5 21L2 21M16.5 21L22 21");
+}

@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/a/a8z8h2bbt.css';
-import '../../css/y/y3n18krjz.css';
-import '../../css/f/f6vb-54jb.css';
-import '../../css/o/o3x71ru4x.css';
+import '../../css/q/q6l6--7va.css';
+import '../../css/f/f4uq7b6mj.css';
+import '../../css/w/w4ej3cc4q.css';
+import '../../css/a/ae-_kpgkt.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="a8z8h2bbt"/><path class="y3n18krjz"/><path class="f6vb-54jb"/><path class="o3x71ru4x"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="q6l6--7va"/><path class="f4uq7b6mj"/><path class="w4ej3cc4q"/><path class="ae-_kpgkt"/></g>`,
 		"fallback": "kubai-line:mail-lock",
 	});
 }

@@ -1,0 +1,8 @@
+.vfdldurws {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21 9L9 9A6 6 0 0 0 9 21L14 21M15.5 3.5L21 9L15.5 14.5");
+}

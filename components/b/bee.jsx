@@ -2,12 +2,12 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/q/qsc5b6jii.css';
-import '../../css/k/ko5fm3xur.css';
-import '../../css/v/vl26ynpyw.css';
-import '../../css/h/hwi2grb1w.css';
-import '../../css/x/x-ch8e38i.css';
-import '../../css/n/nmp2uzpdh.css';
-import '../../css/t/tl3dfebyo.css';
+import '../../css/j/j95_ysl2g.css';
+import '../../css/q/q9l1yqhcs.css';
+import '../../css/e/e4h7bj_ij.css';
+import '../../css/r/rtnwdiqpb.css';
+import '../../css/q/qdau-b0hy.css';
+import '../../css/r/rccjqhbrp.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -18,7 +18,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><mask id="SVGgmJTCb2W" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="ko5fm3xur"/></mask></defs><g mask="url(#SVGgmJTCb2W)"><path class="vl26ynpyw"/></g><g mask="url(#SVGgmJTCb2W)"><path class="hwi2grb1w"/></g><path class="x-ch8e38i"/><path class="nmp2uzpdh"/><path class="tl3dfebyo"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><mask id="SVGpq442cBY" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="j95_ysl2g"/></mask></defs><g mask="url(#SVGpq442cBY)"><path class="q9l1yqhcs"/></g><g mask="url(#SVGpq442cBY)"><path class="e4h7bj_ij"/></g><path class="rtnwdiqpb"/><path class="qdau-b0hy"/><path class="rccjqhbrp"/></g>`,
 		"fallback": "kubai-line:bee",
 	});
 }

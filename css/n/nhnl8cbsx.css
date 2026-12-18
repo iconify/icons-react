@@ -1,0 +1,7 @@
+.nhnl8cbsx {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.196 6.15A7.25 7.25 0 0 1 20 9.25C20 13.007 17.201 13.964 15.426 15.389M16.839 14.391C15.395 15.372 14 16.192 14 18A3.75 3.75 0 0 1 6.5 18");
+}

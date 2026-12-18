@@ -1,0 +1,8 @@
+.p4pbrnbdd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19.136 11.8C19.136 17.149 14.76 21.525 9.411 21.525A5.47 5.47 0 0 1 3.941 16.055C3.941 8.761 13.666 11.192 13.666 5.722A3.647 3.647 0 1 0 6.372 5.722C6.372 9.369 9.411 16.055 20.959 21.525");
+}

@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/c/cu7smv4ue.css';
-import '../../css/b/bcoen3b-e.css';
-import '../../css/y/y4bo5zb-w.css';
+import '../../css/n/n9cn84zpn.css';
+import '../../css/l/lipoydv5p.css';
+import '../../css/h/hdxajebyq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="cu7smv4ue"/><path class="bcoen3b-e"/><path class="y4bo5zb-w"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="n9cn84zpn"/><path class="lipoydv5p"/><path class="hdxajebyq"/></g>`,
 		"fallback": "kubai-line:baseball",
 	});
 }

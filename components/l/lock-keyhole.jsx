@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/i/ip8udf56i.css';
-import '../../css/t/thibl6o-l.css';
-import '../../css/b/bc3xhsfvv.css';
-import '../../css/y/yofvkxtus.css';
+import '../../css/d/d3t4id-8c.css';
+import '../../css/y/yw9o8msxl.css';
+import '../../css/z/z4g-_4bbr.css';
+import '../../css/r/rkmagf4fq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="ip8udf56i"/><path class="thibl6o-l"/><path class="bc3xhsfvv"/><path class="yofvkxtus"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="d3t4id-8c"/><path class="yw9o8msxl"/><path class="z4g-_4bbr"/><path class="rkmagf4fq"/></g>`,
 		"fallback": "kubai-line:lock-keyhole",
 	});
 }

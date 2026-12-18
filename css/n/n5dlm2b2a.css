@@ -1,0 +1,8 @@
+.n5dlm2b2a {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 21L3 14.5A5.5 5.5 0 0 1 8.5 9L21 9M15.5 14.5L21 9L15.5 3.5");
+}

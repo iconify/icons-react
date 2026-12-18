@@ -1,0 +1,7 @@
+.osyz-15wz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 6.5C7 4.643 7 3.464 7.732 2.732C8.464 2 9.643 2 11.5 2L17.5 2C19.357 2 20.536 2 21.268 2.732C22 3.464 22 4.643 22 6.5L22 8.5C22 10.357 22 11.536 21.268 12.268C20.536 13 19.357 13 17.5 13L14 13");
+}

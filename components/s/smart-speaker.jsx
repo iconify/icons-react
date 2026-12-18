@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/h/h0j3z-_az.css';
-import '../../css/a/asc1rybzx.css';
-import '../../css/x/x2fl_2yag.css';
+import '../../css/n/n4lx3cc9h.css';
+import '../../css/o/o3-4i7b6c.css';
+import '../../css/y/ylxodbhng.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="h0j3z-_az"/><path class="asc1rybzx"/><path class="x2fl_2yag"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="n4lx3cc9h"/><path class="o3-4i7b6c"/><path class="ylxodbhng"/></g>`,
 		"fallback": "kubai-line:smart-speaker",
 	});
 }

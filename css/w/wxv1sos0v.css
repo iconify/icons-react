@@ -1,0 +1,7 @@
+.wxv1sos0v {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.372 2.631L9.751 8.252M20.619 7.878L14.998 13.499M17.996 5.254L2.106 21.144");
+}

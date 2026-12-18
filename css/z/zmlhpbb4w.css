@@ -1,0 +1,7 @@
+.zmlhpbb4w {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 12A7.75 7.75 0 1 1 17.5 12A7.75 7.75 0 1 1 2 12Z");
+}

@@ -1,0 +1,7 @@
+.ep_-106ib {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 9.25A3 3 0 0 0 10 9.25L10 9.95");
+}

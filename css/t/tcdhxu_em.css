@@ -1,0 +1,7 @@
+.tcdhxu_em {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 3H21A5.781 5.781 0 0 0 21 14H4Z");
+}

@@ -1,0 +1,7 @@
+.r60-w0pvm {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 14.5C9 12.643 9 11.464 9.732 10.732C10.464 10 11.643 10 13.5 10L17.5 10C19.357 10 20.536 10 21.268 10.732C22 11.464 22 12.643 22 14.5L22 22L13.5 22C11.643 22 10.464 22 9.732 21.268C9 20.536 9 19.357 9 17.5Z");
+}

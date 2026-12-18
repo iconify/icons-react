@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/o/onlpeix8b.css';
-import '../../css/m/mbcfa0bkq.css';
+import '../../css/m/mq__-5mqq.css';
+import '../../css/e/efptrrbyb.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="onlpeix8b"/><path class="mbcfa0bkq"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="mq__-5mqq"/><path class="efptrrbyb"/></g>`,
 		"fallback": "kubai-line:memory-card",
 	});
 }

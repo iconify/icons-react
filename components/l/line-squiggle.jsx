@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/p/pr6b_wyxe.css';
+import '../../css/c/cs52arb8y.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="pr6b_wyxe"/>`,
+		"content": `<path class="cs52arb8y"/>`,
 		"fallback": "kubai-line:line-squiggle",
 	});
 }

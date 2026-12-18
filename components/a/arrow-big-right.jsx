@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/z/z82v4p0jc.css';
+import '../../css/w/w04frwmve.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="z82v4p0jc"/>`,
+		"content": `<path class="w04frwmve"/>`,
 		"fallback": "kubai-line:arrow-big-right",
 	});
 }

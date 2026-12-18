@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/mng8e-gnm.css';
+import '../../css/s/sain7bl6n.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="mng8e-gnm"/>`,
+		"content": `<path class="sain7bl6n"/>`,
 		"fallback": "kubai-line:parallelogram",
 	});
 }

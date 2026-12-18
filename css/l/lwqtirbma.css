@@ -1,0 +1,7 @@
+.lwqtirbma {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.889 8.111A5.5 5.5 0 0 1 15.889 15.889M8.111 15.889A5.5 5.5 0 0 1 8.111 8.111");
+}

@@ -1,0 +1,7 @@
+.tv-zlyk_j {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 14.75A4.75 4.75 0 1 1 19.5 14.75A4.75 4.75 0 1 1 10 14.75Z");
+}

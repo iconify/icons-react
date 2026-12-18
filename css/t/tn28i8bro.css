@@ -1,0 +1,7 @@
+.tn28i8bro {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.9 7.75A3.5999999999999996 3.5999999999999996 0 1 1 12.1 7.75A3.5999999999999996 3.5999999999999996 0 1 1 4.9 7.75Z");
+}

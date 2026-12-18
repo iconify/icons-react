@@ -1,0 +1,7 @@
+.ecpw-xbvo {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 8.3C4 5.7 4 4.05 5.025 3.025C6.05 2 7.7 2 10.3 2L13.7 2C16.3 2 17.95 2 18.975 3.025C20 4.05 20 5.7 20 8.3L20 15.7C20 18.3 20 19.95 18.975 20.975C17.95 22 16.3 22 13.7 22L10.3 22C7.7 22 6.05 22 5.025 20.975C4 19.95 4 18.3 4 15.7Z");
+}

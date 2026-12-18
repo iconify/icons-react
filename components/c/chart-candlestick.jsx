@@ -1,13 +1,13 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/p/p0annkkat.css';
-import '../../css/z/z3w_pms2m.css';
-import '../../css/r/rg0sfwb7s.css';
-import '../../css/m/mluvlsbmm.css';
-import '../../css/u/u3uomh7hv.css';
-import '../../css/v/v-d82cgwq.css';
-import '../../css/c/czjycpb5l.css';
+import '../../css/x/xc-pvggcc.css';
+import '../../css/f/fho6ny3ki.css';
+import '../../css/z/z7vwkhb0j.css';
+import '../../css/q/q8m8ccf8a.css';
+import '../../css/r/r2ub2_bma.css';
+import '../../css/b/bn7vnta-j.css';
+import '../../css/k/ksd6x5bgi.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -18,7 +18,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="p0annkkat"/><path class="z3w_pms2m"/><path class="rg0sfwb7s"/><path class="mluvlsbmm"/><path class="u3uomh7hv"/><path class="v-d82cgwq"/><path class="czjycpb5l"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="xc-pvggcc"/><path class="fho6ny3ki"/><path class="z7vwkhb0j"/><path class="q8m8ccf8a"/><path class="r2ub2_bma"/><path class="bn7vnta-j"/><path class="ksd6x5bgi"/></g>`,
 		"fallback": "kubai-line:chart-candlestick",
 	});
 }

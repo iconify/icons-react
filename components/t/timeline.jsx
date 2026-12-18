@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/x/xa3occbdc.css';
-import '../../css/u/ua58tw-lr.css';
-import '../../css/e/e_m0ivb6x.css';
-import '../../css/y/yb7y-4bqn.css';
-import '../../css/s/sr0apmizl.css';
+import '../../css/t/t-zwjyblu.css';
+import '../../css/g/g2yj4mb4s.css';
+import '../../css/s/sb5zx2bbk.css';
+import '../../css/x/x4n5cql9l.css';
+import '../../css/o/of0ksw6ra.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="xa3occbdc"/><path class="ua58tw-lr"/><path class="e_m0ivb6x"/><path class="yb7y-4bqn"/><path class="sr0apmizl"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="t-zwjyblu"/><path class="g2yj4mb4s"/><path class="sb5zx2bbk"/><path class="x4n5cql9l"/><path class="of0ksw6ra"/></g>`,
 		"fallback": "kubai-line:timeline",
 	});
 }

@@ -1,0 +1,7 @@
+.ymwkalb4v {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 6A3 3 0 1 1 21 6A3 3 0 1 1 15 6Z");
+}

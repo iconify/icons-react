@@ -1,0 +1,7 @@
+.hk15m1bzh {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 17V7H13A3 3 0 0 1 13 13H9");
+}

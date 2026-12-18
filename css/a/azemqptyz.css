@@ -1,0 +1,7 @@
+.azemqptyz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.875 8.631A2.2 2.2 0 1 1 12 11.4V12.06");
+}

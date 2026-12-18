@@ -1,0 +1,7 @@
+.xbbjul4pi {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2.35 21.65L11.55 12.45");
+}

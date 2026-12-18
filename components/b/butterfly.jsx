@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/k/k9-g8-p_z.css';
-import '../../css/u/ukhsrgbqn.css';
-import '../../css/p/pms96acfa.css';
-import '../../css/q/qpinm7n9u.css';
-import '../../css/g/gpj0uh6nu.css';
+import '../../css/b/bz9f0wbqr.css';
+import '../../css/l/l1aoqzbuu.css';
+import '../../css/c/c-3d5xq3y.css';
+import '../../css/i/i5__w6wlv.css';
+import '../../css/y/yycvoc29q.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="k9-g8-p_z"/><path class="ukhsrgbqn"/><path class="pms96acfa"/><path class="qpinm7n9u"/><path class="gpj0uh6nu"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="bz9f0wbqr"/><path class="l1aoqzbuu"/><path class="c-3d5xq3y"/><path class="i5__w6wlv"/><path class="yycvoc29q"/></g>`,
 		"fallback": "kubai-line:butterfly",
 	});
 }

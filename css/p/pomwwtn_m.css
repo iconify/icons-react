@@ -1,0 +1,7 @@
+.pomwwtn_m {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 15L6 20M10 15L10 20M14 15L14 20M18 15L18 20");
+}

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/c/cp393v-ms.css';
+import '../../css/g/gv986k5rf.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="cp393v-ms"/>`,
+		"content": `<path class="gv986k5rf"/>`,
 		"fallback": "kubai-line:infinity",
 	});
 }

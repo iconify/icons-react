@@ -1,0 +1,7 @@
+.ra-69l5gl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 12L9 16M15 12L15 16");
+}

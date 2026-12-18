@@ -1,0 +1,7 @@
+.rsetn2lof {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5.05 17.45Q5.05 20.8 7.9 22");
+}

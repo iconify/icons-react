@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/o/o-pyw2b4j.css';
+import '../../css/s/spbf49b5l.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="o-pyw2b4j"/>`,
+		"content": `<path class="spbf49b5l"/>`,
 		"fallback": "kubai-line:rotate-3d",
 	});
 }

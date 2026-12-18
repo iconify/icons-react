@@ -1,0 +1,7 @@
+.hwdidsb-f {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M9 18C9 16.343 10.343 15 12 15L12 15C13.657 15 15 16.343 15 18L15 18.529C15 18.679 15 19.268 14.634 19.634C14.268 20 13.679 20 13.529 20L10.471 20C10.321 20 9.732 20 9.366 19.634C9 19.268 9 18.679 9 18.529Z");
+}

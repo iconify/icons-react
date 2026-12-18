@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/i/i_z7ejbts.css';
-import '../../css/j/jfdgrfbqy.css';
-import '../../css/o/ox8nnkitm.css';
+import '../../css/k/k2-apbbkm.css';
+import '../../css/z/z46749b-o.css';
+import '../../css/t/tod5bobwq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="i_z7ejbts"/><path class="jfdgrfbqy"/><path class="ox8nnkitm"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="k2-apbbkm"/><path class="z46749b-o"/><path class="tod5bobwq"/></g>`,
 		"fallback": "kubai-line:concierge-bell",
 	});
 }

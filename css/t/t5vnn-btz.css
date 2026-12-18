@@ -1,0 +1,7 @@
+.t5vnn-btz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.928 13.072L2.266 21.734M4.352 19.648L6.049 21.345M6.615 17.385L8.312 19.082");
+}

@@ -1,0 +1,8 @@
+.kosoj5nkg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 3L21 21M21 14.636L21 21L14.636 21M3 9.364L3 3L9.364 3");
+}

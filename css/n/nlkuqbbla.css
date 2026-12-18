@@ -1,0 +1,7 @@
+.nlkuqbbla {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 16.8L8.166 13.615A6 6 0 1 1 15.834 13.615Z");
+}

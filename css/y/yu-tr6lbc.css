@@ -1,0 +1,7 @@
+.yu-tr6lbc {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.6 17.5L6.4 19.25");
+}

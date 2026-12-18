@@ -1,0 +1,7 @@
+.ex9coubcm {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.284 12L3 9.4M17.716 12L21 9.4M3 14L7 14M7.063 18.6L3 20.5");
+}

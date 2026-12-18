@@ -1,0 +1,7 @@
+.l7q_e9bec {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M13 12L13 20M9 16L13 20L17 16");
+}

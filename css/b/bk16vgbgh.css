@@ -1,0 +1,7 @@
+.bk16vgbgh {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.014 14.338L9.662 19.986M7.488 12.65L11.35 16.512M16.512 11.35L12.65 7.488M19.986 9.662L14.338 4.014");
+}

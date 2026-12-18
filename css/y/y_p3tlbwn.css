@@ -1,0 +1,7 @@
+.y_p3tlbwn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19 10.7L19 16L5 16L5 10C5 6.134 8.134 3 12 3L12 3");
+}

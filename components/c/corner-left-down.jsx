@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/u/un5vjobsb.css';
+import '../../css/f/fh965sjux.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="un5vjobsb"/>`,
+		"content": `<path class="fh965sjux"/>`,
 		"fallback": "kubai-line:corner-left-down",
 	});
 }

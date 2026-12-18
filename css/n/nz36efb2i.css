@@ -1,0 +1,7 @@
+.nz36efb2i {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19 20L19 14M16.5 16.5L19 14L21.5 16.5");
+}

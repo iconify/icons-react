@@ -1,0 +1,7 @@
+.vc3-o6bqf {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 14.125A2 2 0 1 1 6 14.125A2 2 0 1 1 2 14.125Z");
+}

@@ -1,0 +1,7 @@
+.m16zpsz_a {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 8H20.75A1.25 1.25 0 0 1 22 9.25V14.75A1.25 1.25 0 0 1 20.75 16H14");
+}

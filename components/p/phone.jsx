@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/a/ahrt24bgx.css';
+import '../../css/o/o0_e521ql.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ahrt24bgx"/>`,
+		"content": `<path class="o0_e521ql"/>`,
 		"fallback": "kubai-line:phone",
 	});
 }

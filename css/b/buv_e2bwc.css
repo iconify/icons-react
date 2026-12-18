@@ -1,0 +1,7 @@
+.buv_e2bwc {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.229 14.793A10 10 0 0 1 4.229 2.207M19.771 2.207A10 10 0 0 1 19.771 14.793");
+}

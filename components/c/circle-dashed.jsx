@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/r/rhlne65cf.css';
+import '../../css/a/a2sj_hbft.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="rhlne65cf"/>`,
+		"content": `<path class="a2sj_hbft"/>`,
 		"fallback": "kubai-line:circle-dashed",
 	});
 }

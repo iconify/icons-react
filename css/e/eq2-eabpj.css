@@ -1,0 +1,8 @@
+.eq2-eabpj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 8.5V12.75A2.25 2.25 0 0 0 5.25 15H18.75A2.25 2.25 0 0 0 21 12.75V8.5");
+}

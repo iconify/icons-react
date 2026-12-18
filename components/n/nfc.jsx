@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/s/s-yi_o3no.css';
-import '../../css/b/bj6lombyu.css';
-import '../../css/r/r179vib8b.css';
-import '../../css/y/y7uu6kd7l.css';
+import '../../css/x/xs58eccax.css';
+import '../../css/r/r7z9d9bul.css';
+import '../../css/p/p9ttufbqf.css';
+import '../../css/o/o2wtzobeo.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="s-yi_o3no"/><path class="bj6lombyu"/><path class="r179vib8b"/><path class="y7uu6kd7l"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="xs58eccax"/><path class="r7z9d9bul"/><path class="p9ttufbqf"/><path class="o2wtzobeo"/></g>`,
 		"fallback": "kubai-line:nfc",
 	});
 }

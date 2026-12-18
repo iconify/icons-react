@@ -1,0 +1,8 @@
+.kwhot-fmg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 8.75A2.75 2.75 0 0 1 6.75 6H8.551A2.75 2.75 0 1 1 13.449 6H15.25A2.75 2.75 0 0 1 18 8.75V10.551A2.75 2.75 0 1 1 18 15.449V17.25A2.75 2.75 0 0 1 15.25 20H13.449A2.75 2.75 0 1 0 8.551 20H6.75A2.75 2.75 0 0 1 4 17.25V15.449A2.75 2.75 0 1 0 4 10.551Z");
+}

@@ -1,0 +1,7 @@
+.rtnwdiqpb {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 15.5C2 13.015 4.015 11 6.5 11L17.5 11C19.985 11 22 13.015 22 15.5L22 15.5C22 17.985 19.985 20 17.5 20L6.5 20C4.015 20 2 17.985 2 15.5Z");
+}

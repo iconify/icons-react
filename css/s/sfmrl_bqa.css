@@ -1,0 +1,7 @@
+.sfmrl_bqa {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 6L19 6A2 2 0 0 1 21 8L21 14.25");
+}

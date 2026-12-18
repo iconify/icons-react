@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/g/gvkrzeb2o.css';
-import '../../css/f/f7iu8ftny.css';
-import '../../css/h/hisslq0en.css';
+import '../../css/e/e4ks6_b_j.css';
+import '../../css/w/wkftd0uqs.css';
+import '../../css/x/x6bt-suih.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="gvkrzeb2o"/><path class="f7iu8ftny"/><path class="hisslq0en"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="e4ks6_b_j"/><path class="wkftd0uqs"/><path class="x6bt-suih"/></g>`,
 		"fallback": "kubai-line:banknotes",
 	});
 }

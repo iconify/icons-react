@@ -1,0 +1,7 @@
+.arzy0ccdy {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.3 8L18.85 8C20.15 8 20.975 8 21.487 8.513C22 9.025 22 9.85 22 11.15L22 12.85C22 14.15 22 14.975 21.487 15.487C20.975 16 20.15 16 18.85 16L7.25 16M5.15 16C3.85 16 3.025 16 2.513 15.487C2 14.975 2 14.15 2 12.85L2 11.15C2 9.85 2 9.025 2.513 8.513C3.025 8 3.85 8 5.15 8");
+}

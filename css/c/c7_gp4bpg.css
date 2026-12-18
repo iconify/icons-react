@@ -1,0 +1,8 @@
+.c7_gp4bpg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19 6L19 3L5 3L12.75 12L5 21L19 21L19 18");
+}

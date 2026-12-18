@@ -1,0 +1,7 @@
+.kpvjm24jz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 14L12 9.5L16.75 7M16.75 7L18 2.5");
+}

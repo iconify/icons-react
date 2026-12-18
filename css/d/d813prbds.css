@@ -1,0 +1,7 @@
+.d813prbds {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 12H22A10 8.5 0 0 1 2 12Z");
+}

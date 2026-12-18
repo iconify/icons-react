@@ -1,0 +1,7 @@
+.bpzfscciw {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 14.5L20.5 8M8 10L8 8M5.5 7L10.5 7");
+}

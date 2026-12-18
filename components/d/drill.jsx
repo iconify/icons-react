@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/n/nudom_b7y.css';
-import '../../css/q/qek14ac-i.css';
-import '../../css/p/pu1680q2w.css';
-import '../../css/e/et3kr7bpb.css';
+import '../../css/k/k4r3o-icq.css';
+import '../../css/l/lv6kq7b9t.css';
+import '../../css/l/lqdl1hbsc.css';
+import '../../css/u/ulkydhs1k.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="nudom_b7y"/><path class="qek14ac-i"/><path class="pu1680q2w"/><path class="et3kr7bpb"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="k4r3o-icq"/><path class="lv6kq7b9t"/><path class="lqdl1hbsc"/><path class="ulkydhs1k"/></g>`,
 		"fallback": "kubai-line:drill",
 	});
 }

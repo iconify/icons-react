@@ -1,0 +1,7 @@
+.jvg11p2vu {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M18 13A2 2 0 1 1 22 13A2 2 0 1 1 18 13Z");
+}

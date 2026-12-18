@@ -1,0 +1,7 @@
+.pa2suyb1o {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 12.417V3.5A1.5 1.5 0 0 1 6.5 2H11.5L13.5 10H21A1 1 0 0 1 22 11V15H11.583M19 10L19 5.5");
+}

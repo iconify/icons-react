@@ -2,13 +2,13 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/q/qsc5b6jii.css';
-import '../../css/f/fyq9vobmu.css';
-import '../../css/s/s68s_87zt.css';
-import '../../css/g/gco-m95_n.css';
-import '../../css/q/q5yh3wsry.css';
-import '../../css/h/hsuugjbix.css';
-import '../../css/q/qsm12xbth.css';
-import '../../css/x/xu44sbcrw.css';
+import '../../css/j/j069ybchk.css';
+import '../../css/j/j50tmdb0b.css';
+import '../../css/k/k5gvi9bvz.css';
+import '../../css/k/k9m476bwx.css';
+import '../../css/f/fxpcsjk2v.css';
+import '../../css/d/d_ga1mbjy.css';
+import '../../css/g/gvu52289m.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -19,7 +19,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><mask id="SVGzptx8bUz" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="fyq9vobmu"/><path class="s68s_87zt"/></mask><mask id="SVG281YIbSe" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="s68s_87zt"/></mask></defs><g mask="url(#SVGzptx8bUz)"><path class="gco-m95_n"/></g><g mask="url(#SVGzptx8bUz)"><path class="q5yh3wsry"/></g><g mask="url(#SVGzptx8bUz)"><path class="hsuugjbix"/></g><g mask="url(#SVG281YIbSe)"><path class="qsm12xbth"/></g><path class="xu44sbcrw"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><mask id="SVGWyywBdZK" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="j069ybchk"/><path class="j50tmdb0b"/></mask><mask id="SVGahOOKbeJ" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="j50tmdb0b"/></mask></defs><g mask="url(#SVGWyywBdZK)"><path class="k5gvi9bvz"/></g><g mask="url(#SVGWyywBdZK)"><path class="k9m476bwx"/></g><g mask="url(#SVGWyywBdZK)"><path class="fxpcsjk2v"/></g><g mask="url(#SVGahOOKbeJ)"><path class="d_ga1mbjy"/></g><path class="gvu52289m"/></g>`,
 		"fallback": "kubai-line:camper-van",
 	});
 }

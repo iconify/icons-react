@@ -1,0 +1,7 @@
+.b-2nbdcbv {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 19V15.325A7 7 0 1 1 15 15.325V19A3 3 0 0 1 9 19Z");
+}

@@ -1,0 +1,7 @@
+.cf32pvfhi {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.955 13.982C11.524 14 11.041 14 10.5 14L2 14L2 6.5C2 4.643 2 3.464 2.732 2.732C3.464 2 4.643 2 6.5 2L10.5 2C12.357 2 13.536 2 14.268 2.732C15 3.464 15 4.643 15 6.5");
+}

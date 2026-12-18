@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/j/j2v5kkh8l.css';
-import '../../css/a/a_m1xnb9b.css';
-import '../../css/k/k0wi-fljw.css';
-import '../../css/h/h5q0cjbhx.css';
+import '../../css/q/q4fai2bdi.css';
+import '../../css/v/v0-tkrb9g.css';
+import '../../css/u/utx85bcrr.css';
+import '../../css/l/lu6i6tydz.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="j2v5kkh8l"/><path class="a_m1xnb9b"/><path class="k0wi-fljw"/><path class="h5q0cjbhx"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="q4fai2bdi"/><path class="v0-tkrb9g"/><path class="utx85bcrr"/><path class="lu6i6tydz"/></g>`,
 		"fallback": "kubai-line:phone-vibrate",
 	});
 }

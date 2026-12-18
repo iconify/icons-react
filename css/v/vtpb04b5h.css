@@ -1,0 +1,7 @@
+.vtpb04b5h {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 17V12A5 5 0 0 1 17 12V15");
+}

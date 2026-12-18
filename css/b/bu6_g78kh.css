@@ -1,0 +1,8 @@
+.bu6_g78kh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 21L21 3M14.636 3L21 3L21 9.364M9.364 21L3 21L3 14.636");
+}

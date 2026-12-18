@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/f/ftjrjeuue.css';
-import '../../css/n/nfud8jbmk.css';
-import '../../css/g/ggoy76xvq.css';
+import '../../css/q/qotzanklg.css';
+import '../../css/n/npdou0bjw.css';
+import '../../css/e/e3qu8bc2e.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="ftjrjeuue"/><path class="nfud8jbmk"/><path class="ggoy76xvq"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="qotzanklg"/><path class="npdou0bjw"/><path class="e3qu8bc2e"/></g>`,
 		"fallback": "kubai-line:medal",
 	});
 }

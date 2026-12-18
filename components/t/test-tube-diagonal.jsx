@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/g/grbhczgrv.css';
-import '../../css/b/bv-oseb1f.css';
-import '../../css/i/ijijy6s-t.css';
+import '../../css/l/lldhkr21q.css';
+import '../../css/b/b1zqitlaa.css';
+import '../../css/f/fywt03itq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path transform="rotate(45 9.78 11.08)" class="grbhczgrv"/><path transform="rotate(45 9.78 11.08)" class="bv-oseb1f"/><path transform="rotate(45 9.78 11.08)" class="ijijy6s-t"/></g>`,
+		"content": `<g class="nrj6p8qat"><path transform="rotate(45 9.269 10.869)" class="lldhkr21q"/><path transform="rotate(45 9.269 10.869)" class="b1zqitlaa"/><path transform="rotate(45 9.269 10.869)" class="fywt03itq"/></g>`,
 		"fallback": "kubai-line:test-tube-diagonal",
 	});
 }

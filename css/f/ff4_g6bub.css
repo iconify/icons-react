@@ -1,0 +1,7 @@
+.ff4_g6bub {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.267 9.732A7.284 7.284 0 0 1 2.733 9.733");
+}

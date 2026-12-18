@@ -1,0 +1,7 @@
+.zvkl21bth {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11 8.3L13.76 5.54A2.64 2.64 0 0 1 17.5 5.54L19.26 7.3A2.64 2.64 0 0 1 19.26 11.04L11 19.3");
+}

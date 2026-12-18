@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/j/jotf7x4ho.css';
+import '../../css/f/f485zcccc.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="jotf7x4ho"/>`,
+		"content": `<path class="f485zcccc"/>`,
 		"fallback": "kubai-line:trapezoid",
 	});
 }

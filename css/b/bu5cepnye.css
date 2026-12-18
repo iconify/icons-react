@@ -1,0 +1,7 @@
+.bu5cepnye {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--4px, 4px);
+  d: path("M16.035 7.776C17.672 6.63 18.493 6.055 19.247 6.447C20 6.839 20 7.842 20 9.84L20 14.16C20 16.158 20 17.161 19.247 17.553C18.493 17.945 17.672 17.37 16.035 16.224");
+}

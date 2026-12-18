@@ -1,0 +1,7 @@
+.g98jobcuc {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 6.03L20.394 13.417L20.394 13.417A3.76 3.76 0 1 1 14.61 18.043");
+}

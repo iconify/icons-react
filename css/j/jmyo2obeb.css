@@ -1,0 +1,7 @@
+.jmyo2obeb {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 4.8C3 4.057 3 3.586 3.293 3.293C3.586 3 4.057 3 4.8 3L7.2 3C7.943 3 8.414 3 8.707 3.293C9 3.586 9 4.057 9 4.8L9 7.2C9 7.943 9 8.414 8.707 8.707C8.414 9 7.943 9 7.2 9L4.8 9C4.057 9 3.586 9 3.293 8.707C3 8.414 3 7.943 3 7.2Z");
+}

@@ -1,0 +1,7 @@
+.psbfhqlde {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 2.8L14 17.2M7.765 6.4L20.235 13.6M7.765 13.6L20.235 6.4");
+}

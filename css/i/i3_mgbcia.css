@@ -1,0 +1,7 @@
+.i3_mgbcia {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.25 14L9.75 14M8 12.25L8 15.75M14.25 14L17.75 14");
+}

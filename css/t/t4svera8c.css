@@ -1,0 +1,8 @@
+.t4svera8c {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 3L12 21M4.206 7.5L19.794 16.5M19.794 7.5L4.206 16.5");
+}

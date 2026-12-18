@@ -1,0 +1,7 @@
+.zro1sab8e {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M13.5 6A3 3 0 1 1 19.5 6A3 3 0 1 1 13.5 6Z");
+}

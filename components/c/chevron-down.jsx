@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/mvqfzlbxo.css';
+import '../../css/y/y6vap7-yw.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="mvqfzlbxo"/>`,
+		"content": `<path class="y6vap7-yw"/>`,
 		"fallback": "kubai-line:chevron-down",
 	});
 }

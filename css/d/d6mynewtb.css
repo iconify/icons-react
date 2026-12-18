@@ -1,7 +1,0 @@
-.d6mynewtb {
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M11.75 15A1.25 1.25 0 1 1 14.25 15A1.25 1.25 0 1 1 11.75 15Z");
-}

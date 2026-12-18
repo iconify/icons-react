@@ -1,0 +1,7 @@
+.cvdij5baf {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M2 18.913C2 16.752 3.752 15 5.913 15L11.087 15C13.248 15 15 16.752 15 18.913L15 18.913C15 19.513 14.513 20 13.913 20L3.087 20C2.487 20 2 19.513 2 18.913Z");
+}

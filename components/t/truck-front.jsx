@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/l/lq9q92bmg.css';
-import '../../css/g/g9px5kbya.css';
-import '../../css/s/s8lzxi75b.css';
-import '../../css/z/zam_xccuo.css';
+import '../../css/g/gh73h7bzx.css';
+import '../../css/s/skt9bfbag.css';
+import '../../css/b/bv4wto8op.css';
+import '../../css/n/nt7kk_b6d.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="lq9q92bmg"/><path class="g9px5kbya"/><path class="s8lzxi75b"/><path class="zam_xccuo"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="gh73h7bzx"/><path class="skt9bfbag"/><path class="bv4wto8op"/><path class="nt7kk_b6d"/></g>`,
 		"fallback": "kubai-line:truck-front",
 	});
 }

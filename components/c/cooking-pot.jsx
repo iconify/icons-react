@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/i/iflhnubeg.css';
-import '../../css/w/whl4dtb6n.css';
-import '../../css/f/f1v0jdepg.css';
+import '../../css/m/m8usakxei.css';
+import '../../css/a/arfwosbro.css';
+import '../../css/g/gj4xbln1q.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="iflhnubeg"/><path class="whl4dtb6n"/><path class="f1v0jdepg"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="m8usakxei"/><path class="arfwosbro"/><path class="gj4xbln1q"/></g>`,
 		"fallback": "kubai-line:cooking-pot",
 	});
 }

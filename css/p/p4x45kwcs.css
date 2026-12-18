@@ -1,0 +1,7 @@
+.p4x45kwcs {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M11.5 3H11A2 2 0 0 0 9 5V19A2 2 0 0 0 11 21H11.5M6.5 3H7A2 2 0 0 1 9 5V19A2 2 0 0 1 7 21H6.5");
+}

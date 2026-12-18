@@ -1,0 +1,7 @@
+.shua_-taw {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.949 15.725A3.85 3.85 0 0 1 9.051 15.725");
+}

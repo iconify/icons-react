@@ -1,0 +1,7 @@
+.ew_qb5bni {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.6 8.7A6.7 6.7 0 1 1 22 8.7A6.7 6.7 0 1 1 8.6 8.7Z");
+}

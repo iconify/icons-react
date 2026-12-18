@@ -1,0 +1,7 @@
+.n_9d4x15k {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 11L10.25 2L13.75 2L15 11");
+}

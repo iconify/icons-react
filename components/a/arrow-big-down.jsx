@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/k/kcc459o0y.css';
+import '../../css/n/ng84hrttk.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="kcc459o0y"/>`,
+		"content": `<path class="ng84hrttk"/>`,
 		"fallback": "kubai-line:arrow-big-down",
 	});
 }

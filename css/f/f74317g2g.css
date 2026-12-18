@@ -1,0 +1,7 @@
+.f74317g2g {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.5 13H16.5A4.5 4.5 0 0 1 7.5 13Z");
+}

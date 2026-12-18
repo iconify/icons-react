@@ -1,0 +1,7 @@
+.fsatx-pgg {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.5 12L17.5 12M12 12L12 14.75M9.525 17.225L12 14.75L14.475 17.225");
+}

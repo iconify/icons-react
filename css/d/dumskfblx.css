@@ -1,0 +1,8 @@
+.dumskfblx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19 19L6 6M6 13.778L6 6L13.778 6");
+}

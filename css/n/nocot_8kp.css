@@ -1,0 +1,7 @@
+.nocot_8kp {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17.5 12L21.5 12M15.889 15.889L18.718 18.718M12 17.5L12 21.5M8.111 15.889L5.282 18.718M6.5 12L2.5 12M8.111 8.111L5.282 5.282M12 6.5L12 2.5M15.889 8.111L18.718 5.282");
+}

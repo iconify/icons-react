@@ -1,0 +1,7 @@
+.p_0dn_b7n {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.5 12.5L21 3M21 3L21 2M21 3L22 3");
+}

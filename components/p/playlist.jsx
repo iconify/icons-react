@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/j/jfaljub3e.css';
-import '../../css/s/scx367xtg.css';
-import '../../css/b/b75njgc8c.css';
-import '../../css/f/f3-p6ib_e.css';
-import '../../css/e/e5elqubuf.css';
+import '../../css/g/gypx9rbsj.css';
+import '../../css/x/xpb0pqbdj.css';
+import '../../css/z/zej1jnb8s.css';
+import '../../css/n/ne3l_ab6c.css';
+import '../../css/a/achfdccuv.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="jfaljub3e"/><path class="scx367xtg"/><path class="b75njgc8c"/><path class="f3-p6ib_e"/><path class="e5elqubuf"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="gypx9rbsj"/><path class="xpb0pqbdj"/><path class="zej1jnb8s"/><path class="ne3l_ab6c"/><path class="achfdccuv"/></g>`,
 		"fallback": "kubai-line:playlist",
 	});
 }

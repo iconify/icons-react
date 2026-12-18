@@ -1,0 +1,7 @@
+.aipoqzsen {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 11C4 8.7 4 7.05 5.025 6.025C6.05 5 7.7 5 10 5L14 5C16.3 5 17.95 5 18.975 6.025C20 7.05 20 8.7 20 11L20 11C20 13.3 20 14.95 18.975 15.975C17.95 17 16.3 17 14 17L10 17C7.7 17 6.05 17 5.025 15.975C4 14.95 4 13.3 4 11Z");
+}

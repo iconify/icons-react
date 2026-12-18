@@ -1,0 +1,7 @@
+.pqbugjykb {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 21V6A3 3 0 0 1 12 3H18A3 3 0 0 1 21 6V9");
+}

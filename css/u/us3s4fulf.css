@@ -1,0 +1,7 @@
+.us3s4fulf {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 14.75A7.25 7.25 0 1 1 16.5 14.75A7.25 7.25 0 1 1 2 14.75Z");
+}

@@ -1,0 +1,7 @@
+.tyinuzbul {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 10.5C8 8.643 8 7.464 8.732 6.732C9.464 6 10.643 6 12.5 6L15.5 6C17.357 6 18.536 6 19.268 6.732C20 7.464 20 8.643 20 10.5L20 17.5C20 19.357 20 20.536 19.268 21.268C18.536 22 17.357 22 15.5 22L12.5 22C10.643 22 9.464 22 8.732 21.268C8 20.536 8 19.357 8 17.5Z");
+}

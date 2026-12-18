@@ -1,0 +1,7 @@
+.df62rf1dh {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 8L7 16M12 8L12 16M17 8L17 16");
+}

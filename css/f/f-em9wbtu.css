@@ -1,0 +1,7 @@
+.f-em9wbtu {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 18L6.343 15.657A8 8 0 1 1 17.657 15.657L15 18Z");
+}

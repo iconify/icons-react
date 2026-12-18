@@ -1,0 +1,7 @@
+.epu080jrp {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 2.3L9.552 4.409A3.75 3.75 0 1 0 14.448 4.409Z");
+}

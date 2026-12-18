@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/e/e796pmb5z.css';
-import '../../css/a/ad03o1t6o.css';
-import '../../css/j/j8ivzdbyv.css';
-import '../../css/p/pjok85b9p.css';
+import '../../css/y/yuzcxhb1p.css';
+import '../../css/v/vtljtablb.css';
+import '../../css/s/s45gizz2c.css';
+import '../../css/a/adj1zibtd.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="e796pmb5z"/><path class="ad03o1t6o"/><path class="j8ivzdbyv"/><path class="pjok85b9p"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="yuzcxhb1p"/><path class="vtljtablb"/><path class="s45gizz2c"/><path class="adj1zibtd"/></g>`,
 		"fallback": "kubai-line:clock-arrow-up",
 	});
 }

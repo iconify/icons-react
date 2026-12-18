@@ -1,0 +1,7 @@
+.pyl_1eb6c {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.5 6L15.5 6M8.5 10L15.5 10");
+}

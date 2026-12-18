@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/h/h611d8boh.css';
-import '../../css/c/cp6ajxbhq.css';
-import '../../css/z/zi6i3lb4t.css';
+import '../../css/l/lu_nu4zvo.css';
+import '../../css/s/sytg0ex_a.css';
+import '../../css/t/tkrdq-y6u.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="h611d8boh"/><path class="cp6ajxbhq"/><path class="zi6i3lb4t"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="lu_nu4zvo"/><path class="sytg0ex_a"/><path class="tkrdq-y6u"/></g>`,
 		"fallback": "kubai-line:switch-camera",
 	});
 }

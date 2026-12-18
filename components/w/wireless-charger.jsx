@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/h/htx1fu6bc.css';
-import '../../css/y/yrexiwryr.css';
+import '../../css/p/ptkp-9bzk.css';
+import '../../css/z/z3zam7bcr.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="htx1fu6bc"/><path class="yrexiwryr"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="ptkp-9bzk"/><path class="z3zam7bcr"/></g>`,
 		"fallback": "kubai-line:wireless-charger",
 	});
 }

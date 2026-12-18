@@ -1,0 +1,7 @@
+.h_8ocusat {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.477 14.773L4.123 15.127M2.5 10L2 10M4.477 5.227L4.123 4.873M9.25 3.25L9.25 2.75");
+}

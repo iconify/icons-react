@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/m/mzm5_ivxk.css';
-import '../../css/x/x2tex337v.css';
-import '../../css/f/fhhdn4bzx.css';
-import '../../css/o/o8a0mcb2x.css';
+import '../../css/d/d6vkfjbwg.css';
+import '../../css/h/h30g5-bvb.css';
+import '../../css/s/saee3heis.css';
+import '../../css/i/izlowrb2j.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="mzm5_ivxk"/><path class="x2tex337v"/><path class="fhhdn4bzx"/><path class="o8a0mcb2x"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="d6vkfjbwg"/><path class="h30g5-bvb"/><path class="saee3heis"/><path class="izlowrb2j"/></g>`,
 		"fallback": "kubai-line:thermometer-snowflake",
 	});
 }

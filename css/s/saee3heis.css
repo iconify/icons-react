@@ -1,0 +1,7 @@
+.saee3heis {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 12.417V4A2 2 0 0 1 19 4V12.417A5 5 0 1 1 15 12.417Z");
+}

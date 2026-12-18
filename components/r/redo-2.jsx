@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/t/t20i6fa1l.css';
+import '../../css/v/vfdldurws.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="t20i6fa1l"/>`,
+		"content": `<path class="vfdldurws"/>`,
 		"fallback": "kubai-line:redo-2",
 	});
 }

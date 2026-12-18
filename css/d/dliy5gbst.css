@@ -1,0 +1,8 @@
+.dliy5gbst {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.5 3L21 3M14.5 3L9.5 21M3 21L14.5 21");
+}

@@ -1,0 +1,7 @@
+.j3_q3_b2q {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 4.8C12.9 4.05 14.3 3.75 16 3.7C17.7 3.6 19.2 3.1 20.6 2.05C20.8 4.7 22 7.5 22 11.5C22 18.5 18 22 12 22C6 22 2 18.5 2 11.5C2 7.5 3.2 4.7 3.4 2.05C4.8 3.1 6.3 3.6 8 3.7C9.7 3.75 11.1 4.05 12 4.8Z");
+}

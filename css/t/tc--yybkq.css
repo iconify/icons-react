@@ -1,0 +1,7 @@
+.tc--yybkq {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.25 19.25A2.75 2.75 0 1 1 21.75 19.25A2.75 2.75 0 1 1 16.25 19.25Z");
+}

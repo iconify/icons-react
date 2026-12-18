@@ -1,0 +1,7 @@
+.b4puekbox {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.58 15.58L20.42 20.42M20.42 15.58L15.58 20.42");
+}

@@ -1,0 +1,7 @@
+.u31zcub-j {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 2L12 8.5M8.75 5.25L12 2L15.25 5.25");
+}

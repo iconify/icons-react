@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/q/qd4d3ab9b.css';
-import '../../css/a/a3qbghb_m.css';
+import '../../css/b/bl72cuv9g.css';
+import '../../css/g/g-gbq3bar.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="qd4d3ab9b"/><path class="a3qbghb_m"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="bl72cuv9g"/><path class="g-gbq3bar"/></g>`,
 		"fallback": "kubai-line:sim-card",
 	});
 }

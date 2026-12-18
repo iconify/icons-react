@@ -1,0 +1,7 @@
+.bqnk_rgzc {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M11.5 12.5L21 3M21 3L21 2M21 3L22 3");
+}

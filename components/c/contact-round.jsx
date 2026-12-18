@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/p/prseq_bsa.css';
-import '../../css/t/toaluovbl.css';
-import '../../css/e/eh98rqbag.css';
-import '../../css/f/fci0qxovn.css';
+import '../../css/y/y2z_6rbfi.css';
+import '../../css/x/xf49asb0x.css';
+import '../../css/a/amkl5zr8q.css';
+import '../../css/f/fu40c4b0m.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="prseq_bsa"/><path class="toaluovbl"/><path class="eh98rqbag"/><path class="fci0qxovn"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="y2z_6rbfi"/><path class="xf49asb0x"/><path class="amkl5zr8q"/><path class="fu40c4b0m"/></g>`,
 		"fallback": "kubai-line:contact-round",
 	});
 }

@@ -1,0 +1,7 @@
+.udjifsbey {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M7.6 3.4L6.996 12.631A2 2 0 1 1 3.236 11.557Z");
+}

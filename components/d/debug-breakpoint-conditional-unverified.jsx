@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/c/cuyn6tgcc.css';
-import '../../css/w/wjqiubciq.css';
-import '../../css/d/d3ei_ywlo.css';
+import '../../css/z/zwudxib8s.css';
+import '../../css/a/a9lnqudxh.css';
 
 const viewBox = {"width":16,"height":16};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="cuyn6tgcc"><path class="wjqiubciq"/><path class="d3ei_ywlo"/></g>`,
+		"content": `<g class="cuyn6tgcc"><path clip-rule="evenodd" class="zwudxib8s"/><path class="a9lnqudxh"/></g>`,
 		"fallback": "codicon:debug-breakpoint-conditional-unverified",
 	});
 }

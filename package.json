@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg-color",
   "type": "module",
-  "version": "1.0.38",
+  "version": "1.0.39",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -6977,6 +6977,10 @@
     "./git-for-windows": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/git-for-windows.jsx"
+    },
+    "./git-incognito": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-incognito.jsx"
     },
     "./git-lfs": {
       "types": "./types/hqrkovbr.d.ts",

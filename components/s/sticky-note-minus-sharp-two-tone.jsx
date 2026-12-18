@@ -24,10 +24,10 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
-.yua_7ygbw {
-  d: path("M15 3L3 3L3 21L12 21M15 3L21 9L21 12M15 3L15 9L21 9M14 18L22 18");
+.pzbrzgb8x {
+  d: path("M12 21L3 21L3 3L15 3L21 9L21 12M15 3L15 9L21 9M14 18L22 18");
 }
-</style><g class="gp_8x1bzb"><path class="obk939lcu"/><path class="yua_7ygbw"/></g>`,
+</style><g class="gp_8x1bzb"><path class="obk939lcu"/><path class="pzbrzgb8x"/></g>`,
 		"fallback": "keyline-icons:sticky-note-minus-sharp-two-tone",
 	});
 }

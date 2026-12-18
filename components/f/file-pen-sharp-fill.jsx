@@ -23,10 +23,10 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.za7uh_sot {
-  d: path("M20 8L14 2L4 2L4 22L8.2 22M14 2L14 8L20 8");
+.web_6peay {
+  d: path("M8.2 22L4 22L4 2L14 2L20 8L14 8L14 2");
 }
-</style><g class="gp_8x1bzb"><path class="za7uh_sot"/><path class="egyen7swf"/></g>`,
+</style><g class="gp_8x1bzb"><path class="web_6peay"/><path class="egyen7swf"/></g>`,
 		"fallback": "keyline-icons:file-pen-sharp-fill",
 	});
 }

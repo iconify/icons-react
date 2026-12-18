@@ -16,18 +16,18 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
-.eujooibkg {
-  stroke-opacity: 0.4;
-  d: path("M20 8L14 2L4 2L4 22L8.2 22M14 2L14 8L20 8");
-}
-
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="gp_8x1bzb"><path class="eujooibkg"/><path class="egyen7swf"/></g>`,
+
+.tyou1gb8t {
+  stroke-opacity: 0.4;
+  d: path("M8.2 22L4 22L4 2L14 2L20 8L14 8L14 2");
+}
+</style><g class="gp_8x1bzb"><path class="tyou1gb8t"/><path class="egyen7swf"/></g>`,
 		"fallback": "keyline-icons:file-pen-sharp-duotone",
 	});
 }

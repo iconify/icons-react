@@ -1,0 +1,36 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.nrj6p8qat {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.s2o8fqbyw {
+  d: path("M15.5 14.5L13 17L15.5 19.5M19.5 14.5L22 17L19.5 19.5");
+}
+
+.v5x0qsban {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M9 12C9.5523 12 10 12.4477 10 13V21C10 21.5523 9.5523 22 9 22H3C1.89542 22 1 21.1046 1 20V19C1 15.134 4.13402 12 8 12H9ZM9 2C11.2092 2 13 3.79082 13 6C13 8.20918 11.2092 10 9 10C6.79094 10 5 8.20921 5 6C5 3.79079 6.79094 2 9 2Z");
+  stroke: none;
+}
+</style><g class="nrj6p8qat"><path class="v5x0qsban"/><path class="s2o8fqbyw"/></g>`,
+		"fallback": "keyline-icons:user-code-duotone",
+	});
+}
+
+export default Component;

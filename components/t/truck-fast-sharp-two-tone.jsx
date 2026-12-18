@@ -24,10 +24,10 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.n2nwwc_lr {
-  d: path("M14 18L14 4L1 4M1 8L9 8M1 12L6 12M2 15L2 18L5 18M9 18L14 18M19 18L22 18L22 12.1716L17.8284 8L14 8M9 18C9 19.1046 8.1046 20 7 20C5.8954 20 5 19.1046 5 18C5 16.8954 5.8954 16 7 16C8.1046 16 9 16.8954 9 18ZM19 18C19 19.1046 18.1046 20 17 20C15.8954 20 15 19.1046 15 18C15 16.8954 15.8954 16 17 16C18.1046 16 19 16.8954 19 18Z");
+.ztyx7kbbk {
+  d: path("M1 4L14 4L14 18L9 18M1 8L9 8M1 12L6 12M2 15L2 18L5 18M19 18L22 18L22 12.1716L17.8284 8L14 8M9 18C9 19.1046 8.1046 20 7 20C5.8954 20 5 19.1046 5 18C5 16.8954 5.8954 16 7 16C8.1046 16 9 16.8954 9 18ZM19 18C19 19.1046 18.1046 20 17 20C15.8954 20 15 19.1046 15 18C15 16.8954 15.8954 16 17 16C18.1046 16 19 16.8954 19 18Z");
 }
-</style><g class="gp_8x1bzb"><path class="b0c-nabhj"/><path class="n2nwwc_lr"/></g>`,
+</style><g class="gp_8x1bzb"><path class="b0c-nabhj"/><path class="ztyx7kbbk"/></g>`,
 		"fallback": "keyline-icons:truck-fast-sharp-two-tone",
 	});
 }

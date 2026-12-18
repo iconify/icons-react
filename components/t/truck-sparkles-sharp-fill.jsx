@@ -16,17 +16,17 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
-.cdixm-bmx {
-  d: path("M14 20L14 6L11 6M2 11L2 20L5 20M9 20L14 20M19 20L22 20L22 14.1716L17.8284 10L14 10M9 20C9 21.1046 8.1046 22 7 22C5.8954 22 5 21.1046 5 20C5 18.8954 5.8954 18 7 18C8.1046 18 9 18.8954 9 20ZM19 20C19 21.1046 18.1046 22 17 22C15.8954 22 15 21.1046 15 20C15 18.8954 15.8954 18 17 18C18.1046 18 19 18.8954 19 20Z");
-}
-
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="gp_8x1bzb"><path class="cdixm-bmx"/><path class="bx0xdrrdz"/></g>`,
+
+.ztawvubkq {
+  d: path("M11 6L14 6L14 20L9 20M2 11L2 20L5 20M19 20L22 20L22 14.1716L17.8284 10L14 10M9 20C9 21.1046 8.1046 22 7 22C5.8954 22 5 21.1046 5 20C5 18.8954 5.8954 18 7 18C8.1046 18 9 18.8954 9 20ZM19 20C19 21.1046 18.1046 22 17 22C15.8954 22 15 21.1046 15 20C15 18.8954 15.8954 18 17 18C18.1046 18 19 18.8954 19 20Z");
+}
+</style><g class="gp_8x1bzb"><path class="ztawvubkq"/><path class="bx0xdrrdz"/></g>`,
 		"fallback": "keyline-icons:truck-sparkles-sharp-fill",
 	});
 }

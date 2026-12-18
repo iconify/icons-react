@@ -17,13 +17,6 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
-.g6hnddcux {
-  fill: currentColor;
-  fill-rule: evenodd;
-  d: path("M13 1L14.4142 1L21 7.5858L21 9L13 9ZM15 4.4142L15 7L17.5858 7Z");
-  stroke: none;
-}
-
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;
@@ -35,7 +28,14 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
   d: path("M2.75 23L2.75 15.25L4.553 15.25C5.6741 15.25 6.583 16.1589 6.583 17.28C6.583 18.4011 5.6741 19.31 4.553 19.31L2.75 19.31M10.083 14.5L10.083 23M13.9163 14.5L13.9163 23M10.083 18.75L13.9163 18.75M17.417 23L17.417 15.25L19.22 15.25C20.3411 15.25 21.25 16.1589 21.25 17.28C21.25 18.4011 20.3411 19.31 19.22 19.31L17.417 19.31");
 }
-</style><g class="gp_8x1bzb"><path class="cqtvjc9vb"/><path clip-rule="evenodd" class="g6hnddcux"/><path class="mo007nbsk"/></g>`,
+
+.qo3g9rbnz {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M13 1L14 1C14.2652 1 14.5196 1.1054 14.7071 1.2929L20.7071 7.2929C20.8946 7.4804 21 7.7348 21 8L21 9L13 9ZM15 4.4142L15 7L17.5858 7Z");
+  stroke: none;
+}
+</style><g class="gp_8x1bzb"><path class="cqtvjc9vb"/><path clip-rule="evenodd" class="qo3g9rbnz"/><path class="mo007nbsk"/></g>`,
 		"fallback": "keyline-icons:file-php-sharp-duotone",
 	});
 }

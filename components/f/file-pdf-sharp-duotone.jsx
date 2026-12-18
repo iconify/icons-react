@@ -17,13 +17,6 @@ function Component({width, height, ...props}) {
   stroke: none;
 }
 
-.g6hnddcux {
-  fill: currentColor;
-  fill-rule: evenodd;
-  d: path("M13 1L14.4142 1L21 7.5858L21 9L13 9ZM15 4.4142L15 7L17.5858 7Z");
-  stroke: none;
-}
-
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;
@@ -31,11 +24,18 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
+.qo3g9rbnz {
+  fill: currentColor;
+  fill-rule: evenodd;
+  d: path("M13 1L14 1C14.2652 1 14.5196 1.1054 14.7071 1.2929L20.7071 7.2929C20.8946 7.4804 21 7.7348 21 8L21 9L13 9ZM15 4.4142L15 7L17.5858 7Z");
+  stroke: none;
+}
+
 .ss_p3v_zw {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
   d: path("M2.75 23L2.75 15.25L4.553 15.25C5.6741 15.25 6.5829 16.1589 6.5829 17.28C6.5829 18.4011 5.6741 19.31 4.553 19.31L2.75 19.31M10.0829 15.25L11.9995 15.25C13.058 15.25 13.9161 16.1081 13.9161 17.1667L13.9161 20.3333C13.9161 21.3919 13.058 22.25 11.9995 22.25L10.0829 22.25ZM22 15.25L17.4167 15.25L17.4167 23M17.4167 18.75L21.2337 18.75");
 }
-</style><g class="gp_8x1bzb"><path class="cqtvjc9vb"/><path clip-rule="evenodd" class="g6hnddcux"/><path class="ss_p3v_zw"/></g>`,
+</style><g class="gp_8x1bzb"><path class="cqtvjc9vb"/><path clip-rule="evenodd" class="qo3g9rbnz"/><path class="ss_p3v_zw"/></g>`,
 		"fallback": "keyline-icons:file-pdf-sharp-duotone",
 	});
 }

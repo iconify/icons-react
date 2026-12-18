@@ -1,0 +1,36 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.j8fs46bmh {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M1.5786 5.405C1.012 4.831 0.8457 3.9728 1.1567 3.2286C1.4678 2.4845 2.1954 2 3.002 2L18.998 2C19.8046 2 20.5322 2.4845 20.8433 3.2286C21.1543 3.9728 20.988 4.831 20.4214 5.405L14 11.9104L14 18.4997C14 19.1296 13.7033 19.7226 13.1992 20.1003L11.1992 21.5988C10.5931 22.0529 9.7825 22.1257 9.1051 21.7868C8.4278 21.448 8 20.7556 8 19.9982L8 11.9104Z");
+  stroke: none;
+}
+
+.mxqkg-bjo {
+  d: path("M19.5 13.5L19.5 18.5M17 16L22 16");
+}
+
+.nrj6p8qat {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+</style><g class="nrj6p8qat"><path class="j8fs46bmh"/><path class="mxqkg-bjo"/></g>`,
+		"fallback": "keyline-icons:filter-plus-duotone",
+	});
+}
+
+export default Component;

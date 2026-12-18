@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide",
   "type": "module",
-  "version": "1.0.74",
+  "version": "1.0.75",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -2981,6 +2981,10 @@
     "./egg": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/egg.jsx"
+    },
+    "./egg-crack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/egg-crack.jsx"
     },
     "./egg-fried": {
       "types": "./types/hqrkovbr.d.ts",

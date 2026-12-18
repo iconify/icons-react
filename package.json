@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/octicon",
   "type": "module",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "homepage": "https://icon-sets.iconify.design/octicon/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -3793,6 +3793,14 @@
     "./workflow-24": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/workflow-24.jsx"
+    },
+    "./workflow-ai-16": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/workflow-ai-16.jsx"
+    },
+    "./workflow-ai-24": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/workflow-ai-24.jsx"
     },
     "./wrap-16": {
       "types": "./types/hqrkovbr.d.ts",

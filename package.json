@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/selfhst",
   "type": "module",
-  "version": "1.0.41",
+  "version": "1.0.42",
   "homepage": "https://icon-sets.iconify.design/selfhst/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC-BY-4.0",
@@ -1713,6 +1713,18 @@
     "./atlasnode-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/atlasnode-light.jsx"
+    },
+    "./atlassian-statuspage": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/atlassian-statuspage.jsx"
+    },
+    "./atlassian-statuspage-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/atlassian-statuspage-dark.jsx"
+    },
+    "./atlassian-statuspage-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/atlassian-statuspage-light.jsx"
     },
     "./atomic-crm": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3682,6 +3694,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/citibank-light.jsx"
     },
+    "./citrix": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/citrix.jsx"
+    },
+    "./citrix-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/citrix-dark.jsx"
+    },
+    "./citrix-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/citrix-light.jsx"
+    },
     "./clamav": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clamav.jsx"
@@ -4761,6 +4785,18 @@
     "./ctfreak-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/ctfreak-light.jsx"
+    },
+    "./cubepath": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cubepath.jsx"
+    },
+    "./cubepath-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cubepath-dark.jsx"
+    },
+    "./cubepath-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cubepath-light.jsx"
     },
     "./cup-updates": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6557,6 +6593,18 @@
     "./endless-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/endless-light.jsx"
+    },
+    "./endoflife-date": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/endoflife-date.jsx"
+    },
+    "./endoflife-date-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/endoflife-date-dark.jsx"
+    },
+    "./endoflife-date-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/endoflife-date-light.jsx"
     },
     "./endurain": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8873,6 +8921,18 @@
     "./globaleaks-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/globaleaks-light.jsx"
+    },
+    "./globus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/globus.jsx"
+    },
+    "./globus-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/globus-dark.jsx"
+    },
+    "./globus-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/globus-light.jsx"
     },
     "./glowstone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11414,6 +11474,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jackett-light.jsx"
     },
+    "./jamf": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jamf.jsx"
+    },
+    "./jamf-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jamf-dark.jsx"
+    },
+    "./jamf-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jamf-light.jsx"
+    },
     "./java": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/java.jsx"
@@ -12354,6 +12426,54 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/klique-light.jsx"
     },
+    "./kloudkit-looking-glass": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kloudkit-looking-glass.jsx"
+    },
+    "./kloudkit-looking-glass-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kloudkit-looking-glass-dark.jsx"
+    },
+    "./kloudkit-looking-glass-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kloudkit-looking-glass-light.jsx"
+    },
+    "./kloudkit-portico": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kloudkit-portico.jsx"
+    },
+    "./kloudkit-portico-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kloudkit-portico-dark.jsx"
+    },
+    "./kloudkit-portico-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kloudkit-portico-light.jsx"
+    },
+    "./kloudkit-testshed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kloudkit-testshed.jsx"
+    },
+    "./kloudkit-testshed-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kloudkit-testshed-dark.jsx"
+    },
+    "./kloudkit-testshed-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kloudkit-testshed-light.jsx"
+    },
+    "./kloudkit-workspace": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kloudkit-workspace.jsx"
+    },
+    "./kloudkit-workspace-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kloudkit-workspace-dark.jsx"
+    },
+    "./kloudkit-workspace-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kloudkit-workspace-light.jsx"
+    },
     "./ko-fi": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/ko-fi.jsx"
@@ -12485,6 +12605,18 @@
     "./komplett-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/komplett-light.jsx"
+    },
+    "./komprise": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/komprise.jsx"
+    },
+    "./komprise-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/komprise-dark.jsx"
+    },
+    "./komprise-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/komprise-light.jsx"
     },
     "./kontoj": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16486,6 +16618,30 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nasdaq-light.jsx"
     },
+    "./nasdash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nasdash.jsx"
+    },
+    "./nasdash-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nasdash-dark.jsx"
+    },
+    "./nasdash-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nasdash-light.jsx"
+    },
+    "./navex": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navex.jsx"
+    },
+    "./navex-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navex-dark.jsx"
+    },
+    "./navex-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/navex-light.jsx"
+    },
     "./navidrome": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/navidrome.jsx"
@@ -18054,6 +18210,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/ocular-light.jsx"
     },
+    "./ododash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/ododash.jsx"
+    },
+    "./ododash-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/ododash-dark.jsx"
+    },
+    "./ododash-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/ododash-light.jsx"
+    },
     "./odoo": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/odoo.jsx"
@@ -18349,6 +18517,18 @@
     "./open-dronelog-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/open-dronelog-light.jsx"
+    },
+    "./open-ondemand": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/open-ondemand.jsx"
+    },
+    "./open-ondemand-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/open-ondemand-dark.jsx"
+    },
+    "./open-ondemand-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/open-ondemand-light.jsx"
     },
     "./open-source-initiative": {
       "types": "./types/hqrkovbr.d.ts",
@@ -19689,6 +19869,18 @@
     "./password-pusher-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/password-pusher-light.jsx"
+    },
+    "./passwork-bridge": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/passwork-bridge.jsx"
+    },
+    "./passwork-bridge-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/passwork-bridge-dark.jsx"
+    },
+    "./passwork-bridge-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/passwork-bridge-light.jsx"
     },
     "./pastefy": {
       "types": "./types/hqrkovbr.d.ts",
@@ -23970,6 +24162,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/screenlite-light.jsx"
     },
+    "./screenmeet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/screenmeet.jsx"
+    },
+    "./screenmeet-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/screenmeet-dark.jsx"
+    },
+    "./screenmeet-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/screenmeet-light.jsx"
+    },
     "./scrob": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/scrob.jsx"
@@ -26302,6 +26506,30 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tangerine-ui-light.jsx"
     },
+    "./tanium": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tanium.jsx"
+    },
+    "./tanium-atlas": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tanium-atlas.jsx"
+    },
+    "./tanium-atlas-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tanium-atlas-dark.jsx"
+    },
+    "./tanium-atlas-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tanium-atlas-light.jsx"
+    },
+    "./tanium-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tanium-dark.jsx"
+    },
+    "./tanium-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tanium-light.jsx"
+    },
     "./target": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/target.jsx"
@@ -28353,6 +28581,18 @@
     "./vanilla-cookbook-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vanilla-cookbook-light.jsx"
+    },
+    "./vast": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vast.jsx"
+    },
+    "./vast-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vast-dark.jsx"
+    },
+    "./vast-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vast-light.jsx"
     },
     "./vaultls": {
       "types": "./types/hqrkovbr.d.ts",

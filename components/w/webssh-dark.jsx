@@ -1,6 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/b_ojns0rm.css';
+import '../../css/w/wqdgeacvo.css';
+import '../../css/l/lr-fv993b.css';
 
 const viewBox = {"width":512,"height":512};
 
@@ -11,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="b_ojns0rm"/>`,
+		"content": `<path class="wqdgeacvo"/><path class="lr-fv993b"/>`,
 		"fallback": "selfhst:webssh-dark",
 	});
 }

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon",
   "type": "module",
-  "version": "1.0.36",
+  "version": "1.0.37",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -621,6 +621,14 @@
     "./chrome-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chrome-wordmark.jsx"
+    },
+    "./circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle.jsx"
+    },
+    "./circle-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-wordmark.jsx"
     },
     "./clarity": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1658,6 +1666,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/goravel-wordmark.jsx"
     },
+    "./gorm": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gorm.jsx"
+    },
     "./gradle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gradle.jsx"
@@ -2206,6 +2218,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kate.jsx"
     },
+    "./kcl": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kcl.jsx"
+    },
+    "./kcl-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kcl-wordmark.jsx"
+    },
     "./kdeneon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kdeneon.jsx"
@@ -2529,6 +2549,10 @@
     "./metabase": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/metabase.jsx"
+    },
+    "./metasploit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/metasploit.jsx"
     },
     "./meteor": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4173,6 +4197,10 @@
     "./surrealdb-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/surrealdb-wordmark.jsx"
+    },
+    "./surveymonkey": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/surveymonkey.jsx"
     },
     "./svelte": {
       "types": "./types/hqrkovbr.d.ts",

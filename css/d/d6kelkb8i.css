@@ -1,0 +1,6 @@
+.d6kelkb8i {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3.5 9H20.5");
+}

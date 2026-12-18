@@ -1,0 +1,6 @@
+.mil59ebol {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.76 7.76C6.67 8.84 6 10.34 6 12C6 15.31 8.69 18 12 18C15.31 18 18 15.31 18 12C18 8.69 15.31 6 12 6C11.56 6 11.13 6.05 10.71 6.14");
+}

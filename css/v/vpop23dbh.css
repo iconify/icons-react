@@ -1,0 +1,6 @@
+.vpop23dbh {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11.54 8L12 14L12.46 8C12.48 7.73 12.27 7.5 12 7.5C11.73 7.5 11.52 7.73 11.54 8Z");
+}

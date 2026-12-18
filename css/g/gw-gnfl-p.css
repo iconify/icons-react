@@ -1,0 +1,4 @@
+.gw-gnfl-p {
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 17.25H10.01");
+}

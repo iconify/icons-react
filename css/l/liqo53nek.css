@@ -1,0 +1,8 @@
+.liqo53nek {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5 18.64L16.647 7.32C17.128 6.85 17.119 6.1 16.61 5.65L12.979 2.44C12.036 1.609 11.262 1.989 11.262 3.29V20.71C11.262 22.011 12.036 22.39 12.979 21.561L16.61 18.35C17.119 17.9 17.128 17.15 16.647 16.68L5 5.36");
+}

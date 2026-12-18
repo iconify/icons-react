@@ -1,0 +1,6 @@
+.q2736-bcn {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M13.5 11.5C14.07 10.87 14.76 10.5 15.5 10.5C16.24 10.5 16.93 10.87 17.5 11.5");
+}

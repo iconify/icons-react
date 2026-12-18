@@ -1,0 +1,6 @@
+.p2w_pwb2n {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 5.25H12.01");
+}

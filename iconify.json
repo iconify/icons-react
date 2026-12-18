@@ -1,0 +1,32 @@
+{
+	"prefix": "biskit",
+	"info": {
+		"name": "Biskit",
+		"total": 1361,
+		"author": {
+			"name": "Nikita Alekseiev",
+			"url": "https://github.com/alekseevnn/biskit-icons"
+		},
+		"license": {
+			"title": "MIT",
+			"spdx": "MIT",
+			"url": "https://github.com/alekseevnn/biskit-icons/blob/main/LICENSE"
+		},
+		"samples": [
+			"soundwave",
+			"close",
+			"login",
+			"drop",
+			"check",
+			"sort"
+		],
+		"height": 24,
+		"category": "UI 24px",
+		"tags": [
+			"Has Padding",
+			"Uses Stroke"
+		],
+		"palette": false
+	},
+	"lastModified": 1797493952
+}

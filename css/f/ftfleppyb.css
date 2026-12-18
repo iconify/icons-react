@@ -1,0 +1,4 @@
+.ftfleppyb {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8 16C10.209 13.333 13.791 13.333 16 16");
+}

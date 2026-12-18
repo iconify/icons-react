@@ -1,0 +1,8 @@
+.ti5sz5blv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M19 12L12.354 5.354C12.158 5.158 11.842 5.158 11.646 5.354L5 12M19 19L12.354 12.354C12.158 12.158 11.842 12.158 11.646 12.354L5 19");
+}

@@ -1,0 +1,4 @@
+.rbausybps {
+  stroke-width: var(--svg-stroke-width--1-65px, 1.65px);
+  d: path("M7.65 11.28C7.94 11.18 8.24 11.13 8.56 11.13C8.88 11.13 9.19 11.18 9.47 11.28");
+}

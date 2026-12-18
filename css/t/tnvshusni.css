@@ -1,0 +1,4 @@
+.tnvshusni {
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 19.05V19");
+}

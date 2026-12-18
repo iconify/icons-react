@@ -1,0 +1,4 @@
+.gyecphbov {
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.5 13C18.8 12 20.2 12 21.5 13");
+}

@@ -1,0 +1,8 @@
+.mv00tmboy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18 4H10.202C8.38 4 7.469 4 7.198 4.57C6.927 5.14 7.501 5.847 8.65 7.261L11.988 11.369C12.233 11.671 12.356 11.822 12.356 12C12.356 12.178 12.233 12.329 11.988 12.631L8.65 16.739C7.501 18.153 6.927 18.86 7.198 19.43C7.469 20 8.38 20 10.202 20H18");
+}

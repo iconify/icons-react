@@ -1,0 +1,5 @@
+.h2skaibbr {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M15 12C15 13.66 13.66 15 12 15C10.34 15 9 13.66 9 12C9 10.34 10.34 9 12 9C13.66 9 15 10.34 15 12Z");
+}

@@ -1,0 +1,5 @@
+.may_pmdnz {
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11 5V4.22C11 3.67 11.45 3.22 12 3.22C12.55 3.22 13 2.77 13 2.22V1.5");
+}

@@ -1,0 +1,8 @@
+.o_5cm8wax {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M22.818 14C21.997 18.472 18.471 21.997 14 22.819M1.181 14C2.003 18.472 5.528 21.997 10 22.819M22.818 10C21.878 4.88 17.392 1 12 1C6.608 1 2.122 4.88 1.181 10");
+}

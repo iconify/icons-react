@@ -1,0 +1,8 @@
+.ovafcxpfv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M4 8.233C4 3.57 7.323 1.664 11.392 3.996L17.948 7.762C22.017 10.094 22.017 13.906 17.948 16.238L11.392 20.004C7.323 22.336 4 20.43 4 15.767V8.233Z");
+}

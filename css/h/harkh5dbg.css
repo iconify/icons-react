@@ -1,0 +1,8 @@
+.harkh5dbg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12.022 14H12a3 3 0 0 1-3-3V6a3 3 0 1 1 6 0v5q0 .264-.044.517M5.5 11a6.5 6.5 0 0 0 5.5 6.424m5.65-2.544.07-1.05h1.56l.07 1.05.99.58.95-.47.78 1.35-.88.59v1.14l.88.59-.78 1.35-.95-.47-.99.58-.07 1.05h-1.56l-.07-1.05-.99-.58-.95.47-.78-1.35.88-.59v-1.14l-.88-.59.78-1.35.95.47z");
+}

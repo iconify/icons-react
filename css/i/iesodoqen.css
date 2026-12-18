@@ -1,0 +1,8 @@
+.iesodoqen {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M4.13 10.57c-.36-.91-.02-1.94.81-2.45l6.56-4.01c.62-.38 1.39-.39 2.02-.03l5.7 3.2a2 2 0 0 1 .98 2.15l-1.83 8.82a2 2 0 0 1-2.15 1.58l-7.51-.71c-.74-.08-1.38-.56-1.66-1.25Z");
+}

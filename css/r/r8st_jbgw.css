@@ -1,0 +1,8 @@
+.r8st_jbgw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11 17.44 7 20V4l10.963 7.016M15.75 14.5v6m3.5-6v6");
+}

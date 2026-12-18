@@ -1,0 +1,8 @@
+.qtbuhrbbh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3.5 15.5C6 10.5 9 9 12 11s5.5 1 8.5-3.5c-1 6-4.5 9.25-8.5 7.5s-5.5-1-8.5.5");
+}

@@ -1,0 +1,8 @@
+.nwtedfbtj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16.25 3.75h-7.5l-.5 7.75q1.5-.75 3.75-.75c2.25 0 4.2 1.58 4.65 3.79.46 2.21-.7 4.43-2.77 5.32s-4.48.21-5.77-1.64");
+}

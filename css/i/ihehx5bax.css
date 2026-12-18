@@ -1,0 +1,8 @@
+.ihehx5bax {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M19 4v9l-7 7-7-7V4l7 5.5Z");
+}

@@ -1,0 +1,8 @@
+.wggh7-b8g {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.5 8h3.25c0-.9-1.5-1.36-1.5-2.94 0-1.13 1.25-1.81 2.75-1.81s2.75.68 2.75 1.81c0 1.58-1.5 2.04-1.5 2.94h3.25a2 2 0 0 1 2 2v3.25c.9 0 1.36-1.5 2.94-1.5 1.13 0 1.81 1.25 1.81 2.75s-.68 2.75-1.81 2.75c-1.58 0-2.04-1.5-2.94-1.5V19a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2");
+}

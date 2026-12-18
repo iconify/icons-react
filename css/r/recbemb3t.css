@@ -1,0 +1,8 @@
+.recbemb3t {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m8.64 12.88 9.19-9.19c.89 3.71-.53 7.96-4.06 11.49l-1.42 1.42Zm-3.89 4.25 3.71-3.72 2.66 2.66-3.72 3.71a1.5 1.5 0 0 1-2.12 0l-.53-.53a1.5 1.5 0 0 1 0-2.12");
+}

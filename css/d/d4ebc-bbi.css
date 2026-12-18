@@ -1,0 +1,8 @@
+.d4ebc-bbi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12 3v11.034M19.79 7.5l-15.58 9m8.944-3.833L4.21 7.5m5.54-3.25L12 6.5l2.25-2.25m3.34 1.93-.83 3.07 3.08.82m-8.773 8.363L9.75 19.75m-3.34-1.93.83-3.07-3.08-.82m0-3.86 3.08-.82-.83-3.07M17.5 14v3.25M16.75 20a.75.75 0 1 1 1.5 0 .75.75 0 0 1-1.5 0");
+}

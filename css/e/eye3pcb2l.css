@@ -1,0 +1,8 @@
+.eye3pcb2l {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.05 10.75a6 6 0 0 1 11.9 0M3 15c0-2.35 1.34-4.25 3-4.25s3 1.9 3 4.25-1.34 4.25-3 4.25-3-1.9-3-4.25m12 0c0-2.35 1.34-4.25 3-4.25s3 1.9 3 4.25-1.34 4.25-3 4.25-3-1.9-3-4.25");
+}

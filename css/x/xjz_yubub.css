@@ -1,0 +1,8 @@
+.xjz_yubub {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11.025 18.079C6.768 15.398 3.829 10.775 3.5 5.5a2 2 0 0 1 2-2h3L10 8 8 9.5c.653 1.632 2.157 3.476 3.819 4.839M17.5 13.8l1.12 2.36 2.59.33-1.9 1.8.48 2.57-2.29-1.26-2.29 1.26.48-2.57-1.9-1.8 2.59-.33z");
+}

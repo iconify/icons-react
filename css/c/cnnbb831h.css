@@ -1,0 +1,8 @@
+.cnnbb831h {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11.019 17H4.75l1.75-2.75V9.5a5.5 5.5 0 1 1 11 0V11M10 19.5a2 2 0 0 0 2.352 1.969M17.5 13.8l1.12 2.36 2.59.33-1.9 1.8.48 2.57-2.29-1.26-2.29 1.26.48-2.57-1.9-1.8 2.59-.33z");
+}

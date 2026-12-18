@@ -1,0 +1,8 @@
+.d1ticvnzh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7 3.5V10a5 5 0 0 0 5 5 5 5 0 0 0 5-5V3.5m-13 16c1.33-2 2.67-2 4 0s2.67 2 4 0 2.67-2 4 0 2.67 2 4 0");
+}

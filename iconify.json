@@ -1,0 +1,32 @@
+{
+	"prefix": "nodo",
+	"info": {
+		"name": "Nodo Icons",
+		"total": 5000,
+		"author": {
+			"name": "Nodo Icons",
+			"url": "https://github.com/NodoIcons/nodoicons"
+		},
+		"license": {
+			"title": "MIT",
+			"spdx": "MIT",
+			"url": "https://github.com/NodoIcons/nodoicons/blob/main/LICENSE"
+		},
+		"samples": [
+			"flash",
+			"stairs",
+			"bluetooth",
+			"play",
+			"check",
+			"semicircle"
+		],
+		"height": 24,
+		"category": "UI 24px",
+		"tags": [
+			"Has Padding",
+			"Uses Stroke"
+		],
+		"palette": false
+	},
+	"lastModified": 1797491562
+}

@@ -1,0 +1,8 @@
+.ahq5kk-as {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2.75 12.5h3.5L8.5 7.25l3.75 10.5 2.75-8 1.5 2.75h4.75");
+}

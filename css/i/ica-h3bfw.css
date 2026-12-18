@@ -1,0 +1,8 @@
+.ica-h3bfw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11.019 17H4.75l1.75-2.75V9.5a5.5 5.5 0 1 1 11 0V11M10 19.5a2 2 0 0 0 2.352 1.969M19.5 15h-2.75a1.25 1.25 0 0 0 0 2.5h1.5a1.25 1.25 0 0 1 0 2.5H15.5m2-6.25V15m0 5v1.25");
+}

@@ -1,0 +1,8 @@
+.n0tal_bdg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m3.2 18.74 6.81-12.8c1.05-1.99 2.3-2.74 3.08-2.61.55.58.62 2.03-.43 4.02l-6.81 12.8Zm6.5 1 6.81-12.8c1.05-1.99 2.3-2.74 3.08-2.61.55.58.62 2.03-.43 4.02l-6.81 12.8Zm-4.2-7.99 4.86 2.59M12 12.75l4.86 2.59");
+}

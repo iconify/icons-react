@@ -1,0 +1,8 @@
+.eysqs6bhg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9 7.5 4.5 12 9 16.5m6-9 4.5 4.5-4.5 4.5");
+}

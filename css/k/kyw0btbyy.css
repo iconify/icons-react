@@ -1,0 +1,8 @@
+.kyw0btbyy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2.75 17c3-.25 4.25-7 8.75-7 1.75 0 3 .5 3.75 1 .75-1.75 1-4.5 2.25-6 .5-.6 1.1-1 2-1h.5a1.25 1.25 0 0 1 1.25 1.25c0 .75-.5 1.25-1.25 1.25h-1c-.5 2-.5 4.5-.5 6.5v7h-3v-3.5h-5V20h-3v-3.25c-1.5.25-3 .5-4.75.25");
+}

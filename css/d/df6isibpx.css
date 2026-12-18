@@ -1,0 +1,8 @@
+.df6isibpx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11.019 18H11a7 7 0 1 1 7-7v.019m-.5 2.781 1.12 2.36 2.59.33-1.9 1.8.48 2.57-2.29-1.26-2.29 1.26.48-2.57-1.9-1.8 2.59-.33z");
+}

@@ -1,0 +1,8 @@
+.ei6_kob8e {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.5 9 12 4.5 16.5 9m-9 6 4.5 4.5 4.5-4.5");
+}

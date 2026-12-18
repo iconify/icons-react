@@ -1,0 +1,8 @@
+.xke2nwitv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m21 6-9 6 9 6Zm-9 0-9 6 9 6Z");
+}

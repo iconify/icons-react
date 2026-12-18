@@ -1,0 +1,8 @@
+.pos9w1c9m {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M21.25 12c0 3.73-4.14 6.75-9.25 6.75S2.75 15.73 2.75 12 6.89 5.25 12 5.25s9.25 3.02 9.25 6.75");
+}

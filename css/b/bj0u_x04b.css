@@ -1,0 +1,8 @@
+.bj0u_x04b {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.25 3.75h9.5L10 20.25");
+}

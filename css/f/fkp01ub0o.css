@@ -1,0 +1,8 @@
+.fkp01ub0o {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m7.8 13 12.7-9.5q-1 9-9.5 12.7Zm-4.5 5.7 4-4 2 2-4 4Z");
+}

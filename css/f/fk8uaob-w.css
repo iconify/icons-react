@@ -1,0 +1,8 @@
+.fk8uaob-w {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m12 3.5 3.01 5.49L20.5 12l-5.49 3.01L12 20.5l-3.01-5.49L3.5 12l5.49-3.01Z");
+}

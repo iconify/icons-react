@@ -1,0 +1,8 @@
+.mey-embvt {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12 4.25a2.5 2.5 0 0 1 4.56 1.48 2.5 2.5 0 0 1 2.81 3.88 2.5 2.5 0 0 1 0 4.78 2.5 2.5 0 0 1-2.81 3.88A2.5 2.5 0 0 1 12 19.75a2.5 2.5 0 0 1-4.56-1.48 2.5 2.5 0 0 1-2.81-3.88 2.5 2.5 0 0 1 0-4.78 2.5 2.5 0 0 1 2.81-3.88A2.5 2.5 0 0 1 12 4.25");
+}

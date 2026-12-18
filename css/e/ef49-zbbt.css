@@ -1,0 +1,8 @@
+.ef49-zbbt {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11.086 18.561 10.5 20l-6-15.5 15.5 6-1.439.586M17.5 14v7M14 17.5h7");
+}

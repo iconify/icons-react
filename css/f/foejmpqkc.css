@@ -1,0 +1,8 @@
+.foejmpqkc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m12 3 7.79 4.5v9L12 21l-7.79-4.5v-9Zm0 9L4.21 7.5M12 12l7.79-4.5M12 12v9M8.11 9.75l7.79-4.5m0 4.5-7.79-4.5m0 4.5v9M12 16.5 4.21 12M15.9 9.75v9M12 16.5l7.79-4.5");
+}

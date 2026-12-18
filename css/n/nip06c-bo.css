@@ -1,0 +1,8 @@
+.nip06c-bo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7 6.5 2.75 12 7 17.5m10-11 4.25 5.5L17 17.5m-5-10q.86 3.64 4.5 4.5-3.64.86-4.5 4.5-.86-3.64-4.5-4.5 3.64-.86 4.5-4.5");
+}

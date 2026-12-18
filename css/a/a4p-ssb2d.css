@@ -1,0 +1,8 @@
+.a4p-ssb2d {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.5 9.5a5.5 5.5 0 0 1 11 0v4.75L19.25 17H4.75l1.75-2.75Zm3.5 10a2 2 0 0 0 4 0");
+}

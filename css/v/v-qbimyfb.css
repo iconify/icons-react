@@ -1,0 +1,8 @@
+.v-qbimyfb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16.75 5.25C16 3.25 12 3 12 7v10c0 4-4 3.75-4.75 1.75");
+}

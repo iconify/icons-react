@@ -1,0 +1,8 @@
+.y-1uzo__u {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.5 7.5 2.75 12l3.75 4.5m11-9 3.75 4.5-3.75 4.5m-5.5.75V6.75m4.55 7.88-9.1-5.25m0 5.25 9.1-5.26m-3.59 7.53L12 15.75l-.96 1.15m5.69-3.28-1.48.26.51 1.41m-7.52 0 .51-1.41-1.48-.26m3.77-6.52L12 8.25l.96-1.15m-5.69 3.29 1.48-.26-.51-1.41m7.52-.01-.51 1.41 1.48.26");
+}

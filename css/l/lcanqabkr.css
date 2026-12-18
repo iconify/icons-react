@@ -1,0 +1,8 @@
+.lcanqabkr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11.313 15.5H6.5A2.5 2.5 0 0 1 4 13V7a2.5 2.5 0 0 1 2.5-2.5h11A2.5 2.5 0 0 1 20 7v4.498M2.5 19h8.674m6.326-5.25L20.75 15v2.25c0 2-1.4 3.4-3.25 4-1.85-.6-3.25-2-3.25-4V15z");
+}

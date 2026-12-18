@@ -1,0 +1,8 @@
+.kaoki989j {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9 6.5v11l6-5.5Z");
+}

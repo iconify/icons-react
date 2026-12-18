@@ -1,0 +1,8 @@
+.hg5c2jeco {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.5 21v-3.6C5.25 16.25 4 13.75 4 11a7.5 7.5 0 0 1 7.5-7.5 7.5 7.5 0 0 1 7.05 4.93l1.7 4.07-1.5.5v2.25a2 2 0 0 1-2 2H15V21");
+}

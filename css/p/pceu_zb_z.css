@@ -1,0 +1,8 @@
+.pceu_zb_z {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.75 16c2.75-2.75 6.25-6.5 7.5-9.75.75-2 2.75-2.75 4.5-2S21.25 7 21 9.5c-.5 5-4.5 10.5-9 10.5S3.5 14.5 3 9.5C2.75 7 3.5 5 5.25 4.25s3.75 0 4.5 2c1.25 3.25 4.75 7 7.5 9.75");
+}

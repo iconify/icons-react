@@ -1,0 +1,8 @@
+.ctjjkpb9m {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10 10V6.5A3.5 3.5 0 1 0 6.5 10h11A3.5 3.5 0 1 0 14 6.5v11a3.5 3.5 0 1 0 3.5-3.5h-11a3.5 3.5 0 1 0 3.5 3.5Z");
+}

@@ -1,0 +1,8 @@
+.dwu68zbrh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M4.5 4.5h10V17a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3Zm10 4H17a2.5 2.5 0 0 1 2.5 2.5v1.5A2.5 2.5 0 0 1 17 15h-2.5");
+}

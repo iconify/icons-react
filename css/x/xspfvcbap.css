@@ -1,0 +1,8 @@
+.xspfvcbap {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3.5 11h17c0 3.3-1.9 6.1-4.75 7.4l.25 2.35H8l.25-2.35C5.4 17.1 3.5 14.3 3.5 11m6.38 0 5.48-5.48a1.5 1.5 0 0 1 2.12 2.12L14.12 11");
+}

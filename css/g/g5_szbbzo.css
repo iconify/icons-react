@@ -1,0 +1,8 @@
+.g5_szbbzo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m3.25 20 7-16.5h3.5l7 16.5h-3.5l-1.91-4.5H8.66L6.75 20ZM12 7.62 9.93 12.5h4.14Z");
+}

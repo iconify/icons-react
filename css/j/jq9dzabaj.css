@@ -1,0 +1,8 @@
+.jq9dzabaj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10 7.5v9L5 12Zm4 0v9l5-4.5Z");
+}

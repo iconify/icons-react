@@ -1,0 +1,8 @@
+.nzs4twbvh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M4.5 3.5C4.5 10 7.5 14 12 14s7.5-4 7.5-10.5M12 14l-2.75 3.25 2.75 3.5 2.75-3.5Z");
+}

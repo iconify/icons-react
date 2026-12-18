@@ -1,0 +1,8 @@
+.bcxiwcbrt {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M4.5 8.16a1 1 0 0 1 .61-.92l7.5-3.16a1 1 0 0 1 1.39.93v7.98a1 1 0 0 1-1.39.93l-7.5-3.16a1 1 0 0 1-.61-.92Zm4.75 4.34V18m0 0-4 3m4-3 4 3M16.5 6.5l3-1.5m-2.75 4h3.5m-3.75 2.5 3 1.5");
+}

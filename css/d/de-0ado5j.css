@@ -1,0 +1,8 @@
+.de-0ado5j {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5 20.75v-2.5c-1.25-1-2-2.75-2-4.75a5.5 5.5 0 0 1 10.75-1.6L15 14.75l-1.1.4v1.6a1.5 1.5 0 0 1-1.5 1.5H11v2.5m5.25-7.5h3A1.75 1.75 0 0 0 21 11.5a1.75 1.75 0 0 0-1.75-1.75 1.75 1.75 0 0 0-1.75 1.75m-1.25 5.25H21");
+}

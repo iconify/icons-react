@@ -1,0 +1,8 @@
+.cf3-lcbpd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m11.044 18.256-.814.814a3.75 3.75 0 0 1-5.3 0 3.75 3.75 0 0 1 0-5.3l8.84-8.84a3.75 3.75 0 0 1 5.3 0 3.75 3.75 0 0 1 0 5.3l-.814.814M9.35 9.35l3.554 3.554M14.5 14.5l6 6m0-6-6 6");
+}

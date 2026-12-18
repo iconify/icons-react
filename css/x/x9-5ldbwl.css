@@ -1,0 +1,8 @@
+.x9-5ldbwl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.5 3.5h5m-4.25 0L8 13l1.75-9.5M6.9 9h2.2M8 13v7.5m5.5-17h5m-4.25 0L16 13l1.75-9.5M14.9 9h2.2M16 13v7.5");
+}

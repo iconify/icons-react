@@ -1,0 +1,8 @@
+.dycd_sbls {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m12 3.92 3.25 1.88v3.75L12 11.42 8.75 9.55V5.8Zm-5 8.66 3.25 1.87v3.75L7 20.08 3.75 18.2v-3.75Zm10 0 3.25 1.87v3.75L17 20.08l-3.25-1.88v-3.75Z");
+}

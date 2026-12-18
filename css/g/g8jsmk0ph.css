@@ -1,0 +1,8 @@
+.g8jsmk0ph {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m6.5 7 5 5-5 5m6-10 5 5-5 5");
+}

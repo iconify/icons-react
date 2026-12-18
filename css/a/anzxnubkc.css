@@ -1,0 +1,8 @@
+.anzxnubkc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2.75 10H6l1.5-3 2 6.5L12 4l2.25 11L16 8l1.5 2h3.75m-18.5 9H9.5l1.25 1.75 1.5-3.5L13.5 19h7.75");
+}

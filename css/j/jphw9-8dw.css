@@ -1,0 +1,12 @@
+.jphw9-8dw {
+  width: 18px;
+  height: 18px;
+  x: 3px;
+  y: 3px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  rx: 3px;
+}

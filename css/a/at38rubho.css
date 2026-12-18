@@ -1,0 +1,9 @@
+.at38rubho {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13.989 2v15.556c-.001 2.454-1.99 4.443-4.444 4.443-2.454 0-4.444-1.99-4.444-4.444 0-2.454 1.989-4.443 4.443-4.444");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

@@ -1,0 +1,8 @@
+.y58lsibug {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18 7.08c-1.883-.55-4.124-.58-6-.58s-4.118.03-6 .58m3 9.337c.91-.638 1.79-1.323 3-1.323 1.214-.001 2.098.684 3.01 1.323");
+}

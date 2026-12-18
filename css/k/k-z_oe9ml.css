@@ -1,0 +1,9 @@
+.k-z_oe9ml {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 5H9c-3.866 0-7 3.134-7 7 0 3.866 3.134 7 7 7h6c3.866 0 7-3.134 7-7 0-3.866-3.134-7-7-7Z");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

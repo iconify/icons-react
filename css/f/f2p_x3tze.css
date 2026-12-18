@@ -1,0 +1,8 @@
+.f2p_x3tze {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 8v5.5c0 1.381 1.119 2.5 2.5 2.5c2.18 0 2.5-2.267 2.5-4c0-4.971-4.029-9-9-9-4.971 0-9 4.029-9 9 0 4.971 4.029 9 9 9c1.052 0 2.062-.18 3-.512M16 12c0 2.209-1.791 4-4 4-2.209 0-4-1.791-4-4c0-2.209 1.791-4 4-4 2.209 0 4 1.791 4 4Z");
+}

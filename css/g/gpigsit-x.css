@@ -1,0 +1,9 @@
+.gpigsit-x {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.024 15.669c-.356-1.014-.537-2.082-.536-3.157c0-5.253 4.259-9.512 9.512-9.512 5.253 0 9.512 4.259 9.512 9.512c.001 1.065-.177 2.122-.526 3.128");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

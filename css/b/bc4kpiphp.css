@@ -1,0 +1,8 @@
+.bc4kpiphp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.352 21H5c-1.105 0-2-.895-2-2c0-2.209 1.791-4 4-4h4m7 3v-3m0 0v-3m0 3h-3m3 0h3m-6-8c0 2.209-1.791 4-4 4-2.209 0-4-1.791-4-4c0-2.209 1.791-4 4-4 2.209 0 4 1.791 4 4Z");
+}

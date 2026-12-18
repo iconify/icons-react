@@ -1,0 +1,9 @@
+.skrh55bab {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 6v6m0 0v6m0-6 5.196-3M12 12l-5.196 3M12 12 6.804 9M12 12l5.196 3");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

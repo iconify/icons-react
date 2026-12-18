@@ -1,0 +1,9 @@
+.rdbu4vbbq {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 11.997V16.2c0 1.68 0 2.52-.327 3.162c-.288.564-.747 1.023-1.311 1.311C17.72 21 16.88 21 15.2 21H12m-8-9.003V16.2c0 1.68 0 2.52.327 3.162c.288.564.747 1.023 1.311 1.311C6.28 21 7.12 21 8.8 21H12m0 0V7");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

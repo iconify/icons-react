@@ -1,0 +1,9 @@
+.f3fbq-eyl {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 11h6M5 9H4c-1.105 0-2 .895-2 2 0 1.105.895 2 2 2h1m14 0h1c1.105 0 2-.895 2-2 0-1.105-.895-2-2-2h-1");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

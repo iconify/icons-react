@@ -1,0 +1,8 @@
+.s7pkstbec {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M22 12v2.6c0 2.24 0 3.36-.436 4.216c-.383.753-.995 1.365-1.748 1.748C18.96 21 17.84 21 15.6 21H8.4c-2.24 0-3.36 0-4.216-.436c-.753-.383-1.365-.995-1.748-1.748C2 17.96 2 16.84 2 14.6V12");
+}

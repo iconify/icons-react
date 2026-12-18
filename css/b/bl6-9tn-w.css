@@ -1,0 +1,8 @@
+.bl6-9tn-w {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 10.14c1.057 1.455 2.302 2.764 3.702 3.893c.175.141.42.141.596 0c1.4-1.129 2.645-2.438 3.702-3.893");
+}

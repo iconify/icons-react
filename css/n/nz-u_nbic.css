@@ -1,0 +1,9 @@
+.nz-u_nbic {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.078 9.578c.6.935.922 1.816.922 2.422 0 2-3.5 7-9 7q-.647 0-1.255-.088m6.548-12.205C15.867 5.712 14.076 5 12 5c-5.5 0-9 5-9 7 0 1.245 1.356 3.653 3.707 5.293M9.88 14.12c-.758-.758-1.054-1.863-.777-2.898.278-1.035 1.087-1.844 2.122-2.122 1.035-.277 2.14.019 2.898.777");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

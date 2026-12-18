@@ -1,0 +1,9 @@
+.atkrmdy9c {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13 4.528c-1.764-1.577-4.289-1.971-6.449-1.005-2.16.966-3.551 3.111-3.551 5.477v6c0 2.366 1.391 4.511 3.551 5.477 2.16.966 4.685.572 6.449-1.005");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

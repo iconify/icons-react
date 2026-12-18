@@ -1,0 +1,8 @@
+.nwp56acnm {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17.001 13.934c.019.567.278 1.1.713 1.465l1 .84c1.3 1.093 3.286.168 3.286-1.531V9.292c0-1.7-1.985-2.624-3.286-1.531l-1 .84c-.433.363-.693.893-.714 1.458m0 3.875V15c0 2.209-1.791 4-4 4H6c-2.209 0-4-1.791-4-4V9c0-2.209 1.791-4 4-4h7c2.209 0 4 1.791 4 4l.001 1.059m0 3.875v-3.875");
+}

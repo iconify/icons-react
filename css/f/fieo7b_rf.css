@@ -1,0 +1,8 @@
+.fieo7b_rf {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 14H5c-1.105 0-2 .895-2 2v3c0 1.105.895 2 2 2h3c1.105 0 2-.895 2-2v-3c0-1.105-.895-2-2-2Z");
+}

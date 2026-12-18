@@ -1,0 +1,9 @@
+.s6qky21_y {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 15.5v-1m0 0V3m0 11.5c0-4.971 4.029-9 9-9");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

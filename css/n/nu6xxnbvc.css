@@ -1,0 +1,7 @@
+.nu6xxnbvc {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 4c0-.552.448-1 1-1 .552 0 1 .448 1 1c0 .552-.448 1-1 1-.552 0-1-.448-1-1Z");
+}

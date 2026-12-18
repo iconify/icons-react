@@ -1,0 +1,8 @@
+.zbyypowlu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 19.5h.01M22.806 8.7c-2.947-2.707-6.805-4.206-10.806-4.2c-4.166 0-7.96 1.592-10.807 4.2m3.539 3.543c2.007-1.771 4.592-2.747 7.268-2.743c2.676-.004 5.261.972 7.268 2.743m-3.57 3.532c-1.055-.828-2.357-1.277-3.698-1.275c-1.416 0-2.718.49-3.745 1.312");
+}

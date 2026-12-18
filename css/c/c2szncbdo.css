@@ -1,0 +1,8 @@
+.c2szncbdo {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 5.7V12c0 1.491-3.582 2.7-8 2.7S4 13.491 4 12V5.7m16 0c0 1.491-3.582 2.7-8 2.7S4 7.191 4 5.7m16 0C20 4.209 16.418 3 12 3S4 4.209 4 5.7M16 11h.01");
+}

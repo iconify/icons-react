@@ -1,0 +1,8 @@
+.kl6y_kani {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 9.83c1.552-2.099 3.369-3.988 5.406-5.62c.347-.278.841-.278 1.188 0c2.037 1.632 3.854 3.521 5.406 5.62");
+}

@@ -1,0 +1,8 @@
+.xk87__e4e {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 15.1V12m0 0V8.9m0 3.1H8.9m3.1 0h3.1");
+}

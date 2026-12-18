@@ -1,0 +1,8 @@
+.gksprd_vm {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m16 9.5.02.031c.559.84 1.657 1.132 2.56.68L19 10");
+}

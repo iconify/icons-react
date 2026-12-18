@@ -1,0 +1,8 @@
+.qs4kv_bex {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m14.121 9.878-4.243 4.243m.708-7.778.707-.707c1.962-1.895 5.08-1.868 7.009.061 1.929 1.929 1.956 5.047.061 7.009l-.706.708M6.343 10.586l-.707.707c-1.895 1.962-1.868 5.08.061 7.009 1.929 1.929 5.047 1.956 7.009.061l.708-.706");
+}

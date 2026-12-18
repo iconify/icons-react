@@ -1,0 +1,8 @@
+.k5-qv4w2n {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M22 8.5c0 .828-.672 1.5-1.5 1.5H20c-.552 0-1-.448-1-1v-.5c0-.828.672-1.5 1.5-1.5.828 0 1.5.672 1.5 1.5Z");
+}

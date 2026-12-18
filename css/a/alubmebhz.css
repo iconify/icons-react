@@ -1,0 +1,9 @@
+.alubmebhz {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18 6v9c0 1.864 0 2.796-.305 3.53c-.406.98-1.184 1.759-2.164 2.165C14.796 21 13.864 21 12 21s-2.796 0-3.53-.305c-.98-.406-1.76-1.184-2.166-2.164C6 17.796 6 16.864 6 15V6");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

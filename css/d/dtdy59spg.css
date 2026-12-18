@@ -1,0 +1,9 @@
+.dtdy59spg {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 11.064V12.5c0 1.381 1.119 2.5 2.5 2.5 1.381 0 2.5-1.119 2.5-2.5v-6c0-1.381-1.119-2.5-2.5-2.5-1.381 0-2.5 1.119-2.5 2.5zm0 0c-.002.813-.015 1.285-.1 1.742");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

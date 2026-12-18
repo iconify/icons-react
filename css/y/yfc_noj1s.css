@@ -1,0 +1,8 @@
+.yfc_noj1s {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 17.236v-13c.124 0 .247.011.369.034c.275.052.537.183 1.062.446l3.153 1.576c.51.255.765.383 1.032.435c.127.025.255.037.384.037v13q-.185 0-.369-.034c-.275-.052-.537-.183-1.062-.445l-3.153-1.577c-.51-.255-.765-.382-1.032-.435c-.127-.025-.255-.037-.384-.037Z");
+}

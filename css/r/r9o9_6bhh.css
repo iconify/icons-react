@@ -1,0 +1,9 @@
+.r9o9_6bhh {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M22 13v-2c0-2.8 0-4.2-.545-5.27c-.479-.941-1.244-1.706-2.185-2.185C18.2 3 16.8 3 14 3h-4c-2.8 0-4.2 0-5.27.545c-.941.479-1.706 1.244-2.185 2.185C2 6.8 2 8.2 2 11v2c0 2.8 0 4.2.545 5.27c.479.941 1.244 1.706 2.185 2.185C5.8 21 7.2 21 10 21h4c2.8 0 4.2 0 5.27-.545c.941-.479 1.706-1.244 2.185-2.185C22 17.2 22 15.8 22 13Z");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

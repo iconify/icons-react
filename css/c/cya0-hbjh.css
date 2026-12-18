@@ -1,0 +1,8 @@
+.cya0-hbjh {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 15c0 2.761 2.239 5 5 5h8c2.761 0 5-2.239 5-5m-9-8.45V15m0-8.45c-1 0-2.006.162-3 .262c.74-.987 1.598-1.878 2.556-2.655c.258-.212.63-.212.888 0c.958.777 1.816 1.668 2.556 2.655c-.994-.1-2-.262-3-.262Z");
+}

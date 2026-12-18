@@ -1,0 +1,8 @@
+.nldrosbfq {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 14v2m4-1v2m4-3v2m-8 3v1m4 0v1m4-2v1M6.017 9.026c-.011.158-.017.316-.017.474m.017-.474c-1.938.209-3.522 1.642-3.922 3.55-.4 1.908.473 3.857 2.164 4.827m1.758-8.377c.224-3.092 2.6-5.596 5.677-5.981 3.076-.384 5.996 1.457 6.974 4.399c1.781.763 3.028 2.406 3.285 4.326.257 1.921-.515 3.834-2.033 5.038");
+}

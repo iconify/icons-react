@@ -1,0 +1,8 @@
+.tccuefbvc {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.5 4.011c-.472-.63-1.213-1-2-1m-7 1c.456-.607 1.182-1 2-1");
+}

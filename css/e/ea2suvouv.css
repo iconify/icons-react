@@ -1,0 +1,8 @@
+.ea2suvouv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 3v1.8m0 0V12m0-7.2h-1.667C8.493 4.8 7 6.412 7 8.4S8.492 12 10.333 12H12m0-7.2h1.772c1.553 0 2.858 1.147 3.228 2.7M12 12v7.2m0-7.2h1.667C15.507 12 17 13.612 17 15.6s-1.492 3.6-3.333 3.6H12m0 0V21m0-1.8h-1.772C8.675 19.2 7.37 18.053 7 16.5");
+}

@@ -1,0 +1,31 @@
+{
+	"prefix": "pikaicons",
+	"info": {
+		"name": "Pikaicons",
+		"total": 997,
+		"author": {
+			"name": "Pikaicons",
+			"url": "https://pikaicons.com"
+		},
+		"license": {
+			"title": "MIT",
+			"spdx": "MIT"
+		},
+		"samples": [
+			"alert-circle-duo-solid",
+			"search",
+			"toggle-on-solid",
+			"plus-duo-stroke",
+			"key-left",
+			"user-solid"
+		],
+		"height": 24,
+		"category": "UI 24px",
+		"tags": [
+			"Has Padding",
+			"Uses Stroke"
+		],
+		"palette": false
+	},
+	"lastModified": 1797495067
+}

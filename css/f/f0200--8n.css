@@ -1,0 +1,9 @@
+.f0200--8n {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18.364 5.637 14.12 9.879m0 4.243 4.243 4.243m-8.486-4.243-4.242 4.243m0-12.728 4.242 4.242");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

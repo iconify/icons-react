@@ -1,0 +1,8 @@
+.b1bs3zbdz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21 21H7c-2.209 0-4-1.791-4-4V3m5 14v-4m5 4V6m5 11V9");
+}

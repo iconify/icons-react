@@ -1,0 +1,9 @@
+.hkhfkulpd {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17.19 9.333H3m3.81 5.334H21");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

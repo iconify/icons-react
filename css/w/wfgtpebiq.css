@@ -1,0 +1,8 @@
+.wfgtpebiq {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m13.5 10.5-3 3m1.667-10.245c3.265 2.422 6.155 5.312 8.578 8.577m-17.487.331c2.423 3.265 5.313 6.156 8.578 8.579");
+}

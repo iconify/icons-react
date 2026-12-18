@@ -1,0 +1,8 @@
+.pbze-1b8y {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 15v-3m2.599-1.5L12 12m-2.598-1.5L12 12");
+}

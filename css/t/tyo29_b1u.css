@@ -1,0 +1,8 @@
+.tyo29_b1u {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 14v2m4-1v2m4-3v2m-8 3v1m4 0v1m4-2v1");
+}

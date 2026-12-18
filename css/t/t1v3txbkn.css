@@ -1,0 +1,9 @@
+.t1v3txbkn {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 20c-4.418 0-8-3.582-8-8m8 8c4.418 0 8-3.582 8-8m-8 8v2");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

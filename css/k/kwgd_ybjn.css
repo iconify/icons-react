@@ -1,0 +1,9 @@
+.kwgd_ybjn {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M22.806 8.7c-2.947-2.707-6.805-4.206-10.806-4.2c-4.166 0-7.96 1.592-10.807 4.2m14.505 7.075c-1.055-.828-2.357-1.277-3.698-1.275c-1.416 0-2.718.49-3.745 1.312");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

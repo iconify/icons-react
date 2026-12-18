@@ -1,0 +1,9 @@
+.uzd4ezirw {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 21c4.971 0 9-4.029 9-9 0-4.971-4.029-9-9-9c-4.971 0-9 4.029-9 9 0 4.971 4.029 9 9 9Z");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

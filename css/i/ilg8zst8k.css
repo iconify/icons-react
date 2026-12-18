@@ -1,0 +1,9 @@
+.ilg8zst8k {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13 22v-2m0-16V2M9 22v-2M9 4V2");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

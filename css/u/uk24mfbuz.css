@@ -1,0 +1,9 @@
+.uk24mfbuz {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17 18c1.848-1.611 3.478-3.457 4.848-5.49c.203-.31.203-.71 0-1.02c-1.37-2.033-3-3.879-4.848-5.49M7.004 18c-1.848-1.611-3.478-3.457-4.848-5.49c-.203-.31-.203-.71 0-1.02c1.37-2.033 3-3.879 4.848-5.49");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

@@ -1,0 +1,8 @@
+.gkypcoxmf {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2.687 10.801c-.158-.726.088-1.481.642-1.975m3.954 12.168c-.739-.074-1.381-.54-1.68-1.22m12.795 0c-.3.68-.942 1.145-1.68 1.22M20.67 8.826c.554.495.8 1.249.642 1.975m-8.274-7.52c-.642-.375-1.435-.375-2.077 0");
+}

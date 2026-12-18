@@ -1,0 +1,9 @@
+.qu40oq-fn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 15c-.653.699-1.011 1.623-1 2.58v1.47m0 0V21m0-1.95c-.895.356-1.865.48-2.82.36c-1.52-.52-1.12-1.9-1.9-2.47c-.375-.268-.82-.421-1.28-.44M14 15c.653.699 1.011 1.623 1 2.58V21");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

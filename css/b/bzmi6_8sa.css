@@ -1,0 +1,9 @@
+.bzmi6_8sa {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 7h7m6 10h5M20 7h1M3 17h3");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

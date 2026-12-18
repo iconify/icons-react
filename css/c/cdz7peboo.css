@@ -1,0 +1,8 @@
+.cdz7peboo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.501 9v6m5-6v6m6.65-3c0 5.053-4.097 9.15-9.15 9.15-5.053 0-9.15-4.097-9.15-9.15c0-5.053 4.097-9.15 9.15-9.15 5.053 0 9.15 4.097 9.15 9.15Z");
+}

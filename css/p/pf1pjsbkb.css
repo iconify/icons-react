@@ -1,0 +1,8 @@
+.pf1pjsbkb {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 17v-4m5 4V6m5 11V9");
+}

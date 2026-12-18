@@ -1,0 +1,8 @@
+.srtrwpbcp {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 4H4v2.586c0 .265.105.52.293.707l5.414 5.414c.188.187.293.442.293.707V18l4 3v-7.586c0-.265.105-.52.293-.707l5.414-5.414c.188-.187.293-.442.293-.707z");
+}

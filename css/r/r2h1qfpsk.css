@@ -1,0 +1,8 @@
+.r2h1qfpsk {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 19.5h.01m-7.278-7.257c2.007-1.771 4.592-2.747 7.268-2.743c2.676-.004 5.261.972 7.268 2.743");
+}

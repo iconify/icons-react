@@ -1,0 +1,8 @@
+.e8o6lzysp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2.85 12h18.3M12 2.85c2.289 2.506 3.589 5.757 3.66 9.15c-.071 3.393-1.371 6.644-3.66 9.15c-2.289-2.506-3.589-5.757-3.66-9.15c.071-3.393 1.371-6.644 3.66-9.15Z");
+}

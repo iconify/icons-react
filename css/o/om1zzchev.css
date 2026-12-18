@@ -1,0 +1,9 @@
+.om1zzchev {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.402 21H6c-1.105 0-2-.895-2-2c0-2.209 1.791-4 4-4h1.215");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

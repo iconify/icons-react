@@ -1,0 +1,8 @@
+.tk1fup_xs {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17.5 2.474c.509 1.191.862 2.444 1.049 3.726c.032.22-.091.433-.298.515l-.181.07c-1.149.44-2.348.738-3.57.885m-8 13.856c-.509-1.191-.862-2.444-1.05-3.726c-.032-.22.091-.433.298-.515l.18-.07c1.149-.44 2.348-.738 3.57-.885");
+}

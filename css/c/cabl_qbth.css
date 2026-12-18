@@ -1,0 +1,5 @@
+.cabl_qbth {
+  fill: currentColor;
+  d: path("M21 12c0-4.971-4.029-9-9-9-4.971 0-9 4.029-9 9c0 4.971 4.029 9 9 9 4.971 0 9-4.029 9-9Z");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

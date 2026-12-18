@@ -1,0 +1,9 @@
+.havhdsb5t {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 22H8c-2.209 0-4-1.791-4-4V6c0-2.209 1.791-4 4-4h4c4.418 0 8 3.582 8 8v8c0 2.209-1.791 4-4 4Z");
+  opacity: var(--svg-opacity--0-28, 0.28);
+}

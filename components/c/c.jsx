@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/k/ktlatobbd.css';
+import '../../css/c/cmypgqbcq.css';
 
 const viewBox = {"width":128,"height":128};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ktlatobbd"/>`,
+		"content": `<path class="cmypgqbcq"/>`,
 		"fallback": "devicon-plain:c",
 	});
 }

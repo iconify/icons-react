@@ -1,0 +1,8 @@
+.db2krm6pe {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8.99 22H14.99C19.01 22 19.73 20.39 19.94 18.43L20.69 12.43C20.96 9.99 20.26 8 15.99 8H7.99C3.72 8 3.02 9.99 3.29 12.43L4.04 18.43C4.25 20.39 4.97 22 8.99 22Z");
+}

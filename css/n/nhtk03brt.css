@@ -1,0 +1,9 @@
+.nhtk03brt {
+  stroke: currentColor;
+  stroke-dasharray: 70 8 22;
+  stroke-dashoffset: 12;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z");
+}

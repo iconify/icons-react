@@ -1,0 +1,4 @@
+.dm2mr_bpw {
+  d: path("M6 9.96C9.63 7.15 14.37 7.15 18 9.96");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

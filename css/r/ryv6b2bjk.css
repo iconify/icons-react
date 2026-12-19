@@ -1,0 +1,8 @@
+.ryv6b2bjk {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16.49 7L13.39 7.4V12.4L16.49 11.9V15.1L12.89 16");
+}

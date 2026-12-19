@@ -1,0 +1,8 @@
+.sdo_ltbms {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M4.1 13.8L2.4 12.1C2.2 11.9 2.2 11.6 2.4 11.4L4.1 9.70C4.3 9.50 4.6 9.50 4.8 9.70L6.5 11.4C6.7 11.6 6.7 11.9 6.5 12.1L4.8 13.8C4.6 14 4.3 14 4.1 13.8Z");
+}

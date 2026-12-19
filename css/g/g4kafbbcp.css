@@ -1,0 +1,7 @@
+.g4kafbbcp {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M22.02 2.18L2.02 22.18");
+}

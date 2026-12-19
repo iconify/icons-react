@@ -1,0 +1,7 @@
+.nl7-3-bzo {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M19.83 5.5C22.72 9.35 22.72 14.65 19.83 18.5");
+}

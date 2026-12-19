@@ -1,0 +1,8 @@
+.yu8usybml {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10 13.5C11.3 14.1 12.7 14.1 14 13.5");
+}

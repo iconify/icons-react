@@ -1,0 +1,8 @@
+.hbc10_egf {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11 18V21C11 21.5 10.6 22 10 22C9.4 22 9 21.5 9 21V18H11Z");
+}

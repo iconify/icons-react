@@ -1,0 +1,8 @@
+.b_1hlfb_e {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M19.98 22.01V18");
+}

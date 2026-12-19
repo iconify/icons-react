@@ -1,0 +1,7 @@
+.vlkltv_rs {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17 11.84C17 14.63 16.48 15.10 14.91 16.03");
+}

@@ -1,0 +1,9 @@
+.se0bgcbbu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3 12.65V15.81C3 16.46 3.46 17.24 4.03 17.56L11.03 21.45C11.56 21.75 12.44 21.75 12.97 21.45L19.97 17.56C20.54 17.25 21 16.46 21 15.81V8.17C21 7.52 20.54 6.74 19.97 6.42L12.97 2.53C12.44 2.23 11.56 2.23 11.03 2.53L4.03 6.42C3.46 6.73 3 7.52 3 8.17");
+}

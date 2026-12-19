@@ -1,0 +1,8 @@
+.c_0k_yb6b {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17 8H7C5 8 4 9 4 11V22H20V11C20 9 19 8 17 8Z");
+}

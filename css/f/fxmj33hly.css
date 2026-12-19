@@ -1,0 +1,7 @@
+.fxmj33hly {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12.24 8.33V15.65C12.24 17.15 10.61 18.09 9.30 17.34L6.14 15.52L2.97 13.7C1.67 12.95 1.67 11.08 2.97 10.32L6.14 8.48L9.30 6.66C10.61 5.89 12.24 6.83 12.24 8.33Z");
+}

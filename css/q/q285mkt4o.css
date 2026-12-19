@@ -1,0 +1,7 @@
+.q285mkt4o {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 2.5H22");
+}

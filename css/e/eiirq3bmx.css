@@ -1,0 +1,8 @@
+.eiirq3bmx {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 2V19C2 20.66 3.34 22 5 22H22");
+}

@@ -1,0 +1,6 @@
+.e1yqensui {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12 9.5C12 10.88 10.88 12 9.5 12C8.11 12 7 10.88 7 9.5C7 8.11 8.11 7 9.5 7C10.88 7 12 8.11 12 9.5Z");
+}

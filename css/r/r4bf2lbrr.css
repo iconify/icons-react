@@ -1,0 +1,8 @@
+.r4bf2lbrr {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M13.76 18.26C11.41 18.43 11.41 21.83 13.76 22.00H19.32C19.99 22.00 20.65 21.75 21.14 21.30C22.79 19.86 21.91 16.98 19.74 16.71C18.96 12.02 12.18 13.80 13.78 18.27");
+}

@@ -1,0 +1,8 @@
+.qco6v38fr {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11 5V8H9C8.4 8 8 8.4 8 9V11H5V9C5 6.8 6.8 5 9 5H11Z");
+}

@@ -1,0 +1,7 @@
+.b_d_mhb7a {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M20 3.5L18 5.5");
+}

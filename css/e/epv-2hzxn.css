@@ -1,0 +1,7 @@
+.epv-2hzxn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10.00 8L8.11 10.5C7.72 11.17 8.20 12 8.97 12H11.27C12.04 12 12.52 12.83 12.14 13.5L10.00 16");
+}

@@ -1,0 +1,7 @@
+.bts1l62xl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6 10V8C6 4.69 7 2 12 2C17 2 18 4.69 18 8V10");
+}

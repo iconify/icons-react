@@ -1,0 +1,6 @@
+.u8phwheek {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.48 2C3.85 2 2.52 3.33 2.52 4.95V17.91C2.52 18.36 2.71 19.04 2.94 19.43L3.76 20.79C4.70 22.36 6.25 22.36 7.19 20.79L8.01 19.43C8.24 19.04 8.43 18.36 8.43 17.91V4.95C8.43 3.33 7.10 2 5.48 2Z");
+}

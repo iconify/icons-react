@@ -1,0 +1,8 @@
+.fr6trtb-i {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17 9L12 6L7 9L17 15L12 18L7 15");
+}

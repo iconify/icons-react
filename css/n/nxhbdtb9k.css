@@ -1,0 +1,8 @@
+.nxhbdtb9k {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15.79 8H10.79C9.19 8 7.79 9.4 7.79 11V12V13C7.79 14.6 9.19 16 10.79 16H15.79");
+}

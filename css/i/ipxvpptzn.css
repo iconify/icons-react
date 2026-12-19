@@ -1,0 +1,10 @@
+.ipxvpptzn {
+  fill: none;
+  stroke: currentColor;
+  stroke-dasharray: 70 8 22;
+  stroke-dashoffset: 12;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M4 8H8.25A2.25 2.25 0 1 1 12.75 8H17V12.25A2.25 2.25 0 1 1 17 16.75V21H4Z");
+}

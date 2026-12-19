@@ -1,0 +1,6 @@
+.yoeojcbsd {
+  stroke: currentColor;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.89 15C17.89 15.41 17.56 15.75 17.14 15.75C16.73 15.75 16.39 15.41 16.39 15C16.39 14.58 16.73 14.25 17.14 14.25C17.56 14.25 17.89 14.58 17.89 15Z");
+}

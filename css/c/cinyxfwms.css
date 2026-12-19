@@ -1,0 +1,6 @@
+.cinyxfwms {
+  stroke: currentColor;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14.69 10.6C14.69 12.47 13.17 14 11.29 14C9.42 14 7.89 12.47 7.89 10.6C7.89 8.72 9.42 7.19 11.29 7.19C13.17 7.19 14.69 8.72 14.69 10.6Z");
+}

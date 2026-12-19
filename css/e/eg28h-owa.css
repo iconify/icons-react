@@ -1,0 +1,6 @@
+.eg28h-owa {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16.98 13.46C16.78 16.04 14.62 18.06 12 18.06C9.24 18.06 7 15.82 7 13.06V10.92C7 8.16 9.24 5.92 12 5.92C14.59 5.92 16.72 7.89 16.97 10.41");
+}

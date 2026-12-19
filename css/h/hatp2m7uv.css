@@ -1,0 +1,7 @@
+.hatp2m7uv {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11 5.5H21");
+}

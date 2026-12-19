@@ -1,0 +1,8 @@
+.slf4_pbiv {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9.23 19.16H10.23V21.49C10.23 21.83 10.66 22 10.88 21.74L13.33 18.95C13.63 18.61 13.50 18.33 13.05 18.33H12.05V16C12.05 15.66 11.62 15.49 11.40 15.75L8.95 18.54C8.65 18.88 8.78 19.16 9.23 19.16Z");
+}

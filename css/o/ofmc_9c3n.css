@@ -1,0 +1,8 @@
+.ofmc_9c3n {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8 8.70L6 10.7L8 12.7");
+}

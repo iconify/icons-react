@@ -1,0 +1,6 @@
+.b4rg-ibgh {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M9 11L11.5 6H12.5L15 11");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

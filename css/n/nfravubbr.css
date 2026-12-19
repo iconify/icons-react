@@ -1,0 +1,5 @@
+.nfravubbr {
+  stroke-miterlimit: 10;
+  d: path("M8 6V5.2C8 3.43 8 2 11.2 2H12.8C16 2 16 3.43 16 5.2V6");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

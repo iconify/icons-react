@@ -1,0 +1,7 @@
+.cddjm2bcm {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3 8.99C8.84 7.04 15.16 7.04 21 8.99");
+}

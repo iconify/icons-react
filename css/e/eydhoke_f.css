@@ -1,0 +1,7 @@
+.eydhoke_f {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9.04 11.86L10.65 13.47L14.95 9.17");
+}

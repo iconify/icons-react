@@ -1,0 +1,8 @@
+.bmkxr-b0o {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17 18.43H13L8.54 21.39C7.88 21.83 7 21.36 7 20.56V18.43C4 18.43 2 16.43 2 13.43V7.42C2 4.42 4 2.42 7 2.42H17C20 2.42 22 4.42 22 7.42V13.43C22 16.43 20 18.43 17 18.43Z");
+}

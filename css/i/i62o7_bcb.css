@@ -1,0 +1,7 @@
+.i62o7_bcb {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 19C3.76 19.04 4.96 20.24 5 22");
+}

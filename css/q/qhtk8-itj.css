@@ -1,0 +1,8 @@
+.qhtk8-itj {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10.89 9L7.89 12L10.89 15V9Z");
+}

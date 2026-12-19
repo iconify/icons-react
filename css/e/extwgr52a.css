@@ -1,0 +1,7 @@
+.extwgr52a {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18 14V11C18 9.9 17.1 9 16 9H8C6.9 9 6 9.9 6 11V14");
+}

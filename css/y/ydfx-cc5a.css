@@ -1,0 +1,7 @@
+.ydfx-cc5a {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10.74 22.5H13.26C14.22 22.5 14.84 21.82 14.66 20.99L14.25 19.18H9.75L9.34 20.99C9.16 21.77 9.84 22.5 10.74 22.5Z");
+}

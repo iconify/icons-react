@@ -1,0 +1,8 @@
+.onx1begwi {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10 6C10 8.20 8.20 10 6 10C3.79 10 2 8.20 2 6C2 3.79 3.79 2 6 2C8.20 2 10 3.79 10 6Z");
+}

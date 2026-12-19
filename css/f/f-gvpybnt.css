@@ -1,0 +1,8 @@
+.f-gvpybnt {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M13 15.19L12 18.19L9.5 13.59");
+}

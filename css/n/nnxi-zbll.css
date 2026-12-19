@@ -1,0 +1,7 @@
+.nnxi-zbll {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15 3C15.97 5.92 16.46 8.96 16.46 12");
+}

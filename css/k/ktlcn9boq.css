@@ -1,0 +1,8 @@
+.ktlcn9boq {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M20 12.18C20 16.60 17 20.18 12 20.18C7 20.18 4 16.60 4 12.18");
+}

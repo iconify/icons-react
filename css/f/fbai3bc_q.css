@@ -1,0 +1,8 @@
+.fbai3bc_q {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7 8.25C8 9.25 9.63 9.25 10.64 8.25");
+}

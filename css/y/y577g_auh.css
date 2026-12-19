@@ -1,0 +1,7 @@
+.y577g_auh {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12 12C13.83 12 15.18 10.51 15 8.68L14.34 2H9.66L8.99 8.68C8.81 10.51 10.17 12 12 12Z");
+}

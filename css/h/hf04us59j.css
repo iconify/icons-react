@@ -1,0 +1,8 @@
+.hf04us59j {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.03 15C5.01 14.83 5 14.67 5 14.5C5 11.51 6.63 8.92 9 7.72");
+}

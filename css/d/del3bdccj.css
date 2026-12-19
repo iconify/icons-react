@@ -1,0 +1,7 @@
+.del3bdccj {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14.82 14.82L9.16 9.16");
+}

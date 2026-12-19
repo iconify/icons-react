@@ -1,0 +1,8 @@
+.lsaeuybgr {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.73 2L3.57 5.15L6.73 8.32");
+}

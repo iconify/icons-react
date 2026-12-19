@@ -1,0 +1,7 @@
+.rgn-p-o8m {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10.87 21.94C12.93 19.67 14.48 16.99 15.42 14.08L15.45 14");
+}

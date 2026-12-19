@@ -1,0 +1,7 @@
+.wb7e2uhdj {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M4 6C2.74 7.67 2 9.75 2 12C2 14.25 2.74 16.33 4 18");
+}

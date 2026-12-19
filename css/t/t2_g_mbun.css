@@ -1,0 +1,4 @@
+.t2_g_mbun {
+  d: path("M22 9H21C18 9 17 8 17 5V4");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

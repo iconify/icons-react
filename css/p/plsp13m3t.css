@@ -1,0 +1,7 @@
+.plsp13m3t {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.20 8.39C6.45 9.39 6 10.64 6 11.99C6 13.34 6.45 14.59 7.20 15.59");
+}

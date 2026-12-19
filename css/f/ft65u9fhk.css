@@ -1,0 +1,8 @@
+.ft65u9fhk {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5 13.77V3.5H15.27");
+}

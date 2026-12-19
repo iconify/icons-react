@@ -1,0 +1,22 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+import '../../css/c/cuyn6tgcc.css';
+import '../../css/v/vxg3b-bxf.css';
+import '../../css/c/cbknpk2hm.css';
+import '../../css/e/e4huvq9ck.css';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<g class="cuyn6tgcc"><path class="vxg3b-bxf"/><path class="cbknpk2hm"/><path class="e4huvq9ck"/></g>`,
+		"fallback": "fmicon:slash-bold",
+	});
+}
+
+export default Component;

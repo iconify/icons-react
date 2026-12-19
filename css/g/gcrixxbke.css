@@ -1,0 +1,7 @@
+.gcrixxbke {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8.69 2.59C9.76 2.22 10.87 2.04 11.99 2.04C13.11 2.04 14.22 2.22 15.29 2.59");
+}

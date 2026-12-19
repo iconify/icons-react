@@ -1,0 +1,7 @@
+.e3wulhx1w {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7 10.5V13.5C7 14.6 7.9 15.5 9 15.5C10.1 15.5 11 14.6 11 13.5V10.5");
+}

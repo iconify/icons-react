@@ -1,0 +1,7 @@
+.e-ocj3bza {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18 4H14C12 4 11 5 11 7V17C11 19 12 20 14 20H18");
+}

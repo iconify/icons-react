@@ -1,0 +1,7 @@
+.hdjfxsbep {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M21 5.97C17.67 5.64 14.32 5.47 10.98 5.47C9 5.47 7.02 5.57 5.04 5.77L3 5.97");
+}

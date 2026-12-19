@@ -1,0 +1,6 @@
+.boxcdsbmb {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  d: path("M18 9.23V14.78L15.23 12.93V11.09L18 9.23Z");
+}

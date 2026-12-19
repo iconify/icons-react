@@ -1,0 +1,7 @@
+.g3agnhrei {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12 21.81C10.18 21.81 8.37 21.35 6.99 20.43C4.57 18.81 4.57 16.17 6.99 14.56C9.74 12.72 14.25 12.72 17 14.56");
+}

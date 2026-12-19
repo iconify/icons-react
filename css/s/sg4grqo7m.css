@@ -1,0 +1,8 @@
+.sg4grqo7m {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M22 2L12 4V11H22V2Z");
+}

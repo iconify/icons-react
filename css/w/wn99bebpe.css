@@ -1,0 +1,7 @@
+.wn99bebpe {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.79 9.60H9.59V7.79C9.59 6.80 8.78 6 7.79 6C6.80 6 6 6.80 6 7.79C6 8.78 6.80 9.60 7.79 9.60Z");
+}

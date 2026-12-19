@@ -1,0 +1,8 @@
+.n4v9o-bss {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16.90 15.2L4.10 21.6L13.70 12L16.90 15.2Z");
+}

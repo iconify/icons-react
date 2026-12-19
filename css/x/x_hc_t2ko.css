@@ -1,0 +1,6 @@
+.x_hc_t2ko {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15 19.5H21");
+}

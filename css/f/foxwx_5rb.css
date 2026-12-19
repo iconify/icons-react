@@ -1,0 +1,7 @@
+.foxwx_5rb {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9.00 9.01C8.27 9.01 7.61 8.62 7.15 8");
+}

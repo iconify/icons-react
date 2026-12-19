@@ -1,0 +1,7 @@
+.m44kegb_k {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3.00 11.22V15.71C3.00 20.2 4.80 22 9.29 22H14.68C19.17 22 20.97 20.2 20.97 15.71V11.22");
+}

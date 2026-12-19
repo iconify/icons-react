@@ -1,0 +1,7 @@
+.j748x1bpf {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 11.15V6.53C2 4.49 3.65 2.84 5.69 2.84H11.31C13.35 2.84 15 4.11 15 6.15");
+}

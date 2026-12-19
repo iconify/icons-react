@@ -1,0 +1,7 @@
+.o44m2kbot {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16.15 12.82L14.42 13.40C13.94 13.56 13.57 13.93 13.41 14.41L12.83 16.14C12.34 17.63 10.24 17.60 9.78 16.11L7.83 9.83C7.45 8.58 8.60 7.43 9.83 7.81L16.12 9.76C17.61 10.23 17.63 12.33 16.15 12.82Z");
+}

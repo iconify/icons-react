@@ -1,0 +1,7 @@
+.b8b8x7mkl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6 17V19");
+}

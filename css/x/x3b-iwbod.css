@@ -1,0 +1,8 @@
+.x3b-iwbod {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17 2H7C4 2 3 3.79 3 6V22H21V6C21 3.79 20 2 17 2Z");
+}

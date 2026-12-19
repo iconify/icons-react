@@ -1,0 +1,6 @@
+.hgbmclb9f {
+  stroke: currentColor;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11.99 8.69H8.69C6.89 8.69 5.39 10.2 5.39 12C5.39 13.8 6.89 15.3 8.69 15.3H11.99V8.69Z");
+}

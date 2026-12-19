@@ -1,0 +1,7 @@
+.mgummfbes {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.59 18.00H6.42C4.84 18.00 4.30 16.95 5.23 15.67L9.22 10.06H14.79L18.78 15.67C19.71 16.95 19.17 18.00 17.59 18.00Z");
+}

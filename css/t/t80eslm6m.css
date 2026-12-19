@@ -1,0 +1,7 @@
+.t80eslm6m {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.85 4.47C7.55 3.14 9.68 2.35 12.00 2.35C14.27 2.35 16.36 3.12 18.04 4.40");
+}

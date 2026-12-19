@@ -1,0 +1,8 @@
+.ufm7v_98r {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8.5 18H7C5.62 18 4.5 16.88 4.5 15.5V14");
+}

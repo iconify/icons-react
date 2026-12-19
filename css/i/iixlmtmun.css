@@ -1,0 +1,7 @@
+.iixlmtmun {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10.41 13.41L7.59 10.59");
+}

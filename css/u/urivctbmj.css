@@ -1,0 +1,7 @@
+.urivctbmj {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9.59 11L11.09 12.5L15.09 8.5");
+}

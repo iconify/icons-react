@@ -1,0 +1,8 @@
+.trxwhacpy {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M22 17.2C22 19.85 19.85 22 17.2 22C14.54 22 12.4 19.85 12.4 17.2C12.4 14.54 14.54 12.4 17.2 12.4C19.85 12.4 22 14.54 22 17.2Z");
+}

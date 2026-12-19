@@ -1,0 +1,8 @@
+.ei3geu04u {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M22 19C22 21.20 20.20 23 18 23C15.79 23 14 21.20 14 19C14 16.79 15.79 15 18 15C20.20 15 22 16.79 22 19Z");
+}

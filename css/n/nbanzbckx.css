@@ -1,0 +1,7 @@
+.nbanzbckx {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2.35 15.45L6.32 17.74L10.27 15.46");
+}

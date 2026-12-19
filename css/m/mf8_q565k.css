@@ -1,0 +1,8 @@
+.mf8_q565k {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16.5 15.65H9.10C8.21 15.65 7.5 14.93 7.5 14.05V12.28");
+}

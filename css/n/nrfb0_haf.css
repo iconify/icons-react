@@ -1,0 +1,7 @@
+.nrfb0_haf {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M21.68 16.95L18.55 9.64C17.49 7.16 15.54 7.06 14.23 9.42L12.34 12.83C11.38 14.56 9.58 14.71 8.34 13.16L8.12 12.88C6.83 11.26 5.01 11.46 4.08 13.31L2.36 16.76C1.15 19.16 2.90 21.99 5.58 21.99H18.35C20.95 21.99 22.7 19.34 21.68 16.95Z");
+}

@@ -1,0 +1,8 @@
+.hwaojmblp {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9.19 6.65L7.5 8.33L9.19 10.03");
+}

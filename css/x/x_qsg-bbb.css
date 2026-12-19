@@ -1,0 +1,4 @@
+.x_qsg-bbb {
+  d: path("M14 6H18");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

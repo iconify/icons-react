@@ -1,0 +1,8 @@
+.ve7f04fqs {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12 9.39L6.80 11.99L12 14.59L17.2 11.99L12 9.39Z");
+}

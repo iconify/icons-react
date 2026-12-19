@@ -1,0 +1,8 @@
+.ja74rbb2u {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14 10.5C14 11.60 13.10 12.5 12 12.5C10.89 12.5 10 11.60 10 10.5C10 9.39 10.89 8.5 12 8.5C13.10 8.5 14 9.39 14 10.5Z");
+}

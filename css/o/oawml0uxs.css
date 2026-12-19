@@ -1,0 +1,7 @@
+.oawml0uxs {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12.00 7.60H3.90C3.10 7.60 2.40 8.20 2.20 9.00C1.90 11.00 1.90 13.00 2.20 15.00C2.30 15.80 3.00 16.40 3.90 16.40H7.60");
+}

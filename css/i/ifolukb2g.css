@@ -1,0 +1,7 @@
+.ifolukb2g {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M22 20C22 21.10 21.10 22 20 22C18.89 22 18 21.10 18 20C18 18.89 18.89 18 20 18C21.10 18 22 18.89 22 20Z");
+}

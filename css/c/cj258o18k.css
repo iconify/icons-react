@@ -1,0 +1,8 @@
+.cj258o18k {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9 11L11.5 6H12.5L15 11");
+}

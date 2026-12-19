@@ -1,0 +1,7 @@
+.endnbpbwd {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2.73 9.67V12C2.73 17.12 6.88 21.26 12 21.26C14.92 21.26 17.53 19.9 19.23 17.79");
+}

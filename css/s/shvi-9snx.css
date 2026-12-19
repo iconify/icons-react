@@ -1,0 +1,7 @@
+.shvi-9snx {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14.52 9.46L9.46 14.52C8.81 13.87 8.41 12.98 8.41 11.99C8.41 10.01 10.01 8.41 11.99 8.41C12.98 8.41 13.87 8.81 14.52 9.46Z");
+}

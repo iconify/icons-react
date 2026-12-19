@@ -1,0 +1,8 @@
+.fjj47_vqr {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15 15.38H10.08C8.38 15.38 7 14 7 12.3C7 10.6 8.38 9.21 10.08 9.21H16.85");
+}

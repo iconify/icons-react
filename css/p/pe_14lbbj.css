@@ -1,0 +1,7 @@
+.pe_14lbbj {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.32 12.00C20.92 12.00 22 11.00 21.04 7.72C20.39 5.51 18.49 3.61 16.28 2.96C13 2.00 12 3.08 12 5.68V8.56C12 11.00 13 12.00 15 12.00H18.32Z");
+}

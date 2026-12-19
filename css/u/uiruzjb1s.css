@@ -1,0 +1,7 @@
+.uiruzjb1s {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 9V6.5C2 4.01 4.01 2 6.5 2H9");
+}

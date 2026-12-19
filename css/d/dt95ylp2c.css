@@ -1,0 +1,7 @@
+.dt95ylp2c {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16.79 15.59C17.54 14.59 17.99 13.34 17.99 11.99C17.99 10.64 17.54 9.39 16.79 8.39");
+}

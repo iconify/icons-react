@@ -1,0 +1,7 @@
+.o2v_ddc8j {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14 11.99C14 13.10 13.10 13.99 12 13.99C10.89 13.99 10 13.10 10 11.99C10 10.89 10.89 9.99 12 9.99C13.10 9.99 14 10.89 14 11.99Z");
+}

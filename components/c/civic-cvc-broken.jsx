@@ -1,0 +1,21 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+import '../../css/j/j7fmnlb4r.css';
+import '../../css/q/qiny7ccmd.css';
+import '../../css/f/fzdgbk6pu.css';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<g class="j7fmnlb4r"><path class="qiny7ccmd"/><path class="fzdgbk6pu"/></g>`,
+		"fallback": "fmicon:civic-cvc-broken",
+	});
+}
+
+export default Component;

@@ -1,0 +1,7 @@
+.ogfdaabcd {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.79 18.23L20.79 14.77");
+}

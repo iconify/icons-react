@@ -1,0 +1,7 @@
+.pi1csw3jw {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9.54 16.17V10.83L8.04 12.50");
+}

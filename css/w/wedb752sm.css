@@ -1,0 +1,7 @@
+.wedb752sm {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.30 3.58L5.43 3.82C8.17 9.03 8.12 15.25 5.33 20.41");
+}

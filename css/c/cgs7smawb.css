@@ -1,0 +1,8 @@
+.cgs7smawb {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2.62 11.27C4.87 12.81 7.41 13.74 10 14.03");
+}

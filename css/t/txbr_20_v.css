@@ -1,0 +1,7 @@
+.txbr_20_v {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10 21.00L7.56 18.66L15.51 18.68C19.08 18.68 22.01 15.75 22.01 12.16C22.01 10.37 21.28 8.74 20.1 7.56");
+}

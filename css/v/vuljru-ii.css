@@ -1,0 +1,8 @@
+.vuljru-ii {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8.73 12.22V10.55C8.73 8.47 10.21 7.62 12.01 8.66L13.46 9.50L14.91 10.34C16.71 11.38 16.71 13.08 14.91 14.12L13.46 14.96L12.01 15.80C10.21 16.84 8.73 15.99 8.73 13.91V12.22Z");
+}

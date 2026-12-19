@@ -1,0 +1,7 @@
+.xl2rlabrv {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M22 13.16C22 15.48 20.11 17.37 17.79 17.37V8.94C20.11 8.94 22 10.83 22 13.16Z");
+}

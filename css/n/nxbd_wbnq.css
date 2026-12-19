@@ -1,0 +1,8 @@
+.nxbd_wbnq {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12.97 15H16.00V19C16.00 21 15.00 22 13.00 22H11.00C9.31 22 8.33 21.29 8.07 19.86");
+}

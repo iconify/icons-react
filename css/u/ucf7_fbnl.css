@@ -1,0 +1,6 @@
+.ucf7_fbnl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14.5 17.5H20.5");
+}

@@ -1,0 +1,7 @@
+.bbng55bid {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.75 7.04C17.51 7.00 17.26 6.99 17.00 6.99H7.00C6.72 6.99 6.45 7.01 6.19 7.05C6.33 6.77 6.53 6.52 6.77 6.28L10.02 3.02C11.39 1.66 13.61 1.66 14.98 3.02L16.73 4.78C17.37 5.41 17.71 6.21 17.75 7.04Z");
+}

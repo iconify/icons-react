@@ -1,0 +1,7 @@
+.a4_hp0b-g {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M19.32 10H4.69C3.21 10 2.01 8.79 2.01 7.32V4.69C2.01 3.21 3.22 2.01 4.69 2.01H19.32C20.8 2.01 22 3.22 22 4.69V7.32C22 8.79 20.79 10 19.32 10Z");
+}

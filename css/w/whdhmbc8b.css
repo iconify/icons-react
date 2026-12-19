@@ -1,0 +1,8 @@
+.whdhmbc8b {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12.25 10.25V11.18C12.25 11.53 12.07 11.86 11.76 12.04L11 12.5");
+}

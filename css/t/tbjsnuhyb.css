@@ -1,0 +1,7 @@
+.tbjsnuhyb {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14.26 19.17L15.99 17.63C16.96 16.77 17.00 16.17 16.23 15.2L13.18 11.33C12.54 10.52 11.49 10.52 10.85 11.33L7.80 15.2C7.03 16.17 7.03 16.8 8.04 17.63L9.77 19.17");
+}

@@ -1,0 +1,8 @@
+.mvj4argei {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2.45 14.97C3.52 18.41 6.40 21.06 9.98 21.79");
+}

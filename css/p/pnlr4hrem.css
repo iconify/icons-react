@@ -1,0 +1,8 @@
+.pnlr4hrem {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M20.5 17.7V17.71");
+}

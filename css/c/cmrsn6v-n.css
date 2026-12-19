@@ -1,0 +1,8 @@
+.cmrsn6v-n {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15.5 18H17C18.38 18 19.5 16.88 19.5 15.5V14");
+}

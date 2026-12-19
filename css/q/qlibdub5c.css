@@ -1,0 +1,7 @@
+.qlibdub5c {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M13.26 15.53L9.73 12L13.26 8.46");
+}

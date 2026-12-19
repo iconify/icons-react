@@ -1,0 +1,7 @@
+.bovibsvnq {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15 5.97L17 7.97L21 3.97");
+}

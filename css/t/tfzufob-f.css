@@ -1,0 +1,8 @@
+.tfzufob-f {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.04 3.95L3.93 6.06");
+}

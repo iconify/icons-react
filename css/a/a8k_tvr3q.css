@@ -1,0 +1,7 @@
+.a8k_tvr3q {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14 12C14 14.20 12.20 16 10 16C7.79 16 6 14.20 6 12C6 9.79 7.79 8 10 8C12.20 8 14 9.79 14 12Z");
+}

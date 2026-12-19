@@ -1,0 +1,8 @@
+.kffr0_b1y {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.5 8.33H14.9C15.79 8.33 16.5 9.05 16.5 9.93V11.71");
+}

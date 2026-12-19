@@ -1,0 +1,8 @@
+.vhix_ob9o {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14.99 20.5V3.5");
+}

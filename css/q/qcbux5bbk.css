@@ -1,0 +1,8 @@
+.qcbux5bbk {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15.81 9.88C16.33 9.62 16.89 9.48 17.47 9.47");
+}

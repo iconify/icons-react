@@ -1,0 +1,7 @@
+.lkhqv-apy {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6 12C6 13.10 5.10 14 4 14C2.89 14 2 13.10 2 12C2 10.89 2.89 10 4 10C5.10 10 6 10.89 6 12Z");
+}

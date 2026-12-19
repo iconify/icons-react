@@ -1,0 +1,7 @@
+.gekibyc_u {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14.43 19.05L15.95 20.57L18.99 17.53");
+}

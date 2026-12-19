@@ -1,0 +1,8 @@
+.bprn_rbuy {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M21.97 12C21.97 17.52 17.49 22 11.97 22C6.44 22 1.96 17.52 1.96 12C1.96 6.47 6.44 2 11.97 2C17.49 2 21.97 6.47 21.97 12Z");
+}

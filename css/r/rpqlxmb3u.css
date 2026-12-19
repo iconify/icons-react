@@ -1,0 +1,8 @@
+.rpqlxmb3u {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.99 12.00V14.67C17.99 17.98 15.64 19.34 12.77 17.68L10.46 16.34L8.15 15.00C5.28 13.34 5.28 10.63 8.15 8.97L10.46 7.63L12.77 6.29C15.64 4.66 17.99 6.01 17.99 9.33V12.00Z");
+}

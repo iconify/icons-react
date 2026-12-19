@@ -1,0 +1,8 @@
+.vofee2bdi {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M21.97 8.5C21.97 9.6 21.46 10.59 20.65 11.23C20.06 11.71 19.29 12 18.47 12C16.54 12 14.97 10.43 14.97 8.5C14.97 7.54 15.36 6.67 16.00 6.04V6.03C16.63 5.39 17.51 5 18.47 5C20.40 5 21.97 6.57 21.97 8.5Z");
+}

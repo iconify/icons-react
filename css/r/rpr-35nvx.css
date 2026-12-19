@@ -1,0 +1,8 @@
+.rpr-35nvx {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.78 17.09V18.78L17.38 19.62");
+}

@@ -1,0 +1,7 @@
+.robf-f89f {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2.51 7.11H21.48");
+}

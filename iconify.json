@@ -1,0 +1,33 @@
+{
+	"prefix": "fmicon",
+	"info": {
+		"name": "FM Icons",
+		"total": 7146,
+		"author": {
+			"name": "Prashant Sharma",
+			"url": "https://github.com/Kakahaja07/fmicon"
+		},
+		"license": {
+			"title": "CC BY 4.0",
+			"spdx": "CC-BY-4.0",
+			"url": "https://github.com/Kakahaja07/fmicon#licence"
+		},
+		"samples": [
+			"puzzle",
+			"arrow-up-twotone",
+			"compass-bulk",
+			"menu-twotone",
+			"sort",
+			"received"
+		],
+		"height": 24,
+		"category": "UI 24px",
+		"tags": [
+			"Precise Shapes",
+			"Has Padding",
+			"Uses Stroke"
+		],
+		"palette": false
+	},
+	"lastModified": 1797673560
+}

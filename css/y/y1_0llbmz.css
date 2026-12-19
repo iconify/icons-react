@@ -1,0 +1,7 @@
+.y1_0llbmz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10 4L10 6M10 20L10 18M10 10L10 14");
+}

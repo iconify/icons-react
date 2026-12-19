@@ -1,0 +1,8 @@
+.pgpz-cced {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12.25 13.75V14.68C12.25 15.03 12.07 15.36 11.76 15.54L11 16");
+}

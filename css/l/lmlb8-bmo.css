@@ -1,0 +1,8 @@
+.lmlb8-bmo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.73 18.24L3.05 14.56C1.65 13.16 1.65 10.86 3.05 9.45L9.44 3.06C10.84 1.66 13.14 1.66 14.55 3.06L20.94 9.45C22.34 10.85 22.34 13.15 20.94 14.56L14.55 20.95C13.15 22.35 10.85 22.35 9.44 20.95");
+}

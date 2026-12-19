@@ -1,0 +1,7 @@
+.hp06-fv5b {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M20.91 7.92L19.7 7.07V4.31L20.91 3.46C21.51 3.05 22 3.30 22 4.03V7.36C22 8.09 21.51 8.34 20.91 7.92Z");
+}

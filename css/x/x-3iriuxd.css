@@ -1,0 +1,7 @@
+.x-3iriuxd {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M13.68 10.34H20.69C21.42 10.34 22.01 10.93 22.01 11.66V12.46");
+}

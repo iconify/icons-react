@@ -1,0 +1,7 @@
+.y_fgk_9tr {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M22 18.36V9.85C22 8.04 20.86 7.79 19.71 8.10L15.36 9.29C14.57 9.51 14.02 10.13 14.02 11.04V12.57V13.59V19.82");
+}

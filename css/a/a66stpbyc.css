@@ -1,0 +1,8 @@
+.a66stpbyc {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8.92 5.85C8.92 7.20 7.81 8.31 6.46 8.31C5.10 8.31 4 7.20 4 5.85C4 4.49 5.10 3.39 6.46 3.39C7.81 3.39 8.92 4.49 8.92 5.85Z");
+}

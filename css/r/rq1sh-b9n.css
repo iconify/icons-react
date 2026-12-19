@@ -1,0 +1,7 @@
+.rq1sh-b9n {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12.96 11.04L18.43 9.55");
+}

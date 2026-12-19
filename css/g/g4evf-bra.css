@@ -1,0 +1,8 @@
+.g4evf-bra {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.62 3.11C18.93 4.21 19.79 5.07 20.89 5.38");
+}

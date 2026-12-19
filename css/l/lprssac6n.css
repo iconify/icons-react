@@ -1,0 +1,8 @@
+.lprssac6n {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.70 16.25C19.00 17.33 19.84 18.17 20.92 18.47");
+}

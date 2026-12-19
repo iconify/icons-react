@@ -1,0 +1,6 @@
+.t_lr-gkft {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M10 21H6");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

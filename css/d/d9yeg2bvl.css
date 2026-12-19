@@ -1,0 +1,8 @@
+.d9yeg2bvl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M19 12V8.00C19 5.99 19 4.33 16 4.04");
+}

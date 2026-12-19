@@ -1,0 +1,7 @@
+.bq1_26p4o {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.43 14.31V8.48C18.43 7.24 17.65 7.07 16.86 7.28L13.88 8.09C13.34 8.24 12.96 8.67 12.96 9.29V10.33V11.03V15.3");
+}

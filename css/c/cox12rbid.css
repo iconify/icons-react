@@ -1,0 +1,6 @@
+.cox12rbid {
+  stroke: currentColor;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17 3.30H7L2 12L7 20.70H17L22 12L17 3.30Z");
+}

@@ -1,0 +1,7 @@
+.gpms3kros {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M19.78 7.5L15.02 10.25");
+}

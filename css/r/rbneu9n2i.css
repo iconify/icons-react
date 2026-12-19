@@ -1,0 +1,7 @@
+.rbneu9n2i {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12 7V17C9.24 17 7 14.76 7 12C7 9.24 9.24 7 12 7Z");
+}

@@ -1,0 +1,7 @@
+.htk7y3bjz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6 2H18C19.1 2 20 2.9 20 4V8.32H4V4C4 2.9 4.9 2 6 2Z");
+}

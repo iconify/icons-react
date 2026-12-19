@@ -1,0 +1,8 @@
+.is_-41b_d {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.70 15.28C19.00 16.36 19.84 17.2 20.92 17.5");
+}

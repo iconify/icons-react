@@ -1,0 +1,7 @@
+.o1izzooba {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8.46 10.74L12 14.26L15.53 10.74");
+}

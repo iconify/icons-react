@@ -1,0 +1,8 @@
+.otdlpacqf {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16.00 5H19.50L22.20 9.7L17.00 19L15.10 15.9L18.70 9.7L16.00 5Z");
+}

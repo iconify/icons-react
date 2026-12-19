@@ -1,0 +1,6 @@
+.blepmuxvi {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M6.69 16H14.7");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

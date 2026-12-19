@@ -1,0 +1,8 @@
+.twab42bro {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16.58 12.38C16.88 13.46 17.72 14.30 18.8 14.60");
+}

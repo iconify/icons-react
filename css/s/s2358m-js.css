@@ -1,0 +1,7 @@
+.s2358m-js {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10.25 10A1.75 1.75 0 1 1 13.75 10A1.75 1.75 0 1 1 10.25 10Z");
+}

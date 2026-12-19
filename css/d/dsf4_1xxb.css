@@ -1,0 +1,6 @@
+.dsf4_1xxb {
+  stroke: currentColor;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 16V5.7C2 3.7 3.7 2 5.7 2H6.2C8.3 2 10 3.7 10 5.7V12.1C4.4 12.8 2 16 2 16Z");
+}

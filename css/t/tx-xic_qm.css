@@ -1,0 +1,7 @@
+.tx-xic_qm {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9.62 7.65L11.56 9.07");
+}

@@ -1,0 +1,8 @@
+.r2zibnbjz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14.2 16.2L12 17.7L9.80 16.2");
+}

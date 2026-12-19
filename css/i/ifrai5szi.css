@@ -1,0 +1,8 @@
+.ifrai5szi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.69 3.07C4.94 1.62 1.95 4.55 3.34 7.33L4.96 10.57C5.41 11.47 5.41 12.53 4.96 13.43L3.34 16.67C1.95 19.45 4.94 22.37 7.69 20.93L19.28 14.83C21.56 13.63 21.56 10.37 19.28 9.17L12.31 5.50");
+}

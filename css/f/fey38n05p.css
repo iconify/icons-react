@@ -1,0 +1,7 @@
+.fey38n05p {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 2C8.16 5.69 15.84 5.69 22 2");
+}

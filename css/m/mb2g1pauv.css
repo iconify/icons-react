@@ -1,0 +1,7 @@
+.mb2g1pauv {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7 3.34A10 4 60 1 1 17 20.66A10 4 60 1 1 7 3.34Z");
+}

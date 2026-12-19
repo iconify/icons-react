@@ -1,0 +1,8 @@
+.a6kd-fbqe {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10 2H16C19.33 2.18 21 3.41 21 7.99V16");
+}

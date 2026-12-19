@@ -1,0 +1,8 @@
+.dje4ht_yz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16.2 6.80H7.80L8.20 11.2H15.8L15.2 16.2L11.8 17.2L8.20 16.2V14.2");
+}

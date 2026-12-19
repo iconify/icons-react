@@ -1,0 +1,8 @@
+.eo-p86uin {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14.89 18.5V17.34C14.89 15.91 15.91 15.32 17.15 16.04L18.15 16.62L19.15 17.2C20.39 17.92 20.39 19.09 19.15 19.81L18.15 20.39L17.15 20.97C15.91 21.69 14.89 21.1 14.89 19.67V18.5Z");
+}

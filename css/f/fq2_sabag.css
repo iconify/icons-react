@@ -1,0 +1,5 @@
+.fq2_sabag {
+  stroke-miterlimit: 10;
+  d: path("M10.5 7.5H5.5");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

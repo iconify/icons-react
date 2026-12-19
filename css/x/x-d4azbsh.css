@@ -1,0 +1,7 @@
+.x-d4azbsh {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.60 13.05C10.27 10.99 13.74 10.99 16.41 13.05");
+}

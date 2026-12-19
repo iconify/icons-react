@@ -1,0 +1,8 @@
+.r_lcgvbfo {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14.81 17.34L16.50 15.66L14.81 13.97");
+}

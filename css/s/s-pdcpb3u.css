@@ -1,0 +1,7 @@
+.s-pdcpb3u {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M11.99 5H14.67C16.52 5 17.38 7.29 15.99 8.51L8.00 15.5C6.61 16.71 7.47 19 9.31 19H11.99");
+}

@@ -1,0 +1,7 @@
+.r1lfvacds {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M21.17 7.99C18.15 7.33 15.02 7.33 12 7.99");
+}

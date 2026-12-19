@@ -1,0 +1,6 @@
+.qt7x-3uss {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M10.5 15V12");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

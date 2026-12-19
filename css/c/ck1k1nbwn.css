@@ -1,0 +1,8 @@
+.ck1k1nbwn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15 16L20.96 21.96");
+}

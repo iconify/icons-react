@@ -1,0 +1,7 @@
+.jlhx00bco {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6 17C6 17.62 6.02 18.17 6.09 18.66C5.95 18.67 5.82 18.67 5.67 18.67H5.33C2.67 18.67 2 18 2 15.33V8.66C2 5.99 2.67 5.32 5.33 5.32H5.67C5.82 5.32 5.95 5.32 6.09 5.33C6.02 5.82 6 6.37 6 6.99V17Z");
+}

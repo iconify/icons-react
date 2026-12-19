@@ -1,0 +1,7 @@
+.ai2jz-ace {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9.10 7.47C10.89 6.82 12.83 6.82 14.61 7.47");
+}

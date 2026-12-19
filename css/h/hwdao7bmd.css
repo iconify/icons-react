@@ -1,0 +1,8 @@
+.hwdao7bmd {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9.38 12.00V10.61C9.38 8.89 10.6 8.18 12.09 9.04L13.29 9.73L14.49 10.42C15.98 11.28 15.98 12.69 14.49 13.55L13.29 14.24L12.09 14.93C10.6 15.79 9.38 15.09 9.38 13.36V12.00Z");
+}

@@ -1,0 +1,8 @@
+.fi0peab-p {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.15 13.82L14.11 16.86");
+}

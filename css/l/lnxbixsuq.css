@@ -1,0 +1,7 @@
+.lnxbixsuq {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6 7.5C6 12.5 10.5 15 15.5 15");
+}

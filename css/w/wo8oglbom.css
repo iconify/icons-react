@@ -1,0 +1,8 @@
+.wo8oglbom {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3 16.5H8.34C8.98 16.5 9.5 17.02 9.5 17.66V18.94");
+}

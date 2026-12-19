@@ -1,0 +1,7 @@
+.l3jpo-b_h {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M19 14H16");
+}

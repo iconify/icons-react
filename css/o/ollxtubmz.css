@@ -1,0 +1,7 @@
+.ollxtubmz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.61 10.15A1.75 2.25 20 1 1 20.89 11.35A1.75 2.25 20 1 1 17.61 10.15Z");
+}

@@ -1,0 +1,8 @@
+.u6-m2sbky {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.44 14.62L20 12.06L17.44 9.5");
+}

@@ -1,0 +1,4 @@
+.dsp5x4bdt {
+  d: path("M14.5 4.5V6.5C14.5 7.6 15.4 8.5 16.5 8.5H18.5");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

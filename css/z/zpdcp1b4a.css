@@ -1,0 +1,7 @@
+.zpdcp1b4a {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15.5 15.5L8.5 8.5");
+}

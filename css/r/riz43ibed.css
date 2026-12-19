@@ -1,0 +1,7 @@
+.riz43ibed {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10.34 8.98C10.34 10.04 9.48 10.90 8.41 10.90C7.35 10.90 6.5 10.04 6.5 8.98C6.5 7.91 7.35 7.06 8.41 7.06C9.48 7.06 10.34 7.91 10.34 8.98Z");
+}

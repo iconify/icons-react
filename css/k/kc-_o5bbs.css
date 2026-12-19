@@ -1,0 +1,8 @@
+.kc-_o5bbs {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12 6.39L7 9.19V14.79L12 17.59L17 14.79V9.19L12 6.39Z");
+}

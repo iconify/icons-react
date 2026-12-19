@@ -1,0 +1,7 @@
+.b7pdezbid {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9 6.5C9 8.43 7.43 10 5.5 10C3.56 10 2 8.43 2 6.5C2 4.56 3.56 3 5.5 3C7.43 3 9 4.56 9 6.5Z");
+}

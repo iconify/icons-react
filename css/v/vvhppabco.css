@@ -1,0 +1,7 @@
+.vvhppabco {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.08 15L8.03 16.95L11.92 13.05");
+}

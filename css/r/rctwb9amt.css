@@ -1,0 +1,8 @@
+.rctwb9amt {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.96 13.62C18.43 13.98 17.73 13.98 17.2 13.6");
+}

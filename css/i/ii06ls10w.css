@@ -1,0 +1,7 @@
+.ii06ls10w {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14.26 10.92C14.26 12.47 13.01 13.73 11.45 13.73C9.90 13.73 8.64 12.47 8.64 10.92C8.64 9.36 9.90 8.10 11.45 8.10C13.01 8.10 14.26 9.36 14.26 10.92Z");
+}

@@ -1,0 +1,7 @@
+.hkvc7bbgx {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12.35 21H8.64C3.89 21 2 19.1 2 14.35V8.65C2 3.90 3.89 2 8.64 2H14.35C19.1 2 21 3.90 21 8.65V12.35");
+}

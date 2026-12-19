@@ -1,0 +1,7 @@
+.rwq_wbcvm {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15.25 17.25C15.25 17.97 14.65 18.57 13.93 18.57C13.20 18.57 12.61 17.97 12.61 17.25C12.61 16.52 13.20 15.93 13.93 15.93C14.65 15.93 15.25 16.52 15.25 17.25Z");
+}

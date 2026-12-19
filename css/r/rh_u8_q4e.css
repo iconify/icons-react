@@ -1,0 +1,7 @@
+.rh_u8_q4e {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.63 7H17.64");
+}

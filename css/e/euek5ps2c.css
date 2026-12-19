@@ -1,0 +1,8 @@
+.euek5ps2c {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12 12.1L16.5 9.5L21 12.1V17.3L16.5 19.9L12 17.3V15.6");
+}

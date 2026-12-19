@@ -1,0 +1,7 @@
+.jvriegbps {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14.9 18.25L15.85 18.25A0.9 0.9 0 0 1 16.75 19.15L16.75 20.1A0.9 0.9 0 0 1 15.85 21L14.9 21A0.9 0.9 0 0 1 14 20.1L14 19.15A0.9 0.9 0 0 1 14.9 18.25Z");
+}

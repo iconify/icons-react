@@ -1,0 +1,6 @@
+.jbbrkobez {
+  stroke: currentColor;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 4.99C2 4.99 12 -1.00 22 4.99C22 4.99 22 15.99 12 21.99C12 21.99 2 16.99 2 4.99Z");
+}

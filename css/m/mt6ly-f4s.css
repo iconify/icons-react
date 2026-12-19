@@ -1,0 +1,8 @@
+.mt6ly-f4s {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3.10 15H7.00V9L12.00 15L17.00 9V15H20.90");
+}

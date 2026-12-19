@@ -1,0 +1,8 @@
+.c3zkubuom {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.7 16.28C19 17.36 19.84 18.2 20.92 18.5");
+}

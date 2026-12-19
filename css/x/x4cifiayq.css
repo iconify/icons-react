@@ -1,0 +1,7 @@
+.x4cifiayq {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17 3.34A10 4 120 1 1 7 20.66A10 4 120 1 1 17 3.34Z");
+}

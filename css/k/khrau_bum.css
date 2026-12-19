@@ -1,0 +1,4 @@
+.khrau_bum {
+  d: path("M6 9V2");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

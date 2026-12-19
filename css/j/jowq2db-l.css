@@ -1,0 +1,8 @@
+.jowq2db-l {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3 4H6L12 13L18 4H21L12 18L3 4Z");
+}

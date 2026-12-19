@@ -1,0 +1,8 @@
+.gw8tzszqo {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 9V7C2 4 4 2 7 2H17C20 2 22 4 22 7V9");
+}

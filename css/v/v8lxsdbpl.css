@@ -1,0 +1,7 @@
+.v8lxsdbpl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7 8.89C10.15 7.32 13.85 7.32 17 8.89");
+}

@@ -1,0 +1,8 @@
+.r_dbokboo {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10.45 16.27L9.60 15.41");
+}

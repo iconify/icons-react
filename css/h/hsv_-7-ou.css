@@ -1,0 +1,7 @@
+.hsv_-7-ou {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.85 19.58C7.46 21.08 9.62 22 12 22C16.97 22 21 17.97 21 13V11");
+}

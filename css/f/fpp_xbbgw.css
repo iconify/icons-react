@@ -1,0 +1,7 @@
+.fpp_xbbgw {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10.43 16.53L11.42 17.52L13.55 15.55");
+}

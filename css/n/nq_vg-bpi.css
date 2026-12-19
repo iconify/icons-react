@@ -1,0 +1,8 @@
+.nq_vg-bpi {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2.62 11.27C4.29 12.41 6.11 13.22 8 13.68");
+}

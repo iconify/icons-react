@@ -1,0 +1,8 @@
+.vqpgp_b0o {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.69 7.67L5.31 5.29");
+}

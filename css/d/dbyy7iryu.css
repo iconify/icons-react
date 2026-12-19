@@ -1,0 +1,7 @@
+.dbyy7iryu {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M22 16V17.5C22 19.99 19.99 22 17.5 22H16");
+}

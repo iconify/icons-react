@@ -1,0 +1,7 @@
+.dzuz__boi {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15.03 14.75L16.2 15.92L18.73 13.58");
+}

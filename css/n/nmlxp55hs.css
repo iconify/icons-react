@@ -1,0 +1,8 @@
+.nmlxp55hs {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.22 6.71C18.74 6.71 19.16 6.30 19.16 5.78C19.16 5.26 18.74 4.84 18.22 4.84");
+}

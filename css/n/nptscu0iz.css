@@ -1,0 +1,7 @@
+.nptscu0iz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 8.36C8.06 3.68 15.94 3.68 22 8.36");
+}

@@ -1,0 +1,8 @@
+.dy6dolf_i {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.5 7.41C18.5 4.43 16.43 3.29 13.91 4.87L10.99 6.70C10.67 6.89 10.3 7.00 9.93 7.00H8.5C6.5 7.00 5.5 8.00 5.5 10V14C5.5 16 6.5 17 8.5 17H9.93C10.3 17 10.67 17.11 10.99 17.3L13.91 19.13C16.43 20.71 18.5 19.56 18.5 16.59V11.69");
+}

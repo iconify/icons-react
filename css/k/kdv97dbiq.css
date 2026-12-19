@@ -1,0 +1,8 @@
+.kdv97dbiq {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16 15V19C16 21 15 22 13 22H11C9 22 8 21 8 19V15H16Z");
+}

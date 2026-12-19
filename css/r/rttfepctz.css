@@ -1,0 +1,7 @@
+.rttfepctz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.46 11.53V14.75C17.46 15.99 16.45 17.00 15.21 17.00C13.97 17.00 12.96 15.99 12.96 14.75V10.52L17.46 11.53Z");
+}

@@ -1,0 +1,8 @@
+.r5-3r-xgg {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.89 14.9L11.69 17C11.89 17.1 12.09 17.1 12.39 17L17.19 14.9C17.59 14.7 17.99 15.2 17.69 15.6L12.69 21.7C12.39 22.1 11.79 22.1 11.49 21.7L6.49 15.6C6.09 15.2 6.49 14.7 6.89 14.9Z");
+}

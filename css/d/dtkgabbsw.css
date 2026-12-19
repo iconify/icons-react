@@ -1,0 +1,7 @@
+.dtkgabbsw {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15.70 15.18L12.60 13.33C12.06 13.01 11.62 12.24 11.62 11.61V7.51");
+}

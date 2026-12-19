@@ -1,0 +1,4 @@
+.vvrus_ehl {
+  d: path("M8 22L12 20M12 20V17M12 20L16 22");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

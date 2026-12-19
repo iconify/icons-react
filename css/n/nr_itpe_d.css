@@ -1,0 +1,4 @@
+.nr_itpe_d {
+  d: path("M9.59 11L11.09 12.5L15.09 8.5");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

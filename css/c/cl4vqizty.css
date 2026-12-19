@@ -1,0 +1,8 @@
+.cl4vqizty {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M19 12V10C19 7.99 19 6.33 16 6.04");
+}

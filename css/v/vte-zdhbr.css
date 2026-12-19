@@ -1,0 +1,9 @@
+.vte-zdhbr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.30 11.22C4.65 8.35 6.00 6 9.32 6H11.99H14.66C17.97 6 19.33 8.35 17.67 11.22L16.33 13.53L14.99 15.84C13.33 18.71 10.62 18.71 8.96 15.84");
+}

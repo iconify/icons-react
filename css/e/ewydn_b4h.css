@@ -1,0 +1,8 @@
+.ewydn_b4h {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14 10.5V15.44");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

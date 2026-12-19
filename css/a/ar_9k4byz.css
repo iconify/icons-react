@@ -1,0 +1,8 @@
+.ar_9k4byz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8.5 20.78H3.15C2.51 20.78 2 20.26 2 19.62V18.34");
+}

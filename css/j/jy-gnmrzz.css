@@ -1,0 +1,8 @@
+.jy-gnmrzz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2.10 7.10C5.20 17.1 12.00 10 12.00 10C11.00 4.00 16.10 2.90 16.10 2.90L16.70 2.80");
+}

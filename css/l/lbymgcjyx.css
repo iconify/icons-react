@@ -1,0 +1,6 @@
+.lbymgcjyx {
+  stroke: currentColor;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12 6H14C15.1 6 16 6.9 16 8C16 9.1 15.1 10 14 10H12V6Z");
+}

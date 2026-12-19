@@ -1,0 +1,7 @@
+.kogtx_c3p {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16.49 9.12L16.06 15.72C15.99 16.75 15.93 17.55 14.1 17.55H9.89C8.06 17.55 7.99 16.75 7.92 15.72L7.5 9.12");
+}

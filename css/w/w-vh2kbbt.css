@@ -1,0 +1,7 @@
+.w-vh2kbbt {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M19.99 2H18.39C17.84 2 17.39 2.45 17.39 3V18C17.39 18.55 17.84 19 18.39 19H19.99C20.54 19 20.99 18.55 20.99 18V3C20.99 2.45 20.54 2 19.99 2Z");
+}

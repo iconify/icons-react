@@ -1,0 +1,7 @@
+.t_bs-5c4r {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M22 8H19C16.75 8 16 7.25 16 5V2L22 8Z");
+}

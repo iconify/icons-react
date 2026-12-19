@@ -1,0 +1,7 @@
+.uaoxs3bbd {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15 3C16.95 8.84 16.95 15.16 15 21");
+}

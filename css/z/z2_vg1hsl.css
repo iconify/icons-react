@@ -1,0 +1,8 @@
+.z2_vg1hsl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 15V17C2 20 4 22 7 22H17C20 22 22 20 22 17V15");
+}

@@ -1,0 +1,8 @@
+.nmbm3ks1a {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M13.36 8.75C14.36 7.75 15.99 7.75 17.00 8.75");
+}

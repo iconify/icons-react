@@ -1,0 +1,8 @@
+.sgcgwabds {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M20.59 4.96C21.47 5.95 22 7.25 22 8.68C22 15.69 15.52 19.82 12.62 20.82C12.28 20.94 11.72 20.94 11.38 20.82C8.48 19.82 2 15.69 2 8.68C2 5.59 4.49 3.09 7.56 3.09C9.38 3.09 10.99 3.97 12 5.33C13.01 3.97 14.63 3.09 16.44 3.09");
+}

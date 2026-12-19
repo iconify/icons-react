@@ -1,0 +1,8 @@
+.eofon3b5s {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.62 3L10.80 6.95C12.93 9.59 14.44 12.66 15.24 15.95L16.45 20.94");
+}

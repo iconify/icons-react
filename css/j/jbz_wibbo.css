@@ -1,0 +1,8 @@
+.jbz_wibbo {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M16.23 12C16.23 14.33 14.33 16.23 12 16.23C9.66 16.23 7.77 14.33 7.77 12C7.77 9.66 9.66 7.77 12 7.77C14.33 7.77 16.23 9.66 16.23 12Z");
+}

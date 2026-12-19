@@ -1,0 +1,8 @@
+.kxy66sbpr {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10 4.30L2 6.00V11H10V4.30Z");
+}

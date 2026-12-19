@@ -1,0 +1,8 @@
+.ga2vmn2ks {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M13.33 10H10.66C9.56 10 8.66 10.9 8.66 12V22H15.33V12C15.33 10.9 14.44 10 13.33 10Z");
+}

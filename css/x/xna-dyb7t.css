@@ -1,0 +1,8 @@
+.xna-dyb7t {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.90 19.70C16.20 21.20 13.90 22.10 11.40 22.00C6.20 21.90 2.20 17.40 2.20 12.20V5.20C2.20 4.80 2.70 4.50 3.10 4.80L17.90 19.70Z");
+}

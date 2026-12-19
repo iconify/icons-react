@@ -1,0 +1,7 @@
+.x_rg6_ypc {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.30 12C20.32 12 21.80 10.36 21.60 8.35L21.32 5.6C20.96 3 19.96 2 17.34 2H14.29L14.99 9.01C15.16 10.66 16.65 12 18.30 12Z");
+}

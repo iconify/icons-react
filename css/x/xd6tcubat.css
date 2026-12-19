@@ -1,0 +1,7 @@
+.xd6tcubat {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3.32 19.95V5.86C3.32 3.74 5.05 2 7.18 2H16.83C18.04 2 19.12 2.56 19.83 3.44");
+}

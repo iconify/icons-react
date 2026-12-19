@@ -1,0 +1,7 @@
+.fqgu-21dr {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18 8C19.78 10.37 19.78 13.63 18 16");
+}

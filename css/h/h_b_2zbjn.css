@@ -1,0 +1,8 @@
+.h_b_2zbjn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12.25 12.95V13.88C12.25 14.23 12.07 14.56 11.76 14.74L11 15.2");
+}

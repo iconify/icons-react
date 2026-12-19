@@ -1,0 +1,7 @@
+.h1owttvcg {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M20.94 17.8C20.94 19.56 19.50 21 17.74 21C15.97 21 14.54 19.56 14.54 17.8C14.54 16.03 15.97 14.6 17.74 14.6C19.50 14.6 20.94 16.03 20.94 17.8Z");
+}

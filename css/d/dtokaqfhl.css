@@ -1,0 +1,7 @@
+.dtokaqfhl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.25 12A5.75 5.75 0 1 1 17.75 12A5.75 5.75 0 1 1 6.25 12Z");
+}

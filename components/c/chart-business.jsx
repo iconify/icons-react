@@ -1,0 +1,23 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+import '../../css/h/hntgybcog.css';
+import '../../css/x/x2c96uznl.css';
+import '../../css/d/dkl-vfgmr.css';
+import '../../css/a/ax7u60q1e.css';
+import '../../css/q/qkllh3m2d.css';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<g class="hntgybcog"><path class="x2c96uznl"/><path class="dkl-vfgmr"/><path class="ax7u60q1e"/><path class="qkllh3m2d"/></g>`,
+		"fallback": "fmicon:chart-business",
+	});
+}
+
+export default Component;

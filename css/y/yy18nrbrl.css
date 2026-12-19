@@ -1,0 +1,9 @@
+.yy18nrbrl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M20.75 17.6H3.25");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

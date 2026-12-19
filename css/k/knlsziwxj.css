@@ -1,0 +1,8 @@
+.knlsziwxj {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M8.67 14H4C2.9 14 2 14.9 2 16V22H8.67V14Z");
+}

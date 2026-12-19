@@ -1,0 +1,7 @@
+.faxojgbyg {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3.11 22V13C3.11 11.34 4.60 10 6.44 10H17.55C19.39 10 20.88 11.34 20.88 13V22");
+}

@@ -1,0 +1,7 @@
+.oopu1absj {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M19 2.78V8L17 6.66L15 8V3.91C16.31 3.39 17.77 2.98 19 2.78Z");
+}

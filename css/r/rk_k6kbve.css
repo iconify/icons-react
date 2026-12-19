@@ -1,0 +1,7 @@
+.rk_k6kbve {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.56 10V7.17C5.56 5.97 6.64 5 7.98 5H16.03C17.36 5 18.44 5.97 18.44 7.17V10");
+}

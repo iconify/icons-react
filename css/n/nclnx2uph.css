@@ -1,0 +1,7 @@
+.nclnx2uph {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14 3L16.44 5.34L8.48 5.32C4.91 5.32 1.98 8.25 1.98 11.84C1.98 13.63 2.71 15.26 3.89 16.44");
+}

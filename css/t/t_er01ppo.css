@@ -1,0 +1,7 @@
+.t_er01ppo {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M22 9C22 5.13 18.87 2 15 2");
+}

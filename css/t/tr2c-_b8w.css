@@ -1,0 +1,6 @@
+.tr2c-_b8w {
+  stroke: currentColor;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.5 13.3H12.9");
+}

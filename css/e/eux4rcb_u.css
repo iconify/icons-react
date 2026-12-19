@@ -1,0 +1,7 @@
+.eux4rcb_u {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M10.52 3.56C6.71 4.01 3.75 7.23 3.75 11.17");
+}

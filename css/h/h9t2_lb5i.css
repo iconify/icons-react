@@ -1,0 +1,8 @@
+.h9t2_lb5i {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15.19 3H8.79L1.39 15.7L4.59 21H19.39C19.39 21 22.59 15.5 22.59 15.6C22.59 15.7 15.19 3 15.19 3Z");
+}

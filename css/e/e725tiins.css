@@ -1,0 +1,6 @@
+.e725tiins {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M22 9C22 5.13 18.87 2 15 2");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

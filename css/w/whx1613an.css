@@ -1,0 +1,7 @@
+.whx1613an {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6.53 9.42H16");
+}

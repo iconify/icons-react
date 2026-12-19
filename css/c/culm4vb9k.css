@@ -1,0 +1,8 @@
+.culm4vb9k {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2 9.20C2 10.2 2.8 11.1 3.9 11.1H8.5C9.5 11.1 10.4 10.3 10.4 9.20C10.4 8.20 9.6 7.30 8.5 7.30H3.9C2.8 7.40 2 8.20 2 9.20Z");
+}

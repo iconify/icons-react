@@ -1,0 +1,7 @@
+.u0s6_qbic {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M19 16V6.5C19 5.4 18.1 4.5 17 4.5H12.5");
+}

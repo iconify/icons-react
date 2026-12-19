@@ -1,0 +1,7 @@
+.vyropni_x {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M14.23 14.47C14.23 11.86 12.11 9.73 9.50 9.73");
+}

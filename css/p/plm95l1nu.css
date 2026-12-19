@@ -1,0 +1,7 @@
+.plm95l1nu {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3 17.97L5.54 17.98C6.45 17.98 7.31 17.53 7.81 16.78L14.2 7.20C14.7 6.45 15.55 5.99 16.46 6.00L21.01 6.02");
+}

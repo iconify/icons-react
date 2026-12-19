@@ -1,0 +1,8 @@
+.pyr-rek4u {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-49px, 1.49px);
+  d: path("M2.02 11.96L4.28 9.70L6.54 11.96L4.28 14.22L2.02 11.96Z");
+}

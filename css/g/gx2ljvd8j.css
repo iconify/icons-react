@@ -1,0 +1,8 @@
+.gx2ljvd8j {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5 2L19 16H5V9H19V2H5Z");
+}

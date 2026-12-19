@@ -1,0 +1,8 @@
+.plt3i3oco {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M18.3 16.3L22 20H17L11 14H15.5C17.4 14 19 12.4 19 10.5C19 8.6 17.4 7 15.5 7H14L11 4H15.5C19.1 4 22 6.9 22 10.5C22 13 20.6 15.2 18.5 16.3H18.3Z");
+}

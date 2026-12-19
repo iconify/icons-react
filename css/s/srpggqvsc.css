@@ -1,0 +1,7 @@
+.srpggqvsc {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M4.34 9.64V11.34C4.34 12.40 4.55 13.40 4.94 14.32");
+}

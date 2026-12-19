@@ -1,0 +1,8 @@
+.bloypbcag {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M2.04 10.98C2.55 5.93 6.81 2 11.99 2C17.17 2 21.43 5.94 21.94 10.98");
+}

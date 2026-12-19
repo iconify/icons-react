@@ -1,0 +1,7 @@
+.f4em7-74t {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15.75 8.25L13.6 13.6L8.25 15.75L10.4 10.4Z");
+}

@@ -1,0 +1,8 @@
+.pl5k-bcgl {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.27 12.97C6.74 12.7 6.15 12.56 5.56 12.57C0.90 12.9 0.91 19.68 5.56 20.01");
+}

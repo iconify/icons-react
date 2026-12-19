@@ -1,0 +1,8 @@
+.gvf25nbww {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.5 15V9H11.5C12.6 9 13.5 9.9 13.5 11V15");
+}

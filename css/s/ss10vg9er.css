@@ -1,0 +1,8 @@
+.ss10vg9er {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M15 18V21C15 21.5 14.6 22 14 22C13.4 22 13 21.5 13 21V18H15Z");
+}

@@ -1,0 +1,7 @@
+.dx-hyr0ty {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M22 5.14V7.85C22 10.1 21.1 11 18.85 11H16.15C13.9 11 13 10.1 13 7.85V5.14C13 2.89 13.9 2 16.15 2H18.85C21.1 2 22 2.89 22 5.14Z");
+}

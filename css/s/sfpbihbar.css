@@ -1,0 +1,8 @@
+.sfpbihbar {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M9.00 5H12.50L15.20 9.7L10.00 19L8.10 15.9L11.70 9.7L9.00 5Z");
+}

@@ -1,0 +1,7 @@
+.lr36ribky {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M17.38 11V13.62C17.38 16.31 16.31 17.38 13.62 17.38H11.00V16.15C11.00 13.9 10.10 13 7.85 13H6.62V10.38C6.62 7.69 7.69 6.62 10.38 6.62H13.00V7.85C13.00 10.1 13.90 11 16.15 11H17.38Z");
+}

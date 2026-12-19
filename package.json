@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/tabler",
   "type": "module",
-  "version": "1.0.26",
+  "version": "1.0.27",
   "homepage": "https://icon-sets.iconify.design/tabler/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -2238,6 +2238,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/barcode.jsx"
     },
+    "./barcode-bars": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/barcode-bars.jsx"
+    },
     "./barcode-off": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/barcode-off.jsx"
@@ -2961,6 +2965,10 @@
     "./book-2-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/book-2-filled.jsx"
+    },
+    "./book-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/book-ai.jsx"
     },
     "./book-clone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5753,6 +5761,10 @@
     "./calendar": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar.jsx"
+    },
+    "./calendar-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-ai.jsx"
     },
     "./calendar-bolt": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9938,6 +9950,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/database.jsx"
     },
+    "./database-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/database-ai.jsx"
+    },
     "./database-bolt": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/database-bolt.jsx"
@@ -12038,6 +12054,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eye-exclamation.jsx"
     },
+    "./eye-file": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/eye-file.jsx"
+    },
     "./eye-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eye-filled.jsx"
@@ -12393,6 +12413,10 @@
     "./file-export": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-export.jsx"
+    },
+    "./file-eye": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-eye.jsx"
     },
     "./file-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16702,6 +16726,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/list.jsx"
     },
+    "./list-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/list-ai.jsx"
+    },
     "./list-check": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/list-check.jsx"
@@ -18934,6 +18962,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/multiplier-2x.jsx"
     },
+    "./muscle-bicep": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/muscle-bicep.jsx"
+    },
     "./mushroom": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mushroom.jsx"
@@ -18949,6 +18981,10 @@
     "./music": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/music.jsx"
+    },
+    "./music-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/music-ai.jsx"
     },
     "./music-bolt": {
       "types": "./types/hqrkovbr.d.ts",
@@ -19277,6 +19313,10 @@
     "./notes": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/notes.jsx"
+    },
+    "./notes-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/notes-ai.jsx"
     },
     "./notes-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21618,6 +21658,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pyramid-plus.jsx"
     },
+    "./qr-code-frame": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/q/qr-code-frame.jsx"
+    },
     "./qrcode": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/qrcode.jsx"
@@ -22177,6 +22221,10 @@
     "./robot": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/robot.jsx"
+    },
+    "./robot-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/robot-ai.jsx"
     },
     "./robot-face": {
       "types": "./types/hqrkovbr.d.ts",
@@ -22801,6 +22849,10 @@
     "./selector": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/selector.jsx"
+    },
+    "./selector-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/selector-off.jsx"
     },
     "./self-hosting": {
       "types": "./types/hqrkovbr.d.ts",
@@ -25490,6 +25542,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table.jsx"
     },
+    "./table-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-ai.jsx"
+    },
     "./table-alias": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table-alias.jsx"
@@ -25925,6 +25981,10 @@
     "./terminal-2-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/terminal-2-filled.jsx"
+    },
+    "./terminal-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/terminal-ai.jsx"
     },
     "./test": {
       "types": "./types/hqrkovbr.d.ts",
@@ -26846,6 +26906,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user.jsx"
     },
+    "./user-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-ai.jsx"
+    },
     "./user-bitcoin": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user-bitcoin.jsx"
@@ -26997,6 +27061,10 @@
     "./users": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/users.jsx"
+    },
+    "./users-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/users-ai.jsx"
     },
     "./users-bolt": {
       "types": "./types/hqrkovbr.d.ts",
@@ -27741,6 +27809,10 @@
     "./world": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/world.jsx"
+    },
+    "./world-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/world-ai.jsx"
     },
     "./world-bolt": {
       "types": "./types/hqrkovbr.d.ts",

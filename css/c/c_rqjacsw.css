@@ -1,0 +1,8 @@
+.c_rqjacsw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 17a3 3 0 1 0 6 0a3 3 0 0 0-6 0m6 0V4h10v7.535M9 8h10m-5 13v-4a2 2 0 1 1 4 0v4m-4-2h4m3-4v6");
+}

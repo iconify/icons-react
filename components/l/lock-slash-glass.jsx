@@ -1,0 +1,34 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/r/r0uhqkb4t.css';
+import '../../css/f/f-4zqobgj.css';
+import '../../css/e/ehkjgm_-a.css';
+import '../../css/e/e4huvq9ck.css';
+import '../../css/q/qc5untb6j.css';
+import '../../css/a/agk3l_g6b.css';
+import '../../css/j/jbyz9qbvd.css';
+import '../../css/b/b9cwigqvq.css';
+import '../../css/n/npmmbhbnn.css';
+import '../../css/f/f-c80ro0i.css';
+import '../../css/s/stui2mbih.css';
+import '../../css/n/n1mjunbsu.css';
+import '../../css/s/so94j4e8f.css';
+import '../../css/i/ivjvz2eii.css';
+import '../../css/j/jxtjktpbg.css';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<g class="ft5dv1b6b"><defs><path id="SVGvOFaTxoi" class="r0uhqkb4t"/><path id="SVGa2wHLcqI" class="f-4zqobgj"/><path id="SVGZ7Qzu5vB" class="ehkjgm_-a"/><path id="SVGpmv8LcDT" class="e4huvq9ck"/><path id="SVGklOxJdGA" class="qc5untb6j"/><linearGradient id="SVGuYzKAJST" x1="0" x2="0" y1="0" y2="1"><stop class="agk3l_g6b"/><stop offset="1" class="jbyz9qbvd"/></linearGradient><linearGradient id="SVGd5aRCbNH" x1="0" x2="0" y1="0" y2="1"><stop class="b9cwigqvq"/><stop offset="1" class="npmmbhbnn"/></linearGradient><linearGradient id="SVGyLy6vdEJ" x1="0" x2="0" y1="0" y2=".6"><stop class="f-c80ro0i"/><stop offset="1" class="stui2mbih"/></linearGradient><mask id="SVGMkQmJdtA" width="32" height="32" x="-4" y="-4" maskUnits="userSpaceOnUse"><use href="#SVGvOFaTxoi" class="n1mjunbsu"/></mask><mask id="SVGxLeCueJn" width="32" height="32" x="-4" y="-4" maskUnits="userSpaceOnUse"><rect class="so94j4e8f"/><use href="#SVGZ7Qzu5vB" class="ivjvz2eii"/></mask><mask id="SVG8DhzIdnU" width="32" height="32" x="-4" y="-4" maskUnits="userSpaceOnUse"><use href="#SVGZ7Qzu5vB" class="n1mjunbsu"/></mask><filter id="SVGkOMikdOx" width="32" height="32" x="-4" y="-4" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="1.6"/></filter></defs><use fill="url(#SVGd5aRCbNH)" href="#SVGvOFaTxoi"/><g mask="url(#SVGMkQmJdtA)"><use stroke="url(#SVGyLy6vdEJ)" href="#SVGvOFaTxoi" class="jxtjktpbg"/></g><g mask="url(#SVGxLeCueJn)"><use fill="url(#SVGuYzKAJST)" href="#SVGa2wHLcqI"/></g><g filter="url(#SVGkOMikdOx)" mask="url(#SVG8DhzIdnU)"><use fill="url(#SVGuYzKAJST)" href="#SVGa2wHLcqI"/></g><use fill="url(#SVGd5aRCbNH)" href="#SVGZ7Qzu5vB"/><g mask="url(#SVG8DhzIdnU)"><use stroke="url(#SVGyLy6vdEJ)" href="#SVGZ7Qzu5vB" class="jxtjktpbg"/></g><use fill="url(#SVGuYzKAJST)" href="#SVGpmv8LcDT"/><use fill="url(#SVGuYzKAJST)" href="#SVGklOxJdGA"/></g>`,
+		"fallback": "fmicon-color:lock-slash-glass",
+	});
+}
+
+export default Component;

@@ -1,0 +1,28 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/s/sjfotmbnl.css';
+import '../../css/g/g9omvcb3j.css';
+import '../../css/f/f50knybvr.css';
+import '../../css/f/f-c80ro0i.css';
+import '../../css/s/stui2mbih.css';
+import '../../css/w/wtv61e_1u.css';
+import '../../css/o/oatxzabrx.css';
+import '../../css/s/steu_wb-s.css';
+import '../../css/r/r7j9bcbay.css';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGVZhOSdZL" x1="0" x2="0" y1="0" y2="1"><stop class="sjfotmbnl"/><stop offset="1" class="g9omvcb3j"/></linearGradient><linearGradient id="SVGFtLvVTdk" x1="0" x2="0" y1="0" y2="1"><stop class="g9omvcb3j"/><stop offset="1" class="f50knybvr"/></linearGradient><linearGradient id="SVGVEkIfdet" x1="0" x2="0" y1="0" y2=".55"><stop class="f-c80ro0i"/><stop offset="1" class="stui2mbih"/></linearGradient><clipPath id="SVGlSu7E3Sz"><use href="#SVGKeuJ4clE"/></clipPath><clipPath id="SVGHk5LIQ3s"><use href="#SVGNwIRCd5Q"/></clipPath><path id="SVGKeuJ4clE" class="wtv61e_1u"/><path id="SVGNwIRCd5Q" class="oatxzabrx"/></defs><g class="fmi-body"><use href="#SVGKeuJ4clE" transform="translate(0 .9)" class="steu_wb-s"/><use fill="url(#SVGVZhOSdZL)" href="#SVGKeuJ4clE"/><g clip-path="url(#SVGlSu7E3Sz)"><use stroke="url(#SVGVEkIfdet)" href="#SVGKeuJ4clE" class="r7j9bcbay"/></g></g><g class="fmi-accent"><use href="#SVGNwIRCd5Q" transform="translate(0 .9)" class="steu_wb-s"/><use fill="url(#SVGFtLvVTdk)" href="#SVGNwIRCd5Q"/><g clip-path="url(#SVGHk5LIQ3s)"><use stroke="url(#SVGVEkIfdet)" href="#SVGNwIRCd5Q" class="r7j9bcbay"/></g></g></g>`,
+		"fallback": "fmicon-color:backward",
+	});
+}
+
+export default Component;

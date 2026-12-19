@@ -1,0 +1,32 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/t/ten8y4brz.css';
+import '../../css/b/bi162cbwy.css';
+import '../../css/f/flcylnlrt.css';
+import '../../css/b/b8_dvd1ch.css';
+import '../../css/h/h_0ylzoos.css';
+import '../../css/a/agk3l_g6b.css';
+import '../../css/j/jbyz9qbvd.css';
+import '../../css/b/b9cwigqvq.css';
+import '../../css/n/npmmbhbnn.css';
+import '../../css/f/f-c80ro0i.css';
+import '../../css/s/stui2mbih.css';
+import '../../css/n/n1mjunbsu.css';
+import '../../css/j/jxtjktpbg.css';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<g class="ft5dv1b6b"><defs><path id="SVGQnzs8dNT" class="ten8y4brz"/><path id="SVG9qrhGbxV" class="bi162cbwy"/><path id="SVGQey3tepo" class="flcylnlrt"/><path id="SVGOV4kAcUY" class="b8_dvd1ch"/><path id="SVGBO3qjc9K" class="h_0ylzoos"/><linearGradient id="SVGuYzKAJST" x1="0" x2="0" y1="0" y2="1"><stop class="agk3l_g6b"/><stop offset="1" class="jbyz9qbvd"/></linearGradient><linearGradient id="SVGd5aRCbNH" x1="0" x2="0" y1="0" y2="1"><stop class="b9cwigqvq"/><stop offset="1" class="npmmbhbnn"/></linearGradient><linearGradient id="SVGyLy6vdEJ" x1="0" x2="0" y1="0" y2=".6"><stop class="f-c80ro0i"/><stop offset="1" class="stui2mbih"/></linearGradient><mask id="SVGx4RUidTx" width="32" height="32" x="-4" y="-4" maskUnits="userSpaceOnUse"><use href="#SVGQnzs8dNT" class="n1mjunbsu"/></mask></defs><use fill="url(#SVGd5aRCbNH)" href="#SVGQnzs8dNT"/><g mask="url(#SVGx4RUidTx)"><use stroke="url(#SVGyLy6vdEJ)" href="#SVGQnzs8dNT" class="jxtjktpbg"/></g><use fill="url(#SVGuYzKAJST)" href="#SVG9qrhGbxV"/><use fill="url(#SVGuYzKAJST)" href="#SVGQey3tepo"/><use fill="url(#SVGuYzKAJST)" href="#SVGOV4kAcUY"/><use fill="url(#SVGuYzKAJST)" href="#SVGBO3qjc9K"/></g>`,
+		"fallback": "fmicon-color:moneys-glass",
+	});
+}
+
+export default Component;

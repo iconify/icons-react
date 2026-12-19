@@ -2,7 +2,7 @@
 	"prefix": "iconaut",
 	"info": {
 		"name": "Iconaut",
-		"total": 7472,
+		"total": 7572,
 		"author": {
 			"name": "Iconaut",
 			"url": "https://github.com/iconaut-design/icons"
@@ -28,5 +28,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1797405905
+	"lastModified": 1797673785
 }

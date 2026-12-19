@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon",
   "type": "module",
-  "version": "1.0.37",
+  "version": "1.0.38",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -225,6 +225,14 @@
     "./apify-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apify-wordmark.jsx"
+    },
+    "./apiplatform": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apiplatform.jsx"
+    },
+    "./apiplatform-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apiplatform-wordmark.jsx"
     },
     "./apl": {
       "types": "./types/hqrkovbr.d.ts",
@@ -622,6 +630,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chrome-wordmark.jsx"
     },
+    "./cilium": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cilium.jsx"
+    },
+    "./cilium-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cilium-wordmark.jsx"
+    },
     "./circle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle.jsx"
@@ -765,6 +781,14 @@
     "./consul-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/consul-wordmark.jsx"
+    },
+    "./containerd": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/containerd.jsx"
+    },
+    "./containerd-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/containerd-wordmark.jsx"
     },
     "./contao": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1230,6 +1254,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eslint-wordmark.jsx"
     },
+    "./etcd": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/etcd.jsx"
+    },
+    "./etcd-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/etcd-wordmark.jsx"
+    },
     "./excalidraw": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/excalidraw.jsx"
@@ -1253,6 +1285,14 @@
     "./facebook": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/facebook.jsx"
+    },
+    "./falco": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/falco.jsx"
+    },
+    "./falco-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/falco-wordmark.jsx"
     },
     "./fastapi": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2346,6 +2386,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/latex.jsx"
     },
+    "./leaflet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/leaflet.jsx"
+    },
+    "./leaflet-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/leaflet-wordmark.jsx"
+    },
     "./lean4-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lean4-wordmark.jsx"
@@ -2377,6 +2425,14 @@
     "./linkedin-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/linkedin-wordmark.jsx"
+    },
+    "./linkerd": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/linkerd.jsx"
+    },
+    "./linkerd-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/linkerd-wordmark.jsx"
     },
     "./linux": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2485,6 +2541,14 @@
     "./markdown": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/markdown.jsx"
+    },
+    "./mastodon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mastodon.jsx"
+    },
+    "./mastodon-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mastodon-wordmark.jsx"
     },
     "./materializecss": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3118,6 +3182,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/payloadcms-wordmark.jsx"
     },
+    "./penpot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/penpot.jsx"
+    },
+    "./penpot-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/penpot-wordmark.jsx"
+    },
     "./perl": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/perl.jsx"
@@ -3349,6 +3421,10 @@
     "./processwire-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/processwire-wordmark.jsx"
+    },
+    "./projectidx": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/projectidx.jsx"
     },
     "./prolog": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4374,6 +4450,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tex.jsx"
     },
+    "./thanos": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thanos.jsx"
+    },
+    "./thanos-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thanos-wordmark.jsx"
+    },
     "./thealgorithms": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/thealgorithms.jsx"
@@ -4557,6 +4641,10 @@
     "./ubuntu-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/ubuntu-wordmark.jsx"
+    },
+    "./umami": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/umami.jsx"
     },
     "./unifiedmodelinglanguage": {
       "types": "./types/hqrkovbr.d.ts",

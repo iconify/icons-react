@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/selfhst",
   "type": "module",
-  "version": "1.0.42",
+  "version": "1.0.43",
   "homepage": "https://icon-sets.iconify.design/selfhst/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC-BY-4.0",
@@ -5501,6 +5501,10 @@
     "./dji-logbook-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dji-logbook-light.jsx"
+    },
+    "./dnsmasq": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dnsmasq.jsx"
     },
     "./docassemble": {
       "types": "./types/hqrkovbr.d.ts",

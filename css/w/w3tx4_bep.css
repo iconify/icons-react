@@ -1,0 +1,8 @@
+.w3tx4_bep {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0m0 0h9m0-4H3.936M12 16H3.936");
+}

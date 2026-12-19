@@ -1,0 +1,8 @@
+.yiuzacc0g {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13 15a2 2 0 1 1-4 0 2 2 0 0 1 4 0m0 0V9l2 1M3.5 4v16h17V6H12L9.5 4z");
+}

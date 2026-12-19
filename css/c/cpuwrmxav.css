@@ -1,0 +1,8 @@
+.cpuwrmxav {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13.5 18.5h-7v-11m0 5h7m2 2.5h5m-5-5.5h5m0 11h-5M3 3.5h7v4H3z");
+}

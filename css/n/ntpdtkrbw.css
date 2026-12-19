@@ -1,0 +1,8 @@
+.ntpdtkrbw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.227 9.625V7.25L18.17 6.063m2.057 1.187-4.113 2.375m-6.17-5.937L12 2.5l2.057 1.188M12 2.5v4.75M3.773 9.625V7.25L5.83 6.063M3.773 7.25l4.114 2.375M5.83 17.938 3.773 16.75v-2.375m0 2.375 4.114-2.375m6.17 5.938L12 21.5l-2.057-1.187M12 21.5v-4.75m8.227-2.375v2.375l-2.057 1.188m2.057-1.188-4.113-2.375");
+}

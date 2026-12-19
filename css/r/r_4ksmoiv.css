@@ -1,0 +1,8 @@
+.r_4ksmoiv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.977 4.5a9 9 0 1 0 4.006 6.941m-6.375-.941 5.181-2.991M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

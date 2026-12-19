@@ -1,0 +1,8 @@
+.svit-bcbv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0m6.75 0-4.875 8.444h-9.75L2.25 12l4.875-8.444h9.75z");
+}

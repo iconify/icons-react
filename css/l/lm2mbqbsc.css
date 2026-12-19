@@ -1,0 +1,8 @@
+.lm2mbqbsc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17 14 12 3l-3.654 8.039L7 14m1.346-2.961h7.308M4 18.5h16m-16 2v-4m16 4v-4");
+}

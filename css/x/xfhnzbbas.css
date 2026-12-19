@@ -1,0 +1,8 @@
+.xfhnzbbas {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 7.5H8m2 9H8m4-12V3m0 18v-1.5m-8-6h16v6H4zm0-9h16v6H4z");
+}

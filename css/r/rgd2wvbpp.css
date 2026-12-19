@@ -1,0 +1,8 @@
+.rgd2wvbpp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m16.75 9.5-2-5m-5.25 0 2 5h9m-17-5h17v15h-17z");
+}

@@ -1,0 +1,8 @@
+.dsretvbwo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.035 4.5H3.5v15h17v-6.535M8 9l3 3-3 3m4.5 0h4m2-11.5.34.727a4 4 0 0 0 1.933 1.933l.727.34-.727.34a4 4 0 0 0-1.933 1.933l-.34.727-.34-.727a4 4 0 0 0-1.933-1.933L15.5 6.5l.727-.34a4 4 0 0 0 1.933-1.933z");
+}

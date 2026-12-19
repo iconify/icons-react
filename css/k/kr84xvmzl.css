@@ -1,0 +1,8 @@
+.kr84xvmzl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 12h8m-5 3-3-3 3-3M4 4h16v16H4z");
+}

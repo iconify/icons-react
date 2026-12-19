@@ -1,0 +1,8 @@
+.klagavqfo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 3.5a9 9 0 0 1 9 9v6.065c0 1.003-1.193 1.642-2.09 1.192C17.264 18.933 14.787 18 12 18s-5.264.932-6.91 1.758c-.897.45-2.09-.19-2.09-1.193V12.5a9 9 0 0 1 9-9m0 0v-1m9 14s-4-3-9-3-9 3-9 3m6-2.66V9.5h6v4.34");
+}

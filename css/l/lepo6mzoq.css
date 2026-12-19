@@ -1,0 +1,8 @@
+.lepo6mzoq {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.444 20H20V4H4v16h3.556M12 10v10m4-6-4-4-4 4");
+}

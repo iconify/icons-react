@@ -1,0 +1,8 @@
+.chszorbfy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 3.936A9 9 0 1 1 12 3v4m0 0a4 4 0 0 0-4 4v2a4 4 0 0 0 8 0v-2m-8 0h8m-4-4a4 4 0 0 1 4 4");
+}

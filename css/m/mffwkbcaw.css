@@ -1,0 +1,8 @@
+.mffwkbcaw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 9V4h-5M9 4H4v5m0-5 5 5m-5 6v5h5m6 0h5v-5m0 5-5-5");
+}

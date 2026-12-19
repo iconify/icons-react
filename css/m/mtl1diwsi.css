@@ -1,0 +1,8 @@
+.mtl1diwsi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.126 20.53a9 9 0 1 0-5.657-5.657M7.5 11.001H13v5.5m0-5.5-8 8");
+}

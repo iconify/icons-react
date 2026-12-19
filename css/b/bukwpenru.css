@@ -1,0 +1,8 @@
+.bukwpenru {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M22 12H8.5M19 15l3-3-3-3m-3.5 9h-7m7-12h-7m-4 14V4m11 4V3m0 18v-5");
+}

@@ -1,0 +1,8 @@
+.a7020bcgp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 8.5V21m-4-4 4 4 4-4M3 4.5h18");
+}

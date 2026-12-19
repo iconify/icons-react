@@ -1,0 +1,8 @@
+.euwshmyae {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 4q2 4 0 8t0 8m6-16q2 4 0 8t0 8M6 4q2 4 0 8t0 8");
+}

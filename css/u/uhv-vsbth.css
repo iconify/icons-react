@@ -1,0 +1,8 @@
+.uhv-vsbth {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 11v6m-3-3 3 3 3-3m2.903-3.67A5.001 5.001 0 0 1 17 20.249H7a5 5 0 0 1-.903-9.919m11.806.001a6 6 0 1 0-11.806 0");
+}

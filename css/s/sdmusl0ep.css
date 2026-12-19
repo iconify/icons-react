@@ -1,0 +1,8 @@
+.sdmusl0ep {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 10.356V6H12L9.5 4h-6v16h7.348m6.652-7 .658 1.41a4 4 0 0 0 1.933 1.932L21.5 17l-1.41.658a4 4 0 0 0-1.932 1.933L17.5 21l-.658-1.41a4 4 0 0 0-1.933-1.932L13.5 17l1.41-.658a4 4 0 0 0 1.932-1.933z");
+}

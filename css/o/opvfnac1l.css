@@ -1,0 +1,8 @@
+.opvfnac1l {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 3v5m10-5v3m0 12v3M7 18v3M4 8h6v10H4zm10-2h6v12h-6z");
+}

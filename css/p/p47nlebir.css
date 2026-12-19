@@ -1,0 +1,8 @@
+.p47nlebir {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 10.5v11m0-7 8 4M3.305 12.83l17.387-4.66M13.5 5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0");
+}

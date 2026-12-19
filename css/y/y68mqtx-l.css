@@ -1,0 +1,8 @@
+.y68mqtx-l {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m17 3.5 4 4-4 4m4-4H9a6 6 0 0 0 0 12h7");
+}

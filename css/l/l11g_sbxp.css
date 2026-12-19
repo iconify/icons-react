@@ -1,0 +1,8 @@
+.l11g_sbxp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 11.125V4H4v16h7.125M15 21l6-6M4 9h16M8.25 9l2-5m3.5 5 2-5");
+}

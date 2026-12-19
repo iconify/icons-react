@@ -1,0 +1,8 @@
+.xseu139-o {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 9V4h5m11 5V4h-5M4 15v5h5m11-5v5h-5m-7-8h.01M12 12h.01M16 12h.01m-7.76 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m4 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m4 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

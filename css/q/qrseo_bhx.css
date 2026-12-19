@@ -1,0 +1,8 @@
+.qrseo_bhx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 7h4m-4 4h4m-2 5.75h.01M5 3h14v18H5zm7.25 13.75a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

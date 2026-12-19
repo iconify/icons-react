@@ -1,0 +1,8 @@
+.fmp5nub3d {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 12a9 9 0 0 1 9-9m-9 9a9 9 0 0 0 7 8.777M3 12h9.043M12 3a9 9 0 0 1 8.61 6.368M12 3c-1.933 0-3.5 4.03-3.5 9 0 3.058.593 5.76 1.5 7.387M12 3c1.513 0 2.801 2.468 3.29 5.923M19.5 16v-1.5a2 2 0 1 0-4 0V16M14 16h7v5h-7z");
+}

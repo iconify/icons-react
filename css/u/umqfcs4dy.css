@@ -1,0 +1,8 @@
+.umqfcs4dy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 8v8m7-8 1 8m-4.5-8v8M4 4h16v16H4z");
+}

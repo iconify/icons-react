@@ -1,0 +1,8 @@
+.q-3o10bix {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 18h16m-4 4 4-4-4-4m1-7h.01M4 4h6v6H4zm10 0h6v6h-6zm3.25 3a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

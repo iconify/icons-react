@@ -1,0 +1,8 @@
+.zl2kmn-cg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 8v8m4-5v5m-8-3v3M4 4h16v16H4z");
+}

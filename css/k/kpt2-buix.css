@@ -1,0 +1,8 @@
+.kpt2-buix {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 12h-7m7 7h-7m7-14h-7M9 16l-4.125 4L3 18.182M9 4 4.875 8 3 6.182");
+}

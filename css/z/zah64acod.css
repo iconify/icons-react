@@ -1,0 +1,8 @@
+.zah64acod {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m3 15.5 2-4v-8h14v8l2 4v5H3zm18 0H3M10 8h4m-4 3h4");
+}

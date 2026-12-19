@@ -1,0 +1,8 @@
+.s60pa07lv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m3 21 12-1.5 3.07-7.291-6.279-6.28L4.5 9zm0 0 5.586-5.586M12 14a2 2 0 1 1-4 0 2 2 0 0 1 4 0m.104-7.757 5.657 5.656a2 2 0 0 0 2.829-2.828l-5.657-5.657a2 2 0 0 0-2.829 2.829");
+}

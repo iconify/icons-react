@@ -1,0 +1,8 @@
+.tkyvmt_go {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21.053 8.446c.297 2.36.297 4.748 0 7.108a5.69 5.69 0 0 1-4.941 4.934l-.331.041a30.6 30.6 0 0 1-7.562 0l-.33-.041a5.69 5.69 0 0 1-4.942-4.934 28.4 28.4 0 0 1 0-7.108 5.69 5.69 0 0 1 4.941-4.934l.331-.041a30.6 30.6 0 0 1 7.562 0l.33.041a5.69 5.69 0 0 1 4.941 4.934");
+}

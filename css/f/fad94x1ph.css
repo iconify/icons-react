@@ -1,0 +1,8 @@
+.fad94x1ph {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 20.75 2.5 4.25h5.03l4.47 8 4.47-8h5.03z");
+}

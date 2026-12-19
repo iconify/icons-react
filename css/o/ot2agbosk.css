@@ -1,0 +1,8 @@
+.ot2agbosk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m9.463 14.615-6.925-3.73c-.772-.415-.674-1.551.158-1.828l16.59-5.53a1 1 0 0 1 1.264 1.265l-5.53 16.59c-.277.83-1.413.929-1.829.157zm0 0 3.588-3.589");
+}

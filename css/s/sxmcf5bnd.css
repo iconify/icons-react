@@ -1,0 +1,8 @@
+.sxmcf5bnd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17 8.5v-1a5 5 0 0 0-10 0v1m5 7v2m0-2a2 2 0 1 0 0-4 2 2 0 0 0 0 4m-8-7h16v12H4z");
+}

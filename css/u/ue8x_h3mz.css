@@ -1,0 +1,8 @@
+.ue8x_h3mz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18 7v3H6V7m12 10v-3H6v3M20.5 4h-17m17 16h-17");
+}

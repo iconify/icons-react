@@ -1,0 +1,8 @@
+.tx-6czbui {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.5 4v11.5c0 2.761-2.015 5-4.5 5s-4.5-2.239-4.5-5");
+}

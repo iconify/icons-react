@@ -1,0 +1,8 @@
+.rz9apk88n {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.5 12.5h17m-5.5 4v4H9v-4m-5.5-12h17v12h-17z");
+}

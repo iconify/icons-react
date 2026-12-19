@@ -1,0 +1,8 @@
+.yd3iptbdo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 5h18M10 5 4 20M14 5l6 15M6.8 13s1.7 1 5.2 1 5.2-1 5.2-1");
+}

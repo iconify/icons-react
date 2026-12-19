@@ -1,0 +1,8 @@
+.frsvpq-5u {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.336 3.006A9 9 0 1 0 21 12.054a9 9 0 0 0-10 8.887M18 3v6m-3-3 3 3 3-3m-9 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0");
+}

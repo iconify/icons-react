@@ -1,0 +1,8 @@
+.az3f00-zb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.5 20h4V4h-4M2 12h12m-6 6-6-6 6-6");
+}

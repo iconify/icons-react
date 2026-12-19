@@ -1,0 +1,8 @@
+.c7nohkbhg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.065 16A9 9 0 1 1 21 12h-6.001m0 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

@@ -1,0 +1,8 @@
+.lvadpr7gx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.5 20V4m-4 12 4 4 4-4m-8-8 4-4 4 4m3.5 2 .625-1.5m0 0L16.5 4h1l1.875 4.5m-4.75 0h4.75m0 0L20 10m-5.5 5h5l-5 5h5");
+}

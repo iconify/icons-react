@@ -1,0 +1,8 @@
+.aowma5bxa {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18.5 16V5.5H12M18.5 16a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5m-4-13L12 5.5 14.5 8m-9 0v10.5H12M5.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5m4 13 2.5-2.5L9.5 16");
+}

@@ -1,0 +1,8 @@
+.rnklutb0p {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.929 19.071a4 4 0 0 1 0-5.657L6.343 12 4.93 10.586a4 4 0 0 1 5.657-5.657L12 6.343l1.414-1.414a4 4 0 1 1 5.657 5.657L17.657 12l1.414 1.414a4 4 0 1 1-5.657 5.657L12 17.657l-1.414 1.414a4 4 0 0 1-5.657 0");
+}

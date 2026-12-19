@@ -1,0 +1,8 @@
+.lraa-9bvs {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17 12c0 5.523-2.239 10-5 10s-5-4.477-5-10S9.239 2 12 2c2.055 0 3.82 2.478 4.589 6.021M20 15l-3-3-3 3");
+}

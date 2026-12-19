@@ -1,0 +1,8 @@
+.a_cav6b_h {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M22.5 9v6m-15-1v-4m4 4v-4m4 4v-4m-12-4h16v12h-16z");
+}

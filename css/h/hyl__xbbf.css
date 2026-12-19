@@ -1,0 +1,8 @@
+.hyl__xbbf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 12h-9m0 0a2 2 0 1 1-4 0m4 0a2 2 0 1 0-4 0m0 0H4m9 6.5H4m9 0a2 2 0 1 0 4 0m-4 0a2 2 0 1 1 4 0m-4-13H4m9 0a2 2 0 1 0 4 0m-4 0a2 2 0 1 1 4 0m3 0h-3m3 13h-3");
+}

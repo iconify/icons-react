@@ -1,0 +1,8 @@
+.o2_jdsbnl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.5 19.5h-6v-15h17v4.21m-17 .79h13.063M8 9.5l2-5m4 5 2-5m5.5 10.286L15.786 20.5H13.5v-2.286l5.714-5.714z");
+}

@@ -1,0 +1,8 @@
+.lrge87usc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 12c2.485 0 4.5-1.79 4.5-4S14.485 4 12 4 7.5 5.79 7.5 8s2.015 4 4.5 4m0 0c-2.761 0-5 1.79-5 4s2.239 4 5 4 5-1.79 5-4-2.239-4-5-4");
+}

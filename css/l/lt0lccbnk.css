@@ -1,0 +1,8 @@
+.lt0lccbnk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m21 10-8-1V1.5L3 14l8 1v7.5z");
+}

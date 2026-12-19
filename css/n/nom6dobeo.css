@@ -1,0 +1,8 @@
+.nom6dobeo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.792 15.667 12 8.104l3.208 7.563m-5.444-2.292h4.472M4 4h16v16H4z");
+}

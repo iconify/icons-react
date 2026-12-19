@@ -1,0 +1,8 @@
+.kase9-b5l {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21 12h-4.938A13.89 13.89 0 0 0 4 19M17 8l4 4-4 4m-.938-4A13.89 13.89 0 0 1 4 5");
+}

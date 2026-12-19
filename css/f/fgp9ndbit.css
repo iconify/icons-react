@@ -1,0 +1,8 @@
+.fgp9ndbit {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.625 4H4v16h16v-8.625M16.5 3 21 7.5M21 3l-4.5 4.5");
+}

@@ -1,0 +1,8 @@
+.h9so5-n-e {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 21h10m-5 0v-3.5m0 0a7.5 7.5 0 0 0 0-15m0 15a7.5 7.5 0 0 1 0-15m0 15c1.38 0 2.5-3.358 2.5-7.5S13.38 2.5 12 2.5m0 15c-1.38 0-2.5-3.358-2.5-7.5s1.12-7.5 2.5-7.5M3 10h18");
+}

@@ -1,0 +1,8 @@
+.junvo_7_u {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.351 4.12a9 9 0 1 0 3.53 3.53M14.728 10A3 3 0 0 0 9 11.25v1.5A3 3 0 0 0 14.728 14");
+}

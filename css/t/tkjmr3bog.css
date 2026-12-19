@@ -1,0 +1,8 @@
+.tkjmr3bog {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.11 6h4.39v12h-5.096M8.588 6H3.5v12h4.386M22.5 9v6M11.875 8 9.5 12h4l-2.375 4");
+}

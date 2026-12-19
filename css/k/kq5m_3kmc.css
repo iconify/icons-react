@@ -1,0 +1,8 @@
+.kq5m_3kmc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 9.5V13m0 3.25h.01M3.5 4v16h17V6H12L9.5 4zm8.75 12.25a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

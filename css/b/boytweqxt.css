@@ -1,0 +1,8 @@
+.boytweqxt {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 9.875V4H4v16h5.867M4 12h6.563M10 8H8m1 8H8m10.973 2.973L21 21m-1-4.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0");
+}

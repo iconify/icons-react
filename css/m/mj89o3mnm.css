@@ -1,0 +1,8 @@
+.mj89o3mnm {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 5v15m0 0s1.889-1 4.25-1 4.25 1 4.25 1V5s-1.889-1-4.25-1S12 5 12 5s-1.889-1-4.25-1S3.5 5 3.5 5v15s1.889-1 4.25-1S12 20 12 20");
+}

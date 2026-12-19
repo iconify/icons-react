@@ -1,0 +1,8 @@
+.g_-es-bee {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m20 12-5.1-3.96-3 2.8L8 8M4 4v16h17");
+}

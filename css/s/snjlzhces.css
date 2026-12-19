@@ -1,0 +1,8 @@
+.snjlzhces {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m6.219 16.105 1.562-5.21m2.487-.627 3.464 3.464m2.486-.627 1.563-5.21M8 18.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m13-13a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-10 3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m7 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0");
+}

@@ -1,0 +1,8 @@
+.f24xe_bwt {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.5 10h17m-17-6v16h17V6H12L9.5 4z");
+}

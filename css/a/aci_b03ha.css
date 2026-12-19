@@ -1,0 +1,8 @@
+.aci_b03ha {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.5 6.25h17v14h-17zm0 0 14.5-4m-5.333 13.334v-4.667L15 14.75l2.333-3.833v4.667m-10.683 0v-4.667h3.304M6.65 13.75h2.904");
+}

@@ -1,0 +1,8 @@
+.zedt72slg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 19v2m0-18v2m0 5v4M3.5 5h17v5h-17zm2 9h13v5h-13z");
+}

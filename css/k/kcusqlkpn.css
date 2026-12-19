@@ -1,0 +1,8 @@
+.kcusqlkpn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 10 4.5 4.5m5.5 0H4.5V10m9.5 4 5.5 5.5m-5.5 0h5.5V14");
+}

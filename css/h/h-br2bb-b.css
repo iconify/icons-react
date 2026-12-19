@@ -1,0 +1,8 @@
+.h-br2bb-b {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 19q0-1.038.147-2.036m.834-3.123c.508-1.281 1.2-2.47 2.043-3.532m2.283-2.284a14 14 0 0 1 3.533-2.043m3.12-.834A14 14 0 0 1 19 5m1.5 10.5a5 5 0 1 1-10 0 5 5 0 0 1 10 0m-13-10a2 2 0 1 1-4 0 2 2 0 0 1 4 0");
+}

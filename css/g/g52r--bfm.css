@@ -1,0 +1,8 @@
+.g52r--bfm {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.5 5H4v15h15v-7.5m-4.5-3 6-6m-5.5 0h5.5V9");
+}

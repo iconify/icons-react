@@ -1,0 +1,8 @@
+.e-ufabc4p {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 16.5v5m-6-18h12l-1 6 3 7H4l3-7z");
+}

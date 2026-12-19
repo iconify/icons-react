@@ -1,0 +1,8 @@
+.asfn_vbae {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 20H4V4h10M4 20l10-10m3-6h3v16h-3M4 13l9-9m-2 16 3-3m0-14v18");
+}

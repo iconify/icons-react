@@ -1,0 +1,8 @@
+.a53thhe2t {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 12v4m0-4a2 2 0 1 0 0-4 2 2 0 0 0 0 4m0 2.5h2M4 4h16v16H4z");
+}

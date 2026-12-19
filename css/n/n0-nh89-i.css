@@ -1,0 +1,8 @@
+.n0-nh89-i {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m12 2 3.75 3.75L12 9.5 8.25 5.75zM5.75 8.25 9.5 12l-3.75 3.75L2 12zm12.5 0L22 12l-3.75 3.75L14.5 12zM12 14.5l3.75 3.75L12 22l-3.75-3.75z");
+}

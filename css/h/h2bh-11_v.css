@@ -1,0 +1,8 @@
+.h2bh-11_v {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 4c4.329 2.473 7 7.077 7 12.062M12 21v-4.938M16 17l-4 4-4-4m4-.938C12 11.077 14.671 6.473 19 4");
+}

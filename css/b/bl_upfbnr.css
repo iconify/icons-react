@@ -1,0 +1,8 @@
+.bl_upfbnr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.444 16.875v-9.75l-4.222-2.437M3.556 16.874 12 21.75l4.222-2.437M12 2.25 3.556 7.125V12m6.424.705h3.438a2.063 2.063 0 0 0 0-4.125H9.98v7.333");
+}

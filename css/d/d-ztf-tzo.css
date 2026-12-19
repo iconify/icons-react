@@ -1,0 +1,8 @@
+.d-ztf-tzo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 20.5H4m10.5-10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m5.5.053c0 4.361-4.013 7.535-6.355 9.015a3.06 3.06 0 0 1-3.29 0C8.013 18.088 4 14.914 4 10.553 4 6.105 7.582 2.5 12 2.5s8 3.605 8 8.053");
+}

@@ -1,0 +1,8 @@
+.zzvevy05b {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.586 5.586 12 2 8.414 5.586m0 12.828L12 22l3.586-3.586m2.828-10L22 12l-3.586 3.586M5.586 8.414 2 12l3.586 3.586M12 12h.01m.24 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

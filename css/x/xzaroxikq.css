@@ -1,0 +1,8 @@
+.xzaroxikq {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.5 7a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0M3 19.278c.004-.514.147-1.118.565-1.778 1.271-2.01 5.04-3 8.435-3s7.164.99 8.435 3c.418.66.56 1.264.565 1.778.01 1.171-1.24 1.722-2.411 1.722H5.411c-1.171 0-2.42-.551-2.41-1.722");
+}

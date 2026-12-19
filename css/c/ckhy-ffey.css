@@ -1,0 +1,8 @@
+.ckhy-ffey {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m10.23 5.992 1.063-1.063a5.5 5.5 0 0 1 7.778 7.778L18.01 13.77M5.99 10.234l-1.06 1.059a5.5 5.5 0 0 0 7.778 7.778l1.06-1.059m.354-8.133L9.88 14.12");
+}

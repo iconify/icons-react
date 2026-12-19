@@ -1,0 +1,8 @@
+.bxlmxwbcr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17.762 10.056A8 8 0 1 0 10 20h7a5 5 0 1 0-5-5");
+}

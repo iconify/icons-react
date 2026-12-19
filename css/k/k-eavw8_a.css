@@ -1,0 +1,8 @@
+.k-eavw8_a {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m1.75 7.5 3-3V19h9.5m8-2.5-3 3V5h-9.5m2.75 10V9l-2 1.155");
+}

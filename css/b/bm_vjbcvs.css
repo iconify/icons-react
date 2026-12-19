@@ -1,0 +1,8 @@
+.bm_vjbcvs {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 16V8M17 18V6m-3.5-3-10 1v16l10 1z");
+}

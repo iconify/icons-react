@@ -1,0 +1,8 @@
+.ot09ccfxx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.924 8.5H20.5v12h-12v-4.576M16 9.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0");
+}

@@ -1,0 +1,8 @@
+.h94-trbmr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.5 20h-7V4h6L12 6h8.5v3.047M20 16v-1.5a2 2 0 1 0-4 0V16m-1.5 0h7v5h-7z");
+}

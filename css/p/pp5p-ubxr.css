@@ -1,0 +1,8 @@
+.pp5p-ubxr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m6 3.75-4 6 10 11.5 10-11.5-4-6z");
+}

@@ -1,0 +1,8 @@
+.vsad-8bry {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 16.5h18M6 20h12m2.368-7.5a8.6 8.6 0 0 0 .129-1.736 8.5 8.5 0 0 1-10.494-8.028A8.503 8.503 0 0 0 3.632 12.5");
+}

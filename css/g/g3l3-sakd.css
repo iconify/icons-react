@@ -1,0 +1,8 @@
+.g3l3-sakd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.865 19.135 5 21m12.133-1.867L19 21M10.537 5.13a4 4 0 1 0-6.013 5.012m8.937-5.008A4 4 0 0 1 21 7c0 1.274-.596 2.41-1.524 3.142M12 9v4l2.5 2.5M20 13a8 8 0 1 1-16 0 8 8 0 0 1 16 0");
+}

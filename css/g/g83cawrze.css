@@ -1,0 +1,8 @@
+.g83cawrze {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18.5 8.5h2v12h-12v-2m7-13v-2h-12v12h2m7-7h-4v4m7-1v4h-4");
+}

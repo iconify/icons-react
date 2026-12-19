@@ -1,0 +1,8 @@
+.ginhth08o {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 20.5h10m-5-5v5m-4-9h8m-10.5-7h13l3 11h-19z");
+}

@@ -1,0 +1,8 @@
+.lmrg05rxt {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.94 7.404v3.535H7.403m9.192 2.122H13.06v3.535M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0");
+}

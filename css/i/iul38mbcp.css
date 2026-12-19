@@ -1,0 +1,8 @@
+.iul38mbcp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 12H3m11 0h-4m11 0h-2M5 3.5h5v17H5zm9 2h5v13h-5z");
+}

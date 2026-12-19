@@ -1,0 +1,8 @@
+.sxartoboc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.324 5.674 12.5 4v3.85m-5.369.28L6 9H2.5v6H6l6.5 5v-6.502m3.24-5.74a5.99 5.99 0 0 1 1.705 5.037m.835-8.573a11 11 0 0 1 2.442 11.853M20 21 4 5");
+}

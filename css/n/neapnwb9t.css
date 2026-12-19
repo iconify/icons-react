@@ -1,0 +1,8 @@
+.neapnwb9t {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.84 4.5H3.5v15h17v-9.34m-9.376 9.34A9 9 0 0 1 20 12q.252 0 .5.014m-4-3.514 4-4M11 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0");
+}

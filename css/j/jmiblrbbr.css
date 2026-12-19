@@ -1,0 +1,8 @@
+.jmiblrbbr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 21.5c-4.694 0-8.5-4.253-8.5-9.5S7.306 2.5 12 2.5s8.5 4.253 8.5 9.5-3.806 9.5-8.5 9.5");
+}

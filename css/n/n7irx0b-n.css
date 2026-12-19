@@ -1,0 +1,8 @@
+.n7irx0b-n {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 3.5v16H3zm4 0v16h7z");
+}

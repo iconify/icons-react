@@ -1,0 +1,8 @@
+.soixpd1cc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 12a9 9 0 1 0 1.205-4.501V3M9.25 14.75V9l-1.5.5m6.5 5.5a1.75 1.75 0 0 1-1.75-1.75v-2.5a1.75 1.75 0 1 1 3.5 0v2.5A1.75 1.75 0 0 1 14.25 15");
+}

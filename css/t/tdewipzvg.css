@@ -1,0 +1,8 @@
+.tdewipzvg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.5 15.5h17m-13 5 2-17m-6 5h12.41m0 0h2.767c2.075 0 3.184-2.444 1.818-4.006-1.365-1.56-3.932-.79-4.212 1.264zm-1.41 12 1.412-12");
+}

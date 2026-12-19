@@ -1,0 +1,8 @@
+.ksyr18bfh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 20V5s-1.889-1-4.25-1S3.5 5 3.5 5v15s1.889-1 4.25-1S12 20 12 20m0 0s1.889-1 4.25-1 4.25 1 4.25 1v-6.879M18 3l.499 1.068a4 4 0 0 0 1.933 1.933L21.5 6.5l-1.068.499a4 4 0 0 0-1.933 1.933L18 10l-.499-1.068a4 4 0 0 0-1.933-1.933L14.5 6.5l1.068-.499a4 4 0 0 0 1.933-1.933z");
+}

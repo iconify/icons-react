@@ -1,0 +1,8 @@
+.ni_-rbbzc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m9.5 9.5 5 5m0-5-5 5M12 2l10 10-10 10L2 12z");
+}

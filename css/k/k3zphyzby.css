@@ -1,0 +1,8 @@
+.k3zphyzby {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 7.75v.01M12 12v.01m0 4.24v.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0m-9-4a.25.25 0 1 1 0-.5.25.25 0 0 1 0 .5m0 4.25a.25.25 0 1 1 0-.5.25.25 0 0 1 0 .5m0 4.25a.25.25 0 1 1 0-.5.25.25 0 0 1 0 .5");
+}

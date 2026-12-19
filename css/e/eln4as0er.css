@@ -1,0 +1,8 @@
+.eln4as0er {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 6.25v11.5c0 1.657-3.582 3-8 3s-8-1.343-8-3V6.25m16 0c0 1.657-3.582 3-8 3s-8-1.343-8-3m16 0c0-1.657-3.582-3-8-3s-8 1.343-8 3M20 12c0 1.657-3.582 3-8 3s-8-1.343-8-3");
+}

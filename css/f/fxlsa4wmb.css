@@ -1,0 +1,8 @@
+.fxlsa4wmb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 11.125V4H4v16h7.125M15 21l6-6m-5.5-3-6 3.5v-7z");
+}

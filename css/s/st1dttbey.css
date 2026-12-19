@@ -1,0 +1,8 @@
+.st1dttbey {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 9.582V6H12L9.5 4h-6v16h6.578m10.246-5.826-5.654 5.654M21.5 17a4 4 0 1 1-8 0 4 4 0 0 1 8 0");
+}

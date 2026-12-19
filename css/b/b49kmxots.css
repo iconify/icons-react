@@ -1,0 +1,8 @@
+.b49kmxots {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 16.444V20H4V4h16v3.556M10 12h10m-6-4-4 4 4 4");
+}

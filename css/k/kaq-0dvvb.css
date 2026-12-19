@@ -1,0 +1,8 @@
+.kaq-0dvvb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m16 16-6-6m1.5 6H16v-4.5M4 4h16v16H4z");
+}

@@ -1,0 +1,8 @@
+.ndlktgbsi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 12h.01m2.86-8.533A9 9 0 0 0 12 3a9 9 0 0 0-2.87.467m0 17.066A9 9 0 0 0 12 21a9 9 0 0 0 2.87-.467M9.172 9.172 5.636 5.636a9 9 0 0 0 0 12.728l3.536-3.536m5.656 0 3.536 3.536a9 9 0 0 0 0-12.728l-3.536 3.536M12.25 12a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0");
+}

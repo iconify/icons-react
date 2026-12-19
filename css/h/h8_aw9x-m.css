@@ -1,0 +1,8 @@
+.h8_aw9x-m {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.5 16V8M7 18V6m3.5-3 10 1v16l-10 1z");
+}

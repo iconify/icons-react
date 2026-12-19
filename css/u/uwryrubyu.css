@@ -1,0 +1,8 @@
+.uwryrubyu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 4H4v6m10 10h6v-6M4 14h6v6H4zM17 3l4 4-4 4-4-4z");
+}

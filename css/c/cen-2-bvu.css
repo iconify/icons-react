@@ -1,0 +1,8 @@
+.cen-2-bvu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m17.803 15.306-3.124-5.728m-3.198 7.295 5.019.419m5 .208a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-10-1a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0m5-10a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0");
+}

@@ -1,0 +1,8 @@
+.dik350bdd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17.25 14.5a2.25 2.25 0 0 1 4.5 0c0 2.875-4.5 2.672-4.5 5.75h4.5M4.5 4.25v14m9-14v14m-9-7h9");
+}

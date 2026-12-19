@@ -1,0 +1,8 @@
+.nwfuilbsr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.5 8h17v12h-17zm0 0V4h14v4M14 14h2");
+}

@@ -1,0 +1,8 @@
+.wsfuzkb-m {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13.5 15.143a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0m0 0c0-2.736 1.607-5.893 5.357-9.643M3 15.143a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0m0 0C3 12.407 4.607 9.25 8.357 5.5");
+}

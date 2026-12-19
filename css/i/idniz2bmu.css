@@ -1,0 +1,8 @@
+.idniz2bmu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 9.047V5.955L12 2.5 4 5.955v6.181c0 5.211 3.398 7.688 6 8.753M19.5 16v-1.5a2 2 0 1 0-4 0V16M14 16h7v5h-7z");
+}

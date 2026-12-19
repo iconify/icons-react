@@ -1,0 +1,8 @@
+.saqd5lbao {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 5V2.5m0 19V19m6-14V2.5m0 19V19M5 9H2.5m19 0H19M5 15H2.5m19 0H19m-7 0 3-3-3-3m3 3H9M5 5h14v14H5z");
+}

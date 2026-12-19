@@ -1,0 +1,8 @@
+.rp-zw1bdq {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m19 15-7-7-7 7");
+}

@@ -1,0 +1,8 @@
+.pmnux9b6p {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21 15.5 16.188 20 14 17.954M4 4h6v16H4zm16 0v6h-6V4z");
+}

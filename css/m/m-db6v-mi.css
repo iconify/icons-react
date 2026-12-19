@@ -1,0 +1,8 @@
+.m-db6v-mi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.5 11.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9m0 0c-4.418 0-8 4.03-8 9m13-7.5 1.587 2.316 2.693.793-1.712 2.225.077 2.807L16.5 20.2l-2.645.94.077-2.806-1.712-2.225 2.693-.793z");
+}

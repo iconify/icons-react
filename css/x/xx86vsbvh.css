@@ -1,0 +1,8 @@
+.xx86vsbvh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.554 7.028a8.4 8.4 0 0 0-1.004-1.215L12 2.25 8.45 5.813q-.567.572-1.004 1.215M12 21.25v-7m0 7a8 8 0 0 1-8-8v-7a8 8 0 0 1 8 8m0 7a8 8 0 0 0 8-8v-7a8 8 0 0 0-8 8");
+}

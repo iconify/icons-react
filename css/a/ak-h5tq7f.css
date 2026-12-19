@@ -1,0 +1,8 @@
+.ak-h5tq7f {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m16 14-2 2V9m-6 1 2-2v7m11-3a9 9 0 1 1-18 0 9 9 0 0 1 18 0");
+}

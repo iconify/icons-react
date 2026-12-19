@@ -1,0 +1,8 @@
+.p_hegurnz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 14v6h16v-6h-8l2 2m6-6V4H4v6h8l-2-2");
+}

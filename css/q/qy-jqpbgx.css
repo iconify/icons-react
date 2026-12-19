@@ -1,0 +1,8 @@
+.qy-jqpbgx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 4h16v16H4zm5.708 4.333h1.833a3.667 3.667 0 0 1 0 7.334H9.708z");
+}

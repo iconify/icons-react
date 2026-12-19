@@ -1,0 +1,8 @@
+.ebtbvx_nf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 21A9 9 0 0 1 8.646 3.646a9 9 0 0 0 11.708 11.708A9 9 0 0 1 12 21");
+}

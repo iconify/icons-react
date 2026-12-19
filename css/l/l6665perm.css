@@ -1,0 +1,8 @@
+.l6665perm {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.738 6.682a9.001 9.001 0 0 1 16.113 6.964l-1.51-.872m-.08 4.546a9.001 9.001 0 0 1-16.112-6.966l1.51.872M16 10c0 1.105-1.79 2-4 2s-4-.895-4-2m8 0c0-1.105-1.79-2-4-2s-4 .895-4 2m8 0v4c0 1.105-1.79 2-4 2s-4-.895-4-2v-4");
+}

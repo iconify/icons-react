@@ -1,0 +1,8 @@
+.px18sdbdx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 4H4v4l6 6v7l4-1v-6l2-2m-2.34-8H20v4l-1.172 1.172M20 16 6 2");
+}

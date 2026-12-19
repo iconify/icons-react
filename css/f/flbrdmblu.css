@@ -1,0 +1,8 @@
+.flbrdmblu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.52 20H4V4h16v4.85M4 9h10.594M4 15h6.352M12 4v5m9 8.148C21 19.275 19.433 21 17.5 21S14 19.275 14 17.148c0-1.35.643-2.488 1.378-3.348.153 0 1.028.9 1.247.9 1.094-.675.875-2.7.875-2.7s3.5 2 3.5 5.148");
+}

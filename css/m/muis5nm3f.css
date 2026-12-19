@@ -1,0 +1,8 @@
+.muis5nm3f {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.666 2.031A7 7 0 0 1 19 9v6a7 7 0 1 1-14 0V9.664M12 7v4M9 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0");
+}

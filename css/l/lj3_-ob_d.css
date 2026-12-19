@@ -1,0 +1,8 @@
+.lj3_-ob_d {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 6h16M4 4v4m16-4v4M4 12h16v8H4z");
+}

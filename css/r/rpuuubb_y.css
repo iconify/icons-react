@@ -1,0 +1,8 @@
+.rpuuubb_y {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 2v20m5.658-15.66L6.345 17.653m0-11.306L17.657 17.66M22 12H2");
+}

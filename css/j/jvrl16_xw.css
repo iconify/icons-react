@@ -1,0 +1,8 @@
+.jvrl16_xw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 17V7m-4 7v-4m8 3.113V3m4 6.996V7m4 6.121V10m-4 4 .658 1.41a4 4 0 0 0 1.933 1.932L20 18l-1.41.658a4 4 0 0 0-1.932 1.933L16 22l-.658-1.41a4 4 0 0 0-1.933-1.932L12 18l1.41-.658a4 4 0 0 0 1.932-1.933z");
+}

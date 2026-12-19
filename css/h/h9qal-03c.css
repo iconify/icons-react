@@ -1,0 +1,8 @@
+.h9qal-03c {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 10.133V6H12L9.5 4h-6v16h7.125m8.875-6 2 2h-6m1 5-2-2h6");
+}

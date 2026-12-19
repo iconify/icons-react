@@ -1,0 +1,8 @@
+.fm2f1lnqk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m2 12 10 10 10-10L12 2zM12 2v10m10 0H2");
+}

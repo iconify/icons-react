@@ -1,0 +1,8 @@
+.om8ftzaja {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 20.5h10m-5-4v4m0-4c1.657 0 3-2.686 3-6s-1.343-6-3-6-3 2.686-3 6 1.343 6 3 6m-8.5-12h17v12h-17z");
+}

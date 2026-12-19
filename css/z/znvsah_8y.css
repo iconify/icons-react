@@ -1,0 +1,8 @@
+.znvsah_8y {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 5.5h-17v14h17v-8.344m-3-8.656 3 3-3 3");
+}

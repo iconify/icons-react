@@ -1,0 +1,8 @@
+.sxgg1tblw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m7 20.5 5-4 5 4M8.25 8.75h.01m-.01 3.5h.01M3.5 4.5h17v12h-17zm5 4.25a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m0 3.5a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

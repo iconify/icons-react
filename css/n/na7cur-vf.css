@@ -1,0 +1,8 @@
+.na7cur-vf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7m0 0v6.75M6.5 14l-3-2v4.75a4.25 4.25 0 0 0 8.5 0M17.5 14l3-2v4.75a4.25 4.25 0 0 1-8.5 0");
+}

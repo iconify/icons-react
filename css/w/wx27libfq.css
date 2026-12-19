@@ -1,0 +1,8 @@
+.wx27libfq {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 20.5s-4-2.125-4-8.5 4-8.5 4-8.5");
+}

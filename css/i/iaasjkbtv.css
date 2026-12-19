@@ -1,0 +1,8 @@
+.iaasjkbtv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 9H4m8 0a2 2 0 1 1 4 0m-4 0a2 2 0 1 0 4 0m-8 6H4m4 0a2 2 0 1 1 4 0m-4 0a2 2 0 1 0 4 0m8-6h-4m4 6h-8M4 4h16v16H4z");
+}

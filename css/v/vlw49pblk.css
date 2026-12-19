@@ -1,0 +1,8 @@
+.vlw49pblk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m10 9.5 5 5m0-5-5 5m-4-10h14.5v15H6L1.5 12z");
+}

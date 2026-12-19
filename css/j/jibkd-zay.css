@@ -1,0 +1,8 @@
+.jibkd-zay {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 9V4h5m11 5V4h-5M4 15v5h5m11-5v5h-5m-.174-10.826-5.654 5.654M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0");
+}

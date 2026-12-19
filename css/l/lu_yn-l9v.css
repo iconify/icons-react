@@ -1,0 +1,8 @@
+.lu_yn-l9v {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 10.625V4.5h-17v15h8.125m3.875 1 6-6m-18-5h17M8 9.5l2-5m4 5 2-5");
+}

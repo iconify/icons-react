@@ -1,0 +1,8 @@
+.wc36dtb_y {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.5 4H8m4.5 0H12m4.5 0H16M4.5 4H4m0 4v-.5M4 12v-.5m16-3V8m0-3.5V4m0 8.5V12M4 16v-.5m16 1V16m0 4H4");
+}

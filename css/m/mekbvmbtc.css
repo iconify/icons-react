@@ -1,0 +1,8 @@
+.mekbvmbtc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 14v6h-6v-6m.5-10 5 5m0-5-5 5M4 4h6v16H4z");
+}

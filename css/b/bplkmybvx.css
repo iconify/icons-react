@@ -1,0 +1,8 @@
+.bplkmybvx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 9V2M9 6l3 3 3-3m-3 16v-7m-3 3 3-3 3 3M3 12h18");
+}

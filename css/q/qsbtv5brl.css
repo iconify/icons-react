@@ -1,0 +1,8 @@
+.qsbtv5brl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.54 5.25H3.75v15h15v-7.79m-7.5.29 9-9m-5 0h5v5");
+}

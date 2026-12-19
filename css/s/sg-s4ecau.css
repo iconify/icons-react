@@ -1,0 +1,8 @@
+.sg-s4ecau {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18.874 9A4.006 4.006 0 0 0 15 4c-.57 0-1.113.12-1.604.335M5.1 9a5 5 0 1 1 9.8 0M21 9v4.5a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8V9z");
+}

@@ -1,0 +1,8 @@
+.d47t-achn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 10v10m0-18v4m7 2v6m0 4v2M5 16v4m0-10v2");
+}

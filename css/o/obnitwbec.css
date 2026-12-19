@@ -1,0 +1,8 @@
+.obnitwbec {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.5 5h17m-17 14h17M5 3.5v17m14-17v17M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

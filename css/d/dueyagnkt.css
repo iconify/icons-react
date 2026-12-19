@@ -1,0 +1,8 @@
+.dueyagnkt {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m18 15-2 2M8 9h8m-8 3h4M3.5 4.5h17v15h-17z");
+}

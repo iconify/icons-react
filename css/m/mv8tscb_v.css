@@ -1,0 +1,8 @@
+.mv8tscb_v {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.5 12V3.25h10.172a2 2 0 0 1 1.414.586l2.828 2.828a2 2 0 0 1 .586 1.414V12m-5-8.75v5h5m-2.604 10.9h1.687a1.617 1.617 0 0 0 0-3.233h-1.687v4.666M12 15.917v4.666m-7.9-4.666h3.2l-3.2 4.666h3.2");
+}

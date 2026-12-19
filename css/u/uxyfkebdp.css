@@ -1,0 +1,8 @@
+.uxyfkebdp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18.83 18.83 21 21M8.75 8.75l4.5 4.5m0-4.5-4.5 4.5M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0");
+}

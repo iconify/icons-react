@@ -1,0 +1,8 @@
+.ya2nycbuj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 20V4M8 9l3 3-3 3M4 4h16v16H4z");
+}

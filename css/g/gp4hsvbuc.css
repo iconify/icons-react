@@ -1,0 +1,8 @@
+.gp4hsvbuc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.126 3.469a9 9 0 0 1 11.405 11.405M12 21A9 9 0 0 1 5.636 5.636l12.728 12.728A8.97 8.97 0 0 1 12 21");
+}

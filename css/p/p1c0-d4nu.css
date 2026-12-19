@@ -1,0 +1,8 @@
+.p1c0-d4nu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.5 11.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9m0 0c-4.418 0-8 4.03-8 9M13 18h8m-5-3-3 3 3 3");
+}

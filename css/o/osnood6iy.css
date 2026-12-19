@@ -1,0 +1,8 @@
+.osnood6iy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 20V3.5H8V20M3.5 7.5h17V20h-17z");
+}

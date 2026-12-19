@@ -1,0 +1,8 @@
+.o5xj_ubob {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 17.5H3.5m2.5 0a3 3 0 1 0 6 0m-6 0a3 3 0 1 1 6 0m8.5 0H12m0-11H3.5m8.5 0a3 3 0 1 0 6 0m-6 0a3 3 0 1 1 6 0m2.5 0H18");
+}

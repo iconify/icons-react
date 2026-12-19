@@ -1,0 +1,8 @@
+.bb_t7-yfz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18.666 10 17.5 20.5h-11L5.333 10M19 7l-1-3.5H6L5 7M3 7h18v3H3z");
+}

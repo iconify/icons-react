@@ -1,0 +1,8 @@
+.od5nttt2d {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m10.688 8.5-.876 7m4.376-7-.876 7M16 12H8m13 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0");
+}

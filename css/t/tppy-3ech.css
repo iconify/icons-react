@@ -1,0 +1,8 @@
+.tppy-3ech {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.351 4.12a9 9 0 1 0 3.53 3.53M8 9.811v4.667M6.2 9.813h3.6m2.867 4.52V9.667L15 12.5l2.333-2.833v4.666");
+}

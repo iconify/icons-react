@@ -1,0 +1,8 @@
+.iz_o_7pmd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m18.341 9.053-5.733-5.732H8.366L6.244 5.44l7.358 7.359m-3.115-3.116 2.828 2.829-8.485 8.485-2.828-2.828zM19 13l.34.727a4 4 0 0 0 1.933 1.934L22 16l-.727.34a4 4 0 0 0-1.933 1.933L19 19l-.34-.727a4 4 0 0 0-1.933-1.933L16 16l.727-.34a4 4 0 0 0 1.933-1.933z");
+}

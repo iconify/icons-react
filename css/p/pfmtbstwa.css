@@ -1,0 +1,8 @@
+.pfmtbstwa {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.978 8.5a8.75 8.75 0 0 1 16.763 3.91m-17.477.09A8.73 8.73 0 0 0 6 18.369M3.5 4.5v4h4m2 7.938c0-.932.896-1.688 2-1.688s2 .755 2 1.688c0 2.156-4 2.003-4 4.312h4m6-4V21m1.25-1.75h-5l1.75-4.5");
+}

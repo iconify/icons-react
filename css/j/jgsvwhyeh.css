@@ -1,0 +1,8 @@
+.jgsvwhyeh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 20h6.5l-3.073-5.5M9 20H2.5l3.074-5.5m9.5-6L12 3 8.926 8.5");
+}

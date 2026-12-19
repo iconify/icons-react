@@ -1,0 +1,8 @@
+.dbisvvfhc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 20.25h20m-.75 0s-2.139-3.883-2.5-6-.5-5.5-.5-5.5h-4.918m2.168 11.5s-1.624-5.398-2-8.5c-.376-3.101 0-8 0-8h-8s.376 4.899 0 8-2 8.5-2 8.5");
+}

@@ -1,0 +1,8 @@
+.tma5yombn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 14v6m8 0V8.5l-8-6-8 6V20z");
+}

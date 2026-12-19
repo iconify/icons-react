@@ -1,0 +1,8 @@
+.myxf991ym {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.5 5H4v15h15v-6.5M15 9l6-6m-.5 6H15V3.5");
+}

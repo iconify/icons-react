@@ -1,0 +1,8 @@
+.lxy-8yz_m {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 5H4v5m4-7 2 2-2 2m6 12h6v-5m-4 3-2 2 2 2M14 4h6v6h-6zM4 14h6v6H4z");
+}

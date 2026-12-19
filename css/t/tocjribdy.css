@@ -1,0 +1,8 @@
+.tocjribdy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 4C13.6 4 8.267 11.467 4 20");
+}

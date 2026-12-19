@@ -1,0 +1,8 @@
+.ztemckbiz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 4v3m0 3v6m5-9v4m0 3v2M9 8v2m0 3v3M4 4v16h17");
+}

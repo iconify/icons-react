@@ -1,0 +1,8 @@
+.cfdm01rzy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 5.5h6m-6 3h12m-12 5h8m-8 3h11M4 4v16h17");
+}

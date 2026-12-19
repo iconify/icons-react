@@ -1,0 +1,8 @@
+.b0a_hv-nm {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 4h16v6H4zm0 10h16v6H4z");
+}

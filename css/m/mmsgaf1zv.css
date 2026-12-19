@@ -1,0 +1,8 @@
+.mmsgaf1zv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 7.25v9.5c0 1.881 2.598 3.46 6.098 3.886M4 7.25c0 2.21 3.582 4 8 4s8-1.79 8-4-3.582-4-8-4-8 1.79-8 4m7.075 8.724C7.092 15.744 4 14.053 4 12m15 2.75 2 2h-6m1 5-2-2h6");
+}

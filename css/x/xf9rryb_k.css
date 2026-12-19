@@ -1,0 +1,8 @@
+.xf9rryb_k {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 5h20M4.5 5v15m0-7h15m0 0v7m0-7V5M10 9h4");
+}

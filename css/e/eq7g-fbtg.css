@@ -1,0 +1,8 @@
+.eq7g-fbtg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.98 12.705h3.438a2.062 2.062 0 1 0 0-4.125H9.98v7.333M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0");
+}

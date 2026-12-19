@@ -1,0 +1,8 @@
+.id0_ohrcp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m15 9-6 6m1.5-6H15v4.5m6-1.5a9 9 0 1 1-18 0 9 9 0 0 1 18 0");
+}

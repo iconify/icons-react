@@ -1,0 +1,8 @@
+.fur2-8bks {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 5h16M4 19h4m-4-7h7m10 2.286L15.286 20H13v-2.286L18.714 12z");
+}

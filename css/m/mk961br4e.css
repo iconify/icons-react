@@ -1,0 +1,8 @@
+.mk961br4e {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 16v4H4v-8l2 2M4 8V4h16v8l-2-2m-4 1.077h-4m2 0V15.5m0-4.423L10.08 8.5M12 11.077 13.92 8.5m.08 5h-4");
+}

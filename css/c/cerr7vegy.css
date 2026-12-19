@@ -1,0 +1,8 @@
+.cerr7vegy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19 18.5h3v-9l-5-5H6.5m12.5 14a2 2 0 1 1-4 0m4 0a2 2 0 1 0-4 0m-9 0H3m3 0a2 2 0 1 0 4 0m-4 0a2 2 0 1 1 4 0m0 0h5M4 9h6m-8 4.5h4");
+}

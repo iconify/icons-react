@@ -1,0 +1,8 @@
+.t8j-teb_z {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 20h6V4h-6v2M4 9h6m3 1h4M4 15h6m5 1v-6M4 4h6v16H4z");
+}

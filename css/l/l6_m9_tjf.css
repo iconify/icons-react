@@ -1,0 +1,8 @@
+.l6_m9_tjf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 13v7m10-9v9M9 3v17M19 6v14");
+}

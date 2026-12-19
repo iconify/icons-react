@@ -1,0 +1,8 @@
+.r92oblbxp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 21a9 9 0 1 0 0-18m0 18a9 9 0 0 1 0-18m0 18V3m6 2.292v13.416M15 3.512v16.976");
+}

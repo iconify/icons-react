@@ -1,0 +1,8 @@
+.i3lpedbub {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 12h20M4.5 3l15 4v10l-15 4z");
+}

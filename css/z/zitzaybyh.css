@@ -1,0 +1,8 @@
+.zitzaybyh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21.005 12h-2m-16 0h2M9 3.512V6m6-2.488V6m0 12v2.488M9 18v2.488M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0m-9-4 1.234 2.301 2.57.463-1.807 1.885.354 2.587L12 14.1l-2.351 1.136.354-2.587-1.807-1.885 2.57-.463z");
+}

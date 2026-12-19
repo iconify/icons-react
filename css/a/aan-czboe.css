@@ -1,0 +1,8 @@
+.aan-czboe {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 15 9 9m2 6h4v-4m-7.5 9.5h13v-13h-7v-4h-10v10h4z");
+}

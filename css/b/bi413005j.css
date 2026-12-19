@@ -1,0 +1,8 @@
+.bi413005j {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.065 16a9 9 0 1 1 0-8M10 12h11m-7-4-4 4 4 4");
+}

@@ -1,0 +1,8 @@
+.gn0_3xpww {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17.5 14.5v-8h-8M13 19v-8H5");
+}

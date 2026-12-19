@@ -1,0 +1,8 @@
+.i41lasbek {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18.5 11.667 22.5 9v8l-4-2.667M7.5 4h6l2 3m-12 0h15v12h-15z");
+}

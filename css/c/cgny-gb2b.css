@@ -1,0 +1,8 @@
+.cgny-gb2b {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 9h6v12H10v-6m7.615-11.034a9 9 0 0 1 1.419 1.419M6.389 20.039A9 9 0 0 1 4.97 18.62M9.281 6 7.5 9h3l-1.781 3M4 3h10v12H4z");
+}

@@ -1,0 +1,8 @@
+.pob30gbxo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.5 3.25v5h5m-10 9.5s1-1 2.5-1 2.5 1 2.5 1m5 3h-15V3.25h10.172a2 2 0 0 1 1.414.586l2.828 2.828a2 2 0 0 1 .586 1.414zm-5.5-8a2 2 0 1 1-4 0 2 2 0 0 1 4 0");
+}

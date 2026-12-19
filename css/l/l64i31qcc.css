@@ -1,0 +1,8 @@
+.l64i31qcc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 20.065a9 9 0 1 1 8 0M12 10v11m4-7-4-4-4 4");
+}

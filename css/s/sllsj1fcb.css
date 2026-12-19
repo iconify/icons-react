@@ -1,0 +1,8 @@
+.sllsj1fcb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.5 20.5h12v-12h-5v-5h-12v12h5z");
+}

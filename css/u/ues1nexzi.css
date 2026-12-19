@@ -1,0 +1,8 @@
+.ues1nexzi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.75 4.25h-4.5v4.5m0-4.5 5.629 5.629M19.75 8.75v-4.5h-4.5m-11 11v4.5h4.5m11-4.5v4.5h-4.5m-1.13-9.871 5.63-5.629m-9.87 9.87-5.63 5.629m9.87-5.629 5.629 5.629M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

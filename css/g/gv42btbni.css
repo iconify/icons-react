@@ -1,0 +1,8 @@
+.gv42btbni {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 3v18m-8-9h4m8 0h4M4 7h16v10H4z");
+}

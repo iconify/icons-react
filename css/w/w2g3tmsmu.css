@@ -1,0 +1,8 @@
+.w2g3tmsmu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.5 4H14v1.5M18.5 4H20v1.5M15.5 10H14V8.5m4.5 1.5H20V8.5M15.5 14H14v1.5m4.5-1.5H20v1.5M15.5 20H14v-1.5m4.5 1.5H20v-1.5M5.5 14H4v1.5M8.5 14H10v1.5M5.5 20H4v-1.5M8.5 20H10v-1.5M4 4h6v6H4z");
+}

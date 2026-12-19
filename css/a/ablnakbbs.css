@@ -1,0 +1,8 @@
+.ablnakbbs {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.5 20s-4-2-4-8 4-8 4-8m9 16s4-2 4-8-4-8-4-8M5 20h14M12 8v4.5m0 3.25h.01m.24 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

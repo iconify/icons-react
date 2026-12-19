@@ -1,0 +1,8 @@
+.hsuta5bds {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 17 17 7m0 10L7 7M4 4h16v16H4zm13 8a5 5 0 1 1-10 0 5 5 0 0 1 10 0");
+}

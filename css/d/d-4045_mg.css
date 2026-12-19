@@ -1,0 +1,8 @@
+.d-4045_mg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.5 4h-3v16h3m9-16h3v16h-3");
+}

@@ -1,0 +1,8 @@
+.e275xubbs {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 20v-5l14-6V4m0 15v-1m0-4v-1M5 6V5m0 6v-1");
+}

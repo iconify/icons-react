@@ -1,0 +1,8 @@
+.n92wrnt-x {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 12h10M7 12V4h10v8M7 12v8h10v-8");
+}

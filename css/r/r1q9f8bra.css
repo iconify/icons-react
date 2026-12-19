@@ -1,0 +1,8 @@
+.r1q9f8bra {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 21a5 5 0 0 1 0-10m0 10a5 5 0 0 0 0-10m0 10V11m3-3a5 5 0 0 0 10 0M11 8a5 5 0 0 1 10 0M11 8h10");
+}

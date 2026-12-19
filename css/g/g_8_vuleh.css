@@ -1,0 +1,8 @@
+.g_8_vuleh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.043 16.043 14.5 10.5l-8.346 8.346m6.182-15.84a9 9 0 1 0 8.657 8.642M9.25 9.25h.01M18 3v3m0 0v3m0-3h-3m3 0h3M9.5 9.25a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

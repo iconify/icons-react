@@ -1,0 +1,8 @@
+.zgkenrd2k {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 22.5c-4.142 0-7.5-4.701-7.5-10.5S7.858 1.5 12 1.5s7.5 4.701 7.5 10.5-3.358 10.5-7.5 10.5");
+}

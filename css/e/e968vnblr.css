@@ -1,0 +1,8 @@
+.e968vnblr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11 21v-8H3M13 3v8h8");
+}

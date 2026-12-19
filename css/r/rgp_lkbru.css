@@ -1,0 +1,8 @@
+.rgp_lkbru {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.055 20A9.004 9.004 0 0 1 20 12.055M4 4h16v16H4zm8 6a2 2 0 1 1-4 0 2 2 0 0 1 4 0");
+}

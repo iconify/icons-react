@@ -1,0 +1,8 @@
+.q44o_gbfc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 8.5v-1A5 5 0 0 1 16.331 5M12 12.5v4m-8-8h16v12H4z");
+}

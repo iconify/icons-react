@@ -1,0 +1,8 @@
+.bzmxl-bta {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 12h3m10 0h3m-10 3 2 2 2-2m-2 2V7m-2 2 2-2 2 2M4 4h16v16H4z");
+}

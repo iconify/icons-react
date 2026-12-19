@@ -1,0 +1,8 @@
+.wam9bnsyc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.5 3.25v5h5m-11 6h.01m3.49 0h.01m3.49 0h.01m3.99 6.5h-15V3.25h10.172a2 2 0 0 1 1.414.586l2.828 2.828a2 2 0 0 1 .586 1.414zm-10.75-6.5a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m3.5 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m3.5 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

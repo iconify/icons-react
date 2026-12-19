@@ -1,0 +1,8 @@
+.lxrtxc-yk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 9.75v-7m-4 4 4-4 4 4m-4 14.5v-7m-4 3 4 4 4-4");
+}

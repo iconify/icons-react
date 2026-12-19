@@ -1,0 +1,8 @@
+.dbt1-vb8h {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0m0 0h7a3 3 0 1 0 0-6H8a3 3 0 1 1 0-6h13m-3-3 3 3-3 3");
+}

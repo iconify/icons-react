@@ -1,0 +1,8 @@
+.cpg1m2bwx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 9.531V4H4v16h7.54M4 12h10.129M10 8H8m2 8H8m10-3v8m-3-3 3 3 3-3");
+}

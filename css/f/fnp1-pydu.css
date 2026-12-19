@@ -1,0 +1,8 @@
+.fnp1-pydu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m10.4 20 6.4-16H7.2");
+}

@@ -1,0 +1,8 @@
+.wrf4bdcka {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21 12a9 9 0 1 1-1.205-4.501V3m-6.209 5.5H10.66l-.409 3.463a2.188 2.188 0 1 1 0 2.7");
+}

@@ -1,0 +1,8 @@
+.bankflbqk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18.83 18.83 21 21M12.75 9l2 2-2 2m-3.5-4-2 2 2 2M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0");
+}

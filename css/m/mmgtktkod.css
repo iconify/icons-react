@@ -1,0 +1,8 @@
+.mmgtktkod {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 9.055V4H4v16h10.36M4 12h11.313M10 8H8m2 8H8m11.375-3L17 17h4l-2.375 4");
+}

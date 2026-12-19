@@ -1,0 +1,8 @@
+.jfq4-megj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 15.848V4.5h-17v15h9.535M7 8l5 3 5-3m-.5 5.5v4l3 3");
+}

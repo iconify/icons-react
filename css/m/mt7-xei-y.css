@@ -1,0 +1,8 @@
+.mt7-xei-y {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 5.822c6.504-6.44 17.654 5.52 0 15.178C-5.654 11.342 5.496-.618 12 5.822m0 0-2.5 2.5L13.178 12l-2.5 2.5");
+}

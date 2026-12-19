@@ -1,0 +1,8 @@
+.o9w-v-1mv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 8v-.5M4 12v-.5M4 16v-.5M4 20h16V4H4");
+}

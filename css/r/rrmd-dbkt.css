@@ -1,0 +1,8 @@
+.rrmd-dbkt {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.17 9.174 4 14.344V20h5.657l5.17-5.17M12 6.343 15.243 3.1l5.656 5.657L17.658 12M20 20 4 4");
+}

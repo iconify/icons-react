@@ -1,0 +1,8 @@
+.qysxunbov {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 12.5A8.5 8.5 0 1 1 11.5 4m0-1.5c5.523 0 10 4.477 10 10h-10z");
+}

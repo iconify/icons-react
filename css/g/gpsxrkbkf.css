@@ -1,0 +1,8 @@
+.gpsxrkbkf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.531 4H4v4l6 6v7l4-1v-6l1.717-1.717M18 3v3m0 0v3m0-3h-3m3 0h3");
+}

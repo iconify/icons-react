@@ -1,0 +1,8 @@
+.inxxtoblb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19.5 10.856V3.5h-15v17h5.36M9 8h6m-6 4h3.79m3.71 1.5.658 1.41a4 4 0 0 0 1.933 1.932l1.409.658-1.41.658a4 4 0 0 0-1.932 1.933L16.5 21.5l-.658-1.41a4 4 0 0 0-1.933-1.932L12.5 17.5l1.41-.658a4 4 0 0 0 1.932-1.933z");
+}

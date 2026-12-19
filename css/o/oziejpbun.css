@@ -1,0 +1,8 @@
+.oziejpbun {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m20.191 6.638-3.535 3.535 2.12 9.192-2.828 1.414-3.535-6.364-2.475 2.475v2.829l-1.061 1.06-2.12-3.535-3.536-2.121 1.06-1.061H7.11l2.475-2.475L3.22 8.052l1.414-2.829 9.192 2.122 3.536-3.536a2 2 0 1 1 2.828 2.829");
+}

@@ -1,0 +1,8 @@
+.fp0hj_tpe {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.5 12h17M12 4.25h.01M12 19.75h.01m.24-15.5a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m0 15.5a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

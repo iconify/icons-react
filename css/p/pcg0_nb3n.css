@@ -1,0 +1,8 @@
+.pcg0_nb3n {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m8 20.5 4-3.5 4 3.5M2 4.5h20m-6 5-3.4 2.97-2-2.1L8 12.5m-4-8h16V17H4z");
+}

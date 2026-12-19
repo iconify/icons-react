@@ -1,0 +1,8 @@
+.pw5x5hbij {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.5 12h7M12 2l10 10-10 10L2 12z");
+}

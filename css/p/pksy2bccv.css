@@ -1,0 +1,8 @@
+.pksy2bccv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 9.5v-4h6m-6 9v4h6m-10.5-4v-5h7v5zM13 21v-5h7v5zm0-13V3h7v5z");
+}

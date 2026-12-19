@@ -1,0 +1,8 @@
+.ihp_-pb1r {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 5v2m0 3v6m5-11v5m0 3v3M9 5v3m0 3v5M4 4v16h17");
+}

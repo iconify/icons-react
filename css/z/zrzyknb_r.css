@@ -1,0 +1,8 @@
+.zrzyknb_r {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 10.5a4 4 0 1 0 0-8 4 4 0 0 0 0 8m0 0v7m4-2.64c2.963.573 5 1.762 5 3.136 0 1.933-4.03 3.5-9 3.5s-9-1.567-9-3.5c0-1.374 2.037-2.563 5-3.136");
+}

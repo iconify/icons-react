@@ -1,0 +1,8 @@
+.xqxam_10t {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 9V8a4 4 0 0 0-4-4M9 20H8a4 4 0 0 1-4-4m16.5 4.5-.75-1.714m0 0L17 12.5l-2.75 6.286m5.5 0h-5.5m0 0L13.5 20.5M7.5 3v10m-4-7.5h8v5h-8z");
+}

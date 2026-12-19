@@ -1,0 +1,8 @@
+.oiitb-cfg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.25 12a8.75 8.75 0 0 0 16.534 4M3.25 12a8.75 8.75 0 0 1 16.534-4M3.25 12H1.5M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0m0 0h6");
+}

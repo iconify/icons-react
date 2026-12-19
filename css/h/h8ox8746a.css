@@ -1,0 +1,8 @@
+.h8ox8746a {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 20.5v-17h6");
+}

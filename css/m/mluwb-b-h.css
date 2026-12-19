@@ -1,0 +1,8 @@
+.mluwb-b-h {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m5 4 7 9m0 0 7-9m-7 9v7.5");
+}

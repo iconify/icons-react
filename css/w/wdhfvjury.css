@@ -1,0 +1,8 @@
+.wdhfvjury {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.5 4.5h7a8 8 0 0 1 8 8v7m-8-9h2v2m-8-2h2m6 6v2");
+}

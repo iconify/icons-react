@@ -1,0 +1,8 @@
+.l9ntttbib {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 3v11m0 6v1m4-13.584c3.532.772 6 2.534 6 4.584 0 2.761-4.477 5-10 5S2 14.761 2 12c0-2.05 2.468-3.812 6-4.584M18.45 6.01 16 7.424l1.414 2.45");
+}

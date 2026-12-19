@@ -1,0 +1,8 @@
+.mz-mxt0ip {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 15v-5l4-2.5V15 9.5l4 2.5v3M12 2.25l8.444 4.875v9.75L12 21.75l-8.444-4.875v-9.75z");
+}

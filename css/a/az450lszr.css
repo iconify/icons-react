@@ -1,0 +1,8 @@
+.az450lszr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 11c5.247 0 9.5-1.567 9.5-3.5S17.247 4 12 4 2.5 5.567 2.5 7.5 6.753 11 12 11m0 0v5m5 2c0 1.105-2.239 2-5 2s-5-.895-5-2");
+}

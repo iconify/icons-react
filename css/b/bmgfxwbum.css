@@ -1,0 +1,8 @@
+.bmgfxwbum {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.527 2.515A7.5 7.5 0 0 0 8 16.345V18h8v-1.655a7.53 7.53 0 0 0 2.858-3.304M8 21h8m1-18.5.499 1.068a4 4 0 0 0 1.933 1.933L20.5 6l-1.068.499a4 4 0 0 0-1.933 1.933L17 9.5l-.499-1.068a4 4 0 0 0-1.933-1.933L13.5 6l1.068-.499a4 4 0 0 0 1.933-1.933z");
+}

@@ -1,0 +1,8 @@
+.ruunuobkk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 4a4 4 0 0 1 4 4v12H7v-8.126a4.01 4.01 0 0 1-4-1.228V5.354A4 4 0 0 1 6 4m12 0a4 4 0 0 0-4 4v12h3v-8.126a4.01 4.01 0 0 0 4-1.228V5.354A4 4 0 0 0 18 4");
+}

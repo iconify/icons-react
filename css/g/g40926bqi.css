@@ -1,0 +1,8 @@
+.g40926bqi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.5 7.5v-4h10v10h-4M7 11h6M3.5 7.5h13v13h-13z");
+}

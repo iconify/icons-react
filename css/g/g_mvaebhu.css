@@ -1,0 +1,8 @@
+.g_mvaebhu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.72 7.725A7.01 7.01 0 0 1 14.5 2.5a7 7 0 0 1 1.77 13.774m.23-1.774a7 7 0 1 1-14 0 7 7 0 0 1 14 0");
+}

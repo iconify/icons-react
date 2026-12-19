@@ -1,0 +1,8 @@
+.mdbw2slnr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 3.5V12m0 0v8.5m0-8.5H3.5m8.5 0h8.5");
+}

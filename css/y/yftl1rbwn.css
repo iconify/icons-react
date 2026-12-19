@@ -1,0 +1,8 @@
+.yftl1rbwn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.5 8.5h17m-8.39 7h8.39m-13 5 2-17m-6 12h4.588m6.412 5 2-17");
+}

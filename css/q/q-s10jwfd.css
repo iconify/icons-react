@@ -1,0 +1,8 @@
+.q-s10jwfd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19.25 19.25 4.75 4.75m9 14.5h5.5v-5.5m-9-9h-5.5v5.5");
+}

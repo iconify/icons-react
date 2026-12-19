@@ -1,0 +1,8 @@
+.nyxfnibgf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.5 8v6m4-2.25h2c1.105 0 2-.84 2-1.875S15.605 8 14.5 8h-2zm0 0V14m-9-10h17v14H15l-3 3-3-3H3.5z");
+}

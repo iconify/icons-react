@@ -1,0 +1,8 @@
+.m28-eabtm {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 11.111V20h16V4h-8.889M13 13 5 5m2.5 8H13V7.5");
+}

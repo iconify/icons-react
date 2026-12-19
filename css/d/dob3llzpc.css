@@ -1,0 +1,8 @@
+.dob3llzpc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.813 6.545a7.5 7.5 0 0 1 4.617 7.986M9.187 6.545a7.5 7.5 0 0 0-4.617 7.986m12.09 4.846A7.47 7.47 0 0 1 12 21c-1.76 0-3.38-.607-4.66-1.623M15 5.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0m-7 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0m14 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

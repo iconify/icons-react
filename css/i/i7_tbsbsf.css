@@ -1,0 +1,8 @@
+.i7_tbsbsf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13.5 17H7v-6.5m-3.5-7h7v7h-7zm10 10h7v7h-7z");
+}

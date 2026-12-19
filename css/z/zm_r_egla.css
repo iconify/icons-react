@@ -1,0 +1,8 @@
+.zm_r_egla {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.25 8.25h.01m11.49 7.5h.01M3 5h18v14H3zm12 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0M6.5 8.25a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m11.5 7.5a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

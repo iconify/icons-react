@@ -1,0 +1,8 @@
+.u1dq-cbuy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m5 20 7-16.5L19 20M7.121 15h9.758");
+}

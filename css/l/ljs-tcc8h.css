@@ -1,0 +1,8 @@
+.ljs-tcc8h {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.25 7h.01m-.01 14a9 9 0 1 1 7.816-13.465L12.25 12l7.816 4.465A9 9 0 0 1 12.25 21m.25-14a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

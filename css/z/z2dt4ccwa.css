@@ -1,0 +1,8 @@
+.z2dt4ccwa {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 4v3H4V4m16 16v-3H4v3m10-8h-4");
+}

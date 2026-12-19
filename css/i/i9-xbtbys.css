@@ -1,0 +1,8 @@
+.i9-xbtbys {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.5 7h-12m9-3 3 3-3 3m3 7h-12m9-3 3 3-3 3m7-17v18");
+}

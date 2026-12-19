@@ -1,0 +1,8 @@
+.cl2_qob0h {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 12 3.556 7.125v9.75L12 21.75zm0 0V2.25l8.444 4.875v9.75z");
+}

@@ -1,0 +1,8 @@
+.y_idbo2pf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 8h6M4 20.25h16V7.75l-4-4H4zm11-6a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

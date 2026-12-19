@@ -1,0 +1,8 @@
+.ojvoksbvx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 10.625V4.5h-17v15h8.125M13 14a2 2 0 1 1-4 0 2 2 0 0 1 4 0m0 0V8l2 1m.5 11.5 6-6");
+}

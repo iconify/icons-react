@@ -1,0 +1,8 @@
+.niuhanbru {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13.125 4H4v16h16V9m-3 11a5 5 0 0 0-5-5m0 0a5 5 0 0 0-5 5m5-5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7m9-10h-4");
+}

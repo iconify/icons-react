@@ -1,0 +1,8 @@
+.db0wm_p_q {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 3.5v17M4 3.5v17M10.5 6v12H7V6zM17 6v12h-3.5V6z");
+}

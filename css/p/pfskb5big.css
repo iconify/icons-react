@@ -1,0 +1,8 @@
+.pfskb5big {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 19.5h-7v-6.495c0-7.577 6.533-8.505 6.533-8.505v2.706a4.32 4.32 0 0 0-2.722 4.012v.86H20.5zm-10 0h-7v-6.495c0-7.577 6.533-8.505 6.533-8.505v2.706a4.32 4.32 0 0 0-2.722 4.012v.86H10.5z");
+}

@@ -1,0 +1,8 @@
+.s1siktbpr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.5 20.25V3.75m-3 13.5 3 3 3-3m-6-10.5 3-3 3 3m8 13.5V3.75m-3 13.5 3 3 3-3m-6-10.5 3-3 3 3");
+}

@@ -1,0 +1,8 @@
+.cv395_zka {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13 10.857 17 20h4L14 4h-4L3 20h6zM10 4l3 6.857");
+}

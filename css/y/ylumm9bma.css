@@ -1,0 +1,8 @@
+.ylumm9bma {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m12 2 10 10-10 10L2 12zm5 5H7v10h10z");
+}

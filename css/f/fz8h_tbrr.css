@@ -1,0 +1,8 @@
+.fz8h_tbrr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.995 8v.889m0 0a3.111 3.111 0 0 0 0 6.222m0-6.222a3.111 3.111 0 0 1 0 6.222m0 0V16m2.83-6.832-.629.629m-4.4 4.4-.628.628M16 11.995h-.889m-6.222 0H8m6.831 2.83-.628-.628m-4.4-4.4-.629-.629M12 2.5 4 5.955v6.181c0 6.763 5.724 8.92 8 9.364 2.276-.444 8-2.601 8-9.364V5.955z");
+}

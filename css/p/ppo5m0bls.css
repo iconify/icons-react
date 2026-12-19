@@ -1,0 +1,8 @@
+.ppo5m0bls {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 7.5V11m0 0v3.5m0-3.5H8.5m3.5 0h3.5m-12-7h17v14H15l-6 3v-3H3.5z");
+}

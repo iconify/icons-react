@@ -1,0 +1,8 @@
+.hstdw2bow {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5.5 4.5c7.732 0 14 6.268 14 14m-14-8a8 8 0 0 1 8 8m-7-1h.04m.96 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0");
+}

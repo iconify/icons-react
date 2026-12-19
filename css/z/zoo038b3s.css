@@ -1,0 +1,8 @@
+.zoo038b3s {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 9.5V7h2.5M17 9.5V7h-2.5M7 14.5V17h2.5m7.5-2.5V17h-2.5M4 4h16v16H4z");
+}

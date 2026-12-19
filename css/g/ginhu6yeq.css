@@ -1,0 +1,8 @@
+.ginhu6yeq {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 2v1.5m0 17V22m5-18.663-.75 1.3m-8.5 14.722L7 20.658M20.664 6.996l-1.3.75m-14.722 8.5-1.299.75m18.663-5h-1.5m-17 0h-1.5m18.663 5-1.3-.75m-14.722-8.5-1.299-.75M17.01 20.658l-.75-1.3M7.76 4.637l-.75-1.299M14 12h6m-6 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0m6 0a8 8 0 1 1-16 0 8 8 0 0 1 16 0m-8.99 1.735-3 5.195m0-13.86 3 5.195");
+}

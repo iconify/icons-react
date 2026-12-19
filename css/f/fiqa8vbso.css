@@ -1,0 +1,8 @@
+.fiqa8vbso {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18 17.333V20H6l5-8-5-8h12v2.667");
+}

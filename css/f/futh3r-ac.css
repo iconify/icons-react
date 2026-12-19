@@ -1,0 +1,8 @@
+.futh3r-ac {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18m0 0v3m0 4v4m0 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7.797-6.504-2.598 1.5m-12.99-1.5 2.597 1.5");
+}

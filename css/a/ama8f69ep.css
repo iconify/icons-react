@@ -1,0 +1,8 @@
+.ama8f69ep {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 10h-16V3zm0 4h-16v7z");
+}

@@ -1,0 +1,8 @@
+.sw4rtsbss {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m20 19-8-8-8 8M5 6h14");
+}

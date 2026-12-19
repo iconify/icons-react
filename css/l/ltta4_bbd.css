@@ -1,0 +1,8 @@
+.ltta4_bbd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.5 10h6m-7 4h6M3.5 3.5h15l.219.464a12 12 0 0 1 .823 7.858l-.084.356a12 12 0 0 0 .823 7.857l.219.465h-15l-.219-.465a12 12 0 0 1-.823-7.857l.084-.356a12 12 0 0 0-.823-7.858z");
+}

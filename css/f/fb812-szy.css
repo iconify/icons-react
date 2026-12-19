@@ -1,0 +1,8 @@
+.fb812-szy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m12 4.5-.205 1.64m-.628 5.027L10 20.5m.156-16H19M20 20 4 4");
+}

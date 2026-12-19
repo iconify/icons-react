@@ -1,0 +1,8 @@
+.flm0oduji {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.25 8.333h5.5l-5.5 7.334h5.5M4 4h16v16H4z");
+}

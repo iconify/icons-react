@@ -1,0 +1,8 @@
+.p-epwsb_v {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 6v2m8-4v2m0 8v2m-8-2v2M4 4v16h17M8 8h4v6H8zm8-2h4v8h-4z");
+}

@@ -1,0 +1,8 @@
+.kumj_zbxg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 6V4h16v2M4 18v2h16v-2M4 9.5h16v5H4z");
+}

@@ -1,0 +1,8 @@
+.zeqy2bimh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11 14v7m3 0H8M3.5 4h15l3 5-3 5h-15z");
+}

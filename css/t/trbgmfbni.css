@@ -1,0 +1,8 @@
+.trbgmfbni {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.005 6.5V4m0 16v-2.5M6.5 12H4m16 0h-2.5M4 4h16v16H4z");
+}

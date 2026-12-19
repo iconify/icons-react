@@ -1,0 +1,8 @@
+.f0_cerb9b {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 16h4l-4 4h4m5.294-10.562 4.83 1.294L15 14.268l4.83 1.294M3 4.552 8.796 3l-4.243 7.348 5.796-1.553");
+}

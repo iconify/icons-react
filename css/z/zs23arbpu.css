@@ -1,0 +1,8 @@
+.zs23arbpu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 11h8m-6 6 2-6 2 6m-2-9.5h.02m.48 0a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0M4 4h16v16H4z");
+}

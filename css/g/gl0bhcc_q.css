@@ -1,0 +1,8 @@
+.gl0bhcc_q {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 3h10v4H9zm-6 7h12v4H3zm6 7h10v4H9z");
+}

@@ -1,0 +1,8 @@
+.sumjv6k2m {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 4H4v6m10 10h6v-6M14 4h6v6h-6zM4 14h6v6H4z");
+}

@@ -1,0 +1,8 @@
+.h0mputb3z {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 8.333v7.334M4 4h16v16H4z");
+}

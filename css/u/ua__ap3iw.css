@@ -1,0 +1,8 @@
+.ua__ap3iw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 12H8m12 7H4M20 5H10");
+}

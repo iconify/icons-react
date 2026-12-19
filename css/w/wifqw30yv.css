@@ -1,0 +1,8 @@
+.wifqw30yv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 4c-9 0-8 16-16 16");
+}

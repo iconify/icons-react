@@ -1,0 +1,8 @@
+.y2wrlnbtj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 20H2.5L12 3l4.75 8.5L21.5 20zm4.75-8.5L12 20");
+}

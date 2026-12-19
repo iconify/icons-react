@@ -1,0 +1,8 @@
+.gpoyvomoq {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.75 9h16.5M8 3v2m8-2v2m-4.25 7.75h4.5m-8.25 0h.01m3.74 3.5h4.5m-8.25 0h.01M3.75 5h16.5v15H3.75zm4.5 7.75a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m0 3.5a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

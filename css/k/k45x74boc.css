@@ -1,0 +1,8 @@
+.k45x74boc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.5 7a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0m0 10a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0m10 0a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0M17.25 3.25l.499 1.068a4 4 0 0 0 1.933 1.933l1.068.499-1.068.499a4 4 0 0 0-1.933 1.933l-.499 1.068-.499-1.068a4 4 0 0 0-1.933-1.933L13.75 6.75l1.068-.499a4 4 0 0 0 1.933-1.933z");
+}

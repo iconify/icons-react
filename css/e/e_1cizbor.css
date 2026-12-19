@@ -1,0 +1,8 @@
+.e_1cizbor {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m12 2.5 3.897 2.25v4.5L12 11.5 8.103 9.25v-4.5zM6.5 12l3.897 2.25v4.5L6.5 21l-3.897-2.25v-4.5zm11 0 3.897 2.25v4.5L17.5 21l-3.897-2.25v-4.5z");
+}

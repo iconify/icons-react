@@ -1,0 +1,8 @@
+.lj9cul0xg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 4H4m16 16H4m11-9H9m3-7v3.5m0 9V20m7-12.5v9H5v-9z");
+}

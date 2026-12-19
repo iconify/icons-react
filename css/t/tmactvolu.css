@@ -1,0 +1,8 @@
+.tmactvolu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17.656 4H20v16H4V4h2.336M20 14h-5a3 3 0 1 1-6 0H4m8-3V4m3 3-3-3-3 3");
+}

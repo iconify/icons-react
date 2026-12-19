@@ -1,0 +1,8 @@
+.x_dddvd5u {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 4h16m0 16H4M5 9.5C5.254 8.637 6.149 8 7.214 8 8.477 8 9.5 8.895 9.5 10s-1.023 2-2.286 2c1.263 0 2.286.895 2.286 2s-1.023 2-2.286 2c-1.065 0-1.96-.637-2.214-1.5m9-6.25h1.75a3.75 3.75 0 1 1 0 7.5H14z");
+}

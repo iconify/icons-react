@@ -1,0 +1,8 @@
+.l_o-wm3wc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 17c-5.523 0-10-2.239-10-5s4.477-5 10-5 10 2.239 10 5c0 2.055-2.478 3.82-6.021 4.589M9 20l3-3-3-3");
+}

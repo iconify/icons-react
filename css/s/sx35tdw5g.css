@@ -1,0 +1,8 @@
+.sx35tdw5g {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m16 9-2 1.5 2 1.5M8 9l2 1.5L8 12m2 3.5h4m7-3.5a9 9 0 1 1-18 0 9 9 0 0 1 18 0");
+}

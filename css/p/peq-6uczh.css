@@ -1,0 +1,8 @@
+.peq-6uczh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m15 15-3-3-3 3m6-6H9m12 3a9 9 0 1 1-18 0 9 9 0 0 1 18 0");
+}

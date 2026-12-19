@@ -1,0 +1,8 @@
+.ane_wvbhw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m9 15 6-6m-2 6H9v-4m7.5 9.5h-13v-13h7v-4h10v10h-4z");
+}

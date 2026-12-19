@@ -1,0 +1,8 @@
+.rr2v1dm-c {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 20.25 12 12 8 3.75m5 16.5L17 12l-4-8.25");
+}

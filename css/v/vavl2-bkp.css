@@ -1,0 +1,8 @@
+.vavl2-bkp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.808 13.192c.799.8 1.702 1.496 2.687 2.066l1.669-2.503A9.96 9.96 0 0 0 20 14v7a16.95 16.95 0 0 1-12.02-4.98m2.707-8.37A10 10 0 0 1 10 4H3c0 3.243.908 6.274 2.484 8.853M4 20 20 4");
+}

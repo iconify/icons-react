@@ -1,0 +1,8 @@
+.uqaulybup {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 10h6m-6 4h4m-1 7a9 9 0 1 0-6.364-2.636L4 21z");
+}

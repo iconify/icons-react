@@ -1,0 +1,8 @@
+.qu97_703t {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m20 12-8-8m-1 7L9 9m-1 5-2-2m15-5-4-4m-4 2L2.5 15.5l6 6L19 11M3 21l2.5-2.5M16 8l3-3");
+}

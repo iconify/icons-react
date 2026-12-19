@@ -1,0 +1,8 @@
+.k_vlzrbnt {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.193 9.006a6.05 6.05 0 0 0-4.693-4.8m7.494 7.988a6.05 6.05 0 0 0 4.8-4.694m-15.59 9a6.055 6.055 0 0 1 4.802-4.694m7.493 7.988a6.05 6.05 0 0 1-4.694-4.8M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0m-6 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

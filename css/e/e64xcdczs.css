@@ -1,0 +1,8 @@
+.e64xcdczs {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 3.5v17m-3-17h6m-6 17h6");
+}

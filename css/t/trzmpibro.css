@@ -1,0 +1,8 @@
+.trzmpibro {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 1.5V3m7.072 1.425-1.06 1.061m3.99 6.01h-1.5m-17 0h-1.5m3.993-6.008L4.934 4.427M7 11.5a5 5 0 0 1 10 0m-14 4h3.29m11.417 0H21m-15 4h12M12 11v5m-2-2 2 2 2-2");
+}

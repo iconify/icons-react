@@ -1,0 +1,8 @@
+.gt7putnge {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 20V4H4v16zm0 0h6V10h-6m-6 6.5h2M21 7V5a2 2 0 0 0-2-2h-2");
+}

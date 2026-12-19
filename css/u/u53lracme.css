@@ -1,0 +1,8 @@
+.u53lracme {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 11H9m3 3-3-3 3-3M3.5 4h17v14H15l-6 3v-3H3.5z");
+}

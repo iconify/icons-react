@@ -1,0 +1,8 @@
+.ihvcwj-3t {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17.5 4v6.5a5.5 5.5 0 1 1-11 0V4M4 20.5h16");
+}

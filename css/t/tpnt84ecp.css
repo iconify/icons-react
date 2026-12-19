@@ -1,0 +1,8 @@
+.tpnt84ecp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.877 4.877 12 2 9.123 4.877m0 14.246L12 22l2.877-2.877m4.246-10L22 12l-2.877 2.877m-14.246 0L2 12l2.877-2.877M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

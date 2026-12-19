@@ -1,0 +1,8 @@
+.bij_s99fj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 9V4h5m11 5V4h-5M4 15v5h5m11-5v5h-5m-1.396-6.396 2.146 2.146m-1-4.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

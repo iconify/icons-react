@@ -1,0 +1,8 @@
+.ckra2k-gg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 5h3.5v15.5h-15V5H8m4 6.75h4m-4 4h4m-7.25-4h.01m-.01 4h.01M8 3h8v4H8zm1 8.75a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m0 4a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

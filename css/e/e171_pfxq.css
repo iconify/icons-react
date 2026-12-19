@@ -1,0 +1,8 @@
+.e171_pfxq {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18 7.5h3V15H11v6.5M4 4h14v7H4z");
+}

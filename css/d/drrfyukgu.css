@@ -1,0 +1,8 @@
+.drrfyukgu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.5 3.25v5h5m0 12.5h-15V3.25h10.172a2 2 0 0 1 1.414.586l2.828 2.828a2 2 0 0 1 .586 1.414zm-5.75-3.25h-3.5c-.966 0-1.75-.79-1.75-1.765a1.76 1.76 0 0 1 1.434-1.736A2.11 2.11 0 0 1 12 11.5a2.11 2.11 0 0 1 2.066 2.499 1.76 1.76 0 0 1 1.434 1.736c0 .975-.784 1.765-1.75 1.765");
+}

@@ -1,0 +1,8 @@
+.j4la4usek {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.25 16.25h.01m-4.01 0h.01m-4.01 0h.01m7.99-4h.01m-4.01 0h.01m3.99-4h.01M4 4h16v16H4zm12.5 12.25a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m-4 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m-4 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m8-4a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m-4 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m4-4a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

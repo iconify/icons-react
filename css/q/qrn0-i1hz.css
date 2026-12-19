@@ -1,0 +1,8 @@
+.qrn0-i1hz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m12 2 3.24 6.04 6.746 1.215-4.743 4.948.929 6.792L12 18.012l-6.172 2.983.93-6.792-4.744-4.948L8.76 8.04z");
+}

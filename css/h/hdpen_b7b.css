@@ -1,0 +1,8 @@
+.hdpen_b7b {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 8.5a5 5 0 1 1 7.823 4.127C13.457 13.564 12 14.843 12 16.5v.5m0 3.75h.01m.24 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

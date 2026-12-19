@@ -1,0 +1,8 @@
+.pia3lbbhr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.5 7.5v-4h10v10h-4m-13-6h13v13h-13zm9 6.24c0 1.673-2.43 3.76-2.5 3.76s-2.5-2.087-2.5-3.76C7.5 12.225 8.62 11 10 11s2.5 1.226 2.5 2.74");
+}

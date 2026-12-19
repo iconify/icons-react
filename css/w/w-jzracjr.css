@@ -1,0 +1,8 @@
+.w-jzracjr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.5 10.5v-7h13v13h-7m-10-6h10v10h-10z");
+}

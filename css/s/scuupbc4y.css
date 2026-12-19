@@ -1,0 +1,8 @@
+.scuupbc4y {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18 9.352V9.25a6 6 0 1 0-12 .102m12-.002a5.002 5.002 0 0 1 .366 9.711M6 9.35a5.002 5.002 0 0 0-.426 9.694m3.926-.789c.952 1.799 5 1.63 5-.388 0-2.352-4.792-1.141-4.792-3.746 0-1.831 3.22-2.139 4.492-.78M12 11.5v1m0 7v1");
+}

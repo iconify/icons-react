@@ -1,0 +1,8 @@
+.dxcrplq2r {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 8V3a9 9 0 0 1 9 9h-5m-4-4a4 4 0 1 0 0 8m0-8a4 4 0 0 1 4 4m0 0a4 4 0 0 1-4 4M9.171 9.173 5.634 5.638A8.97 8.97 0 0 0 3 12a8.97 8.97 0 0 0 2.634 6.362l3.537-3.535m5.656.002 3.535 3.537A8.97 8.97 0 0 1 12 21v-5");
+}

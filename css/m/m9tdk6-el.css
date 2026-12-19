@@ -1,0 +1,8 @@
+.m9tdk6-el {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 4H4v6m10 10h6v-6m-9.5 3a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0M17 3l4 4-4 4-4-4z");
+}

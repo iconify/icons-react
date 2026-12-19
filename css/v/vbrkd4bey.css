@@ -1,0 +1,8 @@
+.vbrkd4bey {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m2 12 10 10 10-10L12 2zm0 0h7m0 0a3 3 0 1 0 6 0 3 3 0 0 0-6 0");
+}

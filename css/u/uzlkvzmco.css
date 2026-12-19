@@ -1,0 +1,8 @@
+.uzlkvzmco {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 12H4m18 0h-4m-2 7h-6m-4 0H4M8 5H4m10 0h-2");
+}

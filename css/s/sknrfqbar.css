@@ -1,0 +1,8 @@
+.sknrfqbar {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 21a9 9 0 1 0 0-18m0 18a9 9 0 1 1 0-18m0 18v-4.497M12 3v4.504m6.366-1.871L15.18 8.817m-6.364 6.364-3.18 3.18m0-12.721 3.185 3.184m6.364 6.364 3.18 3.18M3.004 12.005h4.504m8.999 0h4.497M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0");
+}

@@ -1,0 +1,8 @@
+.v040uzdad {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.5 20h-4V4h4m1.5 8h12m-6 6-6-6 6-6");
+}

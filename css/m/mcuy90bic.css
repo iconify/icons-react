@@ -1,0 +1,8 @@
+.mcuy90bic {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 4v16M4 4v16M9.5 6h5v12h-5z");
+}

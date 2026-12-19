@@ -1,0 +1,8 @@
+.hzdlogicn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 10h6m-6 4h4m7 6L4 4m5.129-.532a9 9 0 0 1 11.404 11.404M5.635 5.635A8.97 8.97 0 0 0 3 12c0 1.488.36 2.891 1 4.127L3.5 20.5l4.5-.436A8.96 8.96 0 0 0 12 21a8.97 8.97 0 0 0 6.364-2.636");
+}

@@ -1,0 +1,8 @@
+.titi-cnfg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 8.6v1.5l1 1m-.184-8.35C6.5 2.75 3 5.974 3 9.95c0 4.504 2.931 3.986 2.931 8.316v2.484h8.793v-2.7h3.908v-4.48L21 12.65l-2.418-3.493c-.428-3.603-3.74-6.407-7.766-6.407M14.25 10a4 4 0 1 1-8 0 4 4 0 0 1 8 0");
+}

@@ -1,0 +1,8 @@
+.rlxspec4o {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 2s-4 4-2 10m0 0c2 6-2 10-2 10m2-10c6 2 10-2 10-2m-10 2c-6-2-10 2-10 2m15-9 2 2m-4 1 1 1m-8 6 1 1m-4 1 2 2");
+}

@@ -1,0 +1,8 @@
+.fnppnvbpv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11 4v16M7 8h1m-1 4h1M4 4h16v16H4z");
+}

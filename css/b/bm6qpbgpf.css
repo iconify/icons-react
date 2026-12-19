@@ -1,0 +1,8 @@
+.bm6qpbgpf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17 8.5v-1a5 5 0 0 0-7.911-4.066M20 14.346V8.5h-5.846M7 8.5v-1q0-.241.022-.478M8.5 8.5H4v12h16V20m1 1L5 5");
+}

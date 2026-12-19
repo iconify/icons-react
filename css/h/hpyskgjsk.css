@@ -1,0 +1,8 @@
+.hpyskgjsk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 12h-9m-3 0H4m9 6.5H4m9-13H4m16 0h-4m4 13h-4m0-15v4m0 9v4M8 10v4");
+}

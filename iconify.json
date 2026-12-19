@@ -1,0 +1,32 @@
+{
+	"prefix": "qingicon",
+	"info": {
+		"name": "QingIcon",
+		"total": 3966,
+		"author": {
+			"name": "Asorn",
+			"url": "https://github.com/asorn/qingicon-open"
+		},
+		"license": {
+			"title": "Apache 2.0",
+			"spdx": "Apache-2.0",
+			"url": "https://github.com/asorn/qingicon-open/blob/main/LICENSE"
+		},
+		"samples": [
+			"smartphone",
+			"archive",
+			"terminal",
+			"play-flip",
+			"chevron-down",
+			"width"
+		],
+		"height": 24,
+		"category": "UI 24px",
+		"tags": [
+			"Has Padding",
+			"Uses Stroke"
+		],
+		"palette": false
+	},
+	"lastModified": 1797665732
+}

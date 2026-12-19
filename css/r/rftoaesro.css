@@ -1,0 +1,8 @@
+.rftoaesro {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 7h15.5M8 3 4 7l4 4m-3.5 6H20m-4-4 4 4-4 4");
+}

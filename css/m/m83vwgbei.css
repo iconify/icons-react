@@ -1,0 +1,8 @@
+.m83vwgbei {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 12a3 3 0 1 1-6 0m6 0a3 3 0 1 0-6 0m6 0h5.441M9 12H3.558M12 2.25l8.444 4.875v9.75L12 21.75l-8.444-4.875v-9.75z");
+}

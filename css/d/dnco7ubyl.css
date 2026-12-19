@@ -1,0 +1,8 @@
+.dnco7ubyl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 11.5v-1a7 7 0 0 0-7-7H4v1a7 7 0 0 0 7 7zm0 0v9m-6 0h12m-6-6h1a7 7 0 0 0 7-7v-1h-1a7 7 0 0 0-7 7z");
+}

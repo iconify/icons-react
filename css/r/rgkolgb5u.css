@@ -1,0 +1,8 @@
+.rgkolgb5u {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.5 11 12 14l-2.5-3M6 3.75l-4 6 10 11.5 10-11.5-4-6z");
+}

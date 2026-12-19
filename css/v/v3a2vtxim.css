@@ -1,0 +1,8 @@
+.v3a2vtxim {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 9.5v3.317m0 0 3-1.025m-3 1.025-3-1.025m3 1.025L10.146 15.5M12 12.817l1.854 2.683M20 20V8.5l-8-6-8 6V20z");
+}

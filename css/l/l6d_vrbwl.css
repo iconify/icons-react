@@ -1,0 +1,8 @@
+.l6d_vrbwl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19 10.047V3H5v18h8.356M10 7h4m4.375 7L16 18h4l-2.375 4");
+}

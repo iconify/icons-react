@@ -1,0 +1,8 @@
+.paak0xbro {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 20v-9a8 8 0 1 0-16 0v9m12-2v-7a4 4 0 0 0-8 0v7m4 0v2m0-6v1");
+}

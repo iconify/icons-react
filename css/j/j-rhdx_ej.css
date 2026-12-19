@@ -1,0 +1,8 @@
+.j-rhdx_ej {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.5 10.5v-7h-13v13h7m10-6h-10v10h10z");
+}

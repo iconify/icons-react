@@ -1,0 +1,8 @@
+.mb7tmvbtt {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m5.5 19.5 9-9 6 6M7.75 8.75h.01M3.5 4.5h17v15h-17zM8 8.75a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

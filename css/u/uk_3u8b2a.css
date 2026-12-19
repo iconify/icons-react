@@ -1,0 +1,8 @@
+.uk_3u8b2a {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m12 22.25 10-6.5-10-13.5-10 13.5zm0-20v20");
+}

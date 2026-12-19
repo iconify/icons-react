@@ -1,0 +1,8 @@
+.c76w36bps {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 15.5h18m-15 4h12m1.985-8Q20 11.252 20 11a8 8 0 1 0-15.985.5");
+}

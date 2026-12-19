@@ -1,0 +1,8 @@
+.oiyhowadj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.5 18.5h-8v-11m0 5h8m0-3h6v11h-6zM3 3.5h7v4H3z");
+}

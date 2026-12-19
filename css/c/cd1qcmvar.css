@@ -1,0 +1,8 @@
+.cd1qcmvar {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 9.86V4.5h-17v15h7.36M3.5 5.5 12 11l8.5-5.5m-3 7 .658 1.41a4 4 0 0 0 1.933 1.932l1.409.658-1.41.658a4 4 0 0 0-1.932 1.933L17.5 20.5l-.658-1.41a4 4 0 0 0-1.933-1.932L13.5 16.5l1.41-.658a4 4 0 0 0 1.932-1.933z");
+}

@@ -1,0 +1,8 @@
+.qotmrkblp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17 8v4m-7-6h4M4 4h6v8H4zm0 12h6v4H4zM14 4h6v4h-6zm0 8h6v8h-6z");
+}

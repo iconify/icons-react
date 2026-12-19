@@ -1,0 +1,8 @@
+.s6ard_ztx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.25 8.333v7.334m5.5-7.334v7.334M9.25 12h5.5M4 4h16v16H4z");
+}

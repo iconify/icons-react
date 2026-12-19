@@ -1,0 +1,8 @@
+.m472ki92w {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 7h18m-11 5v4m4-4v4m5-9-1.5 13.5h-11L5 7m3 0a4 4 0 1 1 8 0");
+}

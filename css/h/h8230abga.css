@@ -1,0 +1,8 @@
+.h8230abga {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 2.5V3m0 18v.5m4.75-17.73-.25.433m-9 15.589-.25.433m0-16.455.25.433m9 15.589.25.433M3.773 7.248l.433.25m15.589 9 .433.25m0-9.5-.433.25m-15.588 9-.433.25M21.504 12h-.5m-18 0h-.5M18 12a6 6 0 1 1-12 0 6 6 0 0 1 12 0");
+}

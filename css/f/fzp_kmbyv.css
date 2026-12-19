@@ -1,0 +1,8 @@
+.fzp_kmbyv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.5 19v-4M5 19v-1m7 1v-6.996M15.5 19v-3.496m0-5.656V7m3.5 6.344V3m1 17L4 4");
+}

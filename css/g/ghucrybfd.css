@@ -1,0 +1,8 @@
+.ghucrybfd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m18 3.5 4 6-2 2.5-3-2v10.5H7V10l-3 2-2-2.5 4-6h3a3 3 0 1 0 6 0z");
+}

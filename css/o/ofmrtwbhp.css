@@ -1,0 +1,8 @@
+.ofmrtwbhp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 12.5H2L12 3l10 9.5h-5V20H7z");
+}

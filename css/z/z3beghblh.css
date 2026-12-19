@@ -1,0 +1,8 @@
+.z3beghblh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21 7h-6M3.5 6v14h18z");
+}

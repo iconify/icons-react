@@ -1,0 +1,8 @@
+.f2klc1bcl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m12 21 8-1V4l-8 1-8-1v16zm0-16v16m-5-6.75 2 .25m-2-4.25 2 .25");
+}

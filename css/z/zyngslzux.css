@@ -1,0 +1,8 @@
+.zyngslzux {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 20.5h10m-5-4v4m-.492-16H3.5v12h17v-2.453M18.5 3.5l-3 1.273v1.909c0 2.491 2.146 3.654 3 3.818.854-.164 3-1.327 3-3.818v-1.91z");
+}

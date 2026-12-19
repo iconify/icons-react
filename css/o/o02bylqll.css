@@ -1,0 +1,8 @@
+.o02bylqll {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 3h8v18H8zm13 5v8H3V8z");
+}

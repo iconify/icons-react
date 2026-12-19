@@ -1,0 +1,8 @@
+.o_pi3-big {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.875 20.531a9 9 0 1 1 3.49-2.167l-3.536-3.536M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0");
+}

@@ -1,0 +1,8 @@
+.l6-vcvbae {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 4h6v16H4zm16 10v6h-6v-6zM17 4l.34.727a4 4 0 0 0 1.933 1.933L20 7l-.727.34a4 4 0 0 0-1.933 1.933L17 10l-.34-.727a4 4 0 0 0-1.933-1.933L14 7l.727-.34a4 4 0 0 0 1.933-1.933z");
+}

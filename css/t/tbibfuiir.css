@@ -1,0 +1,8 @@
+.tbibfuiir {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.7 7c-.767 1.5-1.2 3.2-1.2 5s.433 3.5 1.2 5m17.8-5a8 8 0 1 1-16 0 8 8 0 0 1 16 0");
+}

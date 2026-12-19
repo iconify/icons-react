@@ -1,0 +1,8 @@
+.pdgpssbax {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 9.082V4.5h-17v15h6.582M12 10h1m-6 0h2m-2 4h3m10.326-.326-5.654 5.654M21.5 16.5a4 4 0 1 1-8 0 4 4 0 0 1 8 0");
+}

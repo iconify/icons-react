@@ -1,0 +1,8 @@
+.t_bfmub3x {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19.5 4v16M2.5 5h13v5h-13zm4 9h9v5h-9z");
+}

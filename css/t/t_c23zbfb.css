@@ -1,0 +1,8 @@
+.t_c23zbfb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 20V4l8 14 8-14v16");
+}

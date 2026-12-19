@@ -1,0 +1,8 @@
+.qd760pbyw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 4H5v6m0 0a2 2 0 1 0 0 4m0-4a2 2 0 0 1 2 2m13 8H5v-6m0 0a2 2 0 0 0 2-2m13 0H7");
+}

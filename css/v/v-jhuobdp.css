@@ -1,0 +1,8 @@
+.v-jhuobdp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6.438 6.436C3.005 8.484 2 12 2 12s2 7 10 7c2.331 0 4.153-.594 5.564-1.437m-6.842-12.5Q11.334 5 12 5c8 0 10 7 10 7s-.384 1.344-1.489 2.854M9.88 9.88a3 3 0 1 0 4.243 4.243M20 20 4 4");
+}

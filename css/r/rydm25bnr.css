@@ -1,0 +1,8 @@
+.rydm25bnr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.035 4.5H3.5v15h17v-6.54m-15 6.54 9-9 6 6M7.75 8.75h.01M18.5 3.5v3m0 0v3m0-3h-3m3 0h3M8 8.75a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

@@ -1,0 +1,8 @@
+.eu_snzblq {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m20 20.75-8-18-8 18L12 18z");
+}

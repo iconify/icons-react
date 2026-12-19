@@ -1,0 +1,8 @@
+.dobwer0id {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 20.25V12.5l-2 1.155M4.5 4.25v14m9-14v14m-9-7h9");
+}

@@ -1,0 +1,8 @@
+.nyktdesnb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 11s.131 2.3-2 5-6 3.5-6 3.5M21 11c-2.667 1.333-6.333 1.333-9 0s-6.333-1.333-9 0m14 10s0-2-2.5-4.5a6.85 6.85 0 0 0-3.553-1.912M15.5 5.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0");
+}

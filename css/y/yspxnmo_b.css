@@ -1,0 +1,8 @@
+.yspxnmo_b {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 20.5v-2m10 2v-2m-5-14v14m4-8v2m-8-2v2m-4.5-8h17v14h-17z");
+}

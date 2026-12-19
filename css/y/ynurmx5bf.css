@@ -1,0 +1,8 @@
+.ynurmx5bf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.685 4H20.5v17zm0 0H3.5v14H14");
+}

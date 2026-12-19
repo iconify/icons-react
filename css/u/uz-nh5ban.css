@@ -1,0 +1,8 @@
+.uz-nh5ban {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 17.5v-5h14v5M12 8v9.5m-9 0h4m0 3H3m7-3h4m0 3h-4m7-3h4m0 3h-4M9.5 3h5v5h-5z");
+}

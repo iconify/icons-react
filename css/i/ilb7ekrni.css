@@ -1,0 +1,8 @@
+.ilb7ekrni {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 9.357c3.08-3.03 8.363 2.598 0 7.143-8.363-4.545-3.081-10.173 0-7.143M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0");
+}

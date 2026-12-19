@@ -1,0 +1,8 @@
+.hh4170bge {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.031 20H3.5V4h6L12 6h8.5v5.54m1 6.46h-8m5-3 3 3-3 3");
+}

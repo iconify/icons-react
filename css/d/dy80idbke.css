@@ -1,0 +1,8 @@
+.dy80idbke {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 8h-4v4m0 0h4v4h-4zm11 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0");
+}

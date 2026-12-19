@@ -1,0 +1,8 @@
+.hab2fsbtv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17.5 16H21V6h-7.5L11 4H7v4M3.5 8v12h14V10H10L7.5 8z");
+}

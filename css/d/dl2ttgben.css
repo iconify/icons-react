@@ -1,0 +1,8 @@
+.dl2ttgben {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m7.5 20-4-8 4-8m9 16 4-8-4-8m-8.25 8h.01M12 12h.01m3.74 0h.01M8.5 12a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m3.75 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0M16 12a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

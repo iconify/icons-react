@@ -1,0 +1,8 @@
+.hb744-sbo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 9.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6m0 0v3m0 6a3 3 0 1 0 0-6m0 6a3 3 0 1 1 0-6m0 6v3m7-15h7m-7 9h7");
+}

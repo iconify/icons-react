@@ -1,0 +1,8 @@
+.lbnbd-jzb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 3v2m4-2v2m4-2v2m-7 5.5h6m-6 4h4M4.5 4h15v16.5h-15z");
+}

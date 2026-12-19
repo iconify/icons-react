@@ -1,0 +1,8 @@
+.ngp-ywb1h {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.5 18.5h-8v-15h6m-6 7h8m0-2h8v4h-8zm0 8h8v4h-8z");
+}

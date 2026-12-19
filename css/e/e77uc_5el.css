@@ -1,0 +1,8 @@
+.e77uc_5el {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m18 15 1.5-6V3.5h-15V9L6 15m13.5-6h-15M18 15v5.5H6V15m12 0H6");
+}

@@ -1,0 +1,8 @@
+.mgxi30b2w {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 6V3a9 9 0 1 1-6.364 2.636M8 8s1.73 4.619 2.528 5.417a2.043 2.043 0 0 0 2.889-2.89C12.619 9.732 8 8 8 8");
+}

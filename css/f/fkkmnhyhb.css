@@ -1,0 +1,8 @@
+.fkkmnhyhb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 9.5h3m-2 3h2M6.5 15S7 14 9 14s2.5 1 2.5 1m9-10.5v14.674a.5.5 0 0 1-.732.443l-1.81-.946a1.5 1.5 0 0 0-1.62.15l-.398.311a2 2 0 0 1-2.298.12l-.845-.53a1.5 1.5 0 0 0-1.594 0l-.845.53a2 2 0 0 1-2.298-.12l-.398-.312a1.5 1.5 0 0 0-1.62-.149l-1.81.946a.5.5 0 0 1-.732-.443V4.5A.5.5 0 0 1 4 4h16a.5.5 0 0 1 .5.5M11 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0");
+}

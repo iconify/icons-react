@@ -1,0 +1,8 @@
+.yatv-qbpb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.5 12V3.25h10.172a2 2 0 0 1 1.414.586l2.828 2.828a2 2 0 0 1 .586 1.414V12m-5-8.75v5h5M7.6 18.771v1.25c-.415.432-1.097.622-1.701.629-1.218 0-2.099-1.004-2.099-2.368s.753-2.359 1.96-2.429c.286-.016.744 0 1.406.387m9.53 4.343v-4.666H20m-3.304 2.833H19.6M12 15.917v4.666");
+}

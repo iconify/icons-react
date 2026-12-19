@@ -1,0 +1,8 @@
+.t0k3dtbnn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.035 19.5H3.5v-15h17v6.535M7 8l5 3 5-3m4.5 9.5h-8m5-3 3 3-3 3");
+}

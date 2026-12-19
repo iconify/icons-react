@@ -1,0 +1,8 @@
+.q86hejdmn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.75 20v-7.5H7V19h3.25V3h3.25v14h3.25V8.5H20V20");
+}

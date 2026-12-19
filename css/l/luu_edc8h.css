@@ -1,0 +1,8 @@
+.luu_edc8h {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 16h6m1-7.5-3.4 2.97-2-2.1L8 11.5m-3.5-8h15v17h-15z");
+}

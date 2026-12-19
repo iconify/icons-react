@@ -1,0 +1,8 @@
+.c2hw_vz2n {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.67 12V9.5l2.165-1.25M7.67 9.5 12 12m4.33 0V9.5l-2.165-1.25M16.33 9.5 12 12m-2.165 3.75L12 17l2.165-1.25M12 17v-5m0-9.75 8.444 4.875v9.75L12 21.75l-8.444-4.875v-9.75z");
+}

@@ -1,0 +1,8 @@
+.mos6fkbtb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.531 4H4v16h16v-7.531m-7.897 7.53A9.005 9.005 0 0 1 20 12.42M18 3v6m-3-3 3-3 3 3m-9 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0");
+}

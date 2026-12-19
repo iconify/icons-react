@@ -1,0 +1,8 @@
+.myd48acpy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.25 19h-9.5V4.5l-3 3m8-2.5h9.5v14.5l3-3");
+}

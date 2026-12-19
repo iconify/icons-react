@@ -1,0 +1,8 @@
+.h6jei_kup {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m12.06 17.182-4.243 4.242-5.656-2.828 5.656-5.657m9.192 2.121-3.535 3.536-7.071-7.071 3.535-3.536m12.376 3.89-4.243 4.242L8.88 6.93l4.243-4.243");
+}

@@ -1,0 +1,8 @@
+.uoc124buc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 17 12 7l-2.923 7.308L8 17m1.077-2.692h5.846M4 20V4m16 16V4");
+}

@@ -1,0 +1,8 @@
+.ukrviwfxd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 11v3m0 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m9.5-9v2.764m0 0L22 6.91m-2.5.854L17 6.91m2.5.854L17.955 10M19.5 7.764 21.045 10M16 16a6 6 0 1 1-9-5.197V5a3 3 0 0 1 6 0v5.803A6 6 0 0 1 16 16");
+}

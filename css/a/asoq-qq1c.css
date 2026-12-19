@@ -1,0 +1,8 @@
+.asoq-qq1c {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 4h18M9 10h6m-6 3h6m4.5-9v17L12 18.25 4.5 21V4z");
+}

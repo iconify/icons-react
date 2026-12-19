@@ -1,0 +1,8 @@
+.s_ecacbcd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.531 4H4v16h16v-7.531M5 20l9.5-9.5L20 16M8.75 8.75h.01m.24 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0M18 3l.34.727a4 4 0 0 0 1.933 1.934L21 6l-.727.34a4 4 0 0 0-1.933 1.933L18 9l-.34-.727a4 4 0 0 0-1.933-1.933L15 6l.727-.34a4 4 0 0 0 1.933-1.933z");
+}

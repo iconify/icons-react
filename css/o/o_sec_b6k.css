@@ -1,0 +1,8 @@
+.o_sec_b6k {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 9v3m0 0v3m0-3H9m3 0h3m-3-6.178c6.504-6.44 17.654 5.52 0 15.178C-5.654 11.342 5.496-.618 12 5.822");
+}

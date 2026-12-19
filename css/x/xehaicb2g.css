@@ -1,0 +1,8 @@
+.xehaicb2g {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m3 21 6-6m-5.5 0H9v5.5M4.132 10A8.5 8.5 0 1 1 14 19.868");
+}

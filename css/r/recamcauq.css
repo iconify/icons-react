@@ -1,0 +1,8 @@
+.recamcauq {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19 5 5 19M9.25 6.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m10.5 10.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0");
+}

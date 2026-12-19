@@ -1,0 +1,8 @@
+.tail43vjf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.5 18a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0m0 0H18v-7.5m0 0a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M10 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

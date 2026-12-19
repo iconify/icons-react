@@ -1,0 +1,8 @@
+.gs1_m1bez {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 10v10h-17V10m0 6h17M17 10l-5 3-5-3m5-7 5 3-5 3-5-3z");
+}

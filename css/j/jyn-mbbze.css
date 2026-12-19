@@ -1,0 +1,8 @@
+.jyn-mbbze {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 12.367v7.383h-17V6.25H7l3-2.5h1.035m3.965 9a3 3 0 1 1-6 0 3 3 0 0 1 6 0m3-10.5.499 1.068a4 4 0 0 0 1.933 1.933l1.068.499-1.068.499a4 4 0 0 0-1.933 1.933L18 9.25l-.499-1.068a4 4 0 0 0-1.933-1.933L14.5 5.75l1.068-.499a4 4 0 0 0 1.933-1.933z");
+}

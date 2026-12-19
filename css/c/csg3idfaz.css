@@ -1,0 +1,8 @@
+.csg3idfaz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 3v7m8-7v7m-4 8.5V21m-6.009-2.993-1.06 1.06m14.145.002-1.06-1.06M4.5 14h15a2 2 0 1 0 0-4h-15a2 2 0 1 0 0 4");
+}

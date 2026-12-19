@@ -1,0 +1,8 @@
+.vpkt5mkfj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17.5 20.5V18m0 0a3 3 0 1 0 0-6m0 6a3 3 0 1 1 0-6m0 0V3.5m-11 17V12m0 0a3 3 0 1 0 0-6m0 6a3 3 0 1 1 0-6m0 0V3.5");
+}

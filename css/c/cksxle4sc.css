@@ -1,0 +1,8 @@
+.cksxle4sc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 6h16v16m4-4H6V2");
+}

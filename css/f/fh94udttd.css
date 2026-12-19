@@ -1,0 +1,8 @@
+.fh94udttd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.5 4H8m0 16h-.5m4.5 0h-.5m4.5 0h-.5m-3-16H12m4.5 0H16M4 4v16M20 4v16");
+}

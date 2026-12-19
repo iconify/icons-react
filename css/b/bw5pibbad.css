@@ -1,0 +1,8 @@
+.bw5pibbad {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M22.5 9v6M9.25 9.75l4.5 4.5m0-4.5-4.5 4.5M3.5 6h16v12h-16z");
+}

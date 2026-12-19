@@ -1,0 +1,8 @@
+.a947mobtu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 7.5V4h5m11 3.5V4h-5M4 16.5V20h5m11-3.5V20h-5M4 12h16m-5 0V8H9v4m6 4H9");
+}

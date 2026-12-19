@@ -1,0 +1,8 @@
+.fuiwqlbgg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 21h10m-5 0v-3.5m0 0a7.5 7.5 0 1 0 0-15 7.5 7.5 0 0 0 0 15m3-7.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

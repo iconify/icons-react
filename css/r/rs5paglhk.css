@@ -1,0 +1,8 @@
+.rs5paglhk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 4H4v16m16-4.54V20h-4.54M10 7V4m-3 6H4m3 7 3 3 3-3m-3 3V10h10m-3 3 3-3-3-3");
+}

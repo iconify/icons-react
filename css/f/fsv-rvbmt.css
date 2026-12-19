@@ -1,0 +1,8 @@
+.fsv-rvbmt {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17 7.754V7A5 5 0 0 0 7 7v.754M12 12v4m8-2a8 8 0 1 1-16 0 8 8 0 0 1 16 0");
+}

@@ -1,0 +1,8 @@
+.cx6dzdg5m {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 5V2.5m0 19V19m6-14V2.5m0 19V19M5 9H2.5m19 0H19M5 15H2.5m19 0H19M5 5h14v14H5zm4.5 4.5h5v5h-5z");
+}

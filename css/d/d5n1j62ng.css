@@ -1,0 +1,8 @@
+.d5n1j62ng {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m14.5 4 6 6-6 6m6-6h-17v9");
+}

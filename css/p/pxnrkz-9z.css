@@ -1,0 +1,8 @@
+.pxnrkz-9z {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11 16a5 5 0 1 0 10 0 5 5 0 0 0-10 0M3 8a5 5 0 1 0 10 0A5 5 0 0 0 3 8");
+}

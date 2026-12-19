@@ -1,0 +1,8 @@
+.gql_xgbsl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7 20.5h10m-5-4v4m4-16h4.5v12h-17v-12H8m4 0v8m-3-3 3 3 3-3");
+}

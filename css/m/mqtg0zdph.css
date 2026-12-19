@@ -1,0 +1,8 @@
+.mqtg0zdph {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 9c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2m6 3a9 9 0 1 1-18 0 9 9 0 0 1 18 0");
+}

@@ -1,0 +1,8 @@
+.m0zp_ybvu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 16h5V8h-5m-8 8H3V8h5m0-5h8v18H8z");
+}

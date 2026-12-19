@@ -1,0 +1,8 @@
+.gaz0-huwd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.5 4H8m0 16h-.5m4.5 0h-.5m4.5 0h-.5m4.5 0h-.5m-7-16H12m4.5 0H16m4 4.5V8m0-3.5V4m0 8.5V12m0 4.5V16M4 4v16m4-8h-.5m8.5 0h-.5M12 8v-.5m0 4.5v-.5m0 4.5v-.5");
+}

@@ -1,0 +1,8 @@
+.mdyj8gb2d {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 4v12M5 6V4h14v2M7 20H5m8 0h-2m8 0h-2");
+}

@@ -1,0 +1,8 @@
+.ms__krbep {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 13v7h18v-7l-2.25-9H5.25zm18 0h-6.17a3.001 3.001 0 0 1-5.66 0H3");
+}

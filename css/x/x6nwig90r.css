@@ -1,0 +1,8 @@
+.x6nwig90r {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 7.125V4.5h-17v15h17v-2.04m1-6.46-3 3-3-3");
+}

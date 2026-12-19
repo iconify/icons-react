@@ -1,0 +1,8 @@
+.ex_5hzbri {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.071 8.5H10.5v2.165c0 2.526-2 2.835-2 2.835m5.571-5H15.5v2.165c0 2.526-2 2.835-2 2.835M3.5 4h17v14H15l-6 3v-3H3.5z");
+}

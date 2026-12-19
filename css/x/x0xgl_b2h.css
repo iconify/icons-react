@@ -1,0 +1,8 @@
+.x0xgl_b2h {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.125 20.444h9.75L21.75 12l-4.875-8.444h-9.75L2.25 12zm0 0L12 12m-3.922.788a4 4 0 1 1 5.201 3.003");
+}

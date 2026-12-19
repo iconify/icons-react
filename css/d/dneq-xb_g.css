@@ -1,0 +1,8 @@
+.dneq-xb_g {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m21 21-6-6m5.5 0H15v5.5m-5-.632A8.5 8.5 0 1 1 19.868 10");
+}

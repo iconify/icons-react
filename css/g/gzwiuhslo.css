@@ -1,0 +1,8 @@
+.gzwiuhslo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m3 20 1.97-4.848m0 0L9.5 4 16 20M4.97 15.152h9.06M19 4v3m0 0v3m0-3h-3m3 0h3");
+}

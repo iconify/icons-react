@@ -1,0 +1,8 @@
+.fh-ec4blc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.84 13.214a2 2 0 1 0-2.626 2.626M15 9l-2-1v5.055M20.648 9.5A9 9 0 1 0 9 20.488m12-5.202L15.286 21H13v-2.286L18.714 13z");
+}

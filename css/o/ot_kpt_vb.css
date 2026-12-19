@@ -1,0 +1,8 @@
+.ot_kpt_vb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.5 3h1m-1 18h1m3.567-17.044.866.5M7.067 19.544l.866.5M19.544 7.067l.5.866M3.956 16.067l.5.866M21 11.5v1m-18-1v1m17.044 3.567-.16.279M4.115 7.656l-.16.277m12.388 11.951-.277.16M7.933 3.956l-.28.162M20 20 4 4m7.292 3.05Q11.639 7 12 7a5 5 0 0 1 4.95 5.708M8.464 8.464a5 5 0 0 0 7.071 7.071");
+}

@@ -1,0 +1,8 @@
+.z4s5nhbek {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 3h14v18H5zm10 9-5 3V9z");
+}

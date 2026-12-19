@@ -1,0 +1,8 @@
+.bmc3-vb6f {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 12H8m7 3H9m1-7v4m4-4v4m-2-9.75 8.444 4.875v9.75L12 21.75l-8.444-4.875v-9.75z");
+}

@@ -1,0 +1,8 @@
+.llu_57bar {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 3v18m7.5-16v14h-4V5zM19 5v14h-4V5z");
+}

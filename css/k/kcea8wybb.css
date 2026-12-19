@@ -1,0 +1,8 @@
+.kcea8wybb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.5 20v-6h-5v6M20 20V8.5l-8-6-8 6V20z");
+}

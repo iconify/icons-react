@@ -1,0 +1,8 @@
+.nha-ki5vy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.5 11.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9m0 0c-4.418 0-8 4.03-8 9M21 18.049V21h-8v-2.951c0-.47.398-.849.889-.849h.611c1.556-.212.944-1.654.944-2.715 0-.82.697-1.485 1.556-1.485s1.556.665 1.556 1.485c0 1.06-.612 2.503.944 2.715h.611c.491 0 .889.38.889.849");
+}

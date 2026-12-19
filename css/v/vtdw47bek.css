@@ -1,0 +1,8 @@
+.vtdw47bek {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m6 12.5-4 4 4 4m-4-4h18v-12h-9");
+}

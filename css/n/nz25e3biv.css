@@ -1,0 +1,8 @@
+.nz25e3biv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 7.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 0v9m0 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5m1.768-9.732 3.464 3.464M6.768 13.768l3.464 3.464M16.5 12a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0m-14 0a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0");
+}

@@ -1,0 +1,8 @@
+.taiewew_m {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 4h18m-6 11-3 2-3-2M19.5 4v14L12 22l-7.5-4V4z");
+}

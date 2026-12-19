@@ -1,0 +1,8 @@
+.n529u6bpu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 8h-4v4m0 0h4v4h-4zM4 4h16v16H4z");
+}

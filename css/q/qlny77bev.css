@@ -1,0 +1,8 @@
+.qlny77bev {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m19 10-7-7-7 7m7-7v13m-8 4h16");
+}

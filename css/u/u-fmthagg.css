@@ -1,0 +1,8 @@
+.u-fmthagg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m16 13.5-3.4-2.97-2 2.1L8 10.5M4 4h16v16H4z");
+}

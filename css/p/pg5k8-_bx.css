@@ -1,0 +1,8 @@
+.pg5k8-_bx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m6 16.5 6-13 6 13M7.615 13h8.77M3 20.5h18");
+}

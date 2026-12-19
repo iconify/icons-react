@@ -1,0 +1,8 @@
+.gtto_t2na {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.5 16.5v-13h-13v13zm0 0 4 4m-4-12h4v12h-12v-4m12-1-4-4m-1 9-4-4");
+}

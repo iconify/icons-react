@@ -1,0 +1,8 @@
+.z19dhdega {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 3H8m.5 9.5H3l9 9 9-9h-5.5v-6h-7z");
+}

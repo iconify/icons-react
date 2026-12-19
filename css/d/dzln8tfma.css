@@ -1,0 +1,8 @@
+.dzln8tfma {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 4h16v16H4zm8 3.5 3.5 4.5-3.5 4.5L8.5 12z");
+}

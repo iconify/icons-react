@@ -1,0 +1,8 @@
+.mlwcibaod {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.035 19.5H3.5v-15h17v8.996M7 8l5 3 5-3m-3.5 9.5h8m-5-3-3 3 3 3");
+}

@@ -1,0 +1,8 @@
+.ie4976bhd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 16V8m9.5.5V3l9 9-9 9v-5.5h-6v-7z");
+}

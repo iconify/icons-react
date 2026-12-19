@@ -1,0 +1,8 @@
+.emwbtnbgk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 4.5v14m-4-8v8m12-4a4 4 0 1 1-8 0 4 4 0 0 1 8 0m-12 0a4 4 0 1 1-8 0 4 4 0 0 1 8 0");
+}

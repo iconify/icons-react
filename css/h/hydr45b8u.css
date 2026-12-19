@@ -1,0 +1,8 @@
+.hydr45b8u {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 20h16V4H4zM20 4 4 20m0-7 9-9m-2 16 9-9");
+}

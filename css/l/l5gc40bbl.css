@@ -1,0 +1,8 @@
+.l5gc40bbl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.658 16.658 21 21M11 8v3m0 0v3m0-3H8m3 0h3m5 0a8 8 0 1 1-16 0 8 8 0 0 1 16 0");
+}

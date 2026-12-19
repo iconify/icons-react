@@ -1,0 +1,8 @@
+.vtwrtdbsf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.5 7c.161 0 5.32.008 5.477.022a5 5 0 0 1 0 9.955 5 5 0 0 1-9.954 0M12.5 17c-.161 0-5.32-.008-5.477-.023a5 5 0 0 1 0-9.954 5 5 0 0 1 9.955 0");
+}

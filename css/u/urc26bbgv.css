@@ -1,0 +1,8 @@
+.urc26bbgv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.5 3.5v5h-5m12-5v5h5m-12 12v-5h-5m12 5v-5h5");
+}

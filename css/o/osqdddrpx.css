@@ -1,0 +1,8 @@
+.osqdddrpx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18.643 18.643C17.207 20.668 14.767 22 12 22c-4.418 0-8-3.395-8-7.583 0-2.571 1.49-5.142 3.183-7.234m2.74-2.916C11.11 3.163 12 2.5 12 2.5s7.934 5.91 8 11.843M21 21 5 5");
+}

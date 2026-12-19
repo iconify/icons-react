@@ -1,0 +1,8 @@
+.ajukr-bfb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 5V2m0 20v-3m-.005-11v.889m0 0a3.111 3.111 0 0 0 0 6.222m0-6.222a3.111 3.111 0 0 1 0 6.222m0 0V16m2.83-6.832-.629.629m-4.4 4.4-.628.628M16 11.995h-.889m-6.222 0H8m6.831 2.83-.628-.628m-4.4-4.4-.629-.629M20 12h2M2 12h2m0-7h16v14H4z");
+}

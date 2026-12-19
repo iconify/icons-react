@@ -1,0 +1,8 @@
+.jifxi2bpf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.5 12h6M6 4.5h14.5v15H6L1.5 12z");
+}

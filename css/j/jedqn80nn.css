@@ -1,0 +1,8 @@
+.jedqn80nn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19 9.29V6.75a3 3 0 0 0-3-3H8a3 3 0 0 0-3 3v2.54m14 10.96H5v-4.035a3.5 3.5 0 1 1 4-3.465v3.5h6v-3.5a3.5 3.5 0 1 1 4 3.465z");
+}

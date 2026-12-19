@@ -1,0 +1,8 @@
+.yo-kwab-k {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11 8H7.5v8H11m-3.5-4h3m6.5 4v-2.25a1.75 1.75 0 1 0-3.5 0V16v-4M4 4h16v16H4z");
+}

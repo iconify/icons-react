@@ -1,0 +1,8 @@
+.gvjr92dub {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 13.5v2h-2m-8-12h-2v2m10-2h2v2m-7-2h2m5 5v2m-17-2h12v12h-12z");
+}

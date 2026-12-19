@@ -1,0 +1,8 @@
+.mn530pbdh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 6.75h18m-9 5v4m6-9v14H6v-14m2-3.5h8");
+}

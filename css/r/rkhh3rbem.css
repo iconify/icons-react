@@ -1,0 +1,8 @@
+.rkhh3rbem {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 19.25h.01m3.413-3.857A6.97 6.97 0 0 0 12 14.5a6.97 6.97 0 0 0-3.423.893m-3.232-3.88A11.94 11.94 0 0 1 12 9.5c1.027 0 2.023.129 2.975.372M2.133 7.655A16.92 16.92 0 0 1 12 4.5q1.538.002 3 .264M19 4v3m0 3.25h.01m-6.76 9a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m7-9a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

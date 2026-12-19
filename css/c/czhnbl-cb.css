@@ -1,0 +1,8 @@
+.czhnbl-cb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 5h16M4 19h7m-7-7h7m10 3.5-6 4v-8z");
+}

@@ -1,0 +1,8 @@
+.mvy2mlblk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m21 3-4 4m-2-4-3 3m9 3-3 3M2.5 15a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0");
+}

@@ -1,0 +1,8 @@
+.rt-jdzbwg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 5h16M4 19h6m-6-7h8m6 0v8m-3-3 3 3 3-3");
+}

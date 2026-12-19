@@ -1,0 +1,8 @@
+.x_-24-blf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m5.925 12.25-2.26-7.533c-.252-.84.621-1.574 1.405-1.182l15.641 7.82a1 1 0 0 1 0 1.79l-15.64 7.82c-.785.392-1.658-.342-1.406-1.182zm0 0H11");
+}

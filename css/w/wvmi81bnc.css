@@ -1,0 +1,8 @@
+.wvmi81bnc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 5h3.5v3.5M8 5H4.5v15.5h5M8 3h8v4H8zm5.5 9.5h6v8h-6z");
+}

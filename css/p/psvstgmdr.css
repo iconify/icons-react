@@ -1,0 +1,8 @@
+.psvstgmdr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.14 7.612a9 9 0 0 1 16.844 4.93m-1.123 3.843a9 9 0 0 1-16.845-4.932m17.968 1.091L16 9.667l-4-2.333V10m-8.984 1.456L8 14.334l4 2.333V14");
+}

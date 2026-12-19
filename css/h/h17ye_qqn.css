@@ -1,0 +1,8 @@
+.h17ye_qqn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.5 8v12h17V8zm0 0V6a2 2 0 0 1 2-2h12M14 14h2");
+}

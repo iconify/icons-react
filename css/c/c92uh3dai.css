@@ -1,0 +1,8 @@
+.c92uh3dai {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 9V5a3 3 0 1 0-6 0v4M5 6h14l1 14.5H4z");
+}

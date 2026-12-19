@@ -1,0 +1,8 @@
+.r8--a64sa {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 7V4H4v16h16v-3M12 4v16m6-10 2 2-2 2m2-2h-5M7 8h2m-2 4h2");
+}

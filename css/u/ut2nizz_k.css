@@ -1,0 +1,8 @@
+.ut2nizz_k {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m12 18 1.346-3.23m0 0L17 6l5 12m-8.654-3.23h7.308M6 19.5v-15m-2 0h4m-4 15h4");
+}

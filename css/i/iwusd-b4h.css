@@ -1,0 +1,8 @@
+.iwusd-b4h {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 14 12 2v12zm20-4L12 22V10z");
+}

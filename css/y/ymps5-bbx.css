@@ -1,0 +1,8 @@
+.ymps5-bbx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16.658 16.658 21 21M14 9l-4.125 4L8 11.182M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0");
+}

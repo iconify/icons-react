@@ -1,0 +1,8 @@
+.sbc-kabjp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 15v6H9v-6H3V9h6V3h6v6h6v6z");
+}

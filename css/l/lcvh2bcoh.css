@@ -1,0 +1,8 @@
+.lcvh2bcoh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 20h8V4H4zm0 0h16v-8H4zM15 4h5v5h-5z");
+}

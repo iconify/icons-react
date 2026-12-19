@@ -1,0 +1,8 @@
+.a6zachbgo {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 15v6m0-6V4a11.4 11.4 0 0 1 8 0c2.579.967 5.421.967 8 0v11a11.4 11.4 0 0 1-8 0 11.4 11.4 0 0 0-8 0m0-5.5a11.4 11.4 0 0 1 8 0c2.579.967 5.421.967 8 0M9.25 3.344V14.34m5.25-9.715v11");
+}

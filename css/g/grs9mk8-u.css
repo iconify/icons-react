@@ -1,0 +1,8 @@
+.grs9mk8-u {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m9.5 14.5 5-5m-4.75.25h.01m4.49 4.5h.01M3.25 4.5h17.5V9a3 3 0 1 0 0 6v4.5H3.25V15a3 3 0 1 0 0-6zM10 9.75a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m4.5 4.5a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

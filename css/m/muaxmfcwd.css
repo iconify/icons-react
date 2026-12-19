@@ -1,0 +1,8 @@
+.muaxmfcwd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 20H4V4h16v5H4m4.25 0 2-5m3.5 5 2-5M21 15.286 15.286 21H13v-2.286L18.714 13z");
+}

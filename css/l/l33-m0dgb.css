@@ -1,0 +1,8 @@
+.l33-m0dgb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 4v16M20 4v16m0-3C12 17 12 7 4 7m0 10c8 0 8-6 16-6M4 13c8 0 8-6 16-6");
+}

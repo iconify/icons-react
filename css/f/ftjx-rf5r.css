@@ -1,0 +1,8 @@
+.ftjx-rf5r {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 8v-.5M4 12v-.5m16-3V8m0 4.5V12M4 16v-.5m16 1V16m0-12H4m16 16H4");
+}

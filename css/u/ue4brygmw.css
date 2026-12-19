@@ -1,0 +1,8 @@
+.ue4brygmw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 10.535V4.5h-17v15h6.883M6.75 7.75h.01m3.49 0h.01m3.49 0h.01M7 7.75a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m3.5 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m3.5 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m3 4.75 1.587 2.316 2.693.793-1.712 2.225.077 2.807L17 19.7l-2.645.94.077-2.806-1.712-2.225 2.693-.793z");
+}

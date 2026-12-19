@@ -1,0 +1,8 @@
+.vb-043boz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 3.5v17M3.5 5h17m-17 14h17M5 3.5v17m14-17v17");
+}

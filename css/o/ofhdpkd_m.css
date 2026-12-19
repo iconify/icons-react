@@ -1,0 +1,8 @@
+.ofhdpkd_m {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 14h2m-2-4h6M4 9V4h5m11 5V4h-5M4 15v5h5m8-7 .658 1.41a4 4 0 0 0 1.933 1.932L21 17l-1.41.658a4 4 0 0 0-1.932 1.933L17 21l-.658-1.41a4 4 0 0 0-1.933-1.932L13 17l1.41-.658a4 4 0 0 0 1.932-1.933z");
+}

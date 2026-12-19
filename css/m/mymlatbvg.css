@@ -1,0 +1,8 @@
+.mymlatbvg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 20V8m0 12H3.75V4H8a4 4 0 0 1 4 4m0 12h8.25V4H16a4 4 0 0 0-4 4m0 12v1M6.75 10.5h2m-2 4h2");
+}

@@ -1,0 +1,8 @@
+.n7bescb2v {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21.5 14.5v-10h-12l2-2m-8 5h15v13h-15z");
+}

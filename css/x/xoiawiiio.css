@@ -1,0 +1,8 @@
+.xoiawiiio {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 3a6.04 6.04 0 0 1 1.923 5.492m1.918 2.387a6.04 6.04 0 0 0 2.523-5.243M21 12a6.04 6.04 0 0 1-5.492 1.923m2.856 4.441a6.04 6.04 0 0 1-5.243-2.523m-3.044-.333A6.04 6.04 0 0 0 12 21m-6.364-2.636a6.04 6.04 0 0 1 2.523-5.243m.333-3.044A6.04 6.04 0 0 0 3 12m7.879-3.84a6.04 6.04 0 0 0-5.243-2.524");
+}

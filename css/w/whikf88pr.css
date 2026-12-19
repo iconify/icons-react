@@ -1,0 +1,8 @@
+.whikf88pr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 13V2C7.925 2 3 6.925 3 13zm0 0v9a9 9 0 0 1-9-9zm0 0V8a5 5 0 0 1 5 5zm0 0v7a7 7 0 0 0 7-7z");
+}

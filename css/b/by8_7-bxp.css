@@ -1,0 +1,8 @@
+.by8_7-bxp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 4h18m-5 6.5-3.4 2.97-2-2.1L8 13.5M19.5 4v14L12 22l-7.5-4V4z");
+}

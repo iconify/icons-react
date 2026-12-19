@@ -1,0 +1,8 @@
+.vz2obmbpy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 12a9 9 0 0 1 9-9m-9 9a9.004 9.004 0 0 0 6.504 8.65M3 12h5.5M12 3c4.106 0 7.57 2.75 8.65 6.507M12 3c-1.933 0-3.5 4.03-3.5 9M12 3c1.6 0 2.95 2.762 3.367 6.533M8.5 12h3.914M8.5 12c0 1.838.214 3.547.582 4.97m6.873-3.104a2.955 2.955 0 1 1 4.18 4.179m-6.27-2.09a2.955 2.955 0 1 0 4.18 4.18m-.697-3.483-.696.696");
+}

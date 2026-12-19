@@ -1,0 +1,8 @@
+.w5_birn2t {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 9v13m4-10-4 4-3-3m11.75-1.75a8.75 8.75 0 1 1-17.5 0 8.75 8.75 0 0 1 17.5 0");
+}

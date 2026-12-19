@@ -1,0 +1,8 @@
+.wphur-10f {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 18h5V6H4m16 12h-5V6h5m0-2.5v17M4 3.5v17");
+}

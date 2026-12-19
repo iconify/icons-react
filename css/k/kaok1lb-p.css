@@ -1,0 +1,8 @@
+.kaok1lb-p {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 10.918V6H12L9.5 4h-6v16h8.492M18 14v3.87m0 0 3.5-1.196M18 17.869l-3.5-1.195m3.5 1.195L15.837 21M18 17.87 20.163 21");
+}

@@ -1,0 +1,8 @@
+.sgo_sybdh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18 12H6m6 0v9m0-9L6 4m6 8 6-8m0 13H6");
+}

@@ -1,0 +1,8 @@
+.el4b5vbel {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21.5 12c0 4.694-4.253 8.5-9.5 8.5S2.5 16.694 2.5 12 6.753 3.5 12 3.5s9.5 3.806 9.5 8.5");
+}

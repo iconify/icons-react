@@ -1,0 +1,8 @@
+.a8te8-jpv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m17 14-7-7M4 20v-2.578a4 4 0 0 1 1.172-2.829L15.647 4.118a2.995 2.995 0 0 1 4.235 4.235L9.407 18.828A4 4 0 0 1 6.578 20z");
+}

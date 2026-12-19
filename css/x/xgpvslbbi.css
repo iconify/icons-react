@@ -1,0 +1,8 @@
+.xgpvslbbi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m21 19-6.756-9.009m-4.488 0L3 19M15 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

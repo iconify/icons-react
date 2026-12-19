@@ -1,0 +1,8 @@
+.bv59r--8l {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m16.999 6.999-10 10m10-10L12 2 7 7m9.999-.001L22 12l-5 5m-10.001-.001L2 12l5-5m-.001 9.999L12 22l5-5m0 0L7 7");
+}

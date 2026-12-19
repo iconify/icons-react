@@ -1,0 +1,8 @@
+.xd666jbnk {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m9.5 8-6 6 6 6m-6-6h17V5");
+}

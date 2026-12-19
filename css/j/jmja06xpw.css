@@ -1,0 +1,8 @@
+.jmja06xpw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19 9v10H9m4-16v10H3");
+}

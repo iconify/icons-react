@@ -1,0 +1,8 @@
+.t840tqbwu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11 15v5l-9-8.5L11 3v5c4 0 11 0 11 12-2.58-4.231-6.5-5.5-11-5");
+}

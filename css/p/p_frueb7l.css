@@ -1,0 +1,8 @@
+.p_frueb7l {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 12a9 9 0 0 0 9 9c-1.933 0-3.5-4.03-3.5-9s1.567-9 3.5-9m-9 9a9 9 0 0 1 9-9m-9 9h18a9 9 0 0 0-9-9m0 0c1.933 0 3.5 4.03 3.5 9m-1.75 5h.01m3.49 0h.01m3.49 0h.01M14 17a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m3.5 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0m3.5 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

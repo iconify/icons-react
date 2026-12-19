@@ -1,0 +1,8 @@
+.cletgi-yf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5.905 3.75c.953 1.476 2.667 5.07 1.905 7.646C6.858 14.616 4 16.583 4 20.25m14.095-16.5c-.953 1.476-2.667 5.07-1.905 7.646.952 3.22 3.81 5.187 3.81 8.854m-14.008-5.3A8.97 8.97 0 0 0 12 17.25c2.31 0 4.415-.87 6.008-2.3");
+}

@@ -1,0 +1,8 @@
+.jcuc98vsf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 20.25h20m-2.75 0V3.75H4.75v16.5M8.5 9h2m3 0h2m-7 4h2m3 0h2");
+}

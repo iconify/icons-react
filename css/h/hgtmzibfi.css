@@ -1,0 +1,8 @@
+.hgtmzibfi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 20H4V4h6v2m10 3h-6m-3 1H7m13 5h-6m-5 1v-6m11-6h-6v16h6z");
+}

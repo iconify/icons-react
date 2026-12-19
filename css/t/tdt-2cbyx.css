@@ -1,0 +1,8 @@
+.tdt-2cbyx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 6V4H4v2m16 12v2H4v-2m4.5-5h2.25a1.75 1.75 0 1 0 0-3.5H8.5v5m-4-5v5m13.5 0a2 2 0 0 1-2-2v-1a2 2 0 1 1 4 0v1a2 2 0 0 1-2 2");
+}

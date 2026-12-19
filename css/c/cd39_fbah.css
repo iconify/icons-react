@@ -1,0 +1,8 @@
+.cd39_fbah {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.531 4.5H3.5v15h17v-7.031M16.5 4 21 8.5M21 4l-4.5 4.5");
+}

@@ -1,0 +1,8 @@
+.bsxy-gbjb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.227 9.625V7.25L18.17 6.063m2.057 1.187L12 12m2.057-8.312L12 2.5 9.943 3.688m-6.17 5.937V7.25L5.83 6.063M3.773 7.25 12 12m-8.227 2.375v2.375l2.057 1.188m8.227 2.375L12 21.5l-2.057-1.187M12 21.5V12m6.17 5.938 2.057-1.188v-2.375");
+}

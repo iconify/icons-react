@@ -1,0 +1,8 @@
+.jbeyncc1z {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 21.5a5 5 0 0 1-5-5v-9a5 5 0 0 1 10 0v9a5 5 0 0 1-5 5M2.5 12a5 5 0 0 1 5-5h9a5 5 0 0 1 0 10h-9a5 5 0 0 1-5-5");
+}

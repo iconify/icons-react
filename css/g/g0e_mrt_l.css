@@ -1,0 +1,8 @@
+.g0e_mrt_l {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 14.5h6m0-7-4.125 4L9 9.682M4.5 3.5h15v16.566a.5.5 0 0 1-.777.416l-1.265-.843a1.405 1.405 0 0 0-1.772.175 1.873 1.873 0 0 1-2.495.139l-.254-.203a1.5 1.5 0 0 0-1.874 0l-.254.203a1.873 1.873 0 0 1-2.495-.139 1.405 1.405 0 0 0-1.772-.175l-1.265.843a.5.5 0 0 1-.777-.416z");
+}

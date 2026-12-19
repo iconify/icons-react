@@ -1,0 +1,8 @@
+.p21h2ngwg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 10v10h-17V10m0 6h17m-4-10.5C16.5 6.88 14.485 8 12 8S7.5 6.88 7.5 5.5m9 0C16.5 4.12 14.485 3 12 3S7.5 4.12 7.5 5.5m9 0V10c0 1.38-2.015 2.5-4.5 2.5S7.5 11.38 7.5 10V5.5");
+}

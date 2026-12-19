@@ -1,0 +1,8 @@
+.x-wimrigp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 20.5H10V17m4-10h6.5m-.5 8.75-2-2 2-2m-12 .5 2-2-2-2M3.5 3.5H14V17H3.5z");
+}

@@ -1,0 +1,8 @@
+.cis7u_jnw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 16v4h16v-4M6 8h12m-6 6 6-6-6-6");
+}

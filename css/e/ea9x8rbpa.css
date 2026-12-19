@@ -1,0 +1,8 @@
+.ea9x8rbpa {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.278 4H20.5v16h-17v-8z");
+}

@@ -1,0 +1,8 @@
+.s0_sihboj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m15 16.5 4 4m-14 0 4-4m3 .5v3M3.5 4.5h17v12h-17z");
+}

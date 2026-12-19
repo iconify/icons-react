@@ -1,0 +1,8 @@
+.i-gf2xoob {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.5 3v18M4.5 3v18m0-15h6v12h-6m10-10.5h6v9h-6");
+}

@@ -1,0 +1,8 @@
+.x1ukfzbub {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 7.75v3m0 0v3m0-3H9m3 0h3m4.5-7.25V21L12 18.25 4.5 21V3.5z");
+}

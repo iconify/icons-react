@@ -1,0 +1,8 @@
+.hilnytzsa {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M17 8V4H3v12h4m0-8h14v12H7z");
+}

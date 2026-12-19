@@ -1,0 +1,8 @@
+.cfeanpyqj {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13.5 20h-3M4 13.5v-3M4 7V4h16v16h-3m3 0L4 4m3 16H4v-3");
+}

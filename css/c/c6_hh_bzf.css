@@ -1,0 +1,8 @@
+.c6_hh_bzf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 7c2.5 4 9 4 9 4m0 0v4m0-4h9m-9 4-6 6m6-6 4 .5 2.5 5.5m-4-15.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0");
+}

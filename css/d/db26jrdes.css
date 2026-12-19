@@ -1,0 +1,8 @@
+.db26jrdes {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M18.5 6v11m-3-8v8m-5-12v12m-3-6v6M4 4v16h17");
+}

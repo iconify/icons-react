@@ -1,0 +1,8 @@
+.reczj1wac {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M22.5 9v6m-8-3h-6m-5-6h16v12h-16z");
+}

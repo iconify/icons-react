@@ -1,0 +1,8 @@
+.a41xviano {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 9V2M9 5l3-3 3 3m-3 17v-7m-3 4 3 3 3-3M7 9H3v6h4m10-6h4v6h-4");
+}

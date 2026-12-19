@@ -1,0 +1,8 @@
+.hw01--abh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 3v3.5m0 11V21m4.5-16.797-.25.433M7.75 19.36l-.25.433M19.798 7.496l-.433.25m-14.723 8.5-.433.25m16.797-4.501h-.5m-17 0h-.5m16.797 4.5-.433-.25m-14.723-8.5-.433-.25M16.51 19.793l-.25-.433M7.76 4.636l-.25-.433M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

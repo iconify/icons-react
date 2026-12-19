@@ -1,0 +1,8 @@
+.akkq_fbjz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.5 11.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9m0 0c-4.418 0-8 4.03-8 9M21 15.286 15.286 21H13v-2.286L18.714 13z");
+}

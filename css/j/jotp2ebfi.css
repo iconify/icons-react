@@ -1,0 +1,8 @@
+.jotp2ebfi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m16.067 3.956.866.5m2.611 2.611.5.866M21 11.5v1m-.956 3.567-.5.866m-2.611 2.611-.866.5M12 5.5V3a9 9 0 0 0 0 18v-2.5m3-6.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

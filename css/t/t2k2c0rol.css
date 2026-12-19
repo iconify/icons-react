@@ -1,0 +1,8 @@
+.t2k2c0rol {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 3v18m7.797-13.504-15.589 9m15.594 0-15.589-9");
+}

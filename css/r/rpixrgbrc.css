@@ -1,0 +1,8 @@
+.rpixrgbrc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 9h16M4 15h16M12 4v5M9 9v6m6-6v6m-3 0v5M4 4h16v16H4z");
+}

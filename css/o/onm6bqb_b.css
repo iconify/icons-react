@@ -1,0 +1,8 @@
+.onm6bqb_b {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 12a4 4 0 1 1-4-4m3-4v4.923L12 12M4 4h16v16H4z");
+}

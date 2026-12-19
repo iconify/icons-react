@@ -1,0 +1,8 @@
+.bankgebsz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 5h4M8 10h8m-2 5h6M4 4v16h17");
+}

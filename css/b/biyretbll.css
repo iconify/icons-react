@@ -1,0 +1,8 @@
+.biyretbll {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.992 11.99V2.5l6.797 4.996-6.792 4.498m-.005-.003v.006m0-.006.005.003m-.005-.003L5.205 7.496m6.787 4.501V21.5l6.802-5.004-6.797-4.502m-.005.003.005-.003m-.005.003L5.2 16.496M19.25 12h.01M4.75 12h.01m14.74 0a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0M5 12a.25.25 0 1 1-.5 0 .25.25 0 0 1 .5 0");
+}

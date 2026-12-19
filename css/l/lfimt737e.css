@@ -1,0 +1,8 @@
+.lfimt737e {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.5 11.5H3l9-9 9 9h-5.5V21h-7z");
+}

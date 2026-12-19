@@ -1,0 +1,8 @@
+.he11rlcpn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m17 15.586 1 5.914-6-1.5-6 1.5 1-5.914M19.5 10a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0");
+}

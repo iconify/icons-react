@@ -1,0 +1,8 @@
+.uigpvacqs {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 4H4v6m10 10h6v-6M15 4l5 5m0-5-5 5M4 14h6v6H4z");
+}

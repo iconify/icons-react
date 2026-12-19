@@ -1,0 +1,8 @@
+.gcoezffph {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19.5 20.75v-5H7a2.5 2.5 0 0 0-2.5 2.5m0 0v-13a2 2 0 0 1 2-2h13v17.5H7a2.5 2.5 0 0 1-2.5-2.5m4.5-15v12.5");
+}

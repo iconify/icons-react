@@ -1,0 +1,8 @@
+.ov30bkbvn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20.5 9.5h-17m17 5h-17m5-5v10m-5-15h17v15h-17z");
+}

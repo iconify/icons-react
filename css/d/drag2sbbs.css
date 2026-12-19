@@ -1,0 +1,8 @@
+.drag2sbbs {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.75 9h16.5M8 3v2m8-2v2m-1.25 7.75-3.781 3.5-1.719-1.59M3.75 5h16.5v15H3.75z");
+}

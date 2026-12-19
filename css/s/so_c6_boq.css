@@ -1,0 +1,8 @@
+.so_c6_boq {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.156 4h-6.69l-.936 7.915a5 5 0 1 1 0 6.17");
+}

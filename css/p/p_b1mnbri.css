@@ -1,0 +1,8 @@
+.p_b1mnbri {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m20.75 16-4-4 4-4m-17.5 8 4-4-4-4M12 20V4");
+}

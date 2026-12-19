@@ -1,0 +1,8 @@
+.iw5khibrn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19 15.5v-10h-6.5m6.5 10a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5m-13 0V8m0 7.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5M6 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5");
+}

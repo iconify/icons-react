@@ -1,0 +1,8 @@
+.mhxcchydm {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 11h16v9H4zm0 0L2.97 7.153 18.58 2.97l1.031 3.847zm3.934-1.054.618-4.289m5.177 2.736.618-4.289");
+}

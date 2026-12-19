@@ -1,0 +1,8 @@
+.an1llr-qt {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 3.936A9.04 9.04 0 0 1 20.064 8M21 12a9 9 0 1 1-9-9v9z");
+}

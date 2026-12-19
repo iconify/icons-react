@@ -1,0 +1,8 @@
+.cp0-_mc1k {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m14.975 7.187 2.828 2.828M4.5 6q1 1.5 0 3t0 3m14.01-8.349L5.075 17.086a2 2 0 1 0 2.829 2.829L21.339 6.48z");
+}

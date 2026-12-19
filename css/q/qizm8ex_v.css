@@ -1,0 +1,8 @@
+.qizm8ex_v {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 20c4.623 0 3.935-9.208 3.935-12.219C9.935 5.141 11.907 3 14.338 3c1.527 0 2.872.844 3.662 2.125M19 20H5m13-8H6");
+}

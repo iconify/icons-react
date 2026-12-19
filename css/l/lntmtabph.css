@@ -1,0 +1,8 @@
+.lntmtabph {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m21.75 12-4.875 8.444h-9.75L2.25 12l4.875-8.444h9.75z");
+}

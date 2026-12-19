@@ -1,0 +1,8 @@
+.e21048bhi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.586 5.224a6.5 6.5 0 0 1 7.068-1.418l-2.119 2.119a2.504 2.504 0 1 0 3.542 3.541l2.118-2.118a6.502 6.502 0 0 1-8.489 8.484l-4.594 4.595a2.5 2.5 0 0 1-3.536-3.536l4.594-4.594a6.5 6.5 0 0 1 1.416-7.073");
+}

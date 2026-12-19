@@ -1,0 +1,8 @@
+.ckwo5nblg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 12.5V3h9.5l9.5 9.5-9.5 9.5zM11 9a2 2 0 1 1-4 0 2 2 0 0 1 4 0");
+}

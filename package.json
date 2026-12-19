@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg",
   "type": "module",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "homepage": "https://icon-sets.iconify.design/thesvg/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -6197,6 +6197,10 @@
     "./ideogram": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ideogram.jsx"
+    },
+    "./ideogram-legacy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ideogram-legacy.jsx"
     },
     "./ieee": {
       "types": "./types/hqrkovbr.d.ts",

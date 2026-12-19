@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg-color",
   "type": "module",
-  "version": "1.0.39",
+  "version": "1.0.40",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -8614,9 +8614,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/icq.jsx"
     },
-    "./ideogram": {
+    "./ideogram-dark": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/i/ideogram.jsx"
+      "default": "./components/i/ideogram-dark.jsx"
+    },
+    "./ideogram-legacy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ideogram-legacy.jsx"
+    },
+    "./ideogram-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ideogram-light.jsx"
     },
     "./idira": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18210,6 +18218,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sure.jsx"
     },
+    "./surething-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/surething-dark.jsx"
+    },
+    "./surething-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/surething-light.jsx"
+    },
     "./surfshark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/surfshark.jsx"
@@ -21166,6 +21182,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/x/xbox.jsx"
     },
+    "./xcircle-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/x/xcircle-dark.jsx"
+    },
+    "./xcircle-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/x/xcircle-light.jsx"
+    },
     "./xcode": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/x/xcode.jsx"
@@ -21717,6 +21741,10 @@
     "./glincker-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/glincker-light.jsx"
+    },
+    "./ideogram": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/ideogram.jsx"
     },
     "./mastra": {
       "types": "./types/hqrkovbr.d.ts",

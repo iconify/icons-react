@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/vscode-icons",
   "type": "module",
-  "version": "1.0.67",
+  "version": "1.0.68",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -6633,6 +6633,14 @@
     "./folder-type-paket-opened": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-paket-opened.jsx"
+    },
+    "./folder-type-patch": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-patch.jsx"
+    },
+    "./folder-type-patch-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-patch-opened.jsx"
     },
     "./folder-type-php": {
       "types": "./types/hqrkovbr.d.ts",

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon-plain",
   "type": "module",
-  "version": "1.0.33",
+  "version": "1.0.34",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -153,6 +153,14 @@
     "./apify-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apify-wordmark.jsx"
+    },
+    "./apiplatform": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apiplatform.jsx"
+    },
+    "./apiplatform-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apiplatform-wordmark.jsx"
     },
     "./apl": {
       "types": "./types/hqrkovbr.d.ts",
@@ -450,6 +458,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chrome-wordmark.jsx"
     },
+    "./cilium": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cilium.jsx"
+    },
+    "./cilium-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cilium-wordmark.jsx"
+    },
     "./circle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle.jsx"
@@ -569,6 +585,10 @@
     "./consul-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/consul-wordmark.jsx"
+    },
+    "./containerd-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/containerd-wordmark.jsx"
     },
     "./cordova": {
       "types": "./types/hqrkovbr.d.ts",
@@ -905,6 +925,10 @@
     "./eslint-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eslint-wordmark.jsx"
+    },
+    "./etcd-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/etcd-wordmark.jsx"
     },
     "./facebook": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1774,6 +1798,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/laraveljetstream-wordmark.jsx"
     },
+    "./leaflet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/leaflet.jsx"
+    },
+    "./leaflet-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/leaflet-wordmark.jsx"
+    },
     "./lean4-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lean4-wordmark.jsx"
@@ -1809,6 +1841,14 @@
     "./linkedin-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/linkedin-wordmark.jsx"
+    },
+    "./linkerd": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/linkerd.jsx"
+    },
+    "./linkerd-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/linkerd-wordmark.jsx"
     },
     "./linux": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1881,6 +1921,14 @@
     "./magento-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/magento-wordmark.jsx"
+    },
+    "./mastodon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mastodon.jsx"
+    },
+    "./mastodon-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mastodon-wordmark.jsx"
     },
     "./materializecss": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2565,6 +2613,10 @@
     "./processwire-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/processwire-wordmark.jsx"
+    },
+    "./projectidx": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/projectidx.jsx"
     },
     "./prolog": {
       "types": "./types/hqrkovbr.d.ts",

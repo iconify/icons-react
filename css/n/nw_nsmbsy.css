@@ -1,0 +1,8 @@
+.nw_nsmbsy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M20 4c0 9-4.5 13-9.5 13A5.5 5.5 0 0 1 5 11.5C5 6.5 10 4 20 4zM3.5 20.5C6 15.5 9.5 12 14 9.5");
+}

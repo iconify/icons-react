@@ -1,0 +1,8 @@
+.haah4xbtr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M21 9V4.5A1.5 1.5 0 0 0 19.5 3h-15A1.5 1.5 0 0 0 3 4.5v15A1.5 1.5 0 0 0 4.5 21h15a1.5 1.5 0 0 0 1.5-1.5V17M9 3v18M3 9h6M3 15h6M13 9h8M13 17h8M13 9v8M13 9l3.5 1.5v8L13 17");
+}

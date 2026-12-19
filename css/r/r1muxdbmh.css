@@ -1,0 +1,8 @@
+.r1muxdbmh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M4.5 11v8.5A1.5 1.5 0 0 0 6 21h12a1.5 1.5 0 0 0 1.5-1.5V11M3 7.5 4.7 3.9A1.5 1.5 0 0 1 6.05 3h11.9a1.5 1.5 0 0 1 1.35.9L21 7.5M3 7.5a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0zM9.5 21v-5.5h5V21");
+}

@@ -1,0 +1,8 @@
+.jvhge_bcb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M6 9.5a6 6 0 0 1 12 0c0 5.5 2 6.5 2 7.5H4c0-1 2-2 2-7.5zM10 20a2.2 2.2 0 0 0 4 0M12 7v5.5M9.25 9.75h5.5");
+}

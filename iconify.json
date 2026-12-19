@@ -1,0 +1,32 @@
+{
+	"prefix": "siunta",
+	"info": {
+		"name": "Siunta Icons",
+		"total": 153,
+		"author": {
+			"name": "Kokybiška svetainė",
+			"url": "https://github.com/ello-lithuania/siunta-icons"
+		},
+		"license": {
+			"title": "MIT",
+			"spdx": "MIT",
+			"url": "https://github.com/ello-lithuania/siunta-icons/blob/main/LICENSE"
+		},
+		"samples": [
+			"keep-dry",
+			"this-side-up",
+			"card",
+			"plane-delivery",
+			"size-guide",
+			"installments"
+		],
+		"height": 24,
+		"category": "Thematic",
+		"tags": [
+			"Has Padding",
+			"Uses Stroke"
+		],
+		"palette": false
+	},
+	"lastModified": 1797663580
+}

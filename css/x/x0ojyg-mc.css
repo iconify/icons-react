@@ -1,0 +1,8 @@
+.x0ojyg-mc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3 9.5 12 4l9 5.5zM5.5 9.5V16M10 9.5V16M14 9.5V16M18.5 9.5V16M3.5 16h17M2.5 19.5h19");
+}

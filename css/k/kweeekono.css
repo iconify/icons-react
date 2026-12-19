@@ -1,0 +1,8 @@
+.kweeekono {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3 8l1.9-3.3A1.4 1.4 0 0 1 6.1 4h11.8a1.4 1.4 0 0 1 1.2.7L21 8v10.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5zM3 8h18M9.5 8v4.5h5V8");
+}

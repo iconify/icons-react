@@ -1,0 +1,8 @@
+.erq4axbio {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M3 13.5h18l-2 5a2 2 0 0 1-1.9 1.5H7a2 2 0 0 1-1.9-1.5zM5.5 13.5V9.5h13v4M8.5 9.5V6h7v3.5M12 6V3.5");
+}

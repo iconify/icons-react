@@ -10,8 +10,8 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.m9t7rsb7s {
-  d: path("M3 6c0 1.657 2.686 3 6 3s6-1.343 6-3s-2.686-3-6-3s-6 1.343-6 3m0 0v10c0 1.657 2.686 3 6 3m6-13v3M3 11c0 1.657 2.686 3 6 3");
+		"content": `<style>.ltx7lgiqt {
+  d: path("M3 6c0 1.657 2.686 3 6 3s6-1.343 6-3s-2.686-3-6-3s-6 1.343-6 3m0 0v10c0 1.657 2.686 3 6 3c.733 0 1.435-.066 2.084-.186M15 11.236V6M3 11c0 1.657 2.686 3 6 3s6-1.343 6-3");
 }
 
 .nrj6p8qat {
@@ -22,11 +22,11 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.nv473kb_y {
+.uvg5t9-zi {
   stroke-opacity: 0.4;
-  d: path("m20 16l-3-3l-3 3m3-3v8");
+  d: path("m21 18l-3-3l-3 3m3-3v6");
 }
-</style><g class="nrj6p8qat"><path class="nv473kb_y"/><path class="m9t7rsb7s"/></g>`,
+</style><g class="nrj6p8qat"><path class="uvg5t9-zi"/><path class="ltx7lgiqt"/></g>`,
 		"fallback": "coolicons:database-backup-corner-duocolor-round",
 	});
 }

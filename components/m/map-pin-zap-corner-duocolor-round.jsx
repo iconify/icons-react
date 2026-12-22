@@ -10,8 +10,8 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.ncrpcqudc {
-  d: path("M10 21c-3-2-7-6-7-11a7 7 0 0 1 13.982-.5");
+		"content": `<style>.lzgx9mbnx {
+  d: path("M12 19.458A18.5 18.5 0 0 1 10 21c-3-2-7-6-7-11a7 7 0 1 1 14 0q0 .525-.057 1.035M8 9a2 2 0 1 0 3.999.001A2 2 0 0 0 8 9");
 }
 
 .nrj6p8qat {
@@ -22,11 +22,11 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.sthjxky1p {
+.snvsslg2b {
   stroke-opacity: 0.4;
-  d: path("M8 9a2 2 0 1 0 4 0a2 2 0 0 0-4 0m11 4l-4 4h5l-4 4");
+  d: path("m19 15l-3 3h4l-3 3");
 }
-</style><g class="nrj6p8qat"><path class="sthjxky1p"/><path class="ncrpcqudc"/></g>`,
+</style><g class="nrj6p8qat"><path class="snvsslg2b"/><path class="lzgx9mbnx"/></g>`,
 		"fallback": "coolicons:map-pin-zap-corner-duocolor-round",
 	});
 }

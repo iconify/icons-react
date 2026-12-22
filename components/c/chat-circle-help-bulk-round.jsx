@@ -19,10 +19,10 @@ function Component({width, height, ...props}) {
   fill: currentColor;
 }
 
-.op-6jbh7c {
-  d: path("M9.236 9.832A3 3 0 1 1 12 14a1 1 0 0 1 0-2a1.001 1.001 0 0 0 .707-1.707a1 1 0 0 0-1.094-.215A.99.99 0 0 0 11 11a1 1 0 0 1-2 0a3 3 0 0 1 .236-1.168M12.01 15a1 1 0 0 1 0 2H12a1 1 0 0 1 0-2Z");
+.xz1d4xbfr {
+  d: path("M8.315 9.443a4.001 4.001 0 0 1 7.37 3.114A3.99 3.99 0 0 1 12 15a1 1 0 0 1 0-2a2 2 0 1 0-2-2a1 1 0 0 1-2 0a4 4 0 0 1 .315-1.557M12.01 16a1 1 0 0 1 0 2H12a1 1 0 0 1 0-2Z");
 }
-</style><g class="cuyn6tgcc"><path class="aec7lkj0a"/><path class="op-6jbh7c"/></g>`,
+</style><g class="cuyn6tgcc"><path class="aec7lkj0a"/><path class="xz1d4xbfr"/></g>`,
 		"fallback": "coolicons:chat-circle-help-bulk-round",
 	});
 }

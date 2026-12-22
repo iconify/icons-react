@@ -18,15 +18,15 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.nv473kb_y {
-  stroke-opacity: 0.4;
-  d: path("m20 16l-3-3l-3 3m3-3v8");
+.u96hejbyf {
+  d: path("M13 3H9a4 4 0 0 0-4 4v10a4 4 0 0 0 4 4h2.535M19 11V9m-6-6l6 6m-6-6v4a2 2 0 0 0 2 2h4");
 }
 
-.v2_l12bpv {
-  d: path("M13 3H9a4 4 0 0 0-4 4v10a4 4 0 0 0 4 4m4-18l6 6m-6-6v4a2 2 0 0 0 2 2h4");
+.uvg5t9-zi {
+  stroke-opacity: 0.4;
+  d: path("m21 18l-3-3l-3 3m3-3v6");
 }
-</style><g class="nrj6p8qat"><path class="nv473kb_y"/><path class="v2_l12bpv"/></g>`,
+</style><g class="nrj6p8qat"><path class="uvg5t9-zi"/><path class="u96hejbyf"/></g>`,
 		"fallback": "coolicons:file-upload-corner-duocolor-round",
 	});
 }

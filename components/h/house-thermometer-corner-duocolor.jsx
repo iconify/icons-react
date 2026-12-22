@@ -10,11 +10,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.ggg8arb0z {
-  d: path("M8 21H6a2 2 0 0 1-2-2v-8.092a2 2 0 0 1 .683-1.506l6-5.25a2 2 0 0 1 2.634 0L17.714 8");
-}
-
-.nrj6p8qat {
+		"content": `<style>.nrj6p8qat {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
@@ -26,7 +22,11 @@ function Component({width, height, ...props}) {
   stroke-opacity: 0.4;
   d: path("M17 12a1.5 1.5 0 0 1 1.5 1.5v3.373A2.25 2.25 0 0 1 17 20.8m0-8.8a1.5 1.5 0 0 0-1.5 1.5v3.373A2.25 2.25 0 0 0 17 20.8");
 }
-</style><g class="nrj6p8qat"><path class="nvyn6ibbt"/><path class="ggg8arb0z"/></g>`,
+
+.osklnwbcc {
+  d: path("M10.918 21H6a2 2 0 0 1-2-2v-8.092c0-.577.249-1.126.683-1.506l6-5.25a2 2 0 0 1 2.634 0l3.593 3.144");
+}
+</style><g class="nrj6p8qat"><path class="nvyn6ibbt"/><path class="osklnwbcc"/></g>`,
 		"fallback": "coolicons:house-thermometer-corner-duocolor",
 	});
 }

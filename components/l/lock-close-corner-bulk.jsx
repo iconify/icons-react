@@ -18,11 +18,11 @@ function Component({width, height, ...props}) {
   fill: currentColor;
 }
 
-.rz6lzbchz {
+.w4qjktqxa {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M11 22H6a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3a1 1 0 0 1-1 1h-7a.997.997 0 0 0-1 1v8a1 1 0 0 1-1 1");
+  d: path("M6 8h12a3 3 0 0 1 3 3v1a1 1 0 0 1-1 1h-3.981A2.993 2.993 0 0 0 13 16.019V20c-.002.252.028.507.09.751A1 1 0 0 1 12.121 22H6a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3");
 }
-</style><g class="cuyn6tgcc"><path class="rz6lzbchz"/><path class="cueb7zb_r"/></g>`,
+</style><g class="cuyn6tgcc"><path class="w4qjktqxa"/><path class="cueb7zb_r"/></g>`,
 		"fallback": "coolicons:lock-close-corner-bulk",
 	});
 }

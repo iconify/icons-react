@@ -10,8 +10,8 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.epbcczbdi {
-  d: path("M11 19H3V5h18v6M3 5l6 6h6l6-6");
+		"content": `<style>.coytqccdx {
+  d: path("M11.173 19H3V5h18v6.471M3 5l6 6h6l6-6");
 }
 
 .nrj6p8qat {
@@ -26,7 +26,7 @@ function Component({width, height, ...props}) {
   stroke-opacity: 0.4;
   d: path("M20 20a2.828 2.828 0 1 1-4-4a2.828 2.828 0 0 1 4 4m0 0l2 2");
 }
-</style><g class="nrj6p8qat"><path class="ozn_t7bmd"/><path class="epbcczbdi"/></g>`,
+</style><g class="nrj6p8qat"><path class="ozn_t7bmd"/><path class="coytqccdx"/></g>`,
 		"fallback": "coolicons:mail-search-corner-duocolor-sharp",
 	});
 }

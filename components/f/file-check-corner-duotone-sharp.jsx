@@ -10,24 +10,24 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.esus3r06j {
-  fill: currentColor;
-  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M5 3h8l.034.034q-.01-.01-.022-.004a.02.02 0 0 0-.012.018V8.98q.002.018.02.02H9v12H5Z");
+		"content": `<style>.alnwrt_wz {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13 3H5v18h6.536M19 12.128V9m-6-6l6 6m-6-6v6h6m-4 9l2 2l4-4");
 }
 
 .ft5dv1b6b {
   fill: none;
 }
 
-.l96e2-b1q {
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M13 3H5v18h4m4-18l6 6m-6-6v6h6m-6 8l3 3l5-6");
+.ta27h-bix {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("m13 3l6 6v3.128h-1v.323h1v.079a4 4 0 0 0-.832.638l-.812.812a1 1 0 0 1-1.036.237a4.007 4.007 0 0 0-4.784 5.794V21H5V3Zm0 5h4l-4-4Z");
 }
-</style><g class="ft5dv1b6b"><path class="esus3r06j"/><path class="l96e2-b1q"/></g>`,
+</style><g class="ft5dv1b6b"><path class="ta27h-bix"/><path class="alnwrt_wz"/></g>`,
 		"fallback": "coolicons:file-check-corner-duotone-sharp",
 	});
 }

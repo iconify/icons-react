@@ -10,13 +10,8 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.bmq-ygpux {
-  d: path("m8 20l-5 1l1-5a8.944 8.944 0 1 1 16-8");
-}
-
-.l9ycfeb_j {
-  stroke-opacity: 0.4;
-  d: path("m14 14l6 6m0-6l-6 6");
+		"content": `<style>.cd_bf-bon {
+  d: path("M12 20.944A8.9 8.9 0 0 1 8 20l-5 1l1-5a8.944 8.944 0 1 1 16.944-4");
 }
 
 .nrj6p8qat {
@@ -26,7 +21,12 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="l9ycfeb_j"/><path class="bmq-ygpux"/></g>`,
+
+.vxa2dmz6j {
+  stroke-opacity: 0.4;
+  d: path("m16 16l4 4m0-4l-4 4");
+}
+</style><g class="nrj6p8qat"><path class="vxa2dmz6j"/><path class="cd_bf-bon"/></g>`,
 		"fallback": "coolicons:chat-circle-close-corner-duocolor-sharp",
 	});
 }

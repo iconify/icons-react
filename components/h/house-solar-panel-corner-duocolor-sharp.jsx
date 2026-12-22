@@ -10,11 +10,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.g5s6ahb7t {
-  d: path("M8 21H4V10l8-7l5.714 5");
-}
-
-.nrj6p8qat {
+		"content": `<style>.nrj6p8qat {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
@@ -26,7 +22,11 @@ function Component({width, height, ...props}) {
   stroke-opacity: 0.4;
   d: path("M17 21h-4l1-8h3m0 0h3l1 8h-4m-3-4h6m-3-4v8");
 }
-</style><g class="nrj6p8qat"><path class="qb-3c8bsq"/><path class="g5s6ahb7t"/></g>`,
+
+.swe58w3hy {
+  d: path("M9 21H4V10l8-7l6 5.248");
+}
+</style><g class="nrj6p8qat"><path class="qb-3c8bsq"/><path class="swe58w3hy"/></g>`,
 		"fallback": "coolicons:house-solar-panel-corner-duocolor-sharp",
 	});
 }

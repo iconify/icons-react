@@ -18,15 +18,15 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.xw83m5bno {
-  d: path("M21 9a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h2M3 9h18");
+.tk5lf8bih {
+  stroke-opacity: 0.4;
+  d: path("M15 17h6");
 }
 
-.yv0shlb-w {
-  stroke-opacity: 0.4;
-  d: path("M13 16h8");
+.wlgdm6bnf {
+  d: path("M11.126 19H7a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v4M3 9h18M7 15h4");
 }
-</style><g class="nrj6p8qat"><path class="yv0shlb-w"/><path class="xw83m5bno"/></g>`,
+</style><g class="nrj6p8qat"><path class="tk5lf8bih"/><path class="wlgdm6bnf"/></g>`,
 		"fallback": "coolicons:credit-card-minus-corner-duocolor-round",
 	});
 }

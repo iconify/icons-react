@@ -10,23 +10,23 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.kgw43-t1y {
-  d: path("M21 9V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4M3 9h18");
-}
-
-.l9ycfeb_j {
-  stroke-opacity: 0.4;
-  d: path("m14 14l6 6m0-6l-6 6");
-}
-
-.nrj6p8qat {
+		"content": `<style>.nrj6p8qat {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="l9ycfeb_j"/><path class="kgw43-t1y"/></g>`,
+
+.q7a-qgbky {
+  d: path("M12 19H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5M3 9h18M7 15h4");
+}
+
+.vxa2dmz6j {
+  stroke-opacity: 0.4;
+  d: path("m16 16l4 4m0-4l-4 4");
+}
+</style><g class="nrj6p8qat"><path class="vxa2dmz6j"/><path class="q7a-qgbky"/></g>`,
 		"fallback": "coolicons:credit-card-close-corner-duocolor",
 	});
 }

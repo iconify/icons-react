@@ -14,20 +14,20 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.x3rqkubjk {
+.n6sq3ipzg {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M12 10h3a.414.414 0 0 1 .293.707l-2.586 2.586a1 1 0 0 1-1.414 0l-2.586-2.586A.415.415 0 0 1 9 10Z");
+}
+
+.su25okxce {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M8 10h8l-4 4Z");
+  d: path("M12 10h3c.369 0 .554.446.293.707l-2.586 2.586a1 1 0 0 1-1.414 0l-2.586-2.586A.414.414 0 0 1 9 10z");
 }
-
-.zhhls1b0z {
-  fill: currentColor;
-  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M8 10h8l-4 4Z");
-}
-</style><g class="ft5dv1b6b"><path class="zhhls1b0z"/><path class="x3rqkubjk"/></g>`,
+</style><g class="ft5dv1b6b"><path class="n6sq3ipzg"/><path class="su25okxce"/></g>`,
 		"fallback": "coolicons:caret-down-duotone-round",
 	});
 }

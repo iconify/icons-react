@@ -10,7 +10,12 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.nrj6p8qat {
+		"content": `<style>.i9eg1cb0h {
+  stroke-opacity: 0.4;
+  d: path("M11 9.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 0 0-5 0m4.268 1.768L17 13");
+}
+
+.nrj6p8qat {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
@@ -21,12 +26,7 @@ function Component({width, height, ...props}) {
 .v-cy__q4i {
   d: path("M3 3h18v18H3Zm0 14l4-4l8 8");
 }
-
-.wp_oeig-m {
-  stroke-opacity: 0.4;
-  d: path("M11 9a2 2 0 1 0 4 0a2 2 0 0 0-4 0m4 2l2 2");
-}
-</style><g class="nrj6p8qat"><path class="wp_oeig-m"/><path class="v-cy__q4i"/></g>`,
+</style><g class="nrj6p8qat"><path class="i9eg1cb0h"/><path class="v-cy__q4i"/></g>`,
 		"fallback": "coolicons:image-search-duocolor-sharp",
 	});
 }

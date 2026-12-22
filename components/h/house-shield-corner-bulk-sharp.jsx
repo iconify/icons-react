@@ -14,15 +14,15 @@ function Component({width, height, ...props}) {
   fill: currentColor;
 }
 
-.fn6lefoka {
+.xk2eulb0o {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("m12.659 2.247l5.714 5A1.001 1.001 0 0 1 17.714 9H9v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10c0-.288.124-.563.341-.753l8-7c.378-.329.94-.329 1.318 0");
+  d: path("m12.659 2.247l8 7a1.002 1.002 0 0 1-.331 1.698l-2.883 1a1 1 0 0 1-.328.055H15a2.99 2.99 0 0 0-3 3v2a6.95 6.95 0 0 0 .916 3.504A1 1 0 0 1 12.048 22H4a1 1 0 0 1-1-1V10c0-.288.124-.563.341-.753l8-7c.378-.329.94-.329 1.318 0");
 }
 
-.t96264n4x {
-  d: path("M12 16v-3a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v3c-.001 3.075-1.94 4.852-4.629 5.928a1 1 0 0 1-.742 0C13.94 20.852 12.001 19.075 12 16");
+.xs1spkbuj {
+  d: path("M14 15a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2c-.001 2.409-1.487 4.011-3.606 4.919a1 1 0 0 1-.788 0C15.487 21.011 14.001 19.409 14 17Z");
 }
-</style><g class="cuyn6tgcc"><path class="fn6lefoka"/><path class="t96264n4x"/></g>`,
+</style><g class="cuyn6tgcc"><path class="xk2eulb0o"/><path class="xs1spkbuj"/></g>`,
 		"fallback": "coolicons:house-shield-corner-bulk-sharp",
 	});
 }

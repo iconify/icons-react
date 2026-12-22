@@ -14,15 +14,15 @@ function Component({width, height, ...props}) {
   fill: currentColor;
 }
 
-.f4j_cq2-c {
-  d: path("M3 8h18a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2m14 7.586l2.293-2.293a.999.999 0 1 1 1.414 1.414L18.414 17l2.293 2.293a.999.999 0 1 1-1.414 1.414L17 18.414l-2.293 2.293a.999.999 0 1 1-1.414-1.414L15.586 17l-2.293-2.293a.999.999 0 1 1 1.414-1.414Z");
+.ku1e59n7d {
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M7 4h10a5 5 0 0 1 5 5v3.121a1 1 0 0 1-1.249.969A3 3 0 0 0 20 13h-3.981A2.993 2.993 0 0 0 13 16.019V19a1 1 0 0 1-1 1H7a5 5 0 0 1-5-5V9a5 5 0 0 1 5-5");
 }
 
-.g7cj19b0u {
-  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M22 9H10v10a1 1 0 0 1-1 1H7a5 5 0 0 1-5-5V9a5 5 0 0 1 5-5h10a5 5 0 0 1 5 5");
+.xt1ss4b2m {
+  d: path("M3 8h18a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2m8 6a1 1 0 0 1 0 2H7a1 1 0 0 1 0-2Zm7 2.586l1.293-1.293a.999.999 0 1 1 1.414 1.414L19.414 18l1.293 1.293a.999.999 0 1 1-1.414 1.414L18 19.414l-1.293 1.293a.999.999 0 1 1-1.414-1.414L16.586 18l-1.293-1.293a.999.999 0 1 1 1.414-1.414Z");
 }
-</style><g class="cuyn6tgcc"><path class="g7cj19b0u"/><path class="f4j_cq2-c"/></g>`,
+</style><g class="cuyn6tgcc"><path class="ku1e59n7d"/><path class="xt1ss4b2m"/></g>`,
 		"fallback": "coolicons:credit-card-close-corner-bulk-round",
 	});
 }

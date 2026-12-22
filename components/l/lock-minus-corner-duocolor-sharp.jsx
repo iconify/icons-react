@@ -18,15 +18,15 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.sniojv7el {
-  d: path("M11 21H4V9h16v2M8 9V7a4 4 0 1 1 8 0v2");
-}
-
 .tk5lf8bih {
   stroke-opacity: 0.4;
   d: path("M15 17h6");
 }
-</style><g class="nrj6p8qat"><path class="tk5lf8bih"/><path class="sniojv7el"/></g>`,
+
+.vb6_ixbhh {
+  d: path("M12.355 21H4V9h16v4M8 9V7a4 4 0 0 1 8 0v2");
+}
+</style><g class="nrj6p8qat"><path class="tk5lf8bih"/><path class="vb6_ixbhh"/></g>`,
 		"fallback": "coolicons:lock-minus-corner-duocolor-sharp",
 	});
 }

@@ -16,18 +16,18 @@ function Component({width, height, ...props}) {
   d: path("M4 16A8.944 8.944 0 0 1 18.325 5.675A8.944 8.944 0 0 1 8 20l-5 1Z");
 }
 
-.eanv71wnm {
+.ft5dv1b6b {
+  fill: none;
+}
+
+.liz27ib7w {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M4 16a8.944 8.944 0 1 1 4 4l-5 1Zm8-7v3m0 3h.01");
+  d: path("M4 16a8.944 8.944 0 1 1 4 4l-5 1Zm8-8v5m0 3h.01");
 }
-
-.ft5dv1b6b {
-  fill: none;
-}
-</style><g class="ft5dv1b6b"><path class="b_5suczoi"/><path class="eanv71wnm"/></g>`,
+</style><g class="ft5dv1b6b"><path class="b_5suczoi"/><path class="liz27ib7w"/></g>`,
 		"fallback": "coolicons:chat-circle-warning-duotone-sharp",
 	});
 }

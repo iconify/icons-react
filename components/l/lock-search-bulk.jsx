@@ -19,10 +19,10 @@ function Component({width, height, ...props}) {
   d: path("M3 11a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3Z");
 }
 
-.zkbh5obew {
-  d: path("M17 7v2a1 1 0 0 1-2 0V7a3 3 0 1 0-6 0v2a1 1 0 0 1-2 0V7a5 5 0 0 1 10 0m-3.292 8.293l1.999 2a.999.999 0 1 1-1.414 1.414l-2-1.999a3 3 0 1 1 1.415-1.415M10 14a1 1 0 1 0 2 0a1 1 0 0 0-2 0");
+.wdx99fbcf {
+  d: path("M17 7v2a1 1 0 0 1-2 0V7a3 3 0 1 0-6 0v2a1 1 0 0 1-2 0V7a5 5 0 0 1 10 0m-2.421 9.165l1.128 1.128a.999.999 0 1 1-1.414 1.414l-1.128-1.128a3.5 3.5 0 1 1 1.414-1.414M10 14.5a1.5 1.5 0 1 0 3.001-.001A1.5 1.5 0 0 0 10 14.5");
 }
-</style><g class="cuyn6tgcc"><path class="lpcc7-b1f"/><path class="zkbh5obew"/></g>`,
+</style><g class="cuyn6tgcc"><path class="lpcc7-b1f"/><path class="wdx99fbcf"/></g>`,
 		"fallback": "coolicons:lock-search-bulk",
 	});
 }

@@ -18,15 +18,15 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.p7cyu9biu {
+.pkbl_6tlo {
   stroke-opacity: 0.4;
-  d: path("m14 18l3 3l3-3m-3 3v-8");
+  d: path("m15 18l3 3l3-3m-3 3v-6");
 }
 
-.ze3pu0b9j {
-  d: path("M4 8v8a4 4 0 0 0 4 4M4 8l1-2c.613-1.226 1.774-2 3-2h8c1.226 0 2.387.774 3 2l1 2M4 8h16");
+.sixoikbvq {
+  d: path("M4 8v8a4 4 0 0 0 4 4h3.127M20 11.127V8M4 8l1-2c.613-1.226 1.774-2 3-2h8c1.226 0 2.387.774 3 2l1 2M4 8h16");
 }
-</style><g class="nrj6p8qat"><path class="p7cyu9biu"/><path class="ze3pu0b9j"/></g>`,
+</style><g class="nrj6p8qat"><path class="pkbl_6tlo"/><path class="sixoikbvq"/></g>`,
 		"fallback": "coolicons:package-download-corner-duocolor-round",
 	});
 }

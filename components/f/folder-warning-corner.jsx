@@ -10,15 +10,15 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.pl86x6b3b {
+		"content": `<style>.dbskdc-fn {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M12 6h7a2 2 0 0 1 2 2M8 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5l2 2m5 8v4m0 3h.01");
+  d: path("M14 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v3.535M18 15v3m0 3h.01");
 }
-</style><path class="pl86x6b3b"/>`,
+</style><path class="dbskdc-fn"/>`,
 		"fallback": "coolicons:folder-warning-corner",
 	});
 }

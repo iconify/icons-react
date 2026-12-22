@@ -14,15 +14,15 @@ function Component({width, height, ...props}) {
   fill: currentColor;
 }
 
-.yhzzkhb5u {
-  d: path("M3 8h18a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2m15 10a1 1 0 0 1-2 0v-4a1 1 0 0 1 2 0Zm-.99 2a1 1 0 0 1 0 2H17a1 1 0 0 1 0-2Z");
+.w92s__bjf {
+  d: path("M3 8h18a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2m8 6a1 1 0 0 1 0 2H7a1 1 0 0 1 0-2Zm8 4a1 1 0 0 1-2 0v-3a1 1 0 0 1 2 0Zm-.99 2a1 1 0 0 1 0 2H18a1 1 0 0 1 0-2Z");
 }
 
-.zv0ky1bfi {
+.xkq1oelzb {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M22 7v2H10v10a1 1 0 0 1-1 1H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3");
+  d: path("M5 4h14a3 3 0 0 1 3 3v5.347a1 1 0 0 1-1.749.662A3.002 3.002 0 0 0 15 15v4a1 1 0 0 1-1 1H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3");
 }
-</style><g class="cuyn6tgcc"><path class="zv0ky1bfi"/><path class="yhzzkhb5u"/></g>`,
+</style><g class="cuyn6tgcc"><path class="xkq1oelzb"/><path class="w92s__bjf"/></g>`,
 		"fallback": "coolicons:credit-card-warning-corner-bulk",
 	});
 }

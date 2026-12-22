@@ -14,15 +14,15 @@ function Component({width, height, ...props}) {
   fill: currentColor;
 }
 
-.fx2-nmbdp {
+.cvubyhb2t {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M17.714 9H10a.997.997 0 0 0-1 1v11a1 1 0 0 1-1 1H6a3 3 0 0 1-3-3v-8.092c0-.866.373-1.689 1.024-2.258l6-5.25a3 3 0 0 1 3.952 0l4.397 3.847A1.001 1.001 0 0 1 17.714 9");
+  d: path("M14 10a3 3 0 0 0-2.982 2.627l-1 8A3 3 0 0 0 10 21a1 1 0 0 1-1 1H6a3 3 0 0 1-3-3v-8.092c0-.865.374-1.689 1.024-2.258l6-5.251a3.004 3.004 0 0 1 3.951 0l5.535 4.849A1 1 0 0 1 18.851 10Z");
 }
 
 .ghza94bcq {
   d: path("M13 22a1 1 0 0 1-.992-1.124l1-8A1 1 0 0 1 14 12h6a1 1 0 0 1 .992.876l1 8A.997.997 0 0 1 21 22Zm3-8h-1.117l-.25 2H16Zm0 4h-1.617l-.25 2H16Zm2 2h1.867l-.25-2H18Zm1.367-4l-.25-2H18v2Z");
 }
-</style><g class="cuyn6tgcc"><path class="fx2-nmbdp"/><path class="ghza94bcq"/></g>`,
+</style><g class="cuyn6tgcc"><path class="cvubyhb2t"/><path class="ghza94bcq"/></g>`,
 		"fallback": "coolicons:house-solar-panel-corner-bulk",
 	});
 }

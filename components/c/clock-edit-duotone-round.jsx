@@ -16,18 +16,18 @@ function Component({width, height, ...props}) {
   d: path("M19 11h-8v8a8 8 0 1 1 8-8");
 }
 
-.ft5dv1b6b {
-  fill: none;
-}
-
-.yxcujlzjj {
+.ez3u9y2kk {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M19 11a8 8 0 1 0-8 8m0-12v4h3m1 10v-2l4-4l2 2l-4 4Z");
+  d: path("M19 11a8 8 0 1 0-8 8m0-12v4h3m1 10v-2l3.293-3.293a1 1 0 0 1 1.414 0l.586.586a1 1 0 0 1 0 1.414L17 21z");
 }
-</style><g class="ft5dv1b6b"><path class="d6jcy2ovj"/><path class="yxcujlzjj"/></g>`,
+
+.ft5dv1b6b {
+  fill: none;
+}
+</style><g class="ft5dv1b6b"><path class="d6jcy2ovj"/><path class="ez3u9y2kk"/></g>`,
 		"fallback": "coolicons:clock-edit-duotone-round",
 	});
 }

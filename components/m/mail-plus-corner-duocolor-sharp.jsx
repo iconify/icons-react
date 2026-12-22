@@ -10,11 +10,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.epbcczbdi {
-  d: path("M11 19H3V5h18v6M3 5l6 6h6l6-6");
-}
-
-.h7-t2qbtf {
+		"content": `<style>.h7-t2qbtf {
   stroke-opacity: 0.4;
   d: path("M15 18h6m-3-3v6");
 }
@@ -26,7 +22,11 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="h7-t2qbtf"/><path class="epbcczbdi"/></g>`,
+
+.r11xtlbjq {
+  d: path("M11 19H3V5h18v6.535M3 5l6 6h6l6-6");
+}
+</style><g class="nrj6p8qat"><path class="h7-t2qbtf"/><path class="r11xtlbjq"/></g>`,
 		"fallback": "coolicons:mail-plus-corner-duocolor-sharp",
 	});
 }

@@ -10,13 +10,13 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.kgw43-t1y {
-  d: path("M21 9V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4M3 9h18");
+		"content": `<style>.h7-t2qbtf {
+  stroke-opacity: 0.4;
+  d: path("M15 18h6m-3-3v6");
 }
 
-.m0z_pzvrc {
-  stroke-opacity: 0.4;
-  d: path("M13 17h8m-4-4v8");
+.lew0-bb6v {
+  d: path("M11 19H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4.535M3 9h18M7 15h4");
 }
 
 .nrj6p8qat {
@@ -26,7 +26,7 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="m0z_pzvrc"/><path class="kgw43-t1y"/></g>`,
+</style><g class="nrj6p8qat"><path class="h7-t2qbtf"/><path class="lew0-bb6v"/></g>`,
 		"fallback": "coolicons:credit-card-plus-corner-duocolor",
 	});
 }

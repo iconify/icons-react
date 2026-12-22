@@ -10,7 +10,11 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.nrj6p8qat {
+		"content": `<style>.lxk3yebqk {
+  d: path("M11.126 19H3V5h18v8M3 9h18M7 15h4");
+}
+
+.nrj6p8qat {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
@@ -18,15 +22,11 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.xy52n6bdp {
-  d: path("M21 9V5H3v14h6M3 9h18");
-}
-
-.yv0shlb-w {
+.tk5lf8bih {
   stroke-opacity: 0.4;
-  d: path("M13 16h8");
+  d: path("M15 17h6");
 }
-</style><g class="nrj6p8qat"><path class="yv0shlb-w"/><path class="xy52n6bdp"/></g>`,
+</style><g class="nrj6p8qat"><path class="tk5lf8bih"/><path class="lxk3yebqk"/></g>`,
 		"fallback": "coolicons:credit-card-minus-corner-duocolor-sharp",
 	});
 }

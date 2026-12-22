@@ -22,11 +22,11 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.nx4e6--5o {
+.pkld_fqru {
   stroke-opacity: 0.4;
-  d: path("M14 21v-3l4-4l3 3l-4 4Z");
+  d: path("M14 21v-3l3.293-3.293a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414L17 21z");
 }
-</style><g class="nrj6p8qat"><path class="nx4e6--5o"/><path class="bfq1mvbwu"/></g>`,
+</style><g class="nrj6p8qat"><path class="pkld_fqru"/><path class="bfq1mvbwu"/></g>`,
 		"fallback": "coolicons:mail-edit-corner-duocolor-round",
 	});
 }

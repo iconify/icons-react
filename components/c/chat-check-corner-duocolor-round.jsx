@@ -10,8 +10,9 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.dgu2bqbnk {
-  d: path("M9 17c-1.28 0-2.36.36-3 1l-1 1c-.738.738-2-.524-2-2V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v2");
+		"content": `<style>.dax2p4b0u {
+  stroke-opacity: 0.4;
+  d: path("m15 18l2 2l4-4");
 }
 
 .nrj6p8qat {
@@ -22,11 +23,10 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.ok8l_-wct {
-  stroke-opacity: 0.4;
-  d: path("m13 17l3 3l5-6");
+.yu_nn_wlg {
+  d: path("M11 17H9c-1.281 0-2.36.36-3 1l-1 1c-.738.738-2-.524-2-2V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v5");
 }
-</style><g class="nrj6p8qat"><path class="ok8l_-wct"/><path class="dgu2bqbnk"/></g>`,
+</style><g class="nrj6p8qat"><path class="dax2p4b0u"/><path class="yu_nn_wlg"/></g>`,
 		"fallback": "coolicons:chat-check-corner-duocolor-round",
 	});
 }

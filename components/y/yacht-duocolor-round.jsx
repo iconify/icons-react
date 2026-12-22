@@ -23,10 +23,10 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.xf7n_ksyx {
-  d: path("m4 17l-1-5h18l-1 5M5 12V8a2 2 0 0 1 2-2h7l3 6M7 6V3");
+.pha_mlbmv {
+  d: path("m4 17l-1-5h18l-1 5M5 12V8a2 2 0 0 1 2-2h6.382a1 1 0 0 1 .894.553L17 12M7 6V3");
 }
-</style><g class="nrj6p8qat"><path class="j7vxs5bbp"/><path class="xf7n_ksyx"/></g>`,
+</style><g class="nrj6p8qat"><path class="j7vxs5bbp"/><path class="pha_mlbmv"/></g>`,
 		"fallback": "coolicons:yacht-duocolor-round",
 	});
 }

@@ -14,15 +14,15 @@ function Component({width, height, ...props}) {
   fill: currentColor;
 }
 
-.kny-5kbex {
-  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M3 3h18a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1m0 10h6a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1");
+.ihsr9ubpt {
+  d: path("M7 8a1 1 0 1 1 0-2a1 1 0 0 1 0 2m0 10a1 1 0 1 1 0-2a1 1 0 0 1 0 2m14-2a1 1 0 0 1 0 2h-6a1 1 0 0 1 0-2Z");
 }
 
-.q2ucr0p4i {
-  d: path("M7.01 6a1 1 0 0 1 0 2H7a1 1 0 0 1 0-2Zm0 10a1 1 0 0 1 0 2H7a1 1 0 0 1 0-2ZM21 16a1 1 0 0 1 0 2h-8a1 1 0 0 1 0-2Z");
+.iunrn0y5c {
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M3 3h18a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1m9.347 18H3a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h9.347a1 1 0 0 1 .662 1.749a2.9 2.9 0 0 0-.745 1.015c-.175.388-.265.81-.264 1.236c-.001.426.089.848.264 1.236c.172.388.426.734.745 1.015A.999.999 0 0 1 12.347 21");
 }
-</style><g class="cuyn6tgcc"><path class="kny-5kbex"/><path class="q2ucr0p4i"/></g>`,
+</style><g class="cuyn6tgcc"><path class="iunrn0y5c"/><path class="ihsr9ubpt"/></g>`,
 		"fallback": "coolicons:server-minus-corner-bulk-sharp",
 	});
 }

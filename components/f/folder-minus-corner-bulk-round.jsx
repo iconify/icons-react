@@ -14,15 +14,15 @@ function Component({width, height, ...props}) {
   fill: currentColor;
 }
 
-.pk5s7xkzd {
-  d: path("M13 15h8a1 1 0 0 1 0 2h-8a1 1 0 0 1 0-2");
+.fjg0rxbet {
+  d: path("M15 16h6a1 1 0 0 1 0 2h-6a1 1 0 0 1 0-2");
 }
 
-.wvphlzbwh {
+.i1g_8-bmz {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M10.707 3.293L12.414 5H19a3 3 0 0 1 3 3a1 1 0 0 1-1 1h-9a3 3 0 0 0-3 3v8a1 1 0 0 1-1 1H7a5 5 0 0 1-5-5V6a3 3 0 0 1 3-3h5c.265 0 .52.105.707.293");
+  d: path("M10.707 3.293L12.414 5H17a5 5 0 0 1 5 5v3a1 1 0 0 1-1 1h-6a2.94 2.94 0 0 0-1.709.531a2.998 2.998 0 0 0-.281 4.72A1 1 0 0 1 12.347 21H7a5 5 0 0 1-5-5V6a3 3 0 0 1 3-3h5c.265 0 .52.105.707.293");
 }
-</style><g class="cuyn6tgcc"><path class="wvphlzbwh"/><path class="pk5s7xkzd"/></g>`,
+</style><g class="cuyn6tgcc"><path class="i1g_8-bmz"/><path class="fjg0rxbet"/></g>`,
 		"fallback": "coolicons:folder-minus-corner-bulk-round",
 	});
 }

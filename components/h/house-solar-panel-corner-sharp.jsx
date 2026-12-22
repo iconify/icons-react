@@ -10,15 +10,15 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.cxskctb3d {
+		"content": `<style>.cgb7t1mdg {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M8 21H4V10l8-7l5.714 5M17 21h-4l1-8h3m0 0h3l1 8h-4m-3-4h6m-3-4v8");
+  d: path("M9 21H4V10l8-7l6 5.248M17 21h-4l1-8h3m0 0h3l1 8h-4m-3-4h6m-3-4v8");
 }
-</style><path class="cxskctb3d"/>`,
+</style><path class="cgb7t1mdg"/>`,
 		"fallback": "coolicons:house-solar-panel-corner-sharp",
 	});
 }

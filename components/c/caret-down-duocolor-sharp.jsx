@@ -10,15 +10,15 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.hql31ab3n {
+		"content": `<style>.x-658mszn {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M8 10h8l-4 4Z");
+  d: path("M8 10h8l-4 4z");
 }
-</style><path class="hql31ab3n"/>`,
+</style><path class="x-658mszn"/>`,
 		"fallback": "coolicons:caret-down-duocolor-sharp",
 	});
 }

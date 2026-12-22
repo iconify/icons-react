@@ -14,15 +14,15 @@ function Component({width, height, ...props}) {
   fill: currentColor;
 }
 
-.ixmbu2v_y {
+.e1a3v7bap {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M3 3h18a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H9v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1");
+  d: path("M3 3h18a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1q-.222-.002-.441.028l-.007.001a3 3 0 0 0-1.677.846l-1.293 1.293a1 1 0 0 1-1.175.177a3.005 3.005 0 0 0-4.01 4.156A1 1 0 0 1 11.53 21H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1");
 }
 
-.xir15ibpc {
-  d: path("M3 7h18a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2m10.707 9.293l2.226 2.226l4.299-5.159a1 1 0 1 1 1.536 1.28l-5 6a1 1 0 0 1-1.475.067l-3-3a.999.999 0 1 1 1.414-1.414");
+.qlkkm8byn {
+  d: path("M3 7h18a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2m14 11.586l3.293-3.293a.999.999 0 1 1 1.414 1.414l-4 4a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414Z");
 }
-</style><g class="cuyn6tgcc"><path class="ixmbu2v_y"/><path class="xir15ibpc"/></g>`,
+</style><g class="cuyn6tgcc"><path class="e1a3v7bap"/><path class="qlkkm8byn"/></g>`,
 		"fallback": "coolicons:window-check-corner-bulk-sharp",
 	});
 }

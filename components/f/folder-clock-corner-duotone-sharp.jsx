@@ -14,20 +14,20 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.luywdci8b {
+.igj1bdclg {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M12 6h9v4.253h-.975A8.01 8.01 0 0 0 10.247 20H3V4h7Z");
+}
+
+.ujg8rrb7y {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M12 6h9v2M8 20H3V4h7l2 2m0 11a5 5 0 1 0 10 0a5 5 0 0 0-10 0m5-2v2h2");
+  d: path("M10.063 20H3V4h7l2 2h9v4.253M14 18a4 4 0 1 0 8 0a4 4 0 0 0-8 0m4-1v1h1");
 }
-
-.mdrxfkb-g {
-  fill: currentColor;
-  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M3 4h7l2 2h9v2H8v12H3Z");
-}
-</style><g class="ft5dv1b6b"><path class="mdrxfkb-g"/><path class="luywdci8b"/></g>`,
+</style><g class="ft5dv1b6b"><path class="igj1bdclg"/><path class="ujg8rrb7y"/></g>`,
 		"fallback": "coolicons:folder-clock-corner-duotone-sharp",
 	});
 }

@@ -20,14 +20,14 @@ function Component({width, height, ...props}) {
   d: path("M4 9h16v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z");
 }
 
-.k60k0jbbh {
+.qwznibb6n {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M4 9a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Zm4-6v2m8-2v2M4 9h16M9 18v-2l4-4l2 2l-4 4Z");
+  d: path("M4 9a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Zm4-6v2m8-2v2M4 9h16M9 18v-2l3.293-3.293a1 1 0 0 1 1.414 0l.586.586a1 1 0 0 1 0 1.414L11 18z");
 }
-</style><g class="ft5dv1b6b"><path class="gay5d-bcp"/><path class="k60k0jbbh"/></g>`,
+</style><g class="ft5dv1b6b"><path class="gay5d-bcp"/><path class="qwznibb6n"/></g>`,
 		"fallback": "coolicons:calendar-edit-duotone-round",
 	});
 }

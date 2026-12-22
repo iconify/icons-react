@@ -15,6 +15,10 @@ function Component({width, height, ...props}) {
   d: path("m15 18l2 2l4-4");
 }
 
+.n2kw0xg0s {
+  d: path("M11.536 21H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1M8 9V7a4 4 0 0 1 8 0v2");
+}
+
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
@@ -22,11 +26,7 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-
-.ns2fljdev {
-  d: path("M11 21H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2M8 9V7a4 4 0 1 1 8 0v2");
-}
-</style><g class="nrj6p8qat"><path class="dax2p4b0u"/><path class="ns2fljdev"/></g>`,
+</style><g class="nrj6p8qat"><path class="dax2p4b0u"/><path class="n2kw0xg0s"/></g>`,
 		"fallback": "coolicons:lock-check-corner-duocolor",
 	});
 }

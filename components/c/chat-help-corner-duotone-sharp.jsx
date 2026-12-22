@@ -10,24 +10,24 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.ft5dv1b6b {
-  fill: none;
-}
-
-.qq4vipsou {
+		"content": `<style>.c0un_8b_l {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M9 17H7l-4 4V3h18v6m-6 7a2 2 0 1 1 2 2m0 3h.01");
+  d: path("M12 17H7l-4 4V3h18v7.343M16 16a2 2 0 1 1 2 2m0 3h.01");
 }
 
-.ri5owy26v {
+.ft5dv1b6b {
+  fill: none;
+}
+
+.lgnahldgr {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M21 9H9v8H7l-4 4V3h18Z");
+  d: path("m7 17l-4 4V3h18v7.343h-.982a6.01 6.01 0 0 0-7.55 3.32c-.439 1.025-.63 2.245-.347 3.337Z");
 }
-</style><g class="ft5dv1b6b"><path class="ri5owy26v"/><path class="qq4vipsou"/></g>`,
+</style><g class="ft5dv1b6b"><path class="lgnahldgr"/><path class="c0un_8b_l"/></g>`,
 		"fallback": "coolicons:chat-help-corner-duotone-sharp",
 	});
 }

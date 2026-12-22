@@ -1,0 +1,8 @@
+.d3er-d32c {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 6h6m-3-3v6m.766 3.926a8 8 0 1 1-6.519-9.828M21 21l-4.34-4.34");
+}

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide",
   "type": "module",
-  "version": "1.0.75",
+  "version": "1.0.76",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -4566,6 +4566,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/laptop-minimal-check.jsx"
     },
+    "./laptop-minimal-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/laptop-minimal-off.jsx"
+    },
+    "./laptop-minimal-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/laptop-minimal-x.jsx"
+    },
     "./laser": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/laser.jsx"
@@ -4673,6 +4681,10 @@
     "./leather": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/leather.jsx"
+    },
+    "./leather-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/leather-off.jsx"
     },
     "./lectern": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5986,6 +5998,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/paperclip.jsx"
     },
+    "./parallelogram": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/parallelogram.jsx"
+    },
     "./parasol": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/parasol.jsx"
@@ -6877,6 +6893,10 @@
     "./search-large": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/search-large.jsx"
+    },
+    "./search-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/search-plus.jsx"
     },
     "./search-slash": {
       "types": "./types/hqrkovbr.d.ts",

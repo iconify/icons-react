@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon",
   "type": "module",
-  "version": "1.0.38",
+  "version": "1.0.39",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -849,6 +849,14 @@
     "./cplusplus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cplusplus.jsx"
+    },
+    "./crio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/crio.jsx"
+    },
+    "./crio-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/crio-wordmark.jsx"
     },
     "./crystal": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2302,6 +2310,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kibana-wordmark.jsx"
     },
+    "./knative": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/knative.jsx"
+    },
+    "./knative-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/knative-wordmark.jsx"
+    },
     "./knexjs": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/knexjs.jsx"
@@ -2349,6 +2365,14 @@
     "./kubernetes-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kubernetes-wordmark.jsx"
+    },
+    "./kyverno": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kyverno.jsx"
+    },
+    "./kyverno-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kyverno-wordmark.jsx"
     },
     "./labview": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2485,6 +2509,14 @@
     "./logstash-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/logstash-wordmark.jsx"
+    },
+    "./longhorn": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/longhorn.jsx"
+    },
+    "./longhorn-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/longhorn-wordmark.jsx"
     },
     "./lovable": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3810,6 +3842,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rollup-wordmark.jsx"
     },
+    "./rook": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rook.jsx"
+    },
+    "./rook-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rook-wordmark.jsx"
+    },
     "./ros": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/ros.jsx"
@@ -3966,6 +4006,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sfml.jsx"
     },
+    "./shipwright": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shipwright.jsx"
+    },
     "./shopware": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shopware.jsx"
@@ -3997,6 +4041,14 @@
     "./slack-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/slack-wordmark.jsx"
+    },
+    "./snowflake": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/snowflake.jsx"
+    },
+    "./snowflake-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/snowflake-wordmark.jsx"
     },
     "./socketio": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4341,6 +4393,14 @@
     "./systemverilog": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/systemverilog.jsx"
+    },
+    "./tailscale": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tailscale.jsx"
+    },
+    "./tailscale-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tailscale-wordmark.jsx"
     },
     "./tailwindcss": {
       "types": "./types/hqrkovbr.d.ts",

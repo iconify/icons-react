@@ -1,0 +1,4 @@
+.aajouvbar {
+  stroke-width: var(--svg-stroke-width--1-584px, 1.584px);
+  d: path("M14.29 15.56q.82-1.23 1.64-2.47q2.17.92 4.41 1.61q.09 1.71.32 3.42");
+}

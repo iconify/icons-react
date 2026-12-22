@@ -1,0 +1,8 @@
+.d8xt_dxcy {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M9.02 3.3q.24 4.27.07 8.55q-2.21-.13-4.41.03q3.78 4.09 7.13 8.53q3.76-4.21 7.69-8.26q-2.19-.14-4.37-.35q-.03-4.1-.31-8.19q-2.9-.25-5.8-.31q-.06.85.01 1.7");
+}

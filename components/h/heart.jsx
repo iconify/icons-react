@@ -1,8 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/xn5eo9bqs.css';
-import '../../css/z/z-datbeqm.css';
-import '../../css/c/cjy01ac5e.css';
+import '../../css/m/mu-7gac-f.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="xn5eo9bqs"><path class="z-datbeqm"/><path class="cjy01ac5e"/></g>`,
+		"content": `<path class="mu-7gac-f"/>`,
 		"fallback": "matita:heart",
 	});
 }

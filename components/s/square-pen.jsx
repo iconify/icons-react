@@ -2,7 +2,8 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/x/xn5eo9bqs.css';
 import '../../css/t/teys5bbqy.css';
-import '../../css/g/giz5jtgdr.css';
+import '../../css/i/iraxpu4-u.css';
+import '../../css/s/s_-knkipr.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="xn5eo9bqs"><path class="teys5bbqy"/><path class="giz5jtgdr"/></g>`,
+		"content": `<g class="xn5eo9bqs"><path class="teys5bbqy"/><path class="iraxpu4-u"/><path class="s_-knkipr"/></g>`,
 		"fallback": "matita:square-pen",
 	});
 }

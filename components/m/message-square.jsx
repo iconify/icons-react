@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/c/cssc3wurj.css';
+import '../../css/b/b8n30xb5g.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="cssc3wurj"/>`,
+		"content": `<path class="b8n30xb5g"/>`,
 		"fallback": "matita:message-square",
 	});
 }

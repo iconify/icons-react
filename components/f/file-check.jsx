@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/x/xn5eo9bqs.css';
-import '../../css/q/qvw8cmbxf.css';
+import '../../css/k/k8_ugtgzf.css';
 import '../../css/g/gf99-6-mc.css';
 
 const viewBox = {"width":24,"height":24};
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="xn5eo9bqs"><path class="qvw8cmbxf"/><path class="gf99-6-mc"/></g>`,
+		"content": `<g class="xn5eo9bqs"><path class="k8_ugtgzf"/><path class="gf99-6-mc"/></g>`,
 		"fallback": "matita:file-check",
 	});
 }

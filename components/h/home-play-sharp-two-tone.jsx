@@ -24,10 +24,10 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.ptegs979q {
-  d: path("M12 3L21 9.95V21H3V9.95L12 3Z");
+.kk---db6k {
+  d: path("M12 3L21 9.95V21H3V9.95L12 3ZM9.498 9.28L15.874 13.5L9.498 17.72V9.28Z");
 }
-</style><g class="gp_8x1bzb"><path class="fa3bgacfd"/><path class="ptegs979q"/></g>`,
+</style><g class="gp_8x1bzb"><path class="fa3bgacfd"/><path class="kk---db6k"/></g>`,
 		"fallback": "keyline-icons:home-play-sharp-two-tone",
 	});
 }

@@ -2,7 +2,7 @@
 	"prefix": "selfhst",
 	"info": {
 		"name": "selfh.st/icons",
-		"total": 7693,
+		"total": 7714,
 		"author": {
 			"name": "selfh.st",
 			"url": "https://github.com/selfhst/icons"
@@ -23,5 +23,5 @@
 		"category": "Logos",
 		"palette": true
 	},
-	"lastModified": 1797674046
+	"lastModified": 1797923114
 }

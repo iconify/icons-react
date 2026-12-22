@@ -1,11 +1,23 @@
 {
   "name": "@iconify-react/selfhst",
   "type": "module",
-  "version": "1.0.43",
+  "version": "1.0.44",
   "homepage": "https://icon-sets.iconify.design/selfhst/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC-BY-4.0",
   "exports": {
+    "./1337x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/1/1337x.jsx"
+    },
+    "./1337x-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/1/1337x-dark.jsx"
+    },
+    "./1337x-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/1/1337x-light.jsx"
+    },
     "./1panel": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/1/1panel.jsx"
@@ -605,6 +617,18 @@
     "./alexandrie-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/alexandrie-light.jsx"
+    },
+    "./algosec": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/algosec.jsx"
+    },
+    "./algosec-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/algosec-dark.jsx"
+    },
+    "./algosec-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/algosec-light.jsx"
     },
     "./aliasvault": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2621,6 +2645,18 @@
     "./bludit-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bludit-light.jsx"
+    },
+    "./bluecat-networks": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bluecat-networks.jsx"
+    },
+    "./bluecat-networks-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bluecat-networks-dark.jsx"
+    },
+    "./bluecat-networks-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bluecat-networks-light.jsx"
     },
     "./bluesky": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14114,6 +14150,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lunasea-light.jsx"
     },
+    "./lychee": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lychee.jsx"
+    },
+    "./lychee-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lychee-dark.jsx"
+    },
+    "./lychee-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lychee-light.jsx"
+    },
     "./lyft": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lyft.jsx"
@@ -14853,6 +14901,18 @@
     "./medusa-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/medusa-light.jsx"
+    },
+    "./meduzavpn": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/meduzavpn.jsx"
+    },
+    "./meduzavpn-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/meduzavpn-dark.jsx"
+    },
+    "./meduzavpn-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/meduzavpn-light.jsx"
     },
     "./meelo": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16406,6 +16466,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mxroute-light.jsx"
     },
+    "./myanonamouse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/myanonamouse.jsx"
+    },
+    "./myanonamouse-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/myanonamouse-dark.jsx"
+    },
+    "./myanonamouse-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/myanonamouse-light.jsx"
+    },
     "./mydrive": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mydrive.jsx"
@@ -17253,6 +17325,18 @@
     "./nezha-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nezha-light.jsx"
+    },
+    "./nference": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nference.jsx"
+    },
+    "./nference-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nference-dark.jsx"
+    },
+    "./nference-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nference-light.jsx"
     },
     "./nforwardauth": {
       "types": "./types/hqrkovbr.d.ts",

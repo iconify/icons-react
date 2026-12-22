@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg-color",
   "type": "module",
-  "version": "1.0.40",
+  "version": "1.0.41",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -710,6 +710,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/alltrails.jsx"
     },
+    "./ally-bank-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ally-bank-dark.jsx"
+    },
+    "./ally-bank-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ally-bank-light.jsx"
+    },
     "./almalinux": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/almalinux.jsx"
@@ -758,17 +766,29 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/alwaysdata.jsx"
     },
-    "./amazon": {
+    "./amazon-dark": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/a/amazon.jsx"
+      "default": "./components/a/amazon-dark.jsx"
     },
     "./amazon-fire-tv": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/amazon-fire-tv.jsx"
     },
-    "./amazon-kindle": {
+    "./amazon-icon": {
       "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/a/amazon-kindle.jsx"
+      "default": "./components/a/amazon-icon.jsx"
+    },
+    "./amazon-kindle-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/amazon-kindle-dark.jsx"
+    },
+    "./amazon-kindle-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/amazon-kindle-light.jsx"
+    },
+    "./amazon-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/amazon-light.jsx"
     },
     "./amazon-music": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9161,6 +9181,10 @@
     "./jaguar-legacy-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jaguar-legacy-light.jsx"
+    },
+    "./jaldilo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jaldilo.jsx"
     },
     "./jameson": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21717,6 +21741,14 @@
     "./zyte": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zyte.jsx"
+    },
+    "./amazon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/amazon.jsx"
+    },
+    "./amazon-kindle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/amazon-kindle.jsx"
     },
     "./circleci": {
       "types": "./types/hqrkovbr.d.ts",

@@ -1,0 +1,7 @@
+.ml6yhe2_o {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-5px, 3.5px);
+  d: path("M8 9.75V13.75M5.75 11.5L8 13.75L10.25 11.5");
+}

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/kubai-duotone",
   "type": "module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "homepage": "https://icon-sets.iconify.design/kubai-duotone/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -21,6 +21,10 @@
     "./activity": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/activity.jsx"
+    },
+    "./adult-content": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/adult-content.jsx"
     },
     "./air-conditioner": {
       "types": "./types/hqrkovbr.d.ts",
@@ -694,9 +698,21 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud.jsx"
     },
+    "./cloud-alert": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-alert.jsx"
+    },
+    "./cloud-backup": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-backup.jsx"
+    },
     "./cloud-check": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-check.jsx"
+    },
+    "./cloud-cog": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-cog.jsx"
     },
     "./cloud-download": {
       "types": "./types/hqrkovbr.d.ts",
@@ -710,9 +726,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-lightning.jsx"
     },
+    "./cloud-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-lock.jsx"
+    },
     "./cloud-moon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-moon.jsx"
+    },
+    "./cloud-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-off.jsx"
     },
     "./cloud-rain": {
       "types": "./types/hqrkovbr.d.ts",
@@ -730,9 +754,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-sun-rain.jsx"
     },
+    "./cloud-sync": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-sync.jsx"
+    },
     "./cloud-upload": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-upload.jsx"
+    },
+    "./cloud-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-x.jsx"
     },
     "./clover": {
       "types": "./types/hqrkovbr.d.ts",

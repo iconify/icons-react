@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/vscode-icons",
   "type": "module",
-  "version": "1.0.68",
+  "version": "1.0.69",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -121,6 +121,10 @@
     "./file-type-allure": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-allure.jsx"
+    },
+    "./file-type-amplify": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-amplify.jsx"
     },
     "./file-type-android": {
       "types": "./types/hqrkovbr.d.ts",
@@ -357,6 +361,10 @@
     "./file-type-binary": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-binary.jsx"
+    },
+    "./file-type-binary-ninja": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-binary-ninja.jsx"
     },
     "./file-type-biome": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2642,6 +2650,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-light-toon.jsx"
     },
+    "./file-type-light-travis": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-light-travis.jsx"
+    },
     "./file-type-light-tree": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-light-tree.jsx"
@@ -3033,6 +3045,10 @@
     "./file-type-neon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-neon.jsx"
+    },
+    "./file-type-nes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-nes.jsx"
     },
     "./file-type-nest-adapter-js": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5250,6 +5266,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-adonisjs-opened.jsx"
     },
+    "./folder-type-agents": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-agents.jsx"
+    },
+    "./folder-type-agents-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-agents-opened.jsx"
+    },
     "./folder-type-alpine": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-alpine.jsx"
@@ -5257,6 +5281,14 @@
     "./folder-type-alpine-opened": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-alpine-opened.jsx"
+    },
+    "./folder-type-amplify": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-amplify.jsx"
+    },
+    "./folder-type-amplify-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-amplify-opened.jsx"
     },
     "./folder-type-android": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6130,6 +6162,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-library-opened.jsx"
     },
+    "./folder-type-light-agents": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-light-agents.jsx"
+    },
+    "./folder-type-light-agents-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-light-agents-opened.jsx"
+    },
     "./folder-type-light-alpine": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-light-alpine.jsx"
@@ -6305,6 +6345,14 @@
     "./folder-type-light-tanstack-opened": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-light-tanstack-opened.jsx"
+    },
+    "./folder-type-light-travis": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-light-travis.jsx"
+    },
+    "./folder-type-light-travis-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-light-travis-opened.jsx"
     },
     "./folder-type-light-viteplus": {
       "types": "./types/hqrkovbr.d.ts",

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/y/yasz6o7xp.css';
+import '../../css/z/zqc7aup1t.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="yasz6o7xp"/>`,
+		"content": `<path class="zqc7aup1t"/>`,
 		"fallback": "cbi:outdoor-motion",
 	});
 }

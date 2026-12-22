@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/cbi",
   "type": "module",
-  "version": "1.0.58",
+  "version": "1.0.59",
   "homepage": "https://icon-sets.iconify.design/cbi/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -4017,6 +4017,10 @@
     "./n64": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/n64.jsx"
+    },
+    "./nano-xno": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nano-xno.jsx"
     },
     "./nanoleaf": {
       "types": "./types/hqrkovbr.d.ts",

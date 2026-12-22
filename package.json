@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon-plain",
   "type": "module",
-  "version": "1.0.34",
+  "version": "1.0.35",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -621,6 +621,14 @@
     "./cplusplus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cplusplus.jsx"
+    },
+    "./crio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/crio.jsx"
+    },
+    "./crio-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/crio-wordmark.jsx"
     },
     "./csharp": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1730,6 +1738,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kibana-wordmark.jsx"
     },
+    "./knative": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/knative.jsx"
+    },
+    "./knative-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/knative-wordmark.jsx"
+    },
     "./knexjs-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/knexjs-wordmark.jsx"
@@ -1777,6 +1793,14 @@
     "./kubernetes-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/kubernetes-wordmark.jsx"
+    },
+    "./kyverno": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kyverno.jsx"
+    },
+    "./kyverno-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/kyverno-wordmark.jsx"
     },
     "./labview": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1889,6 +1913,14 @@
     "./logstash-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/logstash-wordmark.jsx"
+    },
+    "./longhorn": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/longhorn.jsx"
+    },
+    "./longhorn-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/longhorn-wordmark.jsx"
     },
     "./lovable": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2886,6 +2918,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rollup-wordmark.jsx"
     },
+    "./rook-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rook-wordmark.jsx"
+    },
     "./rqlite": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rqlite.jsx"
@@ -2997,6 +3033,10 @@
     "./sfml": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sfml.jsx"
+    },
+    "./shipwright": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shipwright.jsx"
     },
     "./shotgrid": {
       "types": "./types/hqrkovbr.d.ts",

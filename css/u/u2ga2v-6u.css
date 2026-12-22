@@ -1,0 +1,7 @@
+.u2ga2v-6u {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 9a1 1 0 0 0-.998-1H9.5a.5.5 0 0 0-.416.777l1.774 2.67a1 1 0 0 1 0 1.107l-1.774 2.67A.5.5 0 0 0 9.5 16h4.602a.9.9 0 0 0 .9-.9");
+}

@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/bkvkheb0s.css';
-import '../../css/c/cwsolebjc.css';
+import '../../css/v/vxs96hbcc.css';
+import '../../css/s/sl5xifo8v.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="bkvkheb0s"/><path class="cwsolebjc"/>`,
+		"content": `<path class="vxs96hbcc"/><path class="sl5xifo8v"/>`,
 		"fallback": "lucide-extended:smartphone-nfc-filled",
 	});
 }

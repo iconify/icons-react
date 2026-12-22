@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/h/ho9s2xbaz.css';
+import '../../css/e/ewu515lpx.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ho9s2xbaz"/>`,
+		"content": `<path class="ewu515lpx"/>`,
 		"fallback": "lucide-extended:sunset-filled",
 	});
 }

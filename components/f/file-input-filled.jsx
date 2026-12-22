@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/u/uw_jelzmb.css';
-import '../../css/l/l_fae7rzf.css';
+import '../../css/h/hcx2h9bdz.css';
+import '../../css/x/x-fnnlbcj.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="uw_jelzmb"/><path class="l_fae7rzf"/>`,
+		"content": `<path class="hcx2h9bdz"/><path class="x-fnnlbcj"/>`,
 		"fallback": "lucide-extended:file-input-filled",
 	});
 }

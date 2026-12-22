@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/v/vap258bfz.css';
-import '../../css/c/c4s5r4b5t.css';
-import '../../css/h/h0ar0vj5i.css';
-import '../../css/s/sm__5obtm.css';
+import '../../css/p/pmst4bhhl.css';
+import '../../css/t/tusk5y6rw.css';
+import '../../css/p/pfr7fib0p.css';
+import '../../css/g/gqxkg40oj.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="vap258bfz"/><path class="c4s5r4b5t"/><path class="h0ar0vj5i"/><path class="sm__5obtm"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="pmst4bhhl"/><path class="tusk5y6rw"/><path class="pfr7fib0p"/><path class="gqxkg40oj"/></g>`,
 		"fallback": "lucide-extended:drama-duotone",
 	});
 }

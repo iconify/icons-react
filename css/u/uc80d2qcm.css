@@ -1,0 +1,7 @@
+.uc80d2qcm {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m15 11l-3 3l3 3m1-13h2a2 2 0 0 1 2 2v4m0 4h-8");
+}

@@ -1,6 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/u/us-3nabvf.css';
+import '../../css/n/n5i5n8bfa.css';
+import '../../css/i/i3plw6b9j.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="us-3nabvf"/>`,
+		"content": `<path clip-rule="evenodd" class="n5i5n8bfa"/><path class="i3plw6b9j"/>`,
 		"fallback": "lucide-extended:spray-can-filled",
 	});
 }

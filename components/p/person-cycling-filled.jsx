@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/p/pm73iyntv.css';
-import '../../css/y/ywrez9dnk.css';
+import '../../css/c/c0_hr894q.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="pm73iyntv"/><path class="ywrez9dnk"/>`,
+		"content": `<path class="pm73iyntv"/><path class="c0_hr894q"/>`,
 		"fallback": "lucide-extended:person-cycling-filled",
 	});
 }

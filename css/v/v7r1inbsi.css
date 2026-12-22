@@ -1,0 +1,7 @@
+.v7r1inbsi {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M19.988 21h.01M20 17.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2a2.5 2.5 0 0 0-2 1M3 21a8 8 0 0 1 11.021-7.408");
+}

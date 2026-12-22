@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/q/qtq1wfort.css';
+import '../../css/z/zsh6ccbqb.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="qtq1wfort"/>`,
+		"content": `<path class="zsh6ccbqb"/>`,
 		"fallback": "lucide-extended:eighth-note-filled",
 	});
 }

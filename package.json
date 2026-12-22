@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide-extended",
   "type": "module",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "homepage": "https://icon-sets.iconify.design/lucide-extended/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -1542,6 +1542,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bug-stop-filled.jsx"
     },
+    "./bug-x-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bug-x-duotone.jsx"
+    },
     "./bug-x-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bug-x-filled.jsx"
@@ -2406,6 +2410,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-dollar-sign-filled.jsx"
     },
+    "./circle-dollar-sign-off-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-dollar-sign-off-filled.jsx"
+    },
     "./circle-dot-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-dot-duotone.jsx"
@@ -2798,6 +2806,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-small-filled.jsx"
     },
+    "./circle-small-off-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circle-small-off-filled.jsx"
+    },
     "./circle-speed-lines-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-speed-lines-duotone.jsx"
@@ -2846,6 +2858,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circle-x-filled.jsx"
     },
+    "./circles-small-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circles-small-duotone.jsx"
+    },
+    "./circles-small-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/circles-small-filled.jsx"
+    },
     "./circuit-board-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/circuit-board-duotone.jsx"
@@ -2890,6 +2910,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clipboard-copy-duotone.jsx"
     },
+    "./clipboard-copy-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-copy-filled.jsx"
+    },
     "./clipboard-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clipboard-duotone.jsx"
@@ -2917,6 +2941,10 @@
     "./clipboard-paste-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clipboard-paste-duotone.jsx"
+    },
+    "./clipboard-paste-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-paste-filled.jsx"
     },
     "./clipboard-pen-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3061,6 +3089,10 @@
     "./clock-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clock-filled.jsx"
+    },
+    "./clock-x-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clock-x-filled.jsx"
     },
     "./closed-caption-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3974,6 +4006,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/drumstick-filled.jsx"
     },
+    "./duck-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/duck-duotone.jsx"
+    },
+    "./duck-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/duck-filled.jsx"
+    },
     "./dumbbell-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/dumbbell-duotone.jsx"
@@ -4025,6 +4065,14 @@
     "./eclipse-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eclipse-filled.jsx"
+    },
+    "./egg-crack-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/egg-crack-duotone.jsx"
+    },
+    "./egg-crack-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/egg-crack-filled.jsx"
     },
     "./egg-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4546,6 +4594,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-plus-filled.jsx"
     },
+    "./file-question-mark-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-question-mark-duotone.jsx"
+    },
     "./file-question-mark-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-question-mark-filled.jsx"
@@ -4869,6 +4921,14 @@
     "./folder-bookmark-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-bookmark-filled.jsx"
+    },
+    "./folder-box-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-box-duotone.jsx"
+    },
+    "./folder-box-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-box-filled.jsx"
     },
     "./folder-check-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5705,6 +5765,14 @@
     "./hamburger-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hamburger-filled.jsx"
+    },
+    "./hammer-ball-peen-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hammer-ball-peen-duotone.jsx"
+    },
+    "./hammer-ball-peen-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hammer-ball-peen-filled.jsx"
     },
     "./hammer-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6573,6 +6641,14 @@
     "./leafy-green-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/leafy-green-filled.jsx"
+    },
+    "./leather-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/leather-duotone.jsx"
+    },
+    "./leather-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/leather-filled.jsx"
     },
     "./lectern-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9466,6 +9542,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shelving-unit-filled.jsx"
     },
+    "./shield-arrow-right-enter-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/shield-arrow-right-enter-filled.jsx"
+    },
     "./shield-ban-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/shield-ban-duotone.jsx"
@@ -11174,6 +11254,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table-columns-split-filled.jsx"
     },
+    "./table-dictionary-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-dictionary-duotone.jsx"
+    },
+    "./table-dictionary-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/table-dictionary-filled.jsx"
+    },
     "./table-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table-duotone.jsx"
@@ -11722,6 +11810,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trophy-filled.jsx"
     },
+    "./trowel-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trowel-duotone.jsx"
+    },
+    "./trowel-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trowel-filled.jsx"
+    },
     "./truck-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/truck-duotone.jsx"
@@ -11918,6 +12014,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user-plus-filled.jsx"
     },
+    "./user-question-mark-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-question-mark-duotone.jsx"
+    },
+    "./user-question-mark-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-question-mark-filled.jsx"
+    },
     "./user-round-arrow-left-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user-round-arrow-left-duotone.jsx"
@@ -12005,6 +12109,14 @@
     "./user-round-plus-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user-round-plus-filled.jsx"
+    },
+    "./user-round-question-mark-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-question-mark-duotone.jsx"
+    },
+    "./user-round-question-mark-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-round-question-mark-filled.jsx"
     },
     "./user-round-search-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -12329,6 +12441,14 @@
     "./wand-sparkles-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wand-sparkles-filled.jsx"
+    },
+    "./wardrobe-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wardrobe-duotone.jsx"
+    },
+    "./wardrobe-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wardrobe-filled.jsx"
     },
     "./warehouse-duotone": {
       "types": "./types/hqrkovbr.d.ts",

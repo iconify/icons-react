@@ -2,7 +2,7 @@
 	"prefix": "lucide-extended",
 	"info": {
 		"name": "Lucide Extended",
-		"total": 3119,
+		"total": 3149,
 		"author": {
 			"name": "Applifted",
 			"url": "https://github.com/applifted/lucide-extended"
@@ -29,5 +29,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1797145274
+	"lastModified": 1797922807
 }

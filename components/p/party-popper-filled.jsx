@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/emus6-b1j.css';
-import '../../css/q/qrb2onfcb.css';
+import '../../css/t/tbg_06b7k.css';
+import '../../css/v/vnch8rb9b.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="emus6-b1j"/><path class="qrb2onfcb"/>`,
+		"content": `<path clip-rule="evenodd" class="tbg_06b7k"/><path class="vnch8rb9b"/>`,
 		"fallback": "lucide-extended:party-popper-filled",
 	});
 }

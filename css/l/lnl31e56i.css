@@ -1,0 +1,7 @@
+.lnl31e56i {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m12 19l8-3M14 6h-2m6 2.172V5a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3.172M20 11l-8 3");
+}

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/p/p9ch9eefp.css';
+import '../../css/l/l-mja-bse.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="p9ch9eefp"/>`,
+		"content": `<path clip-rule="evenodd" class="l-mja-bse"/>`,
 		"fallback": "lucide-extended:shield-question-mark-filled",
 	});
 }

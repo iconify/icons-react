@@ -1,0 +1,7 @@
+.ckug9kbjn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 2v14m4-7h.01M20 16H4m16 6V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18");
+}

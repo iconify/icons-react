@@ -1,0 +1,7 @@
+.ajmnmebly {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 18H7a5 5 0 0 1-5-5a1 1 0 0 1 1-1h7.5a.5.5 0 0 0 .3-.9a4.5 4.5 0 1 1 5.117.197A4.75 4.75 0 0 1 20 16c.008 1.5-.734 2.947-2.078 4.058c-1.345 1.11-3.195 1.802-5.186 1.94c-1.99.138-3.979-.288-5.572-1.195c-1.592-.906-2.675-2.227-3.034-3.703");
+}

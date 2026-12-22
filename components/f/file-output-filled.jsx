@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/xaxmjgbje.css';
-import '../../css/e/eqpz_zlhm.css';
+import '../../css/w/wqvt-8b-n.css';
+import '../../css/p/p4y7o9-wg.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="xaxmjgbje"/><path class="eqpz_zlhm"/>`,
+		"content": `<path class="wqvt-8b-n"/><path class="p4y7o9-wg"/>`,
 		"fallback": "lucide-extended:file-output-filled",
 	});
 }

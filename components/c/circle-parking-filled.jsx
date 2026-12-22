@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/w/wb3rc9oyk.css';
-import '../../css/t/t5pr9sbrd.css';
+import '../../css/t/tu-yry1nz.css';
+import '../../css/l/lorzwl_tq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="wb3rc9oyk"/><path clip-rule="evenodd" class="t5pr9sbrd"/>`,
+		"content": `<path class="tu-yry1nz"/><path clip-rule="evenodd" class="lorzwl_tq"/>`,
 		"fallback": "lucide-extended:circle-parking-filled",
 	});
 }

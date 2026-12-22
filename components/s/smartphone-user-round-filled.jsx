@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/p/piwsv7bod.css';
-import '../../css/c/c5at6trmc.css';
+import '../../css/e/ers6yypmz.css';
+import '../../css/g/g7g7jygva.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="piwsv7bod"/><path class="c5at6trmc"/>`,
+		"content": `<path clip-rule="evenodd" class="ers6yypmz"/><path class="g7g7jygva"/>`,
 		"fallback": "lucide-extended:smartphone-user-round-filled",
 	});
 }

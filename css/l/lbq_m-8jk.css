@@ -1,0 +1,7 @@
+.lbq_m-8jk {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 4a2 2 0 1 1-4 0a2 2 0 0 1 4 0m8 3a2 2 0 1 1-4 0a2 2 0 0 1 4 0M6 7a2 2 0 1 1-4 0a2 2 0 0 1 4 0");
+}

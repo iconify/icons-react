@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/f/f4np74bjo.css';
+import '../../css/f/fqw9kcbjf.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="f4np74bjo"/>`,
+		"content": `<path clip-rule="evenodd" class="fqw9kcbjf"/>`,
 		"fallback": "lucide-extended:circle-letter-j-filled",
 	});
 }

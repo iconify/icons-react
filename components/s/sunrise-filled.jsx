@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/p/phhuvpbpc.css';
+import '../../css/p/p2md5u51f.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="phhuvpbpc"/>`,
+		"content": `<path class="p2md5u51f"/>`,
 		"fallback": "lucide-extended:sunrise-filled",
 	});
 }

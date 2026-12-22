@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/f/foq2a6bdh.css';
-import '../../css/m/mp780dcuh.css';
+import '../../css/l/lups49g3r.css';
+import '../../css/z/zq9e9mbye.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="foq2a6bdh"/><path class="mp780dcuh"/>`,
+		"content": `<path class="lups49g3r"/><path class="zq9e9mbye"/>`,
 		"fallback": "lucide-extended:mail-question-mark-filled",
 	});
 }

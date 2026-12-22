@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/dyikwltxa.css';
-import '../../css/v/vfl-qubxx.css';
+import '../../css/a/ait3ijxow.css';
+import '../../css/e/exothjbwp.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="dyikwltxa"/><path class="vfl-qubxx"/>`,
+		"content": `<path class="ait3ijxow"/><path class="exothjbwp"/>`,
 		"fallback": "lucide-extended:monitor-smartphone-filled",
 	});
 }

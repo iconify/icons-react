@@ -1,8 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/beh5j7yso.css';
-import '../../css/g/ggxl3abdx.css';
-import '../../css/v/vgshsqbxt.css';
+import '../../css/q/q-vzrc49l.css';
+import '../../css/k/kl_pzibwv.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="beh5j7yso"/><path class="ggxl3abdx"/><path class="vgshsqbxt"/>`,
+		"content": `<path class="q-vzrc49l"/><path clip-rule="evenodd" class="kl_pzibwv"/>`,
 		"fallback": "lucide-extended:circle-parking-off-filled",
 	});
 }

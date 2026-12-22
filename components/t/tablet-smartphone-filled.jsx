@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/m1se8tbgo.css';
-import '../../css/q/qje49sx-l.css';
+import '../../css/c/clxpvrbgo.css';
+import '../../css/k/knj93qovz.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="m1se8tbgo"/><path class="qje49sx-l"/>`,
+		"content": `<path clip-rule="evenodd" class="clxpvrbgo"/><path class="knj93qovz"/>`,
 		"fallback": "lucide-extended:tablet-smartphone-filled",
 	});
 }

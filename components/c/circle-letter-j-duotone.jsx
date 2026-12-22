@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/k/k2fz9ac6x.css';
+import '../../css/g/gl7xypb_w.css';
 import '../../css/j/jrp2xebmc.css';
 import '../../css/g/gx35_lbkf.css';
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="k2fz9ac6x"/><path class="jrp2xebmc"/><path class="gx35_lbkf"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="gl7xypb_w"/><path class="jrp2xebmc"/><path class="gx35_lbkf"/></g>`,
 		"fallback": "lucide-extended:circle-letter-j-duotone",
 	});
 }

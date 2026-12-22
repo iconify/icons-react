@@ -1,0 +1,7 @@
+.lk8hfxbzs {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 18h.01M21 22a4 4 0 1 0-8 0m-4 0H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4");
+}

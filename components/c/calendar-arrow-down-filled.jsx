@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/g/g647b6wru.css';
-import '../../css/a/abpmulcbw.css';
+import '../../css/q/qqb4oqo7s.css';
+import '../../css/l/lwvlbx_qh.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="g647b6wru"/><path class="abpmulcbw"/>`,
+		"content": `<path class="qqb4oqo7s"/><path class="lwvlbx_qh"/>`,
 		"fallback": "lucide-extended:calendar-arrow-down-filled",
 	});
 }

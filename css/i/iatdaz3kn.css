@@ -1,0 +1,7 @@
+.iatdaz3kn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.5 2a34.5 34.5 0 0 0 0 20m3-20a34.5 34.5 0 0 1 0 20m-8.828-5h14.67M4.672 7h14.67");
+}

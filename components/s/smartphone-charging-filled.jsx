@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/f/fv0_5r2xu.css';
+import '../../css/q/qbqrkkbln.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="fv0_5r2xu"/>`,
+		"content": `<path clip-rule="evenodd" class="qbqrkkbln"/>`,
 		"fallback": "lucide-extended:smartphone-charging-filled",
 	});
 }

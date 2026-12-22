@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/t/tok2xfb_t.css';
-import '../../css/c/cp5kib_ch.css';
+import '../../css/c/cblfj7bft.css';
+import '../../css/q/q3c6vq0bm.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="tok2xfb_t"/><path class="cp5kib_ch"/>`,
+		"content": `<path class="cblfj7bft"/><path class="q3c6vq0bm"/>`,
 		"fallback": "lucide-extended:square-arrow-right-exit-filled",
 	});
 }

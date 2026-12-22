@@ -1,7 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/t/tw-2n_btc.css';
-import '../../css/g/gawagji8w.css';
+import '../../css/v/v4obxdbjk.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="tw-2n_btc"/><path clip-rule="evenodd" class="gawagji8w"/>`,
+		"content": `<path class="v4obxdbjk"/>`,
 		"fallback": "lucide-extended:navigation-vertical-off-filled",
 	});
 }

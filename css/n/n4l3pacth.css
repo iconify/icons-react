@@ -1,0 +1,7 @@
+.n4l3pacth {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m13 14l-3-3m8 4l4-4m-.499.5l-2.207-2.207a1 1 0 0 1-.293-.707V8a4 4 0 0 0-4-4h-.586a1 1 0 0 1-.707-.293l-1.086-1.086a2.121 2.121 0 1 0-3 3l1.086 1.086a1 1 0 0 1 .293.707v2.172a1 1 0 0 1-.293.707L2.622 18.38a2.122 2.122 0 1 0 3 3.002l9.027-9.028a1.205 1.205 0 0 1 1.704 0l2.148 2.147");
+}

@@ -1,0 +1,7 @@
+.mj1-udy-a {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13.563 18.896a6 6 0 1 1-8.459-8.46M21 9A6 6 0 1 1 9 9a6 6 0 0 1 12 0");
+}

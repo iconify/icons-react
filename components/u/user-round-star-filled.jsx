@@ -1,6 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/q/qopej0bmy.css';
+import '../../css/j/jtixnbbza.css';
+import '../../css/d/dnossusjh.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="qopej0bmy"/>`,
+		"content": `<path class="jtixnbbza"/><path class="dnossusjh"/>`,
 		"fallback": "lucide-extended:user-round-star-filled",
 	});
 }

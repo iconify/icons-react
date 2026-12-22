@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/deynqom5b.css';
+import '../../css/p/pruqp-bsc.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="deynqom5b"/>`,
+		"content": `<path class="pruqp-bsc"/>`,
 		"fallback": "lucide-extended:chef-hat-filled",
 	});
 }

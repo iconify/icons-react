@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/h/higjms7is.css';
-import '../../css/f/frhkzlbqd.css';
+import '../../css/q/q-drw6bqr.css';
+import '../../css/r/rv9qkrbql.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="higjms7is"/><path class="frhkzlbqd"/>`,
+		"content": `<path class="q-drw6bqr"/><path class="rv9qkrbql"/>`,
 		"fallback": "lucide-extended:vibrate-off-filled",
 	});
 }

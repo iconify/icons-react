@@ -1,9 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/e/e3s5wzb5x.css';
-import '../../css/o/o9eo1e7xa.css';
-import '../../css/v/v-0f67bvu.css';
+import '../../css/v/vctqz91yr.css';
+import '../../css/d/ds_v34bsw.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="e3s5wzb5x"/><path class="o9eo1e7xa"/><path class="v-0f67bvu"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="vctqz91yr"/><path class="ds_v34bsw"/></g>`,
 		"fallback": "lucide-extended:send-duotone",
 	});
 }

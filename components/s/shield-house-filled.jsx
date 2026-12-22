@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/p/pqeizzbud.css';
-import '../../css/u/umfrdlbme.css';
+import '../../css/d/d6sau6wfc.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="pqeizzbud"/><path class="umfrdlbme"/>`,
+		"content": `<path class="pqeizzbud"/><path class="d6sau6wfc"/>`,
 		"fallback": "lucide-extended:shield-house-filled",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/g/gdz78pbas.css';
+import '../../css/s/sz2v316ng.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="gdz78pbas"/>`,
+		"content": `<path class="sz2v316ng"/>`,
 		"fallback": "lucide-extended:rectangle-vertical-filled",
 	});
 }

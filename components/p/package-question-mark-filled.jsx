@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/l/ldqp-hbll.css';
-import '../../css/g/ghz_-ebeo.css';
+import '../../css/e/exe34v-jr.css';
+import '../../css/d/djb5aqbdv.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="ldqp-hbll"/><path class="ghz_-ebeo"/>`,
+		"content": `<path clip-rule="evenodd" class="exe34v-jr"/><path class="djb5aqbdv"/>`,
 		"fallback": "lucide-extended:package-question-mark-filled",
 	});
 }

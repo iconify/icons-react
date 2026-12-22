@@ -1,0 +1,7 @@
+.tazgthb2z {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 4v4m4-4v4M2 8h20");
+}

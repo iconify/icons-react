@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/moy2mkktn.css';
-import '../../css/r/rhjy80e-a.css';
+import '../../css/g/gd1k4rbqr.css';
+import '../../css/h/h8o_l4bqk.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="moy2mkktn"/><path class="rhjy80e-a"/>`,
+		"content": `<path clip-rule="evenodd" class="gd1k4rbqr"/><path class="h8o_l4bqk"/>`,
 		"fallback": "lucide-extended:archive-arrow-down-filled",
 	});
 }

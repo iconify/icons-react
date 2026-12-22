@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/n1lsf0bnc.css';
-import '../../css/a/agdkakbub.css';
-import '../../css/w/wkq3j_bas.css';
+import '../../css/e/etlvsacos.css';
+import '../../css/h/hi2rblb1p.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g clip-rule="evenodd" class="n1lsf0bnc"><path class="agdkakbub"/><path class="wkq3j_bas"/></g>`,
+		"content": `<g clip-rule="evenodd" class="n1lsf0bnc"><path class="etlvsacos"/><path class="hi2rblb1p"/></g>`,
 		"fallback": "lucide-extended:clipboard-clock-filled",
 	});
 }

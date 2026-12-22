@@ -1,9 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/i/ifwqegp9d.css';
-import '../../css/u/ulb2g3bnb.css';
-import '../../css/i/ijavnscdy.css';
+import '../../css/y/ygjnsho_t.css';
+import '../../css/r/rwj3mi9qm.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="ifwqegp9d"/><path class="ulb2g3bnb"/><path class="ijavnscdy"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="ygjnsho_t"/><path class="rwj3mi9qm"/></g>`,
 		"fallback": "lucide-extended:party-popper-duotone",
 	});
 }

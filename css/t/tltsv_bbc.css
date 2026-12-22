@@ -1,0 +1,8 @@
+.tltsv_bbc {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.24 4.16v5.6h5.6m1.12-6.72l-6.72 6.72M9.76 19.84v-5.6h-5.6m-1.12 6.72l6.72-6.72");
+}

@@ -2,7 +2,7 @@
 	"prefix": "struq",
 	"info": {
 		"name": "Struq Icons",
-		"total": 347,
+		"total": 394,
 		"author": {
 			"name": "Struq",
 			"url": "https://struq.nl/iconen"
@@ -28,5 +28,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1794674941
+	"lastModified": 1797923177
 }

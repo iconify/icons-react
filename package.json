@@ -1,11 +1,19 @@
 {
   "name": "@iconify-react/struq",
   "type": "module",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "homepage": "https://icon-sets.iconify.design/struq/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
   "exports": {
+    "./activity": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/activity.jsx"
+    },
+    "./activity-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/activity-draw.jsx"
+    },
     "./adjust": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/adjust.jsx"
@@ -113,6 +121,14 @@
     "./bell-draw": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bell-draw.jsx"
+    },
+    "./bell-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bell-off.jsx"
+    },
+    "./bell-off-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bell-off-draw.jsx"
     },
     "./blocked": {
       "types": "./types/hqrkovbr.d.ts",
@@ -234,6 +250,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chevron-up.jsx"
     },
+    "./chevrons-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-left.jsx"
+    },
+    "./chevrons-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chevrons-right.jsx"
+    },
     "./chevrons-up-down": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chevrons-up-down.jsx"
@@ -277,6 +301,10 @@
     "./code": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/code.jsx"
+    },
+    "./collapse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/collapse.jsx"
     },
     "./columns": {
       "types": "./types/hqrkovbr.d.ts",
@@ -322,6 +350,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/customer-draw.jsx"
     },
+    "./dashboard": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dashboard.jsx"
+    },
+    "./dashboard-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dashboard-draw.jsx"
+    },
     "./database": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/database.jsx"
@@ -337,6 +373,22 @@
     "./delete-draw": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/delete-draw.jsx"
+    },
+    "./delivery": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/delivery.jsx"
+    },
+    "./delivery-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/delivery-draw.jsx"
+    },
+    "./density-comfortable": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/density-comfortable.jsx"
+    },
+    "./density-compact": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/density-compact.jsx"
     },
     "./device": {
       "types": "./types/hqrkovbr.d.ts",
@@ -361,6 +413,10 @@
     "./documents-draw": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/documents-draw.jsx"
+    },
+    "./dollar": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/dollar.jsx"
     },
     "./done": {
       "types": "./types/hqrkovbr.d.ts",
@@ -826,9 +882,21 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/minus.jsx"
     },
+    "./mobile": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mobile.jsx"
+    },
+    "./mobile-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mobile-draw.jsx"
+    },
     "./more": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/more.jsx"
+    },
+    "./more-vertical": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/more-vertical.jsx"
     },
     "./move-vertical": {
       "types": "./types/hqrkovbr.d.ts",
@@ -894,6 +962,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pause.jsx"
     },
+    "./percent": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/percent.jsx"
+    },
+    "./pie-chart": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pie-chart.jsx"
+    },
+    "./pie-chart-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pie-chart-draw.jsx"
+    },
     "./pin": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pin.jsx"
@@ -926,6 +1006,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/practice-draw.jsx"
     },
+    "./printer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/printer.jsx"
+    },
+    "./printer-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/printer-draw.jsx"
+    },
     "./quote": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/q/quote.jsx"
@@ -941,6 +1029,30 @@
     "./receipt": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/receipt.jsx"
+    },
+    "./redo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/redo.jsx"
+    },
+    "./redo-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/redo-draw.jsx"
+    },
+    "./refresh": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/refresh.jsx"
+    },
+    "./refresh-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/refresh-draw.jsx"
+    },
+    "./refund": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/refund.jsx"
+    },
+    "./refund-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/refund-draw.jsx"
     },
     "./remind": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1042,6 +1154,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/send-later-draw.jsx"
     },
+    "./server": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/server.jsx"
+    },
+    "./server-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/server-draw.jsx"
+    },
     "./settings": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/settings.jsx"
@@ -1134,6 +1254,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/snippets-draw.jsx"
     },
+    "./sort": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sort.jsx"
+    },
     "./sort-az": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sort-az.jsx"
@@ -1194,6 +1318,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/stop-draw.jsx"
     },
+    "./store": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/store.jsx"
+    },
+    "./store-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/store-draw.jsx"
+    },
     "./support": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/support.jsx"
@@ -1226,6 +1358,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/template-draw.jsx"
     },
+    "./terminal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/terminal.jsx"
+    },
+    "./terminal-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/terminal-draw.jsx"
+    },
     "./text": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text.jsx"
@@ -1253,6 +1393,14 @@
     "./theme-light-draw": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/theme-light-draw.jsx"
+    },
+    "./thumbs-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thumbs-down.jsx"
+    },
+    "./thumbs-down-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thumbs-down-draw.jsx"
     },
     "./thumbs-up": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1294,6 +1442,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trend.jsx"
     },
+    "./trend-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trend-down.jsx"
+    },
+    "./trend-down-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trend-down-draw.jsx"
+    },
     "./trend-draw": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trend-draw.jsx"
@@ -1310,6 +1466,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/undo-draw.jsx"
     },
+    "./unlock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unlock.jsx"
+    },
+    "./unlock-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unlock-draw.jsx"
+    },
     "./unpin": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/unpin.jsx"
@@ -1325,6 +1489,14 @@
     "./upload-draw": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/upload-draw.jsx"
+    },
+    "./upload-tray": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/upload-tray.jsx"
+    },
+    "./upload-tray-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/upload-tray-draw.jsx"
     },
     "./user": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1393,6 +1565,22 @@
     "./zap-draw": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zap-draw.jsx"
+    },
+    "./zoom-in": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zoom-in.jsx"
+    },
+    "./zoom-in-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zoom-in-draw.jsx"
+    },
+    "./zoom-out": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zoom-out.jsx"
+    },
+    "./zoom-out-draw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zoom-out-draw.jsx"
     },
     "./*": "./*"
   },

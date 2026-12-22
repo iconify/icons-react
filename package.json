@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/tabler",
   "type": "module",
-  "version": "1.0.27",
+  "version": "1.0.28",
   "homepage": "https://icon-sets.iconify.design/tabler/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -5382,6 +5382,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/brush-off.jsx"
     },
+    "./brush-paint": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/brush-paint.jsx"
+    },
     "./bubble": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bubble.jsx"
@@ -9453,6 +9457,10 @@
     "./credit-card-refund": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/credit-card-refund.jsx"
+    },
+    "./creditcard-numbers": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/creditcard-numbers.jsx"
     },
     "./credits": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16806,9 +16814,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/loader-4.jsx"
     },
+    "./loader-dense": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/loader-dense.jsx"
+    },
     "./loader-quarter": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/loader-quarter.jsx"
+    },
+    "./loader-slow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/loader-slow.jsx"
     },
     "./location": {
       "types": "./types/hqrkovbr.d.ts",
@@ -18858,6 +18874,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/moon-filled.jsx"
     },
+    "./moon-first-quarter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/moon-first-quarter.jsx"
+    },
+    "./moon-full": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/moon-full.jsx"
+    },
+    "./moon-last-quarter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/moon-last-quarter.jsx"
+    },
+    "./moon-new": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/moon-new.jsx"
+    },
     "./moon-off": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/moon-off.jsx"
@@ -18865,6 +18897,22 @@
     "./moon-stars": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/moon-stars.jsx"
+    },
+    "./moon-waning-crescent": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/moon-waning-crescent.jsx"
+    },
+    "./moon-waning-gibbous": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/moon-waning-gibbous.jsx"
+    },
+    "./moon-waxing-crescent": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/moon-waxing-crescent.jsx"
+    },
+    "./moon-waxing-gibbous": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/moon-waxing-gibbous.jsx"
     },
     "./moped": {
       "types": "./types/hqrkovbr.d.ts",
@@ -20485,6 +20533,10 @@
     "./perfume": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/perfume.jsx"
+    },
+    "./person-mind-body": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-mind-body.jsx"
     },
     "./perspective": {
       "types": "./types/hqrkovbr.d.ts",
@@ -25238,6 +25290,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/star-off.jsx"
     },
+    "./starburst": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/starburst.jsx"
+    },
     "./stars": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/stars.jsx"
@@ -26617,6 +26673,22 @@
     "./trash-x-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trash-x-filled.jsx"
+    },
+    "./tray-arrow-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tray-arrow-down.jsx"
+    },
+    "./tray-arrow-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tray-arrow-up.jsx"
+    },
+    "./tray-empty": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tray-empty.jsx"
+    },
+    "./tray-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tray-filled.jsx"
     },
     "./treadmill": {
       "types": "./types/hqrkovbr.d.ts",

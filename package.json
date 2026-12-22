@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/qingicon",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "homepage": "https://icon-sets.iconify.design/qingicon/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "Apache-2.0",
@@ -350,6 +350,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/album-arrow-up.jsx"
     },
+    "./album-close": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/album-close.jsx"
+    },
     "./album-disc": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/album-disc.jsx"
@@ -677,6 +681,10 @@
     "./archive-bundle": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/archive-bundle.jsx"
+    },
+    "./archive-close": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/archive-close.jsx"
     },
     "./archive-line": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1882,6 +1890,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/box-arrow-up.jsx"
     },
+    "./box-close": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/box-close.jsx"
+    },
     "./box-line": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/box-line.jsx"
@@ -1905,6 +1917,10 @@
     "./box-open-arrow-up": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/box-open-arrow-up.jsx"
+    },
+    "./box-open-close": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/box-open-close.jsx"
     },
     "./box-open-line": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8569,6 +8585,10 @@
     "./inbox-arrow-up": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/inbox-arrow-up.jsx"
+    },
+    "./inbox-close": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/inbox-close.jsx"
     },
     "./inbox-line": {
       "types": "./types/hqrkovbr.d.ts",

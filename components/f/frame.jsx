@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/o/ohmdic58f.css';
+import '../../css/c/cjl44gbee.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ohmdic58f"/>`,
+		"content": `<path class="cjl44gbee"/>`,
 		"fallback": "qingicon:frame",
 	});
 }

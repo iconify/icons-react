@@ -2,7 +2,7 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/y/y9tr6bcfx.css';
 import '../../css/p/p5d-0pbnv.css';
-import '../../css/a/abkt1vnsf.css';
+import '../../css/l/l519uob-s.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="y9tr6bcfx"><path class="p5d-0pbnv"/><path transform="matrix(.5 0 0 .5 6 6)" class="abkt1vnsf"/></g>`,
+		"content": `<g class="y9tr6bcfx"><path class="p5d-0pbnv"/><path transform="matrix(.5 0 0 .5 6 6)" class="l519uob-s"/></g>`,
 		"fallback": "kubai-line:square-arrow-right",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/z/zxl45ob-s.css';
+import '../../css/f/fbcbkzamb.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="zxl45ob-s"/>`,
+		"content": `<path class="fbcbkzamb"/>`,
 		"fallback": "kubai-line:arrow-right",
 	});
 }

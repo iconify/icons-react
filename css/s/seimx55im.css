@@ -1,0 +1,4 @@
+.seimx55im {
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 12A10 10 0 1 1 22 12A10 10 0 1 1 2 12Z");
+}

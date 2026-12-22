@@ -1,0 +1,7 @@
+.itwnogb2i {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.8 13.742A6.425 6.425 0 1 1 15.296 8H16.5A4.625 4.625 0 0 1 20.464 15.007");
+}

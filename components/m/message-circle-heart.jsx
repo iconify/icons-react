@@ -2,7 +2,7 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/u/ubzxl0qge.css';
-import '../../css/l/l9_a5q60l.css';
+import '../../css/g/gkae6953h.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="ubzxl0qge"/><path class="l9_a5q60l"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="ubzxl0qge"/><path class="gkae6953h"/></g>`,
 		"fallback": "kubai-line:message-circle-heart",
 	});
 }

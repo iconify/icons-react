@@ -1,0 +1,7 @@
+.c_tle90lb {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21.397 8.58A10 10 0 1 1 15.42 2.603");
+}

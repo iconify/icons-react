@@ -1,0 +1,8 @@
+.fbcbkzamb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.3 12L19.3 12M11.8 4.5L19.3 12L11.8 19.5");
+}

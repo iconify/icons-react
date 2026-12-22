@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/x/xxuwh5b6a.css';
+import '../../css/f/fxyn1lntg.css';
 import '../../css/p/pd0v081dj.css';
 import '../../css/f/f74317g2g.css';
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="xxuwh5b6a"/><path class="pd0v081dj"/><path class="f74317g2g"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="fxyn1lntg"/><path class="pd0v081dj"/><path class="f74317g2g"/></g>`,
 		"fallback": "kubai-line:laugh",
 	});
 }

@@ -1,0 +1,8 @@
+.piwsezbnv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 4L19 19M19 8.393L19 19L8.393 19");
+}

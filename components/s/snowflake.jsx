@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/l/ltzdpxlmg.css';
+import '../../css/i/i24cr-brn.css';
 import '../../css/g/gc4rufbpa.css';
 
 const viewBox = {"width":24,"height":24};
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="ltzdpxlmg"/><path class="gc4rufbpa"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="i24cr-brn"/><path class="gc4rufbpa"/></g>`,
 		"fallback": "kubai-line:snowflake",
 	});
 }

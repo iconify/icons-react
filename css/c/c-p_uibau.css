@@ -1,7 +1,0 @@
-.c-p_uibau {
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M13 20L13 12M9 16L13 12L17 16");
-}

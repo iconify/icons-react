@@ -1,0 +1,7 @@
+.qu0ic8bio {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.365 2.284A10 10 0 1 0 21.716 9.635A6.5 6.5 0 0 1 14.365 2.284Z");
+}

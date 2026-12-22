@@ -1,0 +1,7 @@
+.fcrke_p4c {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10.408 5.784A4.357 4.357 0 0 1 18.276 7H19.104A2.75 2.75 0 0 1 19.604 12.454");
+}

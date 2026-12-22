@@ -1,0 +1,8 @@
+.s6bkd-mnf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 20.7L12 4.7M4.5 12.2L12 4.7L19.5 12.2");
+}

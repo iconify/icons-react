@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/z/zfvacrbup.css';
+import '../../css/s/s6bkd-mnf.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="zfvacrbup"/>`,
+		"content": `<path class="s6bkd-mnf"/>`,
 		"fallback": "kubai-line:arrow-up",
 	});
 }

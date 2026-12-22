@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/q/qbghwhbzo.css';
+import '../../css/h/hr81y-p7q.css';
 import '../../css/d/dmldkob2y.css';
 import '../../css/s/skgsp0blq.css';
 import '../../css/v/vxiq153yq.css';
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="qbghwhbzo"/><path class="dmldkob2y"/><path class="skgsp0blq"/><path class="vxiq153yq"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="hr81y-p7q"/><path class="dmldkob2y"/><path class="skgsp0blq"/><path class="vxiq153yq"/></g>`,
 		"fallback": "kubai-line:cloud-snow",
 	});
 }

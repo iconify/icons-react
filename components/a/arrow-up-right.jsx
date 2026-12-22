@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/s/sygfctigb.css';
+import '../../css/d/dem--3bdf.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="sygfctigb"/>`,
+		"content": `<path class="dem--3bdf"/>`,
 		"fallback": "kubai-line:arrow-up-right",
 	});
 }

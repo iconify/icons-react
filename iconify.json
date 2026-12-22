@@ -2,7 +2,7 @@
 	"prefix": "kubai-line",
 	"info": {
 		"name": "Kubai Line",
-		"total": 1450,
+		"total": 1463,
 		"author": {
 			"name": "Kubai087",
 			"url": "https://github.com/kubai087/kubai-icons"
@@ -28,5 +28,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1797578043
+	"lastModified": 1797922786
 }

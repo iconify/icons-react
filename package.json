@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/kubai-line",
   "type": "module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "homepage": "https://icon-sets.iconify.design/kubai-line/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -25,6 +25,10 @@
     "./ad": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/ad.jsx"
+    },
+    "./adult-content": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/adult-content.jsx"
     },
     "./air-conditioner": {
       "types": "./types/hqrkovbr.d.ts",
@@ -726,6 +730,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/broom-sparkles.jsx"
     },
+    "./brush": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/brush.jsx"
+    },
     "./brush-cleaning": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/brush-cleaning.jsx"
@@ -1346,6 +1354,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud.jsx"
     },
+    "./cloud-alert": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-alert.jsx"
+    },
     "./cloud-backup": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-backup.jsx"
@@ -1353,6 +1365,10 @@
     "./cloud-check": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-check.jsx"
+    },
+    "./cloud-cog": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-cog.jsx"
     },
     "./cloud-download": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1378,6 +1394,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-lightning-rain.jsx"
     },
+    "./cloud-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-lock.jsx"
+    },
     "./cloud-moon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-moon.jsx"
@@ -1385,6 +1405,10 @@
     "./cloud-moon-rain": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-moon-rain.jsx"
+    },
+    "./cloud-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-off.jsx"
     },
     "./cloud-rain": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1414,9 +1438,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-sun-rain.jsx"
     },
+    "./cloud-sync": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-sync.jsx"
+    },
     "./cloud-upload": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud-upload.jsx"
+    },
+    "./cloud-x": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloud-x.jsx"
     },
     "./clouds": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1473,6 +1505,10 @@
     "./compass": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/compass.jsx"
+    },
+    "./compass-3": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/compass-3.jsx"
     },
     "./compass-drawing": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4022,6 +4058,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/plus.jsx"
     },
+    "./plus-small": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/plus-small.jsx"
+    },
     "./plus-square": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/plus-square.jsx"
@@ -4382,6 +4422,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/search.jsx"
     },
+    "./search-ai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/search-ai.jsx"
+    },
     "./search-check": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/search-check.jsx"
@@ -4449,6 +4493,10 @@
     "./settings": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/settings.jsx"
+    },
+    "./settings-hexagon": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/settings-hexagon.jsx"
     },
     "./shapes": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5789,6 +5837,10 @@
     "./x-ray": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/x/x-ray.jsx"
+    },
+    "./x-small": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/x/x-small.jsx"
     },
     "./zap": {
       "types": "./types/hqrkovbr.d.ts",

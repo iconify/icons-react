@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/x/xxuwh5b6a.css';
+import '../../css/f/fxyn1lntg.css';
 import '../../css/m/mymh44btp.css';
 
 const viewBox = {"width":24,"height":24};
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="xxuwh5b6a"/><path class="mymh44btp"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="fxyn1lntg"/><path class="mymh44btp"/></g>`,
 		"fallback": "kubai-line:circle-dot",
 	});
 }

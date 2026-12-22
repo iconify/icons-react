@@ -1,0 +1,8 @@
+.l_bv05b-l {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M20 4L5 19M15.607 19L5 19L5 8.393");
+}

@@ -1,0 +1,8 @@
+.phen09b2b {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m6.5 15.5l-2-2m3-3l2 2m3-3l-2-2m3-3l2 2m-13 9q-1 1 0 2l4 4q1 1 2 0l13-13q1-1 0-2l-4-4q-1-1-2 0Z");
+}

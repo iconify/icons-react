@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/meteor-icons",
   "type": "module",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "homepage": "https://icon-sets.iconify.design/meteor-icons/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -230,6 +230,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/ban.jsx"
     },
+    "./bank": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/bank.jsx"
+    },
     "./barcode": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/barcode.jsx"
@@ -381,6 +385,10 @@
     "./camera": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/camera.jsx"
+    },
+    "./captions": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/captions.jsx"
     },
     "./carrot": {
       "types": "./types/hqrkovbr.d.ts",
@@ -670,6 +678,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cross.jsx"
     },
+    "./crown": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/crown.jsx"
+    },
     "./cube": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cube.jsx"
@@ -826,6 +838,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-down.jsx"
     },
+    "./file-history": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-history.jsx"
+    },
     "./file-lines": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-lines.jsx"
@@ -878,6 +894,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/flag.jsx"
     },
+    "./flask": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flask.jsx"
+    },
     "./flipboard": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/flipboard.jsx"
@@ -921,6 +941,10 @@
     "./gamepad-modern": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gamepad-modern.jsx"
+    },
+    "./gauge": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gauge.jsx"
     },
     "./gear": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1093,6 +1117,10 @@
     "./hexagon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hexagon.jsx"
+    },
+    "./history": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/history.jsx"
     },
     "./home": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1506,6 +1534,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pinterest.jsx"
     },
+    "./plane": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/plane.jsx"
+    },
     "./planet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/planet.jsx"
@@ -1522,6 +1554,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/plus.jsx"
     },
+    "./pointer": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pointer.jsx"
+    },
     "./power": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/power.jsx"
@@ -1537,6 +1573,10 @@
     "./prompt": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/prompt.jsx"
+    },
+    "./puzzle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/puzzle.jsx"
     },
     "./qrcode": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1598,6 +1638,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rotate.jsx"
     },
+    "./route": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/route.jsx"
+    },
     "./row": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/row.jsx"
@@ -1610,9 +1654,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rss.jsx"
     },
+    "./ruler": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/ruler.jsx"
+    },
     "./rust": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rust.jsx"
+    },
+    "./scissors": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scissors.jsx"
     },
     "./search": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1758,6 +1810,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sticker.jsx"
     },
+    "./store": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/store.jsx"
+    },
     "./strikethrough": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/strikethrough.jsx"
@@ -1805,6 +1861,10 @@
     "./table-sheet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/table-sheet.jsx"
+    },
+    "./tablet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tablet.jsx"
     },
     "./tag": {
       "types": "./types/hqrkovbr.d.ts",

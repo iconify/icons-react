@@ -1,0 +1,8 @@
+.mb2p-lbdf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 2v6l7 10a2.5 2.5 0 0 1-2 4H5a2.5 2.5 0 0 1-2-4l7-10V2M8 2h8M6.5 13h11");
+}

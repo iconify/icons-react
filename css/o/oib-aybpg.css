@@ -1,0 +1,8 @@
+.oib-aybpg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 12a9 9 0 1 0 9-9Q8 3 5 6L3 8m0-5v5h5m4 0v4l2 2");
+}

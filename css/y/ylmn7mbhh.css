@@ -1,0 +1,8 @@
+.ylmn7mbhh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21 22H3m3-11v7m4 0v-7m4 0v7m4 0v-7m-6-9L3 7h18Z");
+}

@@ -1,0 +1,7 @@
+.jyrlx5sos {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M5.75 7.375L7.25 8.875L10.25 5.875");
+}

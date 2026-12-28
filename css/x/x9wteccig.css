@@ -1,0 +1,7 @@
+.x9wteccig {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-692px, 3.692px);
+  d: path("M3 11.5H3.2L10.2 4.5H11.5");
+}

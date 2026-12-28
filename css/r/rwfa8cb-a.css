@@ -1,0 +1,7 @@
+.rwfa8cb-a {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-25px, 1.25px);
+  d: path("M9.5 11.125L8 12.625L6.5 11.125");
+}

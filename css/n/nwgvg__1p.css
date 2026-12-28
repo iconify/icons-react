@@ -1,0 +1,8 @@
+.nwgvg__1p {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-846px, 1.846px);
+  d: path("M3 8.1V6.75A2.25 2.25 0 0 1 5.25 4.5H11");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

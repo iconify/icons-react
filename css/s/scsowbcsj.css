@@ -1,0 +1,7 @@
+.scsowbcsj {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-231px, 3.231px);
+  d: path("M13.3 2.7L2.7 13.3");
+}

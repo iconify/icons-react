@@ -3,7 +3,7 @@ import { createElement } from 'react';
 import '../../css/c/cuyn6tgcc.css';
 import '../../css/y/y7z0cwbcm.css';
 import '../../css/n/n5w_dnuex.css';
-import '../../css/p/pom1eqbam.css';
+import '../../css/l/lew0-2bor.css';
 
 const viewBox = {"width":16,"height":16};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="cuyn6tgcc"><path class="y7z0cwbcm"/><path class="n5w_dnuex"/><path class="pom1eqbam"/></g>`,
+		"content": `<g class="cuyn6tgcc"><path class="y7z0cwbcm"/><path class="n5w_dnuex"/><path class="lew0-2bor"/></g>`,
 		"fallback": "kubai-duotone:monitor-play",
 	});
 }

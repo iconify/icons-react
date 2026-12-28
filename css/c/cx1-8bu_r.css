@@ -1,0 +1,8 @@
+.cx1-8bu_r {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2.081 7.02A6 6 0 0 1 12.168 3.684");
+  opacity: var(--svg-opacity--0-4, 0.4);
+}

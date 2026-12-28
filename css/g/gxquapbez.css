@@ -1,0 +1,7 @@
+.gxquapbez {
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-231px, 3.231px);
+  d: path("M7.25 8.75L11.5 4.5");
+}

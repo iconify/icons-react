@@ -1,0 +1,7 @@
+.d1tm1-hma {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-385px, 1.385px);
+  d: path("M8.8 5L10.9 7.1L8.8 9.2");
+}

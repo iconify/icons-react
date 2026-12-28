@@ -1,0 +1,7 @@
+.a23dirbnu {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-25px, 1.25px);
+  d: path("M11.25 10.25H4.75M6.75 8.25L4.75 10.25L6.75 12.25");
+}

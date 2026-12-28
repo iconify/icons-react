@@ -1,0 +1,7 @@
+.y6uc2lbts {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 21v-3m2-5v-2m12 6a2 2 0 1 1-4 0a2 2 0 0 1 4 0");
+}

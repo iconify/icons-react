@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide-extended",
   "type": "module",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "homepage": "https://icon-sets.iconify.design/lucide-extended/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -561,6 +561,10 @@
     "./badge-minus-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/badge-minus-filled.jsx"
+    },
+    "./badge-off-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/badge-off-filled.jsx"
     },
     "./badge-percent-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1714,6 +1718,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-cog-filled.jsx"
     },
+    "./calendar-day-first-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-day-first-duotone.jsx"
+    },
+    "./calendar-day-first-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-day-first-filled.jsx"
+    },
+    "./calendar-day-last-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-day-last-duotone.jsx"
+    },
+    "./calendar-day-last-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-day-last-filled.jsx"
+    },
     "./calendar-days-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-days-duotone.jsx"
@@ -1721,6 +1741,14 @@
     "./calendar-days-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-days-filled.jsx"
+    },
+    "./calendar-dot-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-dot-duotone.jsx"
+    },
+    "./calendar-dot-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-dot-filled.jsx"
     },
     "./calendar-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1950,6 +1978,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/car-front-filled.jsx"
     },
+    "./car-plug-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/car-plug-duotone.jsx"
+    },
+    "./car-plug-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/car-plug-filled.jsx"
+    },
     "./car-taxi-front-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/car-taxi-front-duotone.jsx"
@@ -1957,6 +1993,10 @@
     "./car-taxi-front-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/car-taxi-front-filled.jsx"
+    },
+    "./car-zap-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/car-zap-filled.jsx"
     },
     "./caravan-filled": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6474,6 +6514,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/laptop-minimal-filled.jsx"
     },
+    "./laptop-minimal-off-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/laptop-minimal-off-filled.jsx"
+    },
+    "./laptop-minimal-x-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/laptop-minimal-x-duotone.jsx"
+    },
+    "./laptop-minimal-x-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/laptop-minimal-x-filled.jsx"
+    },
     "./lasso-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/lasso-duotone.jsx"
@@ -6649,6 +6701,10 @@
     "./leather-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/leather-filled.jsx"
+    },
+    "./leather-off-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/leather-off-filled.jsx"
     },
     "./lectern-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8278,6 +8334,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/paper-bag-filled.jsx"
     },
+    "./parallelogram-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/parallelogram-duotone.jsx"
+    },
+    "./parallelogram-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/parallelogram-filled.jsx"
+    },
     "./parasol-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/parasol-duotone.jsx"
@@ -9417,6 +9481,10 @@
     "./search-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/search-filled.jsx"
+    },
+    "./search-plus-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/search-plus-filled.jsx"
     },
     "./search-slash-duotone": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11318,6 +11386,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tablets-filled.jsx"
     },
+    "./tag-cog-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tag-cog-filled.jsx"
+    },
     "./tag-duotone": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tag-duotone.jsx"
@@ -11941,6 +12013,14 @@
     "./user-check-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user-check-filled.jsx"
+    },
+    "./user-clock-duotone": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-clock-duotone.jsx"
+    },
+    "./user-clock-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-clock-filled.jsx"
     },
     "./user-cog-duotone": {
       "types": "./types/hqrkovbr.d.ts",

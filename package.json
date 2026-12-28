@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon-plain",
   "type": "module",
-  "version": "1.0.35",
+  "version": "1.0.36",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -142,6 +142,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apacheignite-wordmark.jsx"
     },
+    "./apachejmeter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apachejmeter.jsx"
+    },
+    "./apachejmeter-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apachejmeter-wordmark.jsx"
+    },
+    "./apachesolr-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apachesolr-wordmark.jsx"
+    },
     "./apachespark-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apachespark-wordmark.jsx"
@@ -253,6 +265,10 @@
     "./azurelogicapps": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/azurelogicapps.jsx"
+    },
+    "./azureopenai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/azureopenai.jsx"
     },
     "./azuresqldatabase": {
       "types": "./types/hqrkovbr.d.ts",
@@ -766,6 +782,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/discordjs-wordmark.jsx"
     },
+    "./discordpy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/discordpy.jsx"
+    },
     "./django": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/django.jsx"
@@ -957,6 +977,10 @@
     "./fastify-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fastify-wordmark.jsx"
+    },
+    "./fediverse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fediverse.jsx"
     },
     "./fedora": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1238,6 +1262,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/googlecolab.jsx"
     },
+    "./googleforms": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/googleforms.jsx"
+    },
     "./goravel": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/goravel.jsx"
@@ -1457,6 +1485,10 @@
     "./illustrator": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/illustrator.jsx"
+    },
+    "./imba-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/imba-wordmark.jsx"
     },
     "./inertiajs": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2029,6 +2061,10 @@
     "./meteor-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/meteor-wordmark.jsx"
+    },
+    "./microsoftentraid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/microsoftentraid.jsx"
     },
     "./microsoftgraph": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3086,6 +3122,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sonarqubeforide-wordmark.jsx"
     },
+    "./sonarqubeserver-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sonarqubeserver-wordmark.jsx"
+    },
     "./sourceengine": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sourceengine.jsx"
@@ -3141,6 +3181,14 @@
     "./sqlite-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sqlite-wordmark.jsx"
+    },
+    "./squid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/squid.jsx"
+    },
+    "./squid-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/squid-wordmark.jsx"
     },
     "./stackblitz-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3314,6 +3362,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tauri-wordmark.jsx"
     },
+    "./teal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/teal.jsx"
+    },
     "./teamcity": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/teamcity.jsx"
@@ -3329,6 +3381,14 @@
     "./terraform-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/terraform-wordmark.jsx"
+    },
+    "./testcafe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/testcafe.jsx"
+    },
+    "./testcafe-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/testcafe-wordmark.jsx"
     },
     "./testinglibrary": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3405,6 +3465,14 @@
     "./trello-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trello-wordmark.jsx"
+    },
+    "./trino": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trino.jsx"
+    },
+    "./trino-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trino-wordmark.jsx"
     },
     "./trpc": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3614,6 +3682,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vyper-wordmark.jsx"
     },
+    "./wagtail": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wagtail.jsx"
+    },
+    "./wagtail-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wagtail-wordmark.jsx"
+    },
+    "./wails": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wails.jsx"
+    },
+    "./wails-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wails-wordmark.jsx"
+    },
     "./waku": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/waku.jsx"
@@ -3633,6 +3717,14 @@
     "./web3js": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/web3js.jsx"
+    },
+    "./webcomponents": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/webcomponents.jsx"
+    },
+    "./webdriverio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/webdriverio.jsx"
     },
     "./webgpu": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3753,6 +3845,14 @@
     "./yunohost": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yunohost.jsx"
+    },
+    "./zabbix": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zabbix.jsx"
+    },
+    "./zabbix-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zabbix-wordmark.jsx"
     },
     "./zend": {
       "types": "./types/hqrkovbr.d.ts",

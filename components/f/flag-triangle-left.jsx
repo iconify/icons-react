@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/i/iarxcvbzs.css';
+import '../../css/v/v_55z_3zh.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="iarxcvbzs"/>`,
+		"content": `<path class="v_55z_3zh"/>`,
 		"fallback": "vadivam:flag-triangle-left",
 	});
 }

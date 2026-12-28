@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/h/h6n17-uvw.css';
+import '../../css/l/lkakqtl3f.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="h6n17-uvw"/>`,
+		"content": `<path class="lkakqtl3f"/>`,
 		"fallback": "vadivam:dna-off",
 	});
 }

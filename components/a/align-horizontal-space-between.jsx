@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/e1505kbwm.css';
+import '../../css/x/x3m-8ab3u.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="e1505kbwm"/>`,
+		"content": `<path class="x3m-8ab3u"/>`,
 		"fallback": "vadivam:align-horizontal-space-between",
 	});
 }

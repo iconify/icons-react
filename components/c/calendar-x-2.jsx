@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/br0osbb_l.css';
+import '../../css/c/c7zzwwb9u.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="br0osbb_l"/>`,
+		"content": `<path class="c7zzwwb9u"/>`,
 		"fallback": "vadivam:calendar-x-2",
 	});
 }

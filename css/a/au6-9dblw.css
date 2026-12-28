@@ -1,0 +1,8 @@
+.au6-9dblw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 10a8 8 0 1 0 16 0a8 8 0 1 0-16 0m2.34-5.66C9 7 9 13 6.34 15.66M17.66 4.34C15 7 15 13 17.66 15.66M8 22h8");
+}

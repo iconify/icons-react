@@ -1,0 +1,8 @@
+.lypa_wblz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 7a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3a3 3 0 0 0-3-3H5a3 3 0 0 0-3 3m6 10a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3a3 3 0 0 0-3-3h-4a3 3 0 0 0-3 3M22 2v20");
+}

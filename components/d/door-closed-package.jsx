@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/r/rd7ki4cpg.css';
+import '../../css/e/edryd_esq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="rd7ki4cpg"/>`,
+		"content": `<path class="edryd_esq"/>`,
 		"fallback": "vadivam:door-closed-package",
 	});
 }

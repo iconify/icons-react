@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/p/pgig8kbiz.css';
+import '../../css/w/wfy5oubdk.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="pgig8kbiz"/>`,
+		"content": `<path class="wfy5oubdk"/>`,
 		"fallback": "vadivam:user-lock",
 	});
 }

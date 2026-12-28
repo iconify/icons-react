@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/b8tgyxjla.css';
+import '../../css/p/pugahttmg.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="b8tgyxjla"/>`,
+		"content": `<path class="pugahttmg"/>`,
 		"fallback": "vadivam:cloud-hail",
 	});
 }

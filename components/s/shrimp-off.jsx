@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/h/hj-wp8-cg.css';
+import '../../css/k/k1ud8tbcc.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="hj-wp8-cg"/>`,
+		"content": `<path class="k1ud8tbcc"/>`,
 		"fallback": "vadivam:shrimp-off",
 	});
 }

@@ -2,7 +2,7 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/e/e6eatobym.css';
-import '../../css/r/rnxil07tz.css';
+import '../../css/m/mk5gh431r.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="e6eatobym"/><path class="rnxil07tz"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="e6eatobym"/><path class="mk5gh431r"/></g>`,
 		"fallback": "vadivam:circle-user",
 	});
 }

@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/j/j22xk-bqy.css';
-import '../../css/l/lxqc_0v5c.css';
+import '../../css/p/p0d_eovyc.css';
+import '../../css/a/a1pwsuikq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="j22xk-bqy"/><path class="lxqc_0v5c"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="p0d_eovyc"/><path class="a1pwsuikq"/></g>`,
 		"fallback": "vadivam:mountain-snow",
 	});
 }

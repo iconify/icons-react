@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/j/jo8emyggg.css';
+import '../../css/p/pk25pv9vi.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="jo8emyggg"/>`,
+		"content": `<path class="pk25pv9vi"/>`,
 		"fallback": "vadivam:square-arrow-down-right-exit",
 	});
 }

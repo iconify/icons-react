@@ -1,0 +1,8 @@
+.pxo6-emkf {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 3v1.2c0 1.68 0 2.52.327 3.162a3 3 0 0 0 1.311 1.311C6.28 9 7.12 9 8.8 9h6.4c1.68 0 2.52 0 3.162-.327a3 3 0 0 0 1.311-1.311C20 6.72 20 5.88 20 4.2V3M7 21v-1.2c0-1.68 0-2.52.327-3.162a3 3 0 0 1 1.311-1.311C9.28 15 10.12 15 11.8 15h.4c1.68 0 2.52 0 3.162.327a3 3 0 0 1 1.311 1.311C17 17.28 17 18.12 17 19.8V21M2 3h20M2 21h20");
+}

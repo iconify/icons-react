@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/eg69lwbcz.css';
+import '../../css/t/tyi2oma9r.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="eg69lwbcz"/>`,
+		"content": `<path class="tyi2oma9r"/>`,
 		"fallback": "vadivam:candy-cane",
 	});
 }

@@ -1,0 +1,8 @@
+.d_mt7sbhz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.5 4.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0M7 16c0-3.2 1.8-5 5-5s5 1.8 5 5m-5-5v4.6C12 18 9.5 19 8.8 22m3.2-6.4c0 2.4 2.5 3.4 3.2 6.4");
+}

@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/bsp_bnfrk.css';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/a/axauzqc5q.css';
+import '../../css/b/bkydjub5c.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="bsp_bnfrk"/>`,
+		"content": `<g class="nrj6p8qat"><path class="axauzqc5q"/><path class="bkydjub5c"/></g>`,
 		"fallback": "vadivam:database-check",
 	});
 }

@@ -1,0 +1,8 @@
+.m9fnaobap {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 7a5 5 0 1 0 10.001-.001A5 5 0 0 0 5 7m9.037 8.864C9.298 13.653 2 15.699 2 22m12.25-2.643l2.344 2.143s2.86-4 5.156-5");
+}

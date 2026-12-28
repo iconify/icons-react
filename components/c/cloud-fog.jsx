@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/xcvqu-9ho.css';
+import '../../css/l/l1r2x0bpy.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="xcvqu-9ho"/>`,
+		"content": `<path class="l1r2x0bpy"/>`,
 		"fallback": "vadivam:cloud-fog",
 	});
 }

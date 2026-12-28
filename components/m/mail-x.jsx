@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/q/q82bwqbxy.css';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/z/zgmtt4bgy.css';
+import '../../css/f/fpl4w0iyn.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="q82bwqbxy"/>`,
+		"content": `<g class="nrj6p8qat"><path class="zgmtt4bgy"/><path class="fpl4w0iyn"/></g>`,
 		"fallback": "vadivam:mail-x",
 	});
 }

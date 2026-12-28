@@ -1,8 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/n/nrj6p8qat.css';
-import '../../css/v/vm5eqsbdj.css';
-import '../../css/g/gssv_m_oo.css';
+import '../../css/u/u-_8dzm_c.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="vm5eqsbdj"/><path class="gssv_m_oo"/></g>`,
+		"content": `<path class="u-_8dzm_c"/>`,
 		"fallback": "vadivam:chess-bishop",
 	});
 }

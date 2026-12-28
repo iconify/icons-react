@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/o/ox_5e8bhn.css';
+import '../../css/y/yks_ypb-v.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ox_5e8bhn"/>`,
+		"content": `<path class="yks_ypb-v"/>`,
 		"fallback": "vadivam:calendar-plus-2",
 	});
 }

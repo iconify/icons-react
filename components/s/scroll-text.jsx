@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/f/fe_m16lxw.css';
+import '../../css/l/ltrax443k.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="fe_m16lxw"/>`,
+		"content": `<path class="ltrax443k"/>`,
 		"fallback": "vadivam:scroll-text",
 	});
 }

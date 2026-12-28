@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/l/l3ljtjbkk.css';
-import '../../css/u/uz9ur1b7o.css';
+import '../../css/t/tke-irb8m.css';
+import '../../css/i/i2c2p3c4q.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="l3ljtjbkk"/><path class="uz9ur1b7o"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="tke-irb8m"/><path class="i2c2p3c4q"/></g>`,
 		"fallback": "vadivam:forklift",
 	});
 }

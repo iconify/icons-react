@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/djdd0mbut.css';
+import '../../css/t/t8hl4bcid.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="djdd0mbut"/>`,
+		"content": `<path class="t8hl4bcid"/>`,
 		"fallback": "vadivam:cloud-rain",
 	});
 }

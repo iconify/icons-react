@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/m12-_eblt.css';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/g/g8hb2dbwz.css';
+import '../../css/u/uj811gift.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="m12-_eblt"/>`,
+		"content": `<g class="nrj6p8qat"><path class="g8hb2dbwz"/><path class="uj811gift"/></g>`,
 		"fallback": "vadivam:file-exclamation-point",
 	});
 }

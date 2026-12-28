@@ -1,0 +1,8 @@
+.soomy3hjv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 11.5V14c0 2.8 0 4.2.545 5.27a5 5 0 0 0 2.185 2.185C5.8 22 7.2 22 10 22h4c2.8 0 4.2 0 5.27-.545a5 5 0 0 0 2.185-2.185C22 18.2 22 16.8 22 14v-2.5l-7.3 4.7q-2.7 1.8-5.4 0ZM6 10V6.8c0-1.68 0-2.52.327-3.162a3 3 0 0 1 1.311-1.311C8.28 2 9.12 2 10.8 2h2.4c1.68 0 2.52 0 3.162.327a3 3 0 0 1 1.311 1.311C18 4.28 18 5.12 18 6.8V10m-8-4h4m-4 4h4");
+}

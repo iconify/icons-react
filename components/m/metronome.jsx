@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/t/tsh9tzb6u.css';
+import '../../css/v/v-gms5bff.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="tsh9tzb6u"/>`,
+		"content": `<path class="v-gms5bff"/>`,
 		"fallback": "vadivam:metronome",
 	});
 }

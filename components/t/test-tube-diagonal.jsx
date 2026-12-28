@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/h/hmfbtrbms.css';
+import '../../css/u/ulv7xbbdr.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="hmfbtrbms"/>`,
+		"content": `<path class="ulv7xbbdr"/>`,
 		"fallback": "vadivam:test-tube-diagonal",
 	});
 }

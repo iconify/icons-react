@@ -1,0 +1,8 @@
+.oy5-bnb4b {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 9h6l2 12H7Zm0 0V6a3 3 0 0 1 6 0v3Zm0 0h6m4-4l3-1m-3 4l3 1M5 5L2 4m3 4L2 9");
+}

@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/b/bc8t59kfo.css';
-import '../../css/n/n4k9xpbft.css';
+import '../../css/y/yr3o54bak.css';
+import '../../css/f/fl4k0dbhr.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="bc8t59kfo"/><path class="n4k9xpbft"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="yr3o54bak"/><path class="fl4k0dbhr"/></g>`,
 		"fallback": "vadivam:train-front-tunnel",
 	});
 }

@@ -1,0 +1,8 @@
+.p7m4ifsfs {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 4h1.2c1.68 0 2.52 0 3.162.327a3 3 0 0 1 1.311 1.311C10 6.28 10 7.12 10 8.8v6.4c0 1.68 0 2.52-.327 3.162a3 3 0 0 1-1.311 1.311C7.72 20 6.88 20 5.2 20H4M14 7h1.2c1.68 0 2.52 0 3.162.327a3 3 0 0 1 1.311 1.311C20 9.28 20 10.12 20 11.8v.4c0 1.68 0 2.52-.327 3.162a3 3 0 0 1-1.311 1.311C17.72 17 16.88 17 15.2 17H14M4 2v20M14 2v20");
+}

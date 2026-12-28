@@ -1,0 +1,8 @@
+.tdv21jbsa {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 19a3 3 0 1 0 6 0a3 3 0 1 0-6 0m6 0h8.5a3.5 3.5 0 1 0 0-7h-9a3.5 3.5 0 1 1 0-7H22m-2.7-3s.83 1.7 2.7 3c-1.87 1.3-2.7 3-2.7 3");
+}

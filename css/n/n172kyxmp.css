@@ -1,0 +1,8 @@
+.n172kyxmp {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 7a5 5 0 1 0 10.001-.001A5 5 0 0 0 5 7m12.688 12.87C15.454 12.734 2 13.444 2 22m19-10v5m0 4h.01");
+}

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/efmrq9x5p.css';
+import '../../css/w/w_7-ptevl.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="efmrq9x5p"/>`,
+		"content": `<path class="w_7-ptevl"/>`,
 		"fallback": "vadivam:align-end-horizontal",
 	});
 }

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/k/kg4ikjusu.css';
+import '../../css/j/jh4t43b5o.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="kg4ikjusu"/>`,
+		"content": `<path class="jh4t43b5o"/>`,
 		"fallback": "vadivam:user-round",
 	});
 }

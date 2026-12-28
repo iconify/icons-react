@@ -1,0 +1,8 @@
+.hqam6-h6f {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 7a5 5 0 1 0 10.001-.001A5 5 0 0 0 5 7m9.252 8.968C9.523 13.592 2 15.602 2 22m14-3h6");
+}

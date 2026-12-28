@@ -1,6 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/t/t-6gc-bcj.css';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/f/fgbe-niuo.css';
+import '../../css/b/b6tbtz-ko.css';
+import '../../css/w/w30fyozde.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="t-6gc-bcj"/>`,
+		"content": `<g class="nrj6p8qat"><path class="fgbe-niuo"/><path class="b6tbtz-ko"/><path class="w30fyozde"/></g>`,
 		"fallback": "vadivam:mail-clock",
 	});
 }

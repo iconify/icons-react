@@ -1,0 +1,8 @@
+.dgjfx6mcs {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 8a6 6 0 0 1 12 0zm3 0v8.5l2.3 4.8a.8.8 0 0 0 1.4 0l2.3-4.8V8m-6 6l6-2");
+}

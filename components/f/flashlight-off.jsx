@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/xcwb-tbcn.css';
+import '../../css/x/x7kvwccox.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="xcwb-tbcn"/>`,
+		"content": `<path class="x7kvwccox"/>`,
 		"fallback": "vadivam:flashlight-off",
 	});
 }

@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/p/pvkfy3b-g.css';
+import '../../css/i/ixz2q-57n.css';
 import '../../css/c/cmu8l1j2n.css';
 
 const viewBox = {"width":24,"height":24};
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="pvkfy3b-g"/><path class="cmu8l1j2n"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="ixz2q-57n"/><path class="cmu8l1j2n"/></g>`,
 		"fallback": "vadivam:book-audio",
 	});
 }

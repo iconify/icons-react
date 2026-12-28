@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/z/zf06q3b-p.css';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/h/ht8tdnbhs.css';
+import '../../css/u/uwwkd5gbq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="zf06q3b-p"/>`,
+		"content": `<g class="nrj6p8qat"><path class="ht8tdnbhs"/><path class="uwwkd5gbq"/></g>`,
 		"fallback": "vadivam:globe-check",
 	});
 }

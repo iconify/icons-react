@@ -1,0 +1,8 @@
+.oaxcszdxs {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 5h14a2 2 0 1 1 0 4H4a2 2 0 1 1 0-4m4 0a3 3 0 1 1 6 0M4 9l.6 8.5c.3 3.2 1.7 4.5 4.7 4.5h1.251M21.6 13c.3 1.1.4 2.1.4 3.2c0 3.3-2.1 5.8-5 5.8c-2.2 0-4-1.6-4-3.7c0-2 1.5-3.3 3.7-3.8c1.9-.4 3.6-.6 4.9-1.5");
+}

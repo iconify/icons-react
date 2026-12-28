@@ -1,0 +1,8 @@
+.liypngscv {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 7a2 2 0 0 1 4 0V6a2 2 0 0 1 4 0v1a2 2 0 0 1 4 0v5a8 8 0 0 1-8 8c-5 0-8-3-8-7.5a2 2 0 0 1 4 0zm4 0v3m4-3v3");
+}

@@ -1,0 +1,8 @@
+.anm88tb_u {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15.172 3.086a4 4 0 1 1 .527 7.903m.172 3.68C19.058 14.993 22 17.103 22 21M4 7.5a4.5 4.5 0 1 1 9 0a4.5 4.5 0 1 1-9 0M2 21c0-7.5 13-7.5 13 0");
+}

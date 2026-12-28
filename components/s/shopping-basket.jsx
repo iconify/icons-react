@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/n/np0e99fbv.css';
+import '../../css/e/ef_cw74sa.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="np0e99fbv"/>`,
+		"content": `<path class="ef_cw74sa"/>`,
 		"fallback": "vadivam:shopping-basket",
 	});
 }

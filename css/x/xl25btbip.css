@@ -1,0 +1,8 @@
+.xl25btbip {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 16h16a2 2 0 0 1 2 2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2a2 2 0 0 1 2-2a8 8 0 0 1 6-7.75M10 8V7a2 2 0 0 1 4 0v1m-4-1v5m4-5v5m6 4a8 8 0 0 0-6-7.75");
+}

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/dnxdv-_-v.css';
+import '../../css/c/c3x9prbtp.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="dnxdv-_-v"/>`,
+		"content": `<path class="c3x9prbtp"/>`,
 		"fallback": "vadivam:align-vertical-justify-start",
 	});
 }

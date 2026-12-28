@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/dxw2rj-de.css';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/m/mo6kqw8qr.css';
+import '../../css/b/bizvep4js.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="dxw2rj-de"/>`,
+		"content": `<g class="nrj6p8qat"><path class="mo6kqw8qr"/><path class="bizvep4js"/></g>`,
 		"fallback": "vadivam:database-search",
 	});
 }

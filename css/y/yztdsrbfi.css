@@ -1,0 +1,8 @@
+.yztdsrbfi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12.982 11.014a5 5 0 1 0-2.756.981m-1.015 3.038C5.49 15.32 2 17.642 2 22m12.5-5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0m2.5-2.5V12m2.165 3.75l2.165-1.25m-2.165 3.75l2.165 1.25m-4.33 0V22m-2.165-3.75L12.67 19.5m2.165-3.75L12.67 14.5");
+}

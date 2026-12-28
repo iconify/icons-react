@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/a/ago928r5l.css';
+import '../../css/d/d7qhxhbsx.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ago928r5l"/>`,
+		"content": `<path class="d7qhxhbsx"/>`,
 		"fallback": "vadivam:cloud-alert",
 	});
 }

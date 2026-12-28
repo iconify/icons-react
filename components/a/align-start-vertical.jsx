@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/dr6v161zu.css';
+import '../../css/c/cst3g9b0i.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="dr6v161zu"/>`,
+		"content": `<path class="cst3g9b0i"/>`,
 		"fallback": "vadivam:align-start-vertical",
 	});
 }

@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/u/u7ozr2vll.css';
-import '../../css/x/xu0fbwney.css';
+import '../../css/j/jl8jcjbbf.css';
+import '../../css/t/tj8aa5ube.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="u7ozr2vll"/><path class="xu0fbwney"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="jl8jcjbbf"/><path class="tj8aa5ube"/></g>`,
 		"fallback": "vadivam:life-buoy",
 	});
 }

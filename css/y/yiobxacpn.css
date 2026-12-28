@@ -1,0 +1,8 @@
+.yiobxacpn {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5.5 4.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0M3 16c0-3.2 1.8-5 5-5s5 1.8 5 5m-5-5v4.6C8 18 5.5 19 4.8 22M8 15.6C8 18 10.5 19 11.2 22M17 2h4m-2 5h2m-4 5h4m-2 5h2m-4 5h4");
+}

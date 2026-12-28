@@ -1,0 +1,8 @@
+.hsvfs5b2b {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8 2h8a3 3 0 0 1 2.8 2.2c1.6 4.8 1.6 10.8 0 15.6A3 3 0 0 1 16 22H8a3 3 0 0 1-2.8-2.2C3.6 15 3.6 9 5.2 4.2A3 3 0 0 1 8 2M4.298 8h15.404M4.298 16h15.404");
+}

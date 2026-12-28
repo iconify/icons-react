@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/k/k8mulpt8o.css';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/h/hnk_ymb2p.css';
+import '../../css/c/ccof22o6x.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="k8mulpt8o"/>`,
+		"content": `<g class="nrj6p8qat"><path class="hnk_ymb2p"/><path class="ccof22o6x"/></g>`,
 		"fallback": "vadivam:file-lock",
 	});
 }

@@ -1,0 +1,8 @@
+.g35-i3vnh {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 7a5 5 0 1 0 10.001-.001A5 5 0 0 0 5 7m8.144 8.507C8.436 13.918 2 16.083 2 22m14.5-5.5l5 5m0-5l-5 5");
+}

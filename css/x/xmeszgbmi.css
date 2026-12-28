@@ -1,0 +1,8 @@
+.xmeszgbmi {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.5 4.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0M10 11v1c0 1.4 0 2.1.273 2.635a2.5 2.5 0 0 0 1.092 1.092C11.9 16 12.6 16 14 16s2.1 0 2.635.273a2.5 2.5 0 0 1 1.092 1.092C18 17.9 18 18.6 18 20v2M6 10v3.6c0 2.24 0 3.36.436 4.216a4 4 0 0 0 1.748 1.748C9.04 20 10.16 20 12.4 20h.6");
+}

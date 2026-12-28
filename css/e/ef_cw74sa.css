@@ -1,0 +1,8 @@
+.ef_cw74sa {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 10h18l-1.5 8.8a5 5 0 0 1-4.9 3.2H9.4a5 5 0 0 1-4.9-4.2zm7 4v4m4-4v4m-7-8V8a5 5 0 0 1 10 0v2");
+}

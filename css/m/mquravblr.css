@@ -1,0 +1,8 @@
+.mquravblr {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 2h12v4l-2 4v8c0 1.4 0 2.1-.273 2.635a2.5 2.5 0 0 1-1.092 1.092C14.1 22 13.4 22 12 22s-2.1 0-2.635-.273a2.5 2.5 0 0 1-1.092-1.092C8 20.1 8 19.4 8 18v-8L6 6Zm0 4h12m-6 7v2");
+}

@@ -1,0 +1,8 @@
+.itimf2_ba {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 20C8 20 6 4 14 4c4.5 0 8 3 8 7c-1.5-2-4.5-2.4-6.5-1C12 12.5 14 20 22 20Z");
+}

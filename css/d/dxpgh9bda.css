@@ -1,0 +1,8 @@
+.dxpgh9bda {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 4h12.8c1.12 0 1.68 0 2.108.218a2 2 0 0 1 .874.874C20 5.52 20 6.08 20 7.2V20M4 12h6a2 2 0 1 0 4 0a2 2 0 1 0-4 0m2 2v6");
+}

@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/brbl73iqr.css';
+import '../../css/l/lypa_wblz.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="brbl73iqr"/>`,
+		"content": `<path class="lypa_wblz"/>`,
 		"fallback": "vadivam:align-end-vertical",
 	});
 }

@@ -1,0 +1,8 @@
+.ma4_x_ipl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m20.973 7.977l-2.609 2.609c-1.344 1.343-2.546.424-3.89 1.768l-2.828-2.829c1.344-1.343.425-2.546 1.768-3.889l2.61-2.61a3.5 3.5 0 0 1 4.95 4.95m-7.912 2.962l-9.97 9.97m-.99-.99l1.98 1.98");
+}

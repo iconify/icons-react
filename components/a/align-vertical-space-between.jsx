@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/f/f226lbbca.css';
+import '../../css/p/pxo6-emkf.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="f226lbbca"/>`,
+		"content": `<path class="pxo6-emkf"/>`,
 		"fallback": "vadivam:align-vertical-space-between",
 	});
 }

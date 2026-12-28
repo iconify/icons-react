@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/c/c4eww14cn.css';
+import '../../css/e/ehv8ifbns.css';
 
 const viewBox = {"width":512,"height":512};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="c4eww14cn"/>`,
+		"content": `<path class="ehv8ifbns"/>`,
 		"fallback": "thesvg:glinr",
 	});
 }

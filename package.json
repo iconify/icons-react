@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg",
   "type": "module",
-  "version": "1.0.26",
+  "version": "1.0.27",
   "homepage": "https://icon-sets.iconify.design/thesvg/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -1157,6 +1157,10 @@
     "./audiomack": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/audiomack.jsx"
+    },
+    "./augment-code": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/augment-code.jsx"
     },
     "./aurelia": {
       "types": "./types/hqrkovbr.d.ts",

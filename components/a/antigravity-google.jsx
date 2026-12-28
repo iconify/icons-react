@@ -1,8 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/u/u-7mmbagi.css';
+import '../../css/i/it_8ufy5d.css';
 
-const viewBox = {"width":24,"height":24};
+const viewBox = {"width":207,"height":207};
 
 /** @param {{width?: string; height?: string;}} */
 function Component({width, height, ...props}) {
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="u-7mmbagi"/>`,
+		"content": `<path class="it_8ufy5d"/>`,
 		"fallback": "thesvg:antigravity-google",
 	});
 }

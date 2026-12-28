@@ -29,11 +29,10 @@ function Component({width, height, ...props}) {
   d: path("m11.888 5.925l-.126-.228L4 18.303h2.27l5.502-8.873l5.983 8.873H20z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="d8k3upbuh"/><path class="hf8h13bpe"/><path class="bc5f-jbts"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="d8k3upbuh"/><path class="hf8h13bpe"/><path class="bc5f-jbts"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:azit-background",
 	});
 }

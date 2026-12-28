@@ -29,16 +29,15 @@ function Component({width, height, ...props}) {
   d: path("M12 10.666V7.72L7.779 5.777z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rvn5xgkfg {
   fill: var(--svg-color--fff, #fff);
   d: path("M16.222 5.777L12 10.667h8zm-8.444 0L12 10.667H4zM12 10.666V7.72l4.222-1.943z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="kpgeayubc"/><path class="gjsjmjbxz"/><path class="rvn5xgkfg"/><path class="l1d4ajb-j"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="kpgeayubc"/><path class="gjsjmjbxz"/><path class="rvn5xgkfg"/><path class="l1d4ajb-j"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:nsfw-background",
 	});
 }

@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .xu52qhqlk {
   fill: var(--svg-color--14afeb, #14afeb);
 }
-</style><g class="xu52qhqlk"><path class="kmdh2on1u"/><path clip-rule="evenodd" class="axgyopbku"/></g>`,
+</style><g class="xu52qhqlk"><path class="kmdh2on1u"/><path class="axgyopbku"/></g>`,
 		"fallback": "token-branded:keplr",
 	});
 }

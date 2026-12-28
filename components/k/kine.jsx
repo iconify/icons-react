@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
   d: path("M4.2 3h5.4v5.4H4.2zm0 12.6h5.4V21H4.2zM9 12l6-9h4.8l-5.7 9l5.7 9H15z");
 }
-</style><path clip-rule="evenodd" class="bba6be8ug"/>`,
+</style><path class="bba6be8ug"/>`,
 		"fallback": "token-branded:kine",
 	});
 }

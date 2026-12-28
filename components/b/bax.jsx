@@ -24,7 +24,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--70b1c7, #70b1c7);
   d: path("M17.917 19.149a6.234 6.234 0 0 0-7.574-9.902c-3.105 2.376-3.986 6.972-4.436 10.697a.587.587 0 0 0 .5.653c3.689.538 8.421.915 11.51-1.448m-.877-.883a5 5 0 1 0-6.077-7.943c-2.46 1.882-3.18 5.5-3.545 8.468a.587.587 0 0 0 .5.653c2.943.423 6.675.693 9.122-1.178");
 }
-</style><g clip-rule="evenodd" class="bi12bsetm"><path class="uydf0jb6w"/><path class="lvn85038l"/></g>`,
+</style><g class="bi12bsetm"><path class="uydf0jb6w"/><path class="lvn85038l"/></g>`,
 		"fallback": "token-branded:bax",
 	});
 }

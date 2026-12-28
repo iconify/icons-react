@@ -29,8 +29,7 @@ function Component({width, height, ...props}) {
   d: path("m12 20l-6.737-8l8.534-2.222z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -43,7 +42,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--5751fb, #5751fb);
   d: path("M18.737 12L12 20l1.797-10.222z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="wq38yjbar"/><path class="nl1bstxho"/><path class="bxvuyrkug"/><path class="wnjj2of9p"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="wq38yjbar"/><path class="nl1bstxho"/><path class="bxvuyrkug"/><path class="wnjj2of9p"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:polk-background",
 	});
 }

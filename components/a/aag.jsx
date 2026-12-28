@@ -31,7 +31,7 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
   d: path("M7.235 7.765a.53.53 0 1 0 0-1.059a.53.53 0 0 0 0 1.059m0 .53a1.059 1.059 0 1 0 0-2.119a1.059 1.059 0 0 0 0 2.118m9.53 9a.53.53 0 1 0 0-1.06a.53.53 0 0 0 0 1.06m0 .529a1.059 1.059 0 1 0 0-2.118a1.059 1.059 0 0 0 0 2.118");
 }
-</style><g class="n1mjunbsu"><path clip-rule="evenodd" class="izdshxxds"/><path class="l_yfm7vwm"/><path clip-rule="evenodd" class="yi7cg41zz"/><path class="tvb3abyty"/></g>`,
+</style><g class="n1mjunbsu"><path class="izdshxxds"/><path class="l_yfm7vwm"/><path class="yi7cg41zz"/><path class="tvb3abyty"/></g>`,
 		"fallback": "token-branded:aag",
 	});
 }

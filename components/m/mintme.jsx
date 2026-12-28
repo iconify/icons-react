@@ -29,7 +29,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--181b1e, #181b1e);
   d: path("m14.622 11.319l-.516 2.627h1.173l.856-4.379h-1.387l-1.926 3.031l-.774-3.03h-1.381l-.856 4.368h1.167l.516-2.632l.579 2.632h.953z");
 }
-</style><g class="ft5dv1b6b"><path class="k_p67_bjy"/><path clip-rule="evenodd" class="l7yiafb_d"/><path class="xrra74bzf"/></g>`,
+</style><g class="ft5dv1b6b"><path class="k_p67_bjy"/><path class="l7yiafb_d"/><path class="xrra74bzf"/></g>`,
 		"fallback": "token-branded:mintme",
 	});
 }

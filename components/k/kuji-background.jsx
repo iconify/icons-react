@@ -39,8 +39,7 @@ function Component({width, height, ...props}) {
   d: path("M13.41 6.5c2.975 0 4.3 1.425 4.59 2.14c-.27 2.665-2.55 3.325-3.72 3.62c-4.09 1.315-4.355 2.665-4.355 3.585c0 .925.735 1.415.935 1.58c.37-.72 1.11-1.28 1.545-1.28c-.335.59.335 1.645.335 2.005a3.04 3.04 0 0 1 2.175 1.15c-.22.07-.835.2-1.505.2c-5.06 0-6.77-5.1-6.77-6.285c0-.95.29-1.91.435-2.27c-.37.085-1.2.26-1.575.26c.16-1.185 1.65-1.72 2.38-1.84c.225-.31.75-.98 1.07-1.22C8.75 8 7.4 8 7 8c.83-1.29 3.1-1.325 4.03-1.14c.355-.12 1.335-.36 2.38-.36");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -48,7 +47,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M16.5 8.88a5.135 5.135 0 0 0-6.5.62h.925c.585 0 1.14-.62 2.435-.62c1.036 0 1.91.25 2.216.374c.31-.05.925-.2.925-.375m-8.13 6.06c0-.966.42-2.61.63-3.31c-1.22-.86-.96 2.834-1 3.054c-.034.225.26.415.37.255M8 12v-1c-.47 0-.524.664-.49 1zm-.5 1.5V12c-.47 0-.524 1-.49 1.5z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="gfdvoms8p"/><path class="b0xgu76ii"/><path class="apnq4of4c"/><path class="l-_i37b8h"/><path class="u5ew0qkbi"/><path class="i79ckib1u"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="gfdvoms8p"/><path class="b0xgu76ii"/><path class="apnq4of4c"/><path class="l-_i37b8h"/><path class="u5ew0qkbi"/><path class="i79ckib1u"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:kuji-background",
 	});
 }

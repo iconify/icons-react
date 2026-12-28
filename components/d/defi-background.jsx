@@ -24,11 +24,10 @@ function Component({width, height, ...props}) {
   d: path("M8.21 8.42V5.053H20v3.369zm0 5.052v-3.368h8.422v3.368zm-4.21 0v-3.368h3.368v3.368zm4.21 5.476v-3.369H12v3.369z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="dswfyibqj"/><path class="ndmkwvbmu"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="dswfyibqj"/><path class="ndmkwvbmu"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:defi-background",
 	});
 }

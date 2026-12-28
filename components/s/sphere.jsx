@@ -34,7 +34,7 @@ function Component({width, height, ...props}) {
 .qm22leivd {
   stop-color: var(--svg-color--ea1881, #ea1881);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGwvbc3tnc)" clip-rule="evenodd" class="brjawdxfu"/><defs><linearGradient id="SVGwvbc3tnc" x1="8.823" x2="17.029" y1="4.324" y2="18.882" gradientUnits="userSpaceOnUse"><stop class="gpf-2w8wt"/><stop offset=".29" class="qm22leivd"/><stop offset=".74" class="fw9rmq_4v"/><stop offset="1" class="ixtlykb5l"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path fill="url(#SVGwvbc3tnc)" class="brjawdxfu"/><defs><linearGradient id="SVGwvbc3tnc" x1="8.823" x2="17.029" y1="4.324" y2="18.882" gradientUnits="userSpaceOnUse"><stop class="gpf-2w8wt"/><stop offset=".29" class="qm22leivd"/><stop offset=".74" class="fw9rmq_4v"/><stop offset="1" class="ixtlykb5l"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:sphere",
 	});
 }

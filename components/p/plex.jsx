@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .xxdvmkadk {
   fill: var(--svg-color--f08296, #f08296);
 }
-</style><g class="xxdvmkadk"><path class="xr2zbcccf"/><path clip-rule="evenodd" class="iap14e4fj"/></g>`,
+</style><g class="xxdvmkadk"><path class="xr2zbcccf"/><path class="iap14e4fj"/></g>`,
 		"fallback": "token-branded:plex",
 	});
 }

@@ -129,14 +129,13 @@ function Component({width, height, ...props}) {
   d: path("m14.343 10.486l-.744.09c.139.03.445.095.562.1c.152.004.35-.1.42-.1c.056 0 .198-.06.259-.095l-.216-.125c-.087.043-.26.13-.281.13");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .so4t21bev {
   fill: var(--svg-color--f8f9f4, #f8f9f4);
   d: path("M11.892 12.57v-2.456h.311l.152.518l.359.122l.834.687l.475.67l-.384-.138l-.796.35l.195-.55h-.273l-.41.2v.428z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .t2tnbdbhg {
@@ -168,7 +167,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--505050, #505050);
   d: path("M8.81 16.14c0-.056.095-.826.143-1.206l.051 1.21l-.051.761l-.774.584c.086-.13.268-.39.298-.424c.035-.043.333-.852.333-.925");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="vjye_0mgb"/><path class="ba0it0bqj"/><path class="exh0oab1q"/><path class="h8or_rbec"/><path class="gd0p42bdc"/><path class="t2tnbdbhg"/><path class="wmfcbvf1s"/><path class="a8e5eiy4s"/><path class="azxiq2bss"/><path class="ebscoia7v"/><path class="i6qxoxbho"/><path class="j4658vbwk"/><path class="og5qq8bfa"/><path class="so4t21bev"/><path class="a8kfpwbzn"/><path class="mi0u_-bcs"/><path class="a02jg5b2r"/><path class="g5gs6ibqd"/><path class="iv-w9q63z"/><path class="hk1ylib7r"/><path class="zsaepfbcu"/><path class="m9cmrtc7k"/><path class="b9yf9-b5r"/><path class="la0t-29mm"/><path class="i-ny3k8zt"/><path class="xmpkgn-un"/><path class="u_kt-8bpe"/><path class="b9zwvybaw"/><path class="ojil06bzp"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="vjye_0mgb"/><path class="ba0it0bqj"/><path class="exh0oab1q"/><path class="h8or_rbec"/><path class="gd0p42bdc"/><path class="t2tnbdbhg"/><path class="wmfcbvf1s"/><path class="a8e5eiy4s"/><path class="azxiq2bss"/><path class="ebscoia7v"/><path class="i6qxoxbho"/><path class="j4658vbwk"/><path class="og5qq8bfa"/><path class="so4t21bev"/><path class="a8kfpwbzn"/><path class="mi0u_-bcs"/><path class="a02jg5b2r"/><path class="g5gs6ibqd"/><path class="iv-w9q63z"/><path class="hk1ylib7r"/><path class="zsaepfbcu"/><path class="m9cmrtc7k"/><path class="b9yf9-b5r"/><path class="la0t-29mm"/><path class="i-ny3k8zt"/><path class="xmpkgn-un"/><path class="u_kt-8bpe"/><path class="b9zwvybaw"/><path class="ojil06bzp"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:aitech-background",
 	});
 }

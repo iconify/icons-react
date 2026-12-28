@@ -36,11 +36,6 @@ function Component({width, height, ...props}) {
   d: path("M24 0H0v24h24z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rhexfu7vx {
   fill: var(--svg-color--fff, #fff);
   d: path("M13.687 12.52c-.396.25-.996.487-1.687.65c-.691.16-1.327.215-1.79.168a2 2 0 0 1-.298-.706a2.003 2.003 0 0 1 1.455-2.392a1.926 1.926 0 0 1 2.302 1.512a2.1 2.1 0 0 1 .018.768");
@@ -58,12 +53,16 @@ function Component({width, height, ...props}) {
   d: path("M16.716 11.39c.197-.24.24-.419.211-.546c-.025-.124-.138-.266-.415-.397a3.5 3.5 0 0 0-1.145-.261c-.971-.088-2.276.018-3.684.349a12.3 12.3 0 0 0-3.473 1.327c-.422.255-.734.513-.927.749c-.196.24-.24.418-.211.546c.025.123.138.265.415.396c.269.127.654.218 1.145.262c.971.087 2.277-.018 3.684-.35a12.3 12.3 0 0 0 3.473-1.327c.422-.254.734-.512.927-.749m-4.346 2.32c2.852-.67 4.997-1.975 4.793-2.92c-.203-.946-2.683-1.165-5.534-.499c-2.851.67-4.997 1.975-4.793 2.92c.203.946 2.683 1.164 5.534.498");
 }
 
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+
 .yt1sqvjtg {
   fill: var(--svg-color--fff, #fff);
   fill-rule: evenodd;
   d: path("M15.382 11.502c.138-.167.149-.273.138-.327c-.01-.055-.07-.146-.262-.233a2.5 2.5 0 0 0-.81-.178c-.695-.058-1.637.022-2.66.258c-1.017.24-1.905.59-2.508.953c-.306.182-.528.364-.662.524c-.138.167-.15.272-.138.327c.01.054.069.145.261.233q.281.126.811.178c.695.058 1.637-.022 2.659-.258a9 9 0 0 0 2.509-.953c.305-.182.527-.364.662-.524m-3.117 1.72c2.073-.487 3.637-1.425 3.491-2.102c-.145-.672-1.945-.825-4.022-.341c-2.072.487-3.636 1.425-3.49 2.101c.145.673 1.945.826 4.021.342");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="m150qcbpb"/><path clip-rule="evenodd" class="ln-29mbuz"/><path clip-rule="evenodd" class="ikqgvk1_q"/><path clip-rule="evenodd" class="sih5s4v6z"/><path clip-rule="evenodd" class="yt1sqvjtg"/><path clip-rule="evenodd" class="sd40b5bdl"/><path class="rhexfu7vx"/><path class="f2t-bibob"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="m150qcbpb"/><path class="ln-29mbuz"/><path class="ikqgvk1_q"/><path class="sih5s4v6z"/><path class="yt1sqvjtg"/><path class="sd40b5bdl"/><path class="rhexfu7vx"/><path class="f2t-bibob"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:grav-background",
 	});
 }

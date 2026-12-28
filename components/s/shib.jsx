@@ -51,7 +51,7 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
   d: path("M5.72 9.372c-.367-1.237-.988-3.881-.55-4.564c.44-.683 2.199 1.027 3.023 1.967c-.475.38-1.635 1.43-2.474 2.597m12.651 0c.366-1.237.988-3.881.549-4.564c-.44-.683-2.198 1.027-3.023 1.967c.475.38 1.636 1.43 2.474 2.597");
 }
-</style><g class="ft5dv1b6b"><path class="mxmc3pvzp"/><path clip-rule="evenodd" class="z3hsfibzy"/><path class="r7hy98r1f"/><path class="gvbierbrd"/><path clip-rule="evenodd" class="cjpc8bbwl"/><path class="tn10ddbgj"/><path clip-rule="evenodd" class="z0jk31b1i"/></g>`,
+</style><g class="ft5dv1b6b"><path class="mxmc3pvzp"/><path class="z3hsfibzy"/><path class="r7hy98r1f"/><path class="gvbierbrd"/><path class="cjpc8bbwl"/><path class="tn10ddbgj"/><path class="z0jk31b1i"/></g>`,
 		"fallback": "token-branded:shib",
 	});
 }

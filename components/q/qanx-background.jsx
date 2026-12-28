@@ -24,16 +24,15 @@ function Component({width, height, ...props}) {
   d: path("M7.666 12.743h-1.06l2.146 2.232h1.053zm5.44-3.72h-.886l-2.381 5.952h.907z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .ro-zg9bqv {
   fill: var(--svg-color--00adee, #00adee);
   d: path("M24 0H0v24h24z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="ro-zg9bqv"/><path class="fnv8_cbyv"/><path class="lvqic1ifg"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="ro-zg9bqv"/><path class="fnv8_cbyv"/><path class="lvqic1ifg"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:qanx-background",
 	});
 }

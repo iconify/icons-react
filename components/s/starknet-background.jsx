@@ -34,14 +34,13 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--ec796b, #ec796b);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r764f8b9s {
   fill-rule: evenodd;
   d: path("M20 9.237c-.318-.355-.813-.555-1.295-.637a4.5 4.5 0 0 0-1.475.014c-.97.164-1.851.566-2.62 1.061c-.4.243-.74.525-1.092.811c-.17.145-.325.3-.486.452l-.441.438c-.48.501-.952.957-1.409 1.335c-.458.377-.887.663-1.31.862a3.5 3.5 0 0 1-1.463.338c-.584.02-1.275-.085-2.014-.26c-.743-.172-1.523-.419-2.395-.631c.304.843.762 1.59 1.35 2.271c.595.67 1.338 1.28 2.293 1.682a5.55 5.55 0 0 0 3.228.335c1.108-.213 2.081-.726 2.867-1.319a10.2 10.2 0 0 0 1.964-1.991c.148-.196.226-.306.334-.46l.297-.439c.206-.272.394-.581.598-.85c.4-.565.795-1.129 1.253-1.648c.231-.264.475-.515.762-.758q.213-.179.47-.338c.174-.112.357-.2.584-.268");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .ueuzo4b8r {
@@ -54,7 +53,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--0c0c4f, #0c0c4f);
   d: path("M24 0H0v24h24z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="ujvs5305h"/><path clip-rule="evenodd" class="ueuzo4b8r"/><path fill="url(#SVG5sLj9bwS)" clip-rule="evenodd" class="r764f8b9s"/><path clip-rule="evenodd" class="f850r83ay"/><path clip-rule="evenodd" class="e_f8ckunb"/></g><defs><linearGradient id="SVG5sLj9bwS" x1="22.202" x2="-16.341" y1="2.883" y2="13.996" gradientUnits="userSpaceOnUse"><stop class="l996otjri"/><stop offset="1" class="ag4da7bfb"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="ujvs5305h"/><path class="ueuzo4b8r"/><path fill="url(#SVG5sLj9bwS)" class="r764f8b9s"/><path class="f850r83ay"/><path class="e_f8ckunb"/></g><defs><linearGradient id="SVG5sLj9bwS" x1="22.202" x2="-16.341" y1="2.883" y2="13.996" gradientUnits="userSpaceOnUse"><stop class="l996otjri"/><stop offset="1" class="ag4da7bfb"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:starknet-background",
 	});
 }

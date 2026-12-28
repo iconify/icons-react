@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .rvcrgdb-s {
   fill: var(--svg-color--3ce35f, #3ce35f);
 }
-</style><g class="rvcrgdb-s"><path clip-rule="evenodd" class="jsbx5ubqh"/><path class="km3kkwbxv"/></g>`,
+</style><g class="rvcrgdb-s"><path class="jsbx5ubqh"/><path class="km3kkwbxv"/></g>`,
 		"fallback": "token-branded:swash",
 	});
 }

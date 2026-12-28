@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
   d: path("M12 12L3 4.2h18zm0 0l-9 7.8h18z");
 }
-</style><path clip-rule="evenodd" class="gom_4pbjc"/>`,
+</style><path class="gom_4pbjc"/>`,
 		"fallback": "token-branded:oxen",
 	});
 }

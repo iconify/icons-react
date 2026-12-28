@@ -27,13 +27,12 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r4i437pya {
   d: path("M24 0H0v24h24z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .uz92yymev {
@@ -44,7 +43,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M5.709 4.861c1.059.245 3.19 1.167 3.237 2.899c-.094.22-.376.729-.781.988c-.715.202-2.268.211-2.738-1.384c.037 0 .127.015.169.076c.047.075.376.376.753.522c.047.024.108 0 .136-.052a.127.127 0 0 0-.07-.174a1.506 1.506 0 0 1-.988-1.538l.527.188c.33.378.729.69 1.176.917a.14.14 0 0 0 .21-.107a.15.15 0 0 0-.088-.156c-.682-.33-1.75-1.13-1.542-2.18m12.586 0c-1.059.245-3.185 1.167-3.232 2.899c.089.22.376.729.78.988c.716.202 2.268.211 2.74-1.384c-.039 0-.128.015-.17.076c-.047.075-.377.376-.753.522a.11.11 0 0 1-.141-.052a.133.133 0 0 1 .075-.174a1.505 1.505 0 0 0 .988-1.538l-.532.188c-.33.378-.729.69-1.176.917a.14.14 0 0 1-.21-.107a.15.15 0 0 1 .088-.156c.682-.33 1.755-1.13 1.543-2.179");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGTRiwGcSf)" class="r4i437pya"/><path class="a7amug2dt"/><path class="z5kdjdgof"/></g><defs><linearGradient id="SVGTRiwGcSf" x1="12.004" x2="12.004" y1="4.861" y2="8.841" gradientUnits="userSpaceOnUse"><stop class="di4v-x-_i"/><stop offset=".24" class="f8-abab2h"/><stop offset=".91" class="uz92yymev"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGTRiwGcSf)" class="r4i437pya"/><path class="a7amug2dt"/><path class="z5kdjdgof"/></g><defs><linearGradient id="SVGTRiwGcSf" x1="12.004" x2="12.004" y1="4.861" y2="8.841" gradientUnits="userSpaceOnUse"><stop class="di4v-x-_i"/><stop offset=".24" class="f8-abab2h"/><stop offset=".91" class="uz92yymev"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:hmx-background",
 	});
 }

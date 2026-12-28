@@ -18,11 +18,6 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--c346d5, #c346d5);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r4i437pya {
   d: path("M24 0H0v24h24z");
 }
@@ -30,6 +25,10 @@ function Component({width, height, ...props}) {
 .stc87s7kk {
   fill: var(--svg-color--fff, #fff);
   d: path("M4.5 14.445c-.313.072-.493.338-.493.556c0 .591.601.62.834.591c1.575 0 2.95-1.863 3.999-3.48c.887-1.367 1.569-2.56 3.185-2.56c1.518 0 2.424 1.243 2.826 1.972l.63-1.004c-.488-.723-1.862-2.12-3.456-2.12s-2.617.998-3.115 1.752c-1.394 2.109-2.243 3.452-3.03 3.953c-.732.466-.988.25-1.38.34");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .ts_s5jkdw {
@@ -45,7 +44,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M19.506 9.555c.313-.072.494-.339.494-.556c0-.591-.602-.621-.835-.591c-1.575 0-2.95 1.863-4 3.48c-.886 1.367-1.567 2.56-3.184 2.56c-1.518 0-2.423-1.243-2.827-1.972l-.63 1.004c.488.722 1.863 2.12 3.456 2.12c1.594 0 2.618-.998 3.116-1.752c1.395-2.109 2.244-3.452 3.03-3.953c.733-.466.988-.25 1.38-.34");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGV24HEeVW)" class="r4i437pya"/><path class="ts_s5jkdw"/><path class="stc87s7kk"/><path class="wqi2-kopz"/></g><defs><linearGradient id="SVGV24HEeVW" x1="6.567" x2="9.557" y1="9.49" y2="17.462" gradientUnits="userSpaceOnUse"><stop class="u7fgo2utq"/><stop offset="1" class="le5e55g5k"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGV24HEeVW)" class="r4i437pya"/><path class="ts_s5jkdw"/><path class="stc87s7kk"/><path class="wqi2-kopz"/></g><defs><linearGradient id="SVGV24HEeVW" x1="6.567" x2="9.557" y1="9.49" y2="17.462" gradientUnits="userSpaceOnUse"><stop class="u7fgo2utq"/><stop offset="1" class="le5e55g5k"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:bdp-background",
 	});
 }

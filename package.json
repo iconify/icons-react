@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/token-branded",
   "type": "module",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "homepage": "https://icon-sets.iconify.design/token-branded/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -4397,6 +4397,14 @@
     "./elu-background": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/elu-background.jsx"
+    },
+    "./elysium": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/elysium.jsx"
+    },
+    "./elysium-background": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/elysium-background.jsx"
     },
     "./emagic": {
       "types": "./types/hqrkovbr.d.ts",

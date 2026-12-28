@@ -24,7 +24,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--86e7f7, #86e7f7);
   d: path("M4.534 11.25L3 17.75l4.678-3.079H17.5a3.5 3.5 0 0 0 3.499-3.42zm.353-1.5H21v-.5a3 3 0 0 0-3-3H5.728v.059l-.015-.059z");
 }
-</style><g clip-rule="evenodd" class="bi12bsetm"><path class="tn77d5b5d"/><path class="dwsi9i-cp"/></g>`,
+</style><g class="bi12bsetm"><path class="tn77d5b5d"/><path class="dwsi9i-cp"/></g>`,
 		"fallback": "token-branded:polx",
 	});
 }

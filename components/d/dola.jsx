@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .zski_4z5u {
   fill: var(--svg-color--ffbb51, #ffbb51);
 }
-</style><g class="zski_4z5u"><path clip-rule="evenodd" class="vz00b8ble"/><path class="n3li3cb4w"/></g>`,
+</style><g class="zski_4z5u"><path class="vz00b8ble"/><path class="n3li3cb4w"/></g>`,
 		"fallback": "token-branded:dola",
 	});
 }

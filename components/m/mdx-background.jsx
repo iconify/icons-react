@@ -64,8 +64,7 @@ function Component({width, height, ...props}) {
   d: path("M13.645 11.982c.32-.036.64-.076.982-.133a3.08 3.08 0 0 0 2.223-1.468c.018-.022.018-.044.058-.044c.378.022.72.116 1.022.333a.2.2 0 0 0 .076.058v.018c-.111.035-.209.053-.302.089c-.303.151-.587.333-.756.613a.98.98 0 0 0 .089 1.2c.247.279.572.477.933.57c.018 0 .036.018.058.018c0 0 .018 0 .018.017a1.3 1.3 0 0 1-.36.223c-.231.11-.494.146-.743.164c-.035 0-.057-.018-.075-.053a4 4 0 0 0-.511-.61a2.85 2.85 0 0 0-1.37-.755a7 7 0 0 0-1.249-.205h-.075c-.04-.017-.04-.035-.023-.035z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -73,7 +72,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M6.563 8.977c-.018-.017 0-.035.018-.035c.511.089 1.022.089 1.538.147c.342.035.667.07.987.2c.018 0 .018.04 0 .04a2.04 2.04 0 0 0-.911 1.547c0 .018-.018.035-.04.018a2.5 2.5 0 0 1-.49-.498c-.266-.33-.515-.698-.76-1.032a2.2 2.2 0 0 1-.342-.387m4.935 2.712c.018.018 0 .054-.04.054c-.076-.018-.134-.018-.21-.018c-.435-.058-.888-.09-1.324-.147l-.4-.058c-.04 0-.058-.017-.058-.07a1.9 1.9 0 0 1 .743-1.254c.035-.04.053-.023.088.017c.312.352.574.716.858 1.085q.202.166.343.391m-4.655 2.339c.022 0 .022.018.022.035c-.19.258-.377.516-.586.756c-.04.04-.058.018-.076 0a3.3 3.3 0 0 1-1.178-.698a2.8 2.8 0 0 1-.89-1.33c-.266-.79-.133-1.546.339-2.249A3.6 3.6 0 0 1 6.22 9.2c.04-.018.058-.018.075.018c.21.24.4.48.57.755c0 .018 0 .018-.018.018c-1.138.165-2 .96-1.96 2.01c.04.978.84 1.862 1.955 2.027");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="m7c9wuqye"/><path class="g-a0sfc3w"/><path class="mdsnzfbip"/><path class="hsmhgi1sa"/><path class="l9b0stpkr"/><path class="ac99d_b5k"/><path class="p3pib0arc"/><path class="pe8v8pbfk"/><path class="pujmzsbaj"/><path class="b07kojmla"/><path class="ui-h4yd2m"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="m7c9wuqye"/><path class="g-a0sfc3w"/><path class="mdsnzfbip"/><path class="hsmhgi1sa"/><path class="l9b0stpkr"/><path class="ac99d_b5k"/><path class="p3pib0arc"/><path class="pe8v8pbfk"/><path class="pujmzsbaj"/><path class="b07kojmla"/><path class="ui-h4yd2m"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:mdx-background",
 	});
 }

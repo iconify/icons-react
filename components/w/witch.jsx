@@ -30,7 +30,7 @@ function Component({width, height, ...props}) {
 .zxclguriz {
   stop-color: var(--svg-color--72f6fd, #72f6fd);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVG4D9hscXT)" clip-rule="evenodd" class="uybjdnbep"/><defs><linearGradient id="SVG4D9hscXT" x1="3.58" x2="20.133" y1="7.046" y2="7.046" gradientUnits="userSpaceOnUse"><stop class="zxclguriz"/><stop offset=".53" class="tr32s8myl"/><stop offset="1" class="y62nxg54e"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path fill="url(#SVG4D9hscXT)" class="uybjdnbep"/><defs><linearGradient id="SVG4D9hscXT" x1="3.58" x2="20.133" y1="7.046" y2="7.046" gradientUnits="userSpaceOnUse"><stop class="zxclguriz"/><stop offset=".53" class="tr32s8myl"/><stop offset="1" class="y62nxg54e"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:witch",
 	});
 }

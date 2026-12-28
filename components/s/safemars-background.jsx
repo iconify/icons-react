@@ -84,17 +84,16 @@ function Component({width, height, ...props}) {
   d: path("M14.906 7.6a3.9 3.9 0 0 0-1.289-1.729c1.36.231 2.036 1.427 2.205 2zm.085.644l.022-.346l.813.23v.365z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .s52k57bix {
   d: path("m4.712 12.947l-.103-2.555l.178-.147v.645c.182.057.533.053.498-.432c-.036-.489-.08-.382-.098-.266c.022.137.031.426-.102.475q-.088.031-.178.058c.062-.027.151-.12.151-.36v-.391l.182-.124c.427-.307.476-.125.45 0c-.183.475-.552 1.533-.552 1.995v1.862l-.426-.755z");
 }
 
 .syk4w9bdi {
   stop-color: var(--svg-color--d1d1d1, #d1d1d1);
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .uu21mrb6j {
@@ -119,7 +118,7 @@ function Component({width, height, ...props}) {
 .ysisrebsv {
   stop-color: var(--svg-color--b6b6b6, #b6b6b6);
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path clip-rule="evenodd" class="nqd3stb8o"/><path fill="url(#SVGCMUCbdzf)" class="s52k57bix"/><path fill="url(#SVGJ4pODFnV)" class="h2cte_bhn"/><path fill="url(#SVG66itIbMb)" class="uu21mrb6j"/><path fill="url(#SVGaC5LQewR)" class="gzv39hr1w"/><path class="y4l81f48m"/><path class="g6vajeihs"/><path fill="url(#SVGYwPDadvR)" class="l8suo-beb"/><path class="pa2rbgbcg"/><path class="gk9t5f7fe"/><path class="uy_5t4bti"/><path class="xouxaac_d"/></g><defs><linearGradient id="SVGCMUCbdzf" x1="11.99" x2="11.99" y1="4.888" y2="19.112" gradientUnits="userSpaceOnUse"><stop class="ey5cfuq_s"/><stop offset="1" class="ysisrebsv"/></linearGradient><linearGradient id="SVGJ4pODFnV" x1="6.123" x2="14.378" y1="6.625" y2="20.497" gradientUnits="userSpaceOnUse"><stop class="cg6k03bex"/><stop offset=".61" class="i5oqabckk"/><stop offset="1" class="i3i_xrh1z"/></linearGradient><linearGradient id="SVG66itIbMb" x1="6.726" x2="10.714" y1="10.921" y2="11.413" gradientUnits="userSpaceOnUse"><stop offset=".69" class="g6w5jjbtj"/><stop offset="1" class="afjlfybqu"/></linearGradient><linearGradient id="SVGaC5LQewR" x1="7.661" x2="13.003" y1="11.579" y2="12.373" gradientUnits="userSpaceOnUse"><stop class="syk4w9bdi"/><stop offset=".29" class="h1-wl00ni"/></linearGradient><linearGradient id="SVGYwPDadvR" x1="6.091" x2="18.787" y1="17.414" y2="17.877" gradientUnits="userSpaceOnUse"><stop class="kdk3yq4-k"/><stop offset="1" class="i5oqabckk"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="nqd3stb8o"/><path fill="url(#SVGCMUCbdzf)" class="s52k57bix"/><path fill="url(#SVGJ4pODFnV)" class="h2cte_bhn"/><path fill="url(#SVG66itIbMb)" class="uu21mrb6j"/><path fill="url(#SVGaC5LQewR)" class="gzv39hr1w"/><path class="y4l81f48m"/><path class="g6vajeihs"/><path fill="url(#SVGYwPDadvR)" class="l8suo-beb"/><path class="pa2rbgbcg"/><path class="gk9t5f7fe"/><path class="uy_5t4bti"/><path class="xouxaac_d"/></g><defs><linearGradient id="SVGCMUCbdzf" x1="11.99" x2="11.99" y1="4.888" y2="19.112" gradientUnits="userSpaceOnUse"><stop class="ey5cfuq_s"/><stop offset="1" class="ysisrebsv"/></linearGradient><linearGradient id="SVGJ4pODFnV" x1="6.123" x2="14.378" y1="6.625" y2="20.497" gradientUnits="userSpaceOnUse"><stop class="cg6k03bex"/><stop offset=".61" class="i5oqabckk"/><stop offset="1" class="i3i_xrh1z"/></linearGradient><linearGradient id="SVG66itIbMb" x1="6.726" x2="10.714" y1="10.921" y2="11.413" gradientUnits="userSpaceOnUse"><stop offset=".69" class="g6w5jjbtj"/><stop offset="1" class="afjlfybqu"/></linearGradient><linearGradient id="SVGaC5LQewR" x1="7.661" x2="13.003" y1="11.579" y2="12.373" gradientUnits="userSpaceOnUse"><stop class="syk4w9bdi"/><stop offset=".29" class="h1-wl00ni"/></linearGradient><linearGradient id="SVGYwPDadvR" x1="6.091" x2="18.787" y1="17.414" y2="17.877" gradientUnits="userSpaceOnUse"><stop class="kdk3yq4-k"/><stop offset="1" class="i5oqabckk"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:safemars-background",
 	});
 }

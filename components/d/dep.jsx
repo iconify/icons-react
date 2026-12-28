@@ -26,7 +26,7 @@ function Component({width, height, ...props}) {
 .ulud__bjr {
   d: path("M8.511 4.676L7.295 9.648h9.388l-1.254-4.972zM21 13.659l-3.936-3.476l-4.694 7.686l5.171 1.455z");
 }
-</style><g class="qie09hkjf"><path class="ulud__bjr"/><path clip-rule="evenodd" class="tqlgpdj6t"/><path class="lnexxwbwa"/></g>`,
+</style><g class="qie09hkjf"><path class="ulud__bjr"/><path class="tqlgpdj6t"/><path class="lnexxwbwa"/></g>`,
 		"fallback": "token-branded:dep",
 	});
 }

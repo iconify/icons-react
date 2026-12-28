@@ -29,8 +29,7 @@ function Component({width, height, ...props}) {
   d: path("m6 4l6 6l-1.893 2.102L6 8z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -38,7 +37,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M18 4v4L6 19.981V16z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="e6a6lwxhv"/><path class="ika638bmm"/><path class="uju-z-b4n"/><path class="dsi4bsbja"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="e6a6lwxhv"/><path class="ika638bmm"/><path class="uju-z-b4n"/><path class="dsi4bsbja"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:ltx-background",
 	});
 }

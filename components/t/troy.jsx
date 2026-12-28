@@ -26,7 +26,7 @@ function Component({width, height, ...props}) {
 .yd9bu5bnw {
   d: path("M17.17 10.269v1.187c.016.195.15.544.59.544h1.134v1.762c0 .08.061.153.191.153c.146 0 .192-.092.192-.153V12h1.16a.59.59 0 0 0 .563-.59v-1.14a.184.184 0 0 0-.187-.184c-.127 0-.196.092-.196.184v1.088c0 .08-.1.245-.29.26c-.13.008-.88.005-1.581.002l-.894-.002c-.08-.015-.291-.084-.299-.26a34 34 0 0 1 0-1.088c0-.062-.019-.184-.191-.184s-.192.122-.192.184");
 }
-</style><g class="i18i3z37e"><path class="yd9bu5bnw"/><path clip-rule="evenodd" class="n2gty5kec"/><path class="o3ire9b8v"/></g>`,
+</style><g class="i18i3z37e"><path class="yd9bu5bnw"/><path class="n2gty5kec"/><path class="o3ire9b8v"/></g>`,
 		"fallback": "token-branded:troy",
 	});
 }

@@ -55,14 +55,13 @@ function Component({width, height, ...props}) {
   d: path("m12.532 10.931l.269.269l.268-.269l.263.269l.268-.532h-.268V10.4h-.263l-.268-.269v.268l-.532-1.068v1.337l-.537.263z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .qotcrlbgs {
   fill: var(--svg-color--ebc46a, #ebc46a);
   d: path("M6.4 9.068a34 34 0 0 0-1.869 3.2c.64 4.904 3.11 6.663 4.268 6.932L8 17.6l-.268.268l-.263-1.336l-.269-.264v-.8l-.268-.536l.268-.8l-.268-.264l.537-.537v-.263h.8L8.8 12.8l.532.268V12.8l.537.268c.263.264 1.863 1.332 2.663.8c.64-.428-.442-1.958-1.063-2.668l.531.268V11.2l.532.268V11.2l.537.532l.531-.532h.532c-.09.09-.263.423-.263 1.068c0 .64.353 1.332.531 1.6c.424-.64.358-2.226.269-2.937c.531-2.131 1.063-5.331.531-5.6c-.423-.211-2.131 1.158-2.931 1.869h.531l.269.268h.531L12.8 8.8a8 8 0 0 1-.8-1.332h-.8v1.064c-.178-.175-.531-.852-.531-2.132s-.18-1.6-.269-1.6c-1.491-.212-3.289 2.757-4 4.268");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .tlb8ws58k {
@@ -79,7 +78,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--f8f7df, #f8f7df);
   d: path("M10.932 12.269h-.264v.263h.264zm3.2.263c-.09.095-.212.32 0 .537z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="pa1qqqa9o"/><path class="qotcrlbgs"/><path class="b9d8-j50o"/><path class="vivl_w-px"/><path clip-rule="evenodd" class="l52hhs9ta"/><path class="mc104abfn"/><path class="dz50_h0-g"/><path class="pofzmfj-r"/><path class="tlb8ws58k"/><path class="orchnuj-i"/><path class="vx1_7lefu"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="pa1qqqa9o"/><path class="qotcrlbgs"/><path class="b9d8-j50o"/><path class="vivl_w-px"/><path class="l52hhs9ta"/><path class="mc104abfn"/><path class="dz50_h0-g"/><path class="pofzmfj-r"/><path class="tlb8ws58k"/><path class="orchnuj-i"/><path class="vx1_7lefu"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:dingo-background",
 	});
 }

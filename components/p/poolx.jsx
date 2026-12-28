@@ -34,7 +34,7 @@ function Component({width, height, ...props}) {
 .xjcdfabvw {
   d: path("M5.081 16.528L15.307 3.31l.89.691l-10.222 13.22l-.888-.693z");
 }
-</style><g class="pde511gmx"><path class="xjcdfabvw"/><path class="o67z0nb9l"/><path class="so3http2i"/><path clip-rule="evenodd" class="skod6iu8v"/><path class="nrzivwbdn"/></g>`,
+</style><g class="pde511gmx"><path class="xjcdfabvw"/><path class="o67z0nb9l"/><path class="so3http2i"/><path class="skod6iu8v"/><path class="nrzivwbdn"/></g>`,
 		"fallback": "token-branded:poolx",
 	});
 }

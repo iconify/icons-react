@@ -42,11 +42,6 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--0f0c0d, #0f0c0d);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .qaerlncod {
   stop-color: var(--svg-color--110e0e, #110e0e);
 }
@@ -57,6 +52,10 @@ function Component({width, height, ...props}) {
 
 .r4i437pya {
   d: path("M24 0H0v24h24z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .vod6a7b_i {
@@ -83,7 +82,7 @@ function Component({width, height, ...props}) {
 .yb8_1xb-v {
   stop-color: var(--svg-color--100e0e, #100e0e);
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGDjxU9S4f)" class="r4i437pya"/><path class="nalvsab6x"/><path class="w5-j3dbxv"/><path class="d8fehpv0n"/><path clip-rule="evenodd" class="isyhkdbji"/></g><defs><linearGradient id="SVGDjxU9S4f" x1="6.772" x2="18.139" y1="8.662" y2="9.761" gradientUnits="userSpaceOnUse"><stop offset=".03" class="yb8_1xb-v"/><stop offset=".08" class="xzj13d2_q"/><stop offset=".32" class="qaerlncod"/><stop offset=".48" class="vod6a7b_i"/><stop offset=".54" class="r-blk6b-g"/><stop offset=".57" class="pr2-lbrum"/><stop offset=".61" class="oi1iq13_o"/><stop offset=".72" class="w2_30xbnu"/><stop offset=".85" class="eoz9wmwmt"/><stop offset="1" class="xm9ai-bsh"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGDjxU9S4f)" class="r4i437pya"/><path class="nalvsab6x"/><path class="w5-j3dbxv"/><path class="d8fehpv0n"/><path class="isyhkdbji"/></g><defs><linearGradient id="SVGDjxU9S4f" x1="6.772" x2="18.139" y1="8.662" y2="9.761" gradientUnits="userSpaceOnUse"><stop offset=".03" class="yb8_1xb-v"/><stop offset=".08" class="xzj13d2_q"/><stop offset=".32" class="qaerlncod"/><stop offset=".48" class="vod6a7b_i"/><stop offset=".54" class="r-blk6b-g"/><stop offset=".57" class="pr2-lbrum"/><stop offset=".61" class="oi1iq13_o"/><stop offset=".72" class="w2_30xbnu"/><stop offset=".85" class="eoz9wmwmt"/><stop offset="1" class="xm9ai-bsh"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:rail-background",
 	});
 }

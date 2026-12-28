@@ -63,14 +63,13 @@ function Component({width, height, ...props}) {
   d: path("M8 12.947v1.275h.444v-.83l.356-.73h.978v.507l.266.333h.605l.582-.84h1.773l.636.84h.582l.44-.333v-.502h.711l.623.729v.826h.444v-1.275l-.965-1.231v-.32h-.31v-.552h.39V10.4L16 9.716V7.822h-.52l-1.733 1.511c-.191-.106-.796-.31-1.658-.31c-.858 0-1.467.204-1.658.31l-1.627-1.51h-.6v1.893l.685.689v.444h.222v.547H8.8v.32z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r1dyq8bcd {
   fill: var(--svg-color--ffd643, #ffd643);
   d: path("M10.667 10.667h.444v-.444h-.445zm2.222-.444v.444h.444v-.444zm2.244-1.965l-.706.703v.817h.422v.445h.284l.587-.68v-1.29h-.587zm-6.098.027l.743.707v.786h-.445v.445h-.302l-.587-.65V8.286z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .t5zdqqb5w {
@@ -87,7 +86,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--ffd643, #ffd643);
   d: path("M19.555 12a7.556 7.556 0 1 1-15.11 0a7.556 7.556 0 0 1 15.11 0");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="z0c37ybqe"/><path class="t5zdqqb5w"/><path class="li1moxbhh"/><path class="antni2bwi"/><path class="fhjlb1b9p"/><path class="olad75bey"/><path class="r1dyq8bcd"/><path class="whgr7qcgx"/><path clip-rule="evenodd" class="bf1bn0gzl"/><path fill="url(#SVGxxq7ydea)" clip-rule="evenodd" class="oecm8kglo"/><path class="kgtoqyqfc"/></g><defs><linearGradient id="SVGxxq7ydea" x1="4.658" x2="19.178" y1="15.062" y2="16.671" gradientUnits="userSpaceOnUse"><stop offset=".47" class="evdjsvaiv"/><stop offset=".48" class="hmzhytbjs"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="z0c37ybqe"/><path class="t5zdqqb5w"/><path class="li1moxbhh"/><path class="antni2bwi"/><path class="fhjlb1b9p"/><path class="olad75bey"/><path class="r1dyq8bcd"/><path class="whgr7qcgx"/><path class="bf1bn0gzl"/><path fill="url(#SVGxxq7ydea)" class="oecm8kglo"/><path class="kgtoqyqfc"/></g><defs><linearGradient id="SVGxxq7ydea" x1="4.658" x2="19.178" y1="15.062" y2="16.671" gradientUnits="userSpaceOnUse"><stop offset=".47" class="evdjsvaiv"/><stop offset=".48" class="hmzhytbjs"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:tama-background",
 	});
 }

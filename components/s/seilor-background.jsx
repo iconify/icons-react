@@ -24,7 +24,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--000, #000);
   d: path("M24 0H0v24h24z");
 }
-</style><g class="ft5dv1b6b"><path class="mumfproca"/><path clip-rule="evenodd" class="g37y1truv"/></g>`,
+</style><g class="ft5dv1b6b"><path class="mumfproca"/><path class="g37y1truv"/></g>`,
 		"fallback": "token-branded:seilor-background",
 	});
 }

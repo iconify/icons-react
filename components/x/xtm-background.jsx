@@ -45,14 +45,13 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--a023b1, #a023b1);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rb78o5f9a {
   fill: var(--svg-color--fff, #fff);
   d: path("M13.893 19.044c-.492.33-1.29.988-1.91.955c-.587-.029-1.194-.65-1.671-.955c.047-.072.238-.239.238-.716v-6.209l-1.36.717c-.411.157-1.324.334-1.72-.24c-.487-.716-.239-1.67.248-1.91c.287-.143 1.228-.797 2.035-1.356c.3-.21.573-.406.797-.554c.244-.157.955-.477 1.433-.477c.477 0 1.189.32 1.433.477l2.626 1.672c.406.239 1.075.955.487 1.91c-.587.955-1.719.559-2.206.239l-.907-.478v6.209c0 .477.358.61.477.716");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .tcl-uub-a {
@@ -76,7 +75,7 @@ function Component({width, height, ...props}) {
 .zh2dkd1_k {
   stop-color: var(--svg-color--bd27c1, #bd27c1);
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path fill="url(#SVGVMadkciO)" class="wfujm-1sl"/><path class="rb78o5f9a"/><path fill="url(#SVG6F0G4cVr)" class="yly3fvbuv"/><path class="cfsjllbod"/><path class="vch_lwbuh"/><path class="tcl-uub-a"/><path class="gm_vdhbkj"/></g><defs><linearGradient id="SVGVMadkciO" x1="15.529" x2="8.257" y1="5.244" y2="18.124" gradientUnits="userSpaceOnUse"><stop class="i9nxsfk1r"/><stop offset="1" class="jxyszcpfs"/></linearGradient><linearGradient id="SVG6F0G4cVr" x1="3.453" x2="15.232" y1="6.375" y2="21.617" gradientUnits="userSpaceOnUse"><stop class="egz3gd7fb"/><stop offset=".63" class="zh2dkd1_k"/><stop offset="1" class="c2tzlobee"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path fill="url(#SVGVMadkciO)" class="wfujm-1sl"/><path class="rb78o5f9a"/><path fill="url(#SVG6F0G4cVr)" class="yly3fvbuv"/><path class="cfsjllbod"/><path class="vch_lwbuh"/><path class="tcl-uub-a"/><path class="gm_vdhbkj"/></g><defs><linearGradient id="SVGVMadkciO" x1="15.529" x2="8.257" y1="5.244" y2="18.124" gradientUnits="userSpaceOnUse"><stop class="i9nxsfk1r"/><stop offset="1" class="jxyszcpfs"/></linearGradient><linearGradient id="SVG6F0G4cVr" x1="3.453" x2="15.232" y1="6.375" y2="21.617" gradientUnits="userSpaceOnUse"><stop class="egz3gd7fb"/><stop offset=".63" class="zh2dkd1_k"/><stop offset="1" class="c2tzlobee"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:xtm-background",
 	});
 }

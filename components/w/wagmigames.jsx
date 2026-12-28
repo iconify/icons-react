@@ -29,7 +29,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M7.379 9.882H6.177l2.838 6.353h.868l2.134-4.844l2.085 4.844h.948l2.774-6.353h-1.133L14.574 14.7l-2.097-4.818h-.9L9.423 14.7l-2.05-4.818z");
 }
-</style><g class="ft5dv1b6b"><path clip-rule="evenodd" class="lgpgr1b-v"/><path class="pcazvbz0b"/><path class="hdqfcmb-d"/></g>`,
+</style><g class="ft5dv1b6b"><path class="lgpgr1b-v"/><path class="pcazvbz0b"/><path class="hdqfcmb-d"/></g>`,
 		"fallback": "token-branded:wagmigames",
 	});
 }

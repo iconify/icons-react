@@ -26,7 +26,7 @@ function Component({width, height, ...props}) {
 .h35nacbyr {
   stop-color: var(--svg-color--ffb298, #ffb298);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGBonamKFI)" clip-rule="evenodd" class="dlbgkvyzb"/><defs><linearGradient id="SVGBonamKFI" x1="3" x2="99" y1="12" y2="12" gradientUnits="userSpaceOnUse"><stop class="h35nacbyr"/><stop offset="1" class="gb-x_zb_s"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path fill="url(#SVGBonamKFI)" class="dlbgkvyzb"/><defs><linearGradient id="SVGBonamKFI" x1="3" x2="99" y1="12" y2="12" gradientUnits="userSpaceOnUse"><stop class="h35nacbyr"/><stop offset="1" class="gb-x_zb_s"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:mantra",
 	});
 }

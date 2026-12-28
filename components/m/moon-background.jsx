@@ -64,8 +64,7 @@ function Component({width, height, ...props}) {
   d: path("M9.905 4.819a.8.8 0 0 1 .692-.678c.33-.085 1.332-.221 2.65-.08c.253.033.724.226.78.734a7.5 7.5 0 0 1 2.306 1.101c.236-.14.678-.254 1.12.189c.302.263 1.101 1.115 1.897 2.428c.165.282.343.927-.189 1.275a7.5 7.5 0 0 1 .311 2.758c.259.127.588.41.518.87c-.02.32-.203 1.224-.763 2.301a.88.88 0 0 1-.974.4a7.5 7.5 0 0 1-1.2 1.398c.113.264.165.762-.324 1.097a9.1 9.1 0 0 1-2.542 1.27c-.282.08-.884.094-1.152-.485a7.6 7.6 0 0 1-1.398.062c-.236.574-.875.583-1.186.508a10.8 10.8 0 0 1-2.87-1.186a.904.904 0 0 1-.457-1.12a7.8 7.8 0 0 1-1.19-1.294c-.598.165-.994-.339-1.12-.63c-.41-.956-.68-1.966-.8-2.998c-.08-.58.244-.88.512-1.003a7.6 7.6 0 0 1 .452-2.324c-.41-.353-.273-.885-.141-1.125a9.3 9.3 0 0 1 1.717-2.184c.386-.376.8-.282 1.036-.14c.7-.514 1.483-.9 2.315-1.144");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -83,7 +82,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--d9b86c, #d9b86c);
   d: path("M13.175 4.908a6.1 6.1 0 0 0-2.456.047l-.17.715l2.909-.056zm3.567 1.713l-.602.254l2.042 2.941l.405-.748a6.9 6.9 0 0 0-1.845-2.447m1.751 8.607l-.772.132l.772-2.602l.612.54a7.6 7.6 0 0 1-.612 1.93m-4.659 3.798l-.644-.518l3.025-1.562v.94a6.9 6.9 0 0 1-2.38 1.14m-3.035.098l.541-.564l-3.426-1.534v.908a7.15 7.15 0 0 0 2.885 1.19m-5.08-3.642h.74l-.904-3.473l-.716.499c.156 1.61.654 2.654.88 2.974m-.164-6.706l.414.697l2.042-2.494l-.842-.269a6.5 6.5 0 0 0-1.614 2.066");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="m_5tqpb2j"/><path class="z-gr_8beq"/><path class="bmnzbtbnc"/><path class="liq4z7wjt"/><path class="ie4nnc-ev"/><path class="f6wbkybhm"/><path class="jvqnsobuy"/><path class="kop41zb_v"/><path class="tzzluyqkh"/><path class="cv9zeib4w"/><path class="hg4z_ybkv"/><path class="ttkxod38w"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="m_5tqpb2j"/><path class="z-gr_8beq"/><path class="bmnzbtbnc"/><path class="liq4z7wjt"/><path class="ie4nnc-ev"/><path class="f6wbkybhm"/><path class="jvqnsobuy"/><path class="kop41zb_v"/><path class="tzzluyqkh"/><path class="cv9zeib4w"/><path class="hg4z_ybkv"/><path class="ttkxod38w"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:moon-background",
 	});
 }

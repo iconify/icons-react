@@ -24,7 +24,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M19.713 9.713a2578 2578 0 0 1-4.505 8H8.782L5.574 12l3.218-5.713h5.139L15.218 4H7.505L3 12c1.09 1.941 3.396 6.038 4.495 8h9L21 12z");
 }
-</style><g clip-rule="evenodd" class="bi12bsetm"><path class="s7i17xbdn"/><path class="i6s7xdo_z"/></g>`,
+</style><g class="bi12bsetm"><path class="s7i17xbdn"/><path class="i6s7xdo_z"/></g>`,
 		"fallback": "token-branded:juris",
 	});
 }

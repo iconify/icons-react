@@ -49,11 +49,10 @@ function Component({width, height, ...props}) {
   d: path("m8.152 5.336l7.837 4.41v4.5L4 7.5l3.844-2.16a.33.33 0 0 1 .308 0z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="ok4ohpbdi"/><path class="a2z1xy76y"/><path class="dm17jzaof"/><path class="brua03b0m"/><path class="ifxargpmz"/><path class="c6r0n3b_r"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="ok4ohpbdi"/><path class="a2z1xy76y"/><path class="dm17jzaof"/><path class="brua03b0m"/><path class="ifxargpmz"/><path class="c6r0n3b_r"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:nexo-background",
 	});
 }

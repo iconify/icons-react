@@ -30,7 +30,7 @@ function Component({width, height, ...props}) {
 .vtoc0-r2p {
   stop-color: var(--svg-color--e40c5b, #e40c5b);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGKBumycTO)" clip-rule="evenodd" class="o46_gabxe"/><defs><linearGradient id="SVGKBumycTO" x1="19.99" x2="6.71" y1="21" y2="4.598" gradientUnits="userSpaceOnUse"><stop class="mamuo5b0r"/><stop offset=".524" class="vtoc0-r2p"/><stop offset="1" class="v28ua0nqc"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path fill="url(#SVGKBumycTO)" class="o46_gabxe"/><defs><linearGradient id="SVGKBumycTO" x1="19.99" x2="6.71" y1="21" y2="4.598" gradientUnits="userSpaceOnUse"><stop class="mamuo5b0r"/><stop offset=".524" class="vtoc0-r2p"/><stop offset="1" class="v28ua0nqc"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:acala",
 	});
 }

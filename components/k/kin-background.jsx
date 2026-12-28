@@ -19,8 +19,7 @@ function Component({width, height, ...props}) {
   d: path("m12 4l7.059 4v8L12 20l-7.059-4V8z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -28,7 +27,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--7e43ff, #7e43ff);
   d: path("M24 0H0v24h24z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="wzhaw1qov"/><path class="jk18robot"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="wzhaw1qov"/><path class="jk18robot"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:kin-background",
 	});
 }

@@ -51,8 +51,7 @@ function Component({width, height, ...props}) {
   d: path("M5.107 14.485c0-1.47.728-3.218 1.092-3.908c-.556-1.746-1.458-5.399-.625-6.044c.833-.646 2.845 1.5 3.746 2.652c.368-.195 1.412-.584 2.643-.584s2.388.39 2.813.584c2.425-2.713 3.439-2.899 3.643-2.652c.857 1.082-.037 4.48-.59 6.044c.357.572 1.07 2.157 1.07 3.909c0 2.19-3.146 5.329-6.95 5.329c-3.802 0-6.842-3.492-6.842-5.33");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -61,7 +60,7 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
   d: path("M9.316 6.76C8.53 5.787 7.553 4.695 6.35 4.216c-2.812-1.118-.82 5.318-.525 6.246c-.386.748-1.116 2.501-1.116 3.982c0 3.205 4.63 5.557 7.296 5.557c2.784 0 7.288-2.275 7.288-5.557c0-1.738-.661-3.27-1.05-3.924c.598-1.703 1.703-4.804.51-6.335c-.804-.96-3.653 2.13-4 2.51c-.52-.213-1.607-.468-2.79-.468c-1.16 0-2.17.318-2.646.535M5.568 4.556a.6.6 0 0 0-.177.288q-.071.218-.09.553c-.023.446.028 1.007.125 1.613c.192 1.21.56 2.56.84 3.434l.025.076l-.037.07c-.366.687-1.09 2.417-1.09 3.854c0 .416.176.95.519 1.525c.34.572.834 1.172 1.45 1.717c1.233 1.09 2.989 1.818 4.87 1.818c1.889 0 3.563-.645 4.82-1.69c1.266-1.05 2.02-2.347 2.02-3.37c0-1.723-.712-3.286-1.062-3.843l-.048-.077l.03-.085c.28-.781.644-2.02.83-3.195c.094-.588.142-1.153.114-1.634c-.028-.483-.13-.853-.31-1.08c-.004-.004-.04-.028-.154-.01c-.132.02-.335.093-.621.266c-.57.344-1.432 1.06-2.661 2.421l-.089.099l-.12-.055c-.415-.188-1.568-.572-2.79-.572c-.937 0-1.906.2-2.74.637c-.599-.76-1.25-1.49-1.998-2.107c-.33-.272-1.183-1.017-1.656-.653");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="m9cw8ac_n"/><path clip-rule="evenodd" class="ejvyg_7dh"/><path class="k9vwl4s-w"/><path class="g3y5zxx9l"/><path clip-rule="evenodd" class="lbwndrbbm"/><path class="bg7o2ob6o"/><path clip-rule="evenodd" class="xcx3ff7vu"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="m9cw8ac_n"/><path class="ejvyg_7dh"/><path class="k9vwl4s-w"/><path class="g3y5zxx9l"/><path class="lbwndrbbm"/><path class="bg7o2ob6o"/><path class="xcx3ff7vu"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:shib-background",
 	});
 }

@@ -34,7 +34,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--b4c0f2, #b4c0f2);
   d: path("m11.987 9.753l3.932 6.74l-3.932-1.988z");
 }
-</style><g class="ft5dv1b6b"><path clip-rule="evenodd" class="a-0fgl0be"/><path class="cv916frxq"/><path class="merqthbvp"/><path class="xyxketbhc"/></g>`,
+</style><g class="ft5dv1b6b"><path class="a-0fgl0be"/><path class="cv916frxq"/><path class="merqthbvp"/><path class="xyxketbhc"/></g>`,
 		"fallback": "token-branded:xrt",
 	});
 }

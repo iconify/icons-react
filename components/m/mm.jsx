@@ -21,7 +21,7 @@ function Component({width, height, ...props}) {
 .o8kk9p3nz {
   d: path("M17.294 7.766v8.47h-.53V9.354l-2.117 2.596v4.286h-4.27l3.74-4.577V9.435l-3.332 4.125l-3.55-4.125v6.801h-.53v-8.47l4.082 4.804l3.86-4.804v3.259zm-3.177 4.83l-2.551 3.11h2.551z");
 }
-</style><g clip-rule="evenodd" class="d2kvgvbvc"><path class="n2ii7nb-c"/><path class="o8kk9p3nz"/></g>`,
+</style><g class="d2kvgvbvc"><path class="n2ii7nb-c"/><path class="o8kk9p3nz"/></g>`,
 		"fallback": "token-branded:mm",
 	});
 }

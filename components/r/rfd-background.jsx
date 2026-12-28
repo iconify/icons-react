@@ -229,11 +229,6 @@ function Component({width, height, ...props}) {
   d: path("m10.74 11.69l-.208.09h-.127c-.01-.048.019-.085.07-.104a.15.15 0 0 0 .076-.061q.03-.043-.019-.029q-.402.124-.8.264l-.004-.024c0-.01 0-.018.009-.018l.602-.255a.5.5 0 0 1 .245-.014c.028 0 .052 0 .08-.01l.358-.14c.018 0 .028 0 .033.014l.014.038c0 .014 0 .018-.014.023a.8.8 0 0 0-.316.226");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q1yycgb-f {
   fill: var(--svg-color--dbf127, #dbf127);
   d: path("M19.538 9.034q.24.162.226.579c-.006.37-.128.729-.348 1.026a.1.1 0 0 0-.024.047l-.004.066h-.048l-.395.362a1.3 1.3 0 0 0-.466.377a.46.46 0 0 0-.244.122a.3.3 0 0 1-.094.07q-.615.24-1.003.523a.7.7 0 0 1-.315.132c-.014 0-.019 0-.019-.014v-.033c0-.02-.01-.024-.023-.029c-.01 0-.02 0-.028.01q-.024.015-.01.037l.019.024q.055.042-.01.056c-.197.057-.329.142-.376.264A8 8 0 0 0 16 13.655l-.095-.023c.09-.222.123-.42.109-.593a1 1 0 0 1 .14-.541a.6.6 0 0 1 .25-.236c.01-.004.113-.047.31-.113q.254-.09.485-.329c.062.01.095.066.085.16c0 .07 0 .07.019 0l.023-.047a.14.14 0 0 1 .043-.047q.212-.14.461-.23a.55.55 0 0 0 .306-.24a.14.14 0 0 1 .047-.048c.282-.17.532-.376.739-.626q.777-.59.616-1.703z");
@@ -277,6 +272,10 @@ function Component({width, height, ...props}) {
 .sgpnnd8-z {
   fill: var(--svg-color--fff, #fff);
   d: path("m18.493 12.917l.82.033q.061-.001.06.061v.725q0 .084-.084.084h-1.647q-.037.002-.038.038l-.023.814c0 .028-.015.038-.043.042l-.814.015v-1.765c0-.028.014-.037.038-.037z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .th0uv0bmf {
@@ -358,7 +357,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--ab8a67, #ab8a67);
   d: path("M14.415 10.32a.7.7 0 0 0 .207.084c.028 0 .028.014.004.029a1 1 0 0 1-.353.131q.023-.162-.047-.14a3.4 3.4 0 0 1-.55.098q.112-.056.357-.132l.189-.061a.32.32 0 0 1 .193-.01");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="vl25hybvp"/><path class="bszht0ltm"/><path class="b6804647s"/><path class="kvnnjcbjr"/><path class="vd6dp_b4o"/><path class="cwy7tvfpk"/><path class="uusze31ib"/><path class="ia78drbnz"/><path class="gqdv-iy8y"/><path class="j49sggbjc"/><path class="q1yycgb-f"/><path class="fmtyddc9x"/><path class="r6_7a8b8v"/><path class="lalzzdnmk"/><path class="hf5gg-bgd"/><path class="ogo1y3btv"/><path class="mbq5wgbmx"/><path class="q3eqzxict"/><path class="oanecivzv"/><path class="g8lerbctg"/><path class="a3kx9ck2p"/><path class="a5zxl-boz"/><path class="aij5adcfp"/><path class="a6l2ujgmi"/><path class="uarv_0c-s"/><path class="k3-wnobmk"/><path class="y5fcs4bxd"/><path class="jm5tw1bkd"/><path class="oaowfhd-b"/><path class="vmj_2-bka"/><path class="z1vo-2puk"/><path class="bn_lgg1xo"/><path class="dqzcik95a"/><path class="ybowd7bsx"/><path class="aweabbchi"/><path class="dheagac3i"/><path class="qaary4brs"/><path class="kjgfw-bwn"/><path class="m7yjadbfv"/><path class="oahd8xb8e"/><path class="kmg9izpsj"/><path class="cbkv_6wfy"/><path class="qmg84mv0j"/><path class="oj6cx5slv"/><path class="xktj2ybaq"/><path class="sbclarbiv"/><path class="wqufe301x"/><path class="vsy8a_45q"/><path class="ag4r0vtdi"/><path class="qe79pdb8k"/><path class="s99gt3bge"/><path class="y5h1h4b4g"/><path class="kqp8akb5l"/><path class="fg_krkb2e"/><path class="g8wtdrb7v"/><path class="xw_86gq6d"/><path class="ftc0cqbqf"/><path class="b6o2wqoph"/><path class="sgpnnd8-z"/><path class="oir194_5l"/><path class="g-xeqpbzi"/><path class="ve6m21b6p"/><path class="lfntxdb3q"/><path class="th0uv0bmf"/><path class="jxtb5hvqx"/><path class="yzd4h4ljw"/><path class="c9lkqq5_w"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="vl25hybvp"/><path class="bszht0ltm"/><path class="b6804647s"/><path class="kvnnjcbjr"/><path class="vd6dp_b4o"/><path class="cwy7tvfpk"/><path class="uusze31ib"/><path class="ia78drbnz"/><path class="gqdv-iy8y"/><path class="j49sggbjc"/><path class="q1yycgb-f"/><path class="fmtyddc9x"/><path class="r6_7a8b8v"/><path class="lalzzdnmk"/><path class="hf5gg-bgd"/><path class="ogo1y3btv"/><path class="mbq5wgbmx"/><path class="q3eqzxict"/><path class="oanecivzv"/><path class="g8lerbctg"/><path class="a3kx9ck2p"/><path class="a5zxl-boz"/><path class="aij5adcfp"/><path class="a6l2ujgmi"/><path class="uarv_0c-s"/><path class="k3-wnobmk"/><path class="y5fcs4bxd"/><path class="jm5tw1bkd"/><path class="oaowfhd-b"/><path class="vmj_2-bka"/><path class="z1vo-2puk"/><path class="bn_lgg1xo"/><path class="dqzcik95a"/><path class="ybowd7bsx"/><path class="aweabbchi"/><path class="dheagac3i"/><path class="qaary4brs"/><path class="kjgfw-bwn"/><path class="m7yjadbfv"/><path class="oahd8xb8e"/><path class="kmg9izpsj"/><path class="cbkv_6wfy"/><path class="qmg84mv0j"/><path class="oj6cx5slv"/><path class="xktj2ybaq"/><path class="sbclarbiv"/><path class="wqufe301x"/><path class="vsy8a_45q"/><path class="ag4r0vtdi"/><path class="qe79pdb8k"/><path class="s99gt3bge"/><path class="y5h1h4b4g"/><path class="kqp8akb5l"/><path class="fg_krkb2e"/><path class="g8wtdrb7v"/><path class="xw_86gq6d"/><path class="ftc0cqbqf"/><path class="b6o2wqoph"/><path class="sgpnnd8-z"/><path class="oir194_5l"/><path class="g-xeqpbzi"/><path class="ve6m21b6p"/><path class="lfntxdb3q"/><path class="th0uv0bmf"/><path class="jxtb5hvqx"/><path class="yzd4h4ljw"/><path class="c9lkqq5_w"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:rfd-background",
 	});
 }

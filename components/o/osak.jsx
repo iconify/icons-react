@@ -48,7 +48,7 @@ function Component({width, height, ...props}) {
   fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
   d: path("M8.77 7.787c.276.27 1.144-.561 3.177-.55c2.043 0 2.827 1 3.039.862c.926-.603 1.36-1.726 2.726-1.286q.42.135.53.556c.307 1.127-.08 2.662-.53 3.705c-.17.392-.312.848-.302 1.255c.043 1.324.27 2.832.08 4.14a2.7 2.7 0 0 1-.212.725c-.958 2.129-3.282 2.748-5.31 2.748c-2.054 0-4.796-.826-5.733-2.769a2.4 2.4 0 0 1-.175-.487c-.238-1.022-.138-3.53.243-4.468a.63.63 0 0 0-.01-.44C5.827 10.615 5.605 9 5.658 7.75c.015-.54.301-.89.799-1q.714-.15 1.302.216q.476.295 1.006.82z");
 }
-</style><g class="ft5dv1b6b"><path class="gt9qpab8s"/><path clip-rule="evenodd" class="lb7634b8g"/><path class="w-1jlwgdd"/><path class="oo80yz1ss"/><path class="lg4ytdbnz"/><path class="gvidhr_4m"/></g>`,
+</style><g class="ft5dv1b6b"><path class="gt9qpab8s"/><path class="lb7634b8g"/><path class="w-1jlwgdd"/><path class="oo80yz1ss"/><path class="lg4ytdbnz"/><path class="gvidhr_4m"/></g>`,
 		"fallback": "token-branded:osak",
 	});
 }

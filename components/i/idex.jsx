@@ -26,7 +26,7 @@ function Component({width, height, ...props}) {
 .z5ro-b9uf {
   stop-color: var(--svg-color--592e9c, #592e9c);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVG4IV6QiwO)" clip-rule="evenodd" class="y5249tz5x"/><defs><linearGradient id="SVG4IV6QiwO" x1="6.034" x2="18.731" y1="21" y2="5.128" gradientUnits="userSpaceOnUse"><stop class="dfpk2nbcd"/><stop offset=".78" class="z5ro-b9uf"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path fill="url(#SVG4IV6QiwO)" class="y5249tz5x"/><defs><linearGradient id="SVG4IV6QiwO" x1="6.034" x2="18.731" y1="21" y2="5.128" gradientUnits="userSpaceOnUse"><stop class="dfpk2nbcd"/><stop offset=".78" class="z5ro-b9uf"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:idex",
 	});
 }

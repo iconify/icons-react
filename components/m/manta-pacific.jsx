@@ -30,7 +30,7 @@ function Component({width, height, ...props}) {
 .otegc2b8w {
   stop-color: var(--svg-color--0091ff, #0091ff);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGLNyCNdOZ)" clip-rule="evenodd" class="e2pv2rbit"/><defs><linearGradient id="SVGLNyCNdOZ" x1="2.839" x2="21.161" y1="12.166" y2="11.831" gradientUnits="userSpaceOnUse"><stop class="cgzdpwb5o"/><stop offset=".49" class="otegc2b8w"/><stop offset="1" class="d8vw4dhcb"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path fill="url(#SVGLNyCNdOZ)" class="e2pv2rbit"/><defs><linearGradient id="SVGLNyCNdOZ" x1="2.839" x2="21.161" y1="12.166" y2="11.831" gradientUnits="userSpaceOnUse"><stop class="cgzdpwb5o"/><stop offset=".49" class="otegc2b8w"/><stop offset="1" class="d8vw4dhcb"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:manta-pacific",
 	});
 }

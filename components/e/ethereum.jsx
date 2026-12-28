@@ -55,7 +55,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--74a0f3, #74a0f3);
   d: path("M6.375 12.167L12 15.43V9.652z");
 }
-</style><g class="ft5dv1b6b"><path class="i5thgwb7f"/><path class="e7x044bzp"/><path class="eazczkbqw"/><path class="pa1ihcb9y"/><path class="n8-gsvb8m"/><path class="vc3pl-2fy"/><path clip-rule="evenodd" class="bo960ilcn"/><path clip-rule="evenodd" class="gg4suglzr"/></g>`,
+</style><g class="ft5dv1b6b"><path class="i5thgwb7f"/><path class="e7x044bzp"/><path class="eazczkbqw"/><path class="pa1ihcb9y"/><path class="n8-gsvb8m"/><path class="vc3pl-2fy"/><path class="bo960ilcn"/><path class="gg4suglzr"/></g>`,
 		"fallback": "token-branded:ethereum",
 	});
 }

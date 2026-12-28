@@ -51,8 +51,7 @@ function Component({width, height, ...props}) {
   d: path("M10.742 10.964c-.164-.503.019-1.166.128-1.436l-.832.298c-.302.84-.914 2.55-.928 2.633c-.014.082 1.17 2.62 1.76 3.878c.39-.215 1.345-.53 2.063-.078c.717.457.484 1.4.278 1.81l.714-.388c.06-.037.736-.631 1.065-.928l-1.91-5.473c-1.189.667-2.135.32-2.337-.316");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -67,7 +66,7 @@ function Component({width, height, ...props}) {
 .ztbpv6b4l {
   stop-color: var(--svg-color--62ffff, #62ffff);
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path fill="url(#SVGlzcg8c1t)" class="p6rvw__dh"/><path fill="url(#SVGcsaNH4Ow)" class="aqkp49pbc"/><path fill="url(#SVGu5KZwbOr)" class="tg_lhouie"/></g><defs><linearGradient id="SVGlzcg8c1t" x1="7.66" x2="12.302" y1="6.63" y2="17.8" gradientUnits="userSpaceOnUse"><stop class="ch3te8b7i"/><stop offset="1" class="p_ie96dog"/></linearGradient><linearGradient id="SVGcsaNH4Ow" x1="6.188" x2="18.017" y1="10.511" y2="16.881" gradientUnits="userSpaceOnUse"><stop class="durztpqia"/><stop offset=".55" class="y52-jv0cz"/><stop offset="1" class="mli-usb-d"/></linearGradient><linearGradient id="SVGu5KZwbOr" x1="9.719" x2="15.914" y1="8.065" y2="15.006" gradientUnits="userSpaceOnUse"><stop class="ztbpv6b4l"/><stop offset=".55" class="aphr_7b6f"/><stop offset="1" class="i4p4y4vdv"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path fill="url(#SVGlzcg8c1t)" class="p6rvw__dh"/><path fill="url(#SVGcsaNH4Ow)" class="aqkp49pbc"/><path fill="url(#SVGu5KZwbOr)" class="tg_lhouie"/></g><defs><linearGradient id="SVGlzcg8c1t" x1="7.66" x2="12.302" y1="6.63" y2="17.8" gradientUnits="userSpaceOnUse"><stop class="ch3te8b7i"/><stop offset="1" class="p_ie96dog"/></linearGradient><linearGradient id="SVGcsaNH4Ow" x1="6.188" x2="18.017" y1="10.511" y2="16.881" gradientUnits="userSpaceOnUse"><stop class="durztpqia"/><stop offset=".55" class="y52-jv0cz"/><stop offset="1" class="mli-usb-d"/></linearGradient><linearGradient id="SVGu5KZwbOr" x1="9.719" x2="15.914" y1="8.065" y2="15.006" gradientUnits="userSpaceOnUse"><stop class="ztbpv6b4l"/><stop offset=".55" class="aphr_7b6f"/><stop offset="1" class="i4p4y4vdv"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:souls-background",
 	});
 }

@@ -34,11 +34,10 @@ function Component({width, height, ...props}) {
   d: path("m14.867 15.502l4.517 2.146H4.871l10-2.146zM11.055 4v3.746l-6.82 8.513z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="kucyqtb5x"/><path class="mci510agf"/><path class="aug45el2c"/><path class="ixcj73zxb"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="kucyqtb5x"/><path class="mci510agf"/><path class="aug45el2c"/><path class="ixcj73zxb"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:avt-background",
 	});
 }

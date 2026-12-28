@@ -2,8 +2,8 @@
 	"prefix": "token-branded",
 	"info": {
 		"name": "Web3 Icons Branded",
-		"total": 4103,
-		"version": "4.0.61",
+		"total": 4105,
+		"version": "4.1.1",
 		"author": {
 			"name": "0xa3k5",
 			"url": "https://github.com/0xa3k5/web3icons"
@@ -25,5 +25,5 @@
 		"category": "Logos",
 		"palette": true
 	},
-	"lastModified": 1796023248
+	"lastModified": 1798445469
 }

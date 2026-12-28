@@ -75,11 +75,6 @@ function Component({width, height, ...props}) {
   d: path("M15.493 9.511a.843.843 0 0 1 1.227.205c.285.418.2 1-.195 1.307l-.463.355a.847.847 0 0 1-1.227-.204a.97.97 0 0 1 .196-1.307z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rk8usbfmd {
   fill: var(--svg-color--000, #000);
   d: path("M8.528 14.765a.855.855 0 0 1 1.156.37a.87.87 0 0 1-.369 1.16l-.956.497a.855.855 0 0 1-1.209-1.025a.87.87 0 0 1 .423-.504z");
@@ -100,6 +95,10 @@ function Component({width, height, ...props}) {
   d: path("M16.907 14.245c-.089-.396.142-.796.52-.89c.378-.097.756.147.845.543l.378 1.636c.088.396-.143.795-.52.889c-.378.098-.756-.147-.845-.542z");
 }
 
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+
 .xgreujnge {
   fill: var(--svg-color--000, #000);
   d: path("M4.617 9.347a.865.865 0 0 1 .115-1.164a.747.747 0 0 1 1.094.124l1.111 1.458a.865.865 0 0 1-.115 1.165a.75.75 0 0 1-1.094-.125z");
@@ -109,7 +108,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--631134, #631134);
   d: path("M19.525 13.81a3.68 3.68 0 0 0 0-3.62l-2.227-3.937a3.53 3.53 0 0 0-3.067-1.81H9.77a3.53 3.53 0 0 0-3.067 1.81L4.475 10.19a3.69 3.69 0 0 0 0 3.618l2.227 3.938a3.53 3.53 0 0 0 3.067 1.81h4.462a3.53 3.53 0 0 0 3.067-1.81zm-5.418-2.277a.99.99 0 0 1 0 .934l-.68 1.289a.85.85 0 0 1-.747.466h-1.36a.85.85 0 0 1-.747-.466l-.68-1.29a1.01 1.01 0 0 1 0-.933l.68-1.289a.86.86 0 0 1 .747-.466h1.36a.85.85 0 0 1 .747.466z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="yejov9bzr"/><path clip-rule="evenodd" class="ki60swbcy"/><path class="rrentebct"/><path class="xgreujnge"/><path class="l12h3r1be"/><path class="b2fay31ck"/><path class="j0x7d4vnl"/><path class="sbuqrtuux"/><path class="fqy-sbcqu"/><path class="k6w23sb7v"/><path class="oub-f2beh"/><path class="s-w-jfbtq"/><path class="az3aqifzm"/><path class="pgktdbckl"/><path class="ndltrislo"/><path class="rk8usbfmd"/><path class="fof50kbnk"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="yejov9bzr"/><path class="ki60swbcy"/><path class="rrentebct"/><path class="xgreujnge"/><path class="l12h3r1be"/><path class="b2fay31ck"/><path class="j0x7d4vnl"/><path class="sbuqrtuux"/><path class="fqy-sbcqu"/><path class="k6w23sb7v"/><path class="oub-f2beh"/><path class="s-w-jfbtq"/><path class="az3aqifzm"/><path class="pgktdbckl"/><path class="ndltrislo"/><path class="rk8usbfmd"/><path class="fof50kbnk"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:donut-background",
 	});
 }

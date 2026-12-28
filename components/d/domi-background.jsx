@@ -38,11 +38,6 @@ function Component({width, height, ...props}) {
   d: path("M7.294 9.342v-.4l-.47.235c-.236-.235-.236-.47-.236-.706L5.177 7.53c.08.235.33.753.706.941v8.235c.155-.47.752-1.412 1.882-1.412h.33c1.148.015 2.625.034 3.595-1.303l.16-.235a5 5 0 0 0 .31-.617l-.395-.197c-.235.626-1.035 1.929-2.353 2.117c-1.318.189-2.273-.235-2.588-.47l-.094-.236l.329-.235h-.47c-.189-.565-.189-1.13 0-.941c.188.188.39.235.47.235c0-.188-.315-.55-.47-.706V10.59s-.236-.236-.236-.471c0-.376.315-.155.47 0l.236-.353l-.235.118a2.4 2.4 0 0 1 .47-.541m7.962 5.004c1.28-.09 1.92-1.045 1.92-3.167c0-1.788-1.176-2.475-2.117-2.475c-.08 0-.16 0-.236.014v-.014c1.648-.236 3.295.94 3.295 2.823c0 2.588-1.647 3.294-2.824 3.294zm.038.943l-.235.005c-1.318 0-2.353-.706-2.824-1.412h.706c.235.315 1.035.94 2.353.94z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r4i437pya {
   d: path("M24 0H0v24h24z");
 }
@@ -58,7 +53,11 @@ function Component({width, height, ...props}) {
 .s1rb3dbaa {
   stop-color: var(--svg-color--c8742a, #c8742a);
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGgvX0Defq)" class="r4i437pya"/><path class="k0a-8zo1y"/><path class="p-1tk-b5f"/><path clip-rule="evenodd" class="a_qcezg4a"/></g><defs><linearGradient id="SVGgvX0Defq" x1="20" x2="5.404" y1="11.795" y2="11.795" gradientUnits="userSpaceOnUse"><stop class="b-_xi0xsx"/><stop offset=".28" class="dwucvybgx"/><stop offset=".56" class="s1rb3dbaa"/><stop offset=".8" class="rt_jp2bva"/><stop offset="1" class="rgle654dl"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGgvX0Defq)" class="r4i437pya"/><path class="k0a-8zo1y"/><path class="p-1tk-b5f"/><path class="a_qcezg4a"/></g><defs><linearGradient id="SVGgvX0Defq" x1="20" x2="5.404" y1="11.795" y2="11.795" gradientUnits="userSpaceOnUse"><stop class="b-_xi0xsx"/><stop offset=".28" class="dwucvybgx"/><stop offset=".56" class="s1rb3dbaa"/><stop offset=".8" class="rt_jp2bva"/><stop offset="1" class="rgle654dl"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:domi-background",
 	});
 }

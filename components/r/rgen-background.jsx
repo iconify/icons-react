@@ -32,11 +32,6 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--327ec2, #327ec2);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q9d4ote5d {
   stop-color: var(--svg-color--2867ac, #2867ac);
 }
@@ -49,6 +44,10 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--27abe3, #27abe3);
 }
 
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+
 .t51en4adx {
   fill: var(--svg-color--fff, #fff);
   d: path("M11.85 5.13c-.374-.347-1.085-.209-1.414-.107l.551-.604a1.46 1.46 0 0 1 2.049 0l.76.755a1.423 1.423 0 0 1 0 2.022L7.067 13.85l4.96 4.906c1.43-1.408 4.408-4.346 4.862-4.804c.453-.462.31-1.4.177-1.809l.711.698a1.42 1.42 0 0 1 0 2.027l-4.804 4.746a1.35 1.35 0 0 1-1.893 0l-4.804-4.75a1.42 1.42 0 0 1 0-2.027l6.729-6.653z");
@@ -57,7 +56,7 @@ function Component({width, height, ...props}) {
 .w_xr1w2wj {
   stop-color: var(--svg-color--359dda, #359dda);
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGN3g0DgEk)" class="r4i437pya"/><path class="e74fcibhf"/><path class="jgfjjibcb"/><path class="t51en4adx"/></g><defs><linearGradient id="SVGN3g0DgEk" x1="6.064" x2="16.496" y1="12.119" y2="9.656" gradientUnits="userSpaceOnUse"><stop class="hfsaa6byy"/><stop offset=".52" class="w_xr1w2wj"/><stop offset=".72" class="q9d4ote5d"/><stop offset=".85" class="jgkc-abgs"/><stop offset="1" class="s5tlhuumk"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGN3g0DgEk)" class="r4i437pya"/><path class="e74fcibhf"/><path class="jgfjjibcb"/><path class="t51en4adx"/></g><defs><linearGradient id="SVGN3g0DgEk" x1="6.064" x2="16.496" y1="12.119" y2="9.656" gradientUnits="userSpaceOnUse"><stop class="hfsaa6byy"/><stop offset=".52" class="w_xr1w2wj"/><stop offset=".72" class="q9d4ote5d"/><stop offset=".85" class="jgkc-abgs"/><stop offset="1" class="s5tlhuumk"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:rgen-background",
 	});
 }

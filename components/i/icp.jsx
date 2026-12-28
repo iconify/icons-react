@@ -44,7 +44,7 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
   d: path("m12 13.386l.023-.027c1.313 1.277 3.208 2.763 4.85 2.763A4.09 4.09 0 0 0 21 12.072c0-2.237-1.845-4.05-4.126-4.05c-1.746 0-3.465 1.295-4.874 2.736zm4.815 1.098c1.404 0 2.543-1.08 2.543-2.413S18.219 9.66 16.81 9.66s-2.781 1.305-3.744 2.412c.639.72 2.34 2.412 3.744 2.412z");
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGLt18meBU)" clip-rule="evenodd" class="p91cbtbst"/><path fill="url(#SVG3JUCOeRD)" clip-rule="evenodd" class="jzvyarkmo"/><path class="fmdky3bkt"/><defs><linearGradient id="SVGLt18meBU" x1="21.918" x2="2.145" y1="11.615" y2="11.615" gradientUnits="userSpaceOnUse"><stop class="etz-tvbde"/><stop offset="1" class="j0i9m6b6j"/></linearGradient><linearGradient id="SVG3JUCOeRD" x1="4.691" x2="21.402" y1="11.693" y2="11.693" gradientUnits="userSpaceOnUse"><stop class="e468tk5jt"/><stop offset="1" class="nn4-alyli"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path fill="url(#SVGLt18meBU)" class="p91cbtbst"/><path fill="url(#SVG3JUCOeRD)" class="jzvyarkmo"/><path class="fmdky3bkt"/><defs><linearGradient id="SVGLt18meBU" x1="21.918" x2="2.145" y1="11.615" y2="11.615" gradientUnits="userSpaceOnUse"><stop class="etz-tvbde"/><stop offset="1" class="j0i9m6b6j"/></linearGradient><linearGradient id="SVG3JUCOeRD" x1="4.691" x2="21.402" y1="11.693" y2="11.693" gradientUnits="userSpaceOnUse"><stop class="e468tk5jt"/><stop offset="1" class="nn4-alyli"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:icp",
 	});
 }

@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .qexzhgbow {
   fill: var(--svg-color--621efd, #621efd);
 }
-</style><g class="qexzhgbow"><path class="pp_ay-bmb"/><path clip-rule="evenodd" class="j--emubqk"/></g>`,
+</style><g class="qexzhgbow"><path class="pp_ay-bmb"/><path class="j--emubqk"/></g>`,
 		"fallback": "token-branded:kasta",
 	});
 }

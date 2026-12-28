@@ -146,11 +146,6 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--48c9f4, #48c9f4);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q9b024b9h {
   fill: var(--svg-color--17a737, #17a737);
   d: path("M12.734 8.548c.028.12-.006.177-.066.268c-.285.437-.171.935-.637 1.303c-.074.063-.014 0-.046.089h.126c.037.134.072.114.18.108c.192-.006.197.04.257.014c.729-.065.943-.6 1.075-.148c.151-.029.091-.046.217-.017l.06-.157l-.08-.04c-.095-.04-.243-.177-.249-.166c0 0-.12-.086-.143-.066c-.18.086-.214.334-.371.286c-.143-.049.083-.029-.14-.094c-.063-.02-.146 0-.18.063c-.114-.069-.12-.086-.257-.08c.577-.629.8-.815 1.648-.886c.283.5.515.043.669.091c.163-.065.1-.023.117-.185c.023-.183.071-.066.04-.143c.097-.012.068-.026.163 0c.143.043-.035.085.094.057l-.026-.126c-.414-.08-.771-.177-1.2-.223c-.114-.014-.2-.057-.297-.068l-.714.008c-.24.026-.011.015-.24.115z");
@@ -173,6 +168,10 @@ function Component({width, height, ...props}) {
 .rjwu5-bms {
   fill: var(--svg-color--179737, #179737);
   d: path("M8.443 9.003c.286.12.194-.095.372.08c-.026.037-.063.114-.1.14c-.743.21 1.274-.058-.352.348c.129-.014.269.28-.04.143v.017l.009.074c.003.02.017.057.031.069c.04.037 1.18-.466 1.18-.466c.071-.083.023.02.014-.091c0-.026-.008-.029-.003-.057c.446-.172.406-.037.575-.037v-.175c-.169-.054-.229.04-.36-.105l.034-.046c.069-.123.02.154.014-.057l-.011-.143h.206c.037-.094.02-.126.008-.246c.266-.006.014-.314.429-.226c.714.155-.077-.791.428-.728l.08-.014l.095-.035c-.663-.063-.572.035-.849.08c-.137.023-.274.029-.411.069c-.138.04-.272.08-.395.106c-.44.088-.771-.255-.834.794c-.006.091-.008.086.043.157c-.18.071-.211.117-.163.349m-1.191 3.996c.031.16.163.258.231.44c.04.103.017.098.077.18c-.08.066-.494.329-.62.418c-.203.122.137-.035-.083.097l.089.017l.297-.094c.172-.04.286.022.612.025l.214.037c.248.029.543 0 .791-.002c-.12-.026-.071-.08-.171-.092c-.126-.017.134-.02-.077.029c-.055.011-.897-.135-.02-.257c-.066-.312.377-.055.442-.029c-.005-.011-.014-.043-.02-.037c-.342-.509-.865-.566-.85-.717l-.115-.054c.334-.086.148.028.36-.206c.003-.014-.006-.06-.009-.077c.674.025.22-.26.157-.48c.286.068.157.105.417-.015c.332-.008.346-.317.318-.011v.046c.04 1.28.368.334.322.2c-.028-.086-.165-.086-.242-.106c.348-.106.391-.046.274-.343c.123-.068.2-.1.208-.191l-.188-.015c-.637.435-1.034.218-1.517-.44c.174-.04-.077-.014.123-.017c.057 0 .114.02.237-.02l-.069-.054c-.154-.117-.103-.1-.357-.189c-.028.158-.011.058-.046.135c-.114.257-.031.105-.037.254c-.005.123-.051.126-.068.163c-.143.343-.206 1.08-.303 1.468c.171.015-.023.02-.003.383c-.109-.04-.143-.206-.263-.345l-.114-.098z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .t5vhvwbmz {
@@ -226,7 +225,7 @@ function Component({width, height, ...props}) {
 .zs984-jit {
   stop-color: var(--svg-color--044f7c, #044f7c);
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="n3pvjc7av"/><path fill="url(#SVGXQslab8u)" class="l--oi22kl"/><path class="n_a3eb0pr"/><path class="r6x6p5z3q"/><path class="bzwj5zber"/><path class="p9a4crbim"/><path class="rjwu5-bms"/><path class="t5vhvwbmz"/><path class="yadvrh0qh"/><path class="q9b024b9h"/><path clip-rule="evenodd" class="bswatbofj"/><path class="arto01j0o"/><path class="ev_467b4q"/><path class="k-uj7_bts"/><path clip-rule="evenodd" class="neud7wb-u"/><path class="d-x485b3o"/><path class="wkerc6bjz"/><path class="tmb58cq1n"/><path clip-rule="evenodd" class="dvmnd-bdy"/><path class="eildvmbos"/><path class="rj1hg0b7b"/><path class="nxzc9xb4i"/><path class="xzo-o-o7g"/><path class="mf_lwusvx"/><path class="dd5e0nbgf"/><path clip-rule="evenodd" class="c_c3dj8_c"/><path class="yapkddb6y"/><path clip-rule="evenodd" class="c42dr3b0r"/><path class="zconzobvu"/><path class="ji2rubb0t"/><path clip-rule="evenodd" class="gr_a51bti"/><path fill="url(#SVGsSxknb0M)" class="r2c7xbbzx"/><path class="j1dwd48xu"/><path class="kl5phqbrv"/></g><defs><linearGradient id="SVGXQslab8u" x1="12" x2="12" y1="4" y2="19.999" gradientUnits="userSpaceOnUse"><stop class="xy2k4lbcv"/><stop offset=".21" class="vf7f-i-cv"/><stop offset=".35" class="puqhpkllh"/><stop offset=".57" class="oycd06big"/><stop offset="1" class="zs984-jit"/></linearGradient><linearGradient id="SVGsSxknb0M" x1="12" x2="12" y1="13.591" y2="19.999" gradientUnits="userSpaceOnUse"><stop class="v3zehglgn"/><stop offset=".57" class="lqf--4bhh"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="n3pvjc7av"/><path fill="url(#SVGXQslab8u)" class="l--oi22kl"/><path class="n_a3eb0pr"/><path class="r6x6p5z3q"/><path class="bzwj5zber"/><path class="p9a4crbim"/><path class="rjwu5-bms"/><path class="t5vhvwbmz"/><path class="yadvrh0qh"/><path class="q9b024b9h"/><path class="bswatbofj"/><path class="arto01j0o"/><path class="ev_467b4q"/><path class="k-uj7_bts"/><path class="neud7wb-u"/><path class="d-x485b3o"/><path class="wkerc6bjz"/><path class="tmb58cq1n"/><path class="dvmnd-bdy"/><path class="eildvmbos"/><path class="rj1hg0b7b"/><path class="nxzc9xb4i"/><path class="xzo-o-o7g"/><path class="mf_lwusvx"/><path class="dd5e0nbgf"/><path class="c_c3dj8_c"/><path class="yapkddb6y"/><path class="c42dr3b0r"/><path class="zconzobvu"/><path class="ji2rubb0t"/><path class="gr_a51bti"/><path fill="url(#SVGsSxknb0M)" class="r2c7xbbzx"/><path class="j1dwd48xu"/><path class="kl5phqbrv"/></g><defs><linearGradient id="SVGXQslab8u" x1="12" x2="12" y1="4" y2="19.999" gradientUnits="userSpaceOnUse"><stop class="xy2k4lbcv"/><stop offset=".21" class="vf7f-i-cv"/><stop offset=".35" class="puqhpkllh"/><stop offset=".57" class="oycd06big"/><stop offset="1" class="zs984-jit"/></linearGradient><linearGradient id="SVGsSxknb0M" x1="12" x2="12" y1="13.591" y2="19.999" gradientUnits="userSpaceOnUse"><stop class="v3zehglgn"/><stop offset=".57" class="lqf--4bhh"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:mtvt-background",
 	});
 }

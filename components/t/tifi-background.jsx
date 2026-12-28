@@ -19,8 +19,7 @@ function Component({width, height, ...props}) {
   d: path("M4 14.4v-.16L9.7 8.4h2.64l2.06 2.128l-1.356 1.42l-2.02-2.116l-4.4 4.568zm16-4.8v.16l-5.7 5.84h-2.64L9.6 13.472l1.356-1.42l2.02 2.116l4.4-4.568z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -28,7 +27,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--00a3ff, #00a3ff);
   d: path("M24 0H0v24h24z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="yg146ubev"/><path class="p9a9vgb1y"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="yg146ubev"/><path class="p9a9vgb1y"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:tifi-background",
 	});
 }

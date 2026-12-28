@@ -19,8 +19,7 @@ function Component({width, height, ...props}) {
   d: path("M18.875 10.53L20 12.469l-5.924 3.403s-3.628 2.182-6.237-2.316l1.845-1.06s1.199 2.637 3.276 1.44z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -38,7 +37,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M12.114 13.494c.816 0 1.478-.659 1.478-1.47c0-.813-.662-1.472-1.478-1.472s-1.478.659-1.478 1.471s.662 1.47 1.478 1.47M6.895 15.79a.77.77 0 0 0 .772-.768a.77.77 0 0 0-.772-.768a.77.77 0 0 0-.772.768a.77.77 0 0 0 .772.768M17.2 9.87a.77.77 0 0 0 .771-.768a.77.77 0 0 0-.772-.768a.77.77 0 0 0-.772.768a.77.77 0 0 0 .772.768");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="z5nuq5b9d"/><path class="kbtbc5ksr"/><path class="v-6mut0ta"/><path class="zoq3_9bgb"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="z5nuq5b9d"/><path class="kbtbc5ksr"/><path class="v-6mut0ta"/><path class="zoq3_9bgb"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:milkomeda-a1-background",
 	});
 }

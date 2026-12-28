@@ -24,7 +24,7 @@ function Component({width, height, ...props}) {
 .ft5dv1b6b {
   fill: none;
 }
-</style><g class="ft5dv1b6b"><path class="df03pcb5b"/><path clip-rule="evenodd" class="f9r73xbgb"/></g>`,
+</style><g class="ft5dv1b6b"><path class="df03pcb5b"/><path class="f9r73xbgb"/></g>`,
 		"fallback": "token-branded:hst",
 	});
 }

@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .pft2hi59d {
   d: path("M20.438 6.598V3.563h-3.195c1.154.73 2.433 1.919 3.195 3.035M6.842 3.563h-3.28v3.112c.678-1.29 1.948-2.469 3.28-3.112m-3.28 13.762v3.113h3.236c-1.158-.744-2.48-1.981-3.237-3.113m13.733 3.113h3.142v-3.036c-.75 1.099-2.012 2.308-3.142 3.035");
 }
-</style><g class="apiuu_bpv"><path class="pft2hi59d"/><path clip-rule="evenodd" class="fp_89iboy"/></g>`,
+</style><g class="apiuu_bpv"><path class="pft2hi59d"/><path class="fp_89iboy"/></g>`,
 		"fallback": "token-branded:omni",
 	});
 }

@@ -45,11 +45,6 @@ function Component({width, height, ...props}) {
   d: path("M9.173 8.64a4 4 0 0 0-.045.283a5.3 5.3 0 0 1 1.846-.82c-.131-.916-.443-1.457-.668-1.708a1 1 0 0 0-.152-.14c-.562.698-.862 1.753-.981 2.385m1.01-2.076c-.247.352-.431.78-.567 1.19c-.09.266-.156.52-.205.738c.418-.238.865-.42 1.33-.546a3.6 3.6 0 0 0-.341-1.05a2 2 0 0 0-.218-.328zm3.253 1.948l.197.058a5.6 5.6 0 0 1 1.444.763l.062-.21a5.2 5.2 0 0 0-.062-2.457l-.185.103a3.58 3.58 0 0 0-1.456 1.743m.275-.135q.662.236 1.247.624c.164-.727.082-1.535-.016-2.023c-.533.342-.96.827-1.231 1.399");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .qpxyq4uhh {
   fill: var(--svg-color--e7e7e7, #e7e7e7);
   d: path("M11.794 17.743a4.922 4.922 0 0 0 4.739-6.26c-1.059 1.997-3.426 3.388-6.175 3.388a7.7 7.7 0 0 1-3.307-.73a4.92 4.92 0 0 1 4.743 3.602");
@@ -66,7 +61,11 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
   d: path("M6.871 12.82c0 .456.062.903.18 1.321a7.7 7.7 0 0 0 3.307.73c2.75 0 5.117-1.39 6.175-3.388a4.924 4.924 0 0 0-9.662 1.337m4.513.616c-.07-.956.082-2.913 1.231-3.077s1.846 1.3 2.051 2.051c-.48.34-1.805 1.026-3.282 1.026m-2.462 0c.07-.89.074-3.077-1.025-3.077c-.41 0-.82 1.776-.82 2.871c.135.275.41.41.615.41a3.6 3.6 0 0 0 1.23-.204");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="j9be-mhzg"/><path class="dhqrm35lb"/><path clip-rule="evenodd" class="p5u5j382o"/><path clip-rule="evenodd" class="sidysfq_i"/><path class="qpxyq4uhh"/><path clip-rule="evenodd" class="qra7ti6tt"/><path class="hzrtibchj"/><path class="n5b1_9b4h"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="j9be-mhzg"/><path class="dhqrm35lb"/><path class="p5u5j382o"/><path class="sidysfq_i"/><path class="qpxyq4uhh"/><path class="qra7ti6tt"/><path class="hzrtibchj"/><path class="n5b1_9b4h"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:wnt-background",
 	});
 }

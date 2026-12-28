@@ -24,11 +24,10 @@ function Component({width, height, ...props}) {
   d: path("M9.5 9.45L8 8.57v4.93c0 1.935 1.79 3.5 4 3.5s4-1.565 4-3.5v-7h-5.475l2.585 1.45h1.39v5.55c0 1.1-1.12 2-2.5 2s-2.5-.9-2.5-2zm-3-1.76v6.56c0 2.35 2.46 4.25 5.5 4.25s5.5-1.9 5.5-4.25V5.5H8.74L6.06 4H19v10c0 3.315-3.135 6-7 6s-7-2.685-7-6V6.81z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="h224pzbef"/><path class="k0aj0pawj"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="h224pzbef"/><path class="k0aj0pawj"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:marsh-background",
 	});
 }

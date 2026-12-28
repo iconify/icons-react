@@ -35,7 +35,7 @@ function Component({width, height, ...props}) {
 .x3zjbn34w {
   d: path("M8.508 4.28c-.031-.01-.006-.015.058-.024c.221-.033.745.011 1.105.093c.842.19 1.608.676 2.425 1.54l.217.23l.31-.048c1.31-.2 2.641-.04 3.755.447c.306.135.79.402.85.47c.02.023.054.164.079.314c.082.52.04.92-.127 1.217a1 1 0 0 0-.057.116l-.011.032c-.017.066-.006.118.033.204c.049.111.186.193.32.193c.277 0 .575-.425.713-1.016l.055-.235l.11.117c.594.641 1.062 1.515 1.143 2.136l.02.162l-.1-.147a1.9 1.9 0 0 0-.567-.566c-.399-.25-.822-.336-1.941-.392c-1.011-.05-1.583-.132-2.15-.308c-.966-.299-1.452-.696-2.6-2.124c-.508-.634-.823-.985-1.136-1.267c-.712-.643-1.41-.979-2.306-1.11a2 2 0 0 1-.198-.034");
 }
-</style><g class="olx-k1bvs"><path clip-rule="evenodd" class="f02n2ib6t"/><path class="x3zjbn34w"/><path class="x0rh6kbwa"/><path class="qbf8t_bgb"/><path clip-rule="evenodd" class="eywz_fbyo"/></g>`,
+</style><g class="olx-k1bvs"><path class="f02n2ib6t"/><path class="x3zjbn34w"/><path class="x0rh6kbwa"/><path class="qbf8t_bgb"/><path class="eywz_fbyo"/></g>`,
 		"fallback": "token-branded:uni",
 	});
 }

@@ -44,8 +44,7 @@ function Component({width, height, ...props}) {
   d: path("M4.37 7.68v.266c.21.333.654.077.85-.092c-.091.11-.246.334-.11.334c.174 0 .59-.49.764-.663c-.283.42-.48.882-.347.882c.105 0 .375-.338.503-.507c-.12.215-.284.64 0 .64c.347 0 .891-.686 1.024-.841c-.179.398-.284 1.065.018 1.065c.247 0 .494-.608.594-.91c-.018.366-.009 1.084.146 1.084c.16 0 .33-.307.394-.462c.022.114.105.352.265.352c.155 0 .365-.768.457-1.147c.004.338.087 1.014.347 1.014s.485-.882.567-1.325c.023.347.11 1.037.284 1.037c.173 0 .306-.854.347-1.28c.014.426.082 1.28.242 1.28c.156 0 .357-.443.434-.662c.092.32.307.95.48.95c.22 0 .412-.685.48-.84c.023 1.307.197 1.526.394 1.526c.155 0 .365-.603.457-.905c-.032.485-.023 1.458.237 1.458c.261 0 .458-.47.526-.708c.018.347.114 1.037.325 1.037c.21 0 .26-.59.26-.882c.069.293.243.882.416.882c.174 0 .275-.274.307-.416c.059.174.246.53.544.53c.297 0 .196-.53.11-.8c.182.193.575.577.694.577c.156 0 .178-.156.178-.311c0-.882-2.706-4.242-6.65-4.242C5.96 5.6 4.37 7.457 4.37 7.68");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -68,7 +67,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--000, #000);
   d: path("M6.13 10.848a.15.15 0 0 1 .193.096c.036.1.118.265.251.42c.128.156.302.289.512.344c.32.078.585.119.823.055c.233-.064.47-.238.708-.668a.16.16 0 0 1 .21-.06a.16.16 0 0 1 .06.211c-.265.48-.562.722-.896.814c-.324.091-.658.023-.974-.055a1.3 1.3 0 0 1-.676-.434a1.7 1.7 0 0 1-.306-.526a.156.156 0 0 1 .096-.197");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="eqw0sgz7s"/><path class="tlt_fub6j"/><path class="whp1f6bnk"/><path class="owa9g_b6k"/><path class="y9w8wg0ya"/><path class="t2z078bwn"/><path class="aww27pxjm"/><path class="aubs17xek"/><path class="nm-fxnd-o"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="eqw0sgz7s"/><path class="tlt_fub6j"/><path class="whp1f6bnk"/><path class="owa9g_b6k"/><path class="y9w8wg0ya"/><path class="t2z078bwn"/><path class="aww27pxjm"/><path class="aubs17xek"/><path class="nm-fxnd-o"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:pleb-background",
 	});
 }

@@ -24,7 +24,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--02e2ac, #02e2ac);
   d: path("M17.232 12.756a4.1 4.1 0 0 0-1.514-3.182l1.002-1.232a5.68 5.68 0 0 1 2.1 4.414a5.68 5.68 0 0 1-2.1 4.414l-1.003-1.232a4.1 4.1 0 0 0 1.515-3.182");
 }
-</style><g clip-rule="evenodd" class="bi12bsetm"><path class="qq65xxbeb"/><path class="ky0ybmb4t"/></g>`,
+</style><g class="bi12bsetm"><path class="qq65xxbeb"/><path class="ky0ybmb4t"/></g>`,
 		"fallback": "token-branded:gtc",
 	});
 }

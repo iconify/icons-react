@@ -24,16 +24,15 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r_suce00m {
   fill: var(--svg-color--6161f6, #6161f6);
   d: path("M14.56 13.219a1.5 1.5 0 0 0-.013-2.565L6.272 5.692A1.5 1.5 0 0 0 4 6.98v10.04a1.5 1.5 0 0 0 2.285 1.28z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="d4ng15vyg"/><path class="r_suce00m"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="d4ng15vyg"/><path class="r_suce00m"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:ply-background",
 	});
 }

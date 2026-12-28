@@ -26,7 +26,7 @@ function Component({width, height, ...props}) {
 .pze-4bbqm {
   stop-color: var(--svg-color--36d5fd, #36d5fd);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGMOvNPdhU)" clip-rule="evenodd" class="fju57mb9a"/><defs><linearGradient id="SVGMOvNPdhU" x1="3.371" x2="20.334" y1="15.889" y2="7.796" gradientUnits="userSpaceOnUse"><stop class="l1nvefjrw"/><stop offset="1" class="pze-4bbqm"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path fill="url(#SVGMOvNPdhU)" class="fju57mb9a"/><defs><linearGradient id="SVGMOvNPdhU" x1="3.371" x2="20.334" y1="15.889" y2="7.796" gradientUnits="userSpaceOnUse"><stop class="l1nvefjrw"/><stop offset="1" class="pze-4bbqm"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:cudos",
 	});
 }

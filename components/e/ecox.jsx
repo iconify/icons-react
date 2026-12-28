@@ -34,7 +34,7 @@ function Component({width, height, ...props}) {
 .zt08sg4ar {
   d: path("M17.257 5.118c.137.424.211.868.211 1.324c0 2.673-2.45 4.833-5.468 4.833s-5.47-2.16-5.47-4.833q0-.607.16-1.165a9 9 0 0 0-1.573 1.292c.074 3.303 3.124 5.96 6.883 5.96c3.8 0 6.882-2.726 6.882-6.087v-.074a9 9 0 0 0-1.625-1.25");
 }
-</style><g class="dh_8s9bkw"><path clip-rule="evenodd" class="g6jihnozo"/><path class="s2dzo9ila"/><path class="c89esl2-f"/><path class="jafpm8avu"/><path class="zt08sg4ar"/></g>`,
+</style><g class="dh_8s9bkw"><path class="g6jihnozo"/><path class="s2dzo9ila"/><path class="c89esl2-f"/><path class="jafpm8avu"/><path class="zt08sg4ar"/></g>`,
 		"fallback": "token-branded:ecox",
 	});
 }

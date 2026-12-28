@@ -36,7 +36,7 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
   d: path("M19.54 15.406c.808 0 1.46-.875 1.46-1.946s-.652-1.946-1.46-1.946s-1.459.876-1.459 1.946s.652 1.946 1.46 1.946m0-.486c.536 0 .974-.652.974-1.46S20.076 12 19.54 12s-.973.653-.973 1.46c0 .808.437 1.46.973 1.46");
 }
-</style><g class="lnta8bcgt"><path clip-rule="evenodd" class="r8aqesbar"/><path class="pn5qvtbqh"/><path clip-rule="evenodd" class="vc4_5ba2t"/><path class="nv8ehjbzd"/><path class="d3c9n5bqw"/></g>`,
+</style><g class="lnta8bcgt"><path class="r8aqesbar"/><path class="pn5qvtbqh"/><path class="vc4_5ba2t"/><path class="nv8ehjbzd"/><path class="d3c9n5bqw"/></g>`,
 		"fallback": "token-branded:h2o",
 	});
 }

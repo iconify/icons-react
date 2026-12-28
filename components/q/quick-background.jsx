@@ -70,11 +70,6 @@ function Component({width, height, ...props}) {
   d: path("M7.336 10.409c.112-.07.228-.115.307-.08a.4.4 0 0 1 .174.178c.034-.158.021-.32-.152-.326c-.115-.005-.23.094-.33.228");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rd52ux_tb {
   fill: var(--svg-color--4289c7, #4289c7);
   fill-rule: evenodd;
@@ -86,12 +81,16 @@ function Component({width, height, ...props}) {
   stop-opacity: 0;
 }
 
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+
 .zpjkspb0o {
   fill: var(--svg-color--5d98ce, #5d98ce);
   fill-rule: evenodd;
   d: path("M10.313 8.95c.235-.069.495-.198.666-.424a1.9 1.9 0 0 0 .294-.564l-.176.08q-.23.104-.487.226c-.465.222-.537.548-.515.683q.114.004.218 0");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path clip-rule="evenodd" class="rd52ux_tb"/><path fill="url(#SVGPPbAfeqh)" class="btveutbjn"/><path clip-rule="evenodd" class="cr3-qjayp"/><path class="dehjhabri"/><path class="g4vvg2jdj"/><path class="n_wyc9dxq"/><path class="iy6tf7bed"/><path class="dqf9af02x"/><path clip-rule="evenodd" class="zpjkspb0o"/><path class="geiczckqu"/><path clip-rule="evenodd" class="n1po7dbjq"/></g><defs><linearGradient id="SVGPPbAfeqh" x1="7.708" x2="11.927" y1="6.134" y2="10.666" gradientUnits="userSpaceOnUse"><stop class="e42v5ybih"/><stop offset="1" class="stui2mbih"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="rd52ux_tb"/><path fill="url(#SVGPPbAfeqh)" class="btveutbjn"/><path class="cr3-qjayp"/><path class="dehjhabri"/><path class="g4vvg2jdj"/><path class="n_wyc9dxq"/><path class="iy6tf7bed"/><path class="dqf9af02x"/><path class="zpjkspb0o"/><path class="geiczckqu"/><path class="n1po7dbjq"/></g><defs><linearGradient id="SVGPPbAfeqh" x1="7.708" x2="11.927" y1="6.134" y2="10.666" gradientUnits="userSpaceOnUse"><stop class="e42v5ybih"/><stop offset="1" class="stui2mbih"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:quick-background",
 	});
 }

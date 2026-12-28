@@ -30,8 +30,7 @@ function Component({width, height, ...props}) {
   d: path("M24 0H0v24h24z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -39,7 +38,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M16.4 14.708V9h-1.2v2.8h-.8V9h-1.24l-.36 1.2V9h-2.59L10 10.2h.8v4.4H12v-4.4h1.2v4.4h1.2v-2h.8v2.056q.6.022 1.2.052");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="mumfproca"/><path class="dzl0tcbrf"/><path clip-rule="evenodd" class="j-0ln4byn"/><path class="zahoplurb"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="mumfproca"/><path class="dzl0tcbrf"/><path class="j-0ln4byn"/><path class="zahoplurb"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:ertha-background",
 	});
 }

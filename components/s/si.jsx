@@ -39,7 +39,7 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
   d: path("M12 21a9 9 0 1 0 0-18a9 9 0 0 0 0 18m0-1.059a7.942 7.942 0 1 0 0-15.883a7.942 7.942 0 0 0 0 15.883");
 }
-</style><g class="ft5dv1b6b"><path class="dg31m_xqt"/><path fill="url(#SVGe10cJbhY)" clip-rule="evenodd" class="u0iel_bvg"/><defs><linearGradient id="SVGe10cJbhY" x1="5.128" x2="18.284" y1="6.367" y2="17.75" gradientUnits="userSpaceOnUse"><stop class="r16g1s91z"/><stop offset=".24" class="tzu85x_zk"/><stop offset=".5" class="je9vfvbrf"/><stop offset="1" class="ey1rutbhh"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path class="dg31m_xqt"/><path fill="url(#SVGe10cJbhY)" class="u0iel_bvg"/><defs><linearGradient id="SVGe10cJbhY" x1="5.128" x2="18.284" y1="6.367" y2="17.75" gradientUnits="userSpaceOnUse"><stop class="r16g1s91z"/><stop offset=".24" class="tzu85x_zk"/><stop offset=".5" class="je9vfvbrf"/><stop offset="1" class="ey1rutbhh"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:si",
 	});
 }

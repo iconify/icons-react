@@ -24,16 +24,15 @@ function Component({width, height, ...props}) {
   d: path("m8.249 12.652l1.904 1.437l-4.3 4.536l8.549-4.417l-1.543-1.064l2.849-1.456l-1.903-1.443l4.298-4.53l-8.547 4.418l1.543 1.064z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q_eq88bqj {
   fill: var(--svg-color--091b26, #091b26);
   d: path("M24 0H0v24h24z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="q_eq88bqj"/><path class="f-5b686kt"/><path class="izk_gg_wj"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="q_eq88bqj"/><path class="f-5b686kt"/><path class="izk_gg_wj"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:etn-background",
 	});
 }

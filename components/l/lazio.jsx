@@ -49,7 +49,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--15366f, #15366f);
   d: path("M9.304 12.243h4.977v1.962c.004.774-.459 2.43-2.475 2.997l-.014.005h-.013c-2.016-.576-2.475-2.228-2.475-3.002zm.117.117v1.845c0 .734.437 2.322 2.371 2.88c1.935-.558 2.377-2.146 2.372-2.88V12.36z");
 }
-</style><g class="ft5dv1b6b"><path class="t75e88b4f"/><path class="lu_wp-ncu"/><path class="s9m75kb9k"/><path class="t1sjvmb7g"/><path class="x2kxfzbpr"/><path class="av5hglbuu"/><path clip-rule="evenodd" class="m3w51w3ch"/></g>`,
+</style><g class="ft5dv1b6b"><path class="t75e88b4f"/><path class="lu_wp-ncu"/><path class="s9m75kb9k"/><path class="t1sjvmb7g"/><path class="x2kxfzbpr"/><path class="av5hglbuu"/><path class="m3w51w3ch"/></g>`,
 		"fallback": "token-branded:lazio",
 	});
 }

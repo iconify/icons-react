@@ -42,7 +42,7 @@ function Component({width, height, ...props}) {
 .zatfd3bno {
   stop-color: var(--svg-color--fbf0b8, #fbf0b8);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGi4plZdYz)" clip-rule="evenodd" class="c-m7abb9v"/><defs><linearGradient id="SVGi4plZdYz" x1="12" x2="11.887" y1="7.5" y2="16.073" gradientUnits="userSpaceOnUse"><stop class="qftbm5bzc"/><stop offset=".2" class="zatfd3bno"/><stop offset=".46" class="k6g5a9chp"/><stop offset=".71" class="go-z88b4f"/><stop offset=".86" class="cf9nlycvp"/><stop offset="1" class="ppv0zrbli"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path fill="url(#SVGi4plZdYz)" class="c-m7abb9v"/><defs><linearGradient id="SVGi4plZdYz" x1="12" x2="11.887" y1="7.5" y2="16.073" gradientUnits="userSpaceOnUse"><stop class="qftbm5bzc"/><stop offset=".2" class="zatfd3bno"/><stop offset=".46" class="k6g5a9chp"/><stop offset=".71" class="go-z88b4f"/><stop offset=".86" class="cf9nlycvp"/><stop offset="1" class="ppv0zrbli"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:carat",
 	});
 }

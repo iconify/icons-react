@@ -14,11 +14,6 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rvwypdbzg {
   fill: var(--svg-color--fff, #fff);
   fill-rule: evenodd;
@@ -30,11 +25,15 @@ function Component({width, height, ...props}) {
   d: path("M24 0H0v24h24z");
 }
 
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+
 .w87corefq {
   fill: var(--svg-color--fff, #fff);
   d: path("M15.564 4.808L4.873 15.542l3.209 3.992l11.14-11.138z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="srboc9ugm"/><path class="w87corefq"/><path clip-rule="evenodd" class="rvwypdbzg"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="srboc9ugm"/><path class="w87corefq"/><path class="rvwypdbzg"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:xno-background",
 	});
 }

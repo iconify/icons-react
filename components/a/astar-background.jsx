@@ -65,11 +65,6 @@ function Component({width, height, ...props}) {
   d: path("M6.407 12.118A1.367 1.367 0 1 0 8.81 13.42a1.367 1.367 0 0 0-2.403-1.302");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r-tldsa3x {
   fill: var(--svg-color--fff, #fff);
   d: path("M14.748 7.182a1.366 1.366 0 1 0-2.343 1.407a1.366 1.366 0 0 0 2.343-1.407");
@@ -83,6 +78,10 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--cb006d, #cb006d);
 }
 
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+
 .yfbb_wqqs {
   stop-color: var(--svg-color--047da5, #047da5);
 }
@@ -90,7 +89,7 @@ function Component({width, height, ...props}) {
 .zx3rqcsyy {
   stop-color: var(--svg-color--4350d3, #4350d3);
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGnFdNQe0Q)" class="r4i437pya"/><path clip-rule="evenodd" class="glbte77ru"/><path class="eaut8cqhg"/><path class="msrtp1bhb"/><path class="nlz0z810b"/><path class="e1zu9upul"/><path class="r-tldsa3x"/><path class="n63s_3kqz"/></g><defs><linearGradient id="SVGnFdNQe0Q" x1="18.003" x2="6.498" y1="6.991" y2="17.893" gradientUnits="userSpaceOnUse"><stop class="g9qqoxbbc"/><stop offset=".189" class="yfbb_wqqs"/><stop offset=".278" class="g_85n9b6v"/><stop offset=".42" class="hkyzs9swy"/><stop offset=".553" class="lb0b7rb4s"/><stop offset=".744" class="zx3rqcsyy"/><stop offset=".873" class="aesetp_pi"/><stop offset="1" class="s30t6abbp"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGnFdNQe0Q)" class="r4i437pya"/><path class="glbte77ru"/><path class="eaut8cqhg"/><path class="msrtp1bhb"/><path class="nlz0z810b"/><path class="e1zu9upul"/><path class="r-tldsa3x"/><path class="n63s_3kqz"/></g><defs><linearGradient id="SVGnFdNQe0Q" x1="18.003" x2="6.498" y1="6.991" y2="17.893" gradientUnits="userSpaceOnUse"><stop class="g9qqoxbbc"/><stop offset=".189" class="yfbb_wqqs"/><stop offset=".278" class="g_85n9b6v"/><stop offset=".42" class="hkyzs9swy"/><stop offset=".553" class="lb0b7rb4s"/><stop offset=".744" class="zx3rqcsyy"/><stop offset=".873" class="aesetp_pi"/><stop offset="1" class="s30t6abbp"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:astar-background",
 	});
 }

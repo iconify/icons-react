@@ -80,7 +80,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--dedfe1, #dedfe1);
   d: path("M9.327 5.807a11.4 11.4 0 0 1-.331-2.647c-.933 1.725.195 4.503.872 5.671l.567-.446a16 16 0 0 1-1.103-2.573z");
 }
-</style><g class="ft5dv1b6b"><path class="p9gvixtdq"/><path class="n837mvblp"/><path clip-rule="evenodd" class="qzi4s64sn"/><path class="pcm95fb4t"/><path class="t--xldbpa"/><path class="f9u6s3a2v"/><path class="ymr0-cb0d"/><path class="l90no6xop"/><path class="wb8hfkbgu"/><path class="rhj2bn-sk"/><path clip-rule="evenodd" class="gilkpea2m"/><path class="ygr-y00tg"/><path class="m_1w56grz"/></g>`,
+</style><g class="ft5dv1b6b"><path class="p9gvixtdq"/><path class="n837mvblp"/><path class="qzi4s64sn"/><path class="pcm95fb4t"/><path class="t--xldbpa"/><path class="f9u6s3a2v"/><path class="ymr0-cb0d"/><path class="l90no6xop"/><path class="wb8hfkbgu"/><path class="rhj2bn-sk"/><path class="gilkpea2m"/><path class="ygr-y00tg"/><path class="m_1w56grz"/></g>`,
 		"fallback": "token-branded:pmon",
 	});
 }

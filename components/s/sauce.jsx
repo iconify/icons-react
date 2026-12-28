@@ -76,7 +76,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M13.324 13.853c0 .211.174.44.264.529c1.06 0 1.853-1.323 1.06-1.323c-.795 0-1.324.529-1.324.794m1.588.794h-.794v.264h.794z");
 }
-</style><g class="ft5dv1b6b"><path clip-rule="evenodd" class="yhyrnlbfx"/><path fill="url(#SVG1DUySdsN)" class="tpwch9bez"/><path class="snkij6bur"/><path class="oytv22pdf"/><path class="h3b1jzbwv"/><path class="i9v4s0b6s"/><path class="k84_-ob6r"/><path class="z3g6dfbfe"/><path class="zojdilsom"/><path class="w7o9zobko"/><path class="u6c8zdbtb"/><defs><linearGradient id="SVG1DUySdsN" x1="12.002" x2="12.002" y1="2.996" y2="20.999" gradientUnits="userSpaceOnUse"><stop class="nuvpudbbg"/><stop offset="1" class="jvy3twb_v"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path class="yhyrnlbfx"/><path fill="url(#SVG1DUySdsN)" class="tpwch9bez"/><path class="snkij6bur"/><path class="oytv22pdf"/><path class="h3b1jzbwv"/><path class="i9v4s0b6s"/><path class="k84_-ob6r"/><path class="z3g6dfbfe"/><path class="zojdilsom"/><path class="w7o9zobko"/><path class="u6c8zdbtb"/><defs><linearGradient id="SVG1DUySdsN" x1="12.002" x2="12.002" y1="2.996" y2="20.999" gradientUnits="userSpaceOnUse"><stop class="nuvpudbbg"/><stop offset="1" class="jvy3twb_v"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:sauce",
 	});
 }

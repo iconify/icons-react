@@ -27,7 +27,7 @@ function Component({width, height, ...props}) {
 .mpmm9l1yk {
   fill: var(--svg-color--302c2d, #302c2d);
 }
-</style><g class="mpmm9l1yk"><path clip-rule="evenodd" class="e309ut0oe"/><path clip-rule="evenodd" class="koek7xnkg"/><path class="b0e9tgbsi"/></g>`,
+</style><g class="mpmm9l1yk"><path class="e309ut0oe"/><path class="koek7xnkg"/><path class="b0e9tgbsi"/></g>`,
 		"fallback": "token-branded:mega-eth",
 	});
 }

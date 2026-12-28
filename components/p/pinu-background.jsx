@@ -99,11 +99,6 @@ function Component({width, height, ...props}) {
   d: path("m10.264 13.63l.281.229c.097.242.49.393.694.538q.282.206.485.31q.56.292 1.163.466q.073.022.219-.015a5.3 5.3 0 0 0 2.439-1.348l.043.456L13.3 15.43c-.185-.03-.582.068-.68.024l-2.273-1.28zm-1.552.398a1.75 1.75 0 0 0-1.13.253c-.266.17-.383.514-.6.742c-.098.106-.166.087-.195-.054l-.01-.063a.058.058 0 0 0-.082-.048a.34.34 0 0 0-.18.194a3.25 3.25 0 0 0-.062 2.036a2.4 2.4 0 0 0 .62.99l.413.358c.024.02.048.03.072.039q.176.045.218.145a1.7 1.7 0 0 1-.707-.257l-.354-.271a2.64 2.64 0 0 1-1-1.843a2.366 2.366 0 0 1 1.44-2.497q.077-.03.02.03a.27.27 0 0 0-.048.285a.07.07 0 0 0 .048.044a.07.07 0 0 0 .063-.024c.306-.398 1.019-.306 1.426-.156c.024.01.039.025.048.054z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r044azdjs {
   fill: var(--svg-color--d5d0d1, #d5d0d1);
   d: path("M8.392 9.043c.228.252.441.601.645 1.057c.47 1 1.016 1.964 1.634 2.88c.315.485.776 1.038 1.266 1.368q.187.122.15.281l-.597-.344a4 4 0 0 1-.834-.611c-.16-.165-.33-.33-.475-.514a9 9 0 0 1-1.79-4.112z");
@@ -127,6 +122,10 @@ function Component({width, height, ...props}) {
 .s6se27b1h {
   fill: var(--svg-color--fff, #fff);
   d: path("M15.617 15.444q.088.278.131.781a4.7 4.7 0 0 1-.242 2.022a1.96 1.96 0 0 1-.66.907c-.058.049-.111.049-.155.01l-.378-.34a.06.06 0 0 1-.02-.073c.34-.834.524-1.73.534-2.69c.005-.044-.015-.054-.049-.03l-.024.015a.17.17 0 0 0-.072.116c-.127.844-.267 1.649-.573 2.454c-.058.145-.165.223-.32.213c-.01 0-.02 0-.024.01c-.024.024-.015.082 0 .102a.1.1 0 0 0 .049.029c.256.024.543.097.678.325c.03.053.097.17.117.227c.039.131-.17.277-.277.267q-.05-.002-.048-.053v-.18a.12.12 0 0 0-.03-.077a.3.3 0 0 1-.067-.165q-.01-.058-.068-.058c-.116 0-.276.077-.107.203a.1.1 0 0 1 .044.064c.02.077.024.155.014.223a.044.044 0 0 1-.043.038h-.243q-.044-.007-.038-.048a.54.54 0 0 0-.117-.446a.5.5 0 0 0-.17-.194a.1.1 0 0 1-.027-.03a.1.1 0 0 1-.011-.038c-.01-.369.126-.708.126-1.057a13 13 0 0 0-.063-1.45l.087-.126c.049-.228.15-.369.315-.417z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .vfum8bmvy {
@@ -188,7 +187,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("m10.225 15.314l1.862.654c.024.01.044.024.049.049l.116.242q.017.174.107.291v1.552q.001.262.082.606q.103.412-.209.548l-.155.218q-.175.007-.257-.087c.005-.054-.038-.218-.12-.117a1 1 0 0 0-.195.442c-.014.063-.18.116-.203.034q-.064-.247.034-.408c.174-.281.421-.315.727-.388c.087-.02.097-.058.014-.107c-.068-.038-.165-.024-.208-.087a1.2 1.2 0 0 1-.175-.33a10.2 10.2 0 0 1-.504-2.293c0-.03-.063-.165-.116-.136l-.008.009l-.002.01c-.03.953.152 1.9.533 2.774c0 .024-.02.049-.038.058a.8.8 0 0 0-.413.379l-.572-.534a4.2 4.2 0 0 1-.436-2.337q.08-.713.087-1.043");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="y0s2jebrt"/><path class="xjbs_9ivn"/><path class="d_pg4abxh"/><path class="lhssh9aqs"/><path class="c538g9bdj"/><path class="r9gx3bcpd"/><path class="f-emgs59h"/><path class="w__4g736o"/><path class="j_4ysscla"/><path class="r044azdjs"/><path class="r8tj60fnf"/><path class="olk828kzs"/><path class="yvykt0bze"/><path class="z8f58vcwx"/><path class="oeblfxbzf"/><path class="o-q73lbot"/><path class="zg_vok9sp"/><path class="lxdoqipih"/><path class="s6se27b1h"/><path class="r4u9h9bma"/><path class="vj_szab2k"/><path class="wlekpxb-b"/><path class="l5c_3rbhi"/><path class="guvxhp46g"/><path class="w4109nb7p"/><path class="jfio8wb5e"/><path class="g6a8z2b-f"/><path class="a6a85-_ck"/><path class="o1tvb7bsy"/><path class="n-xywccin"/><path class="xtpb-fbpd"/><path class="vi2gaaczn"/><path class="vfum8bmvy"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="y0s2jebrt"/><path class="xjbs_9ivn"/><path class="d_pg4abxh"/><path class="lhssh9aqs"/><path class="c538g9bdj"/><path class="r9gx3bcpd"/><path class="f-emgs59h"/><path class="w__4g736o"/><path class="j_4ysscla"/><path class="r044azdjs"/><path class="r8tj60fnf"/><path class="olk828kzs"/><path class="yvykt0bze"/><path class="z8f58vcwx"/><path class="oeblfxbzf"/><path class="o-q73lbot"/><path class="zg_vok9sp"/><path class="lxdoqipih"/><path class="s6se27b1h"/><path class="r4u9h9bma"/><path class="vj_szab2k"/><path class="wlekpxb-b"/><path class="l5c_3rbhi"/><path class="guvxhp46g"/><path class="w4109nb7p"/><path class="jfio8wb5e"/><path class="g6a8z2b-f"/><path class="a6a85-_ck"/><path class="o1tvb7bsy"/><path class="n-xywccin"/><path class="xtpb-fbpd"/><path class="vi2gaaczn"/><path class="vfum8bmvy"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:pinu-background",
 	});
 }

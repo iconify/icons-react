@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .tl7xjurng {
   d: path("M11.72 3h.566A9.027 9.027 0 0 1 21 11.725v.56a9.016 9.016 0 0 1-8.677 8.71l-.048.005h-.556A9.027 9.027 0 0 1 3 12.291v-.582A8.984 8.984 0 0 1 11.72 3m8.56 9a8.28 8.28 0 1 1-16.561 0a8.28 8.28 0 0 1 16.56 0");
 }
-</style><g clip-rule="evenodd" class="k_c62t60h"><path class="alb3u0zdo"/><path class="tl7xjurng"/></g>`,
+</style><g class="k_c62t60h"><path class="alb3u0zdo"/><path class="tl7xjurng"/></g>`,
 		"fallback": "token-branded:xna",
 	});
 }

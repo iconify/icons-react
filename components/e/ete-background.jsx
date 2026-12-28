@@ -24,8 +24,7 @@ function Component({width, height, ...props}) {
   d: path("M11.97 16.127c-.059 0-3.372-1.908-5.022-2.863L11.97 20l5.082-6.736a260 260 0 0 1-5.082 2.863");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -43,7 +42,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("m12.21 10.154l3.815 1.718l-3.814 2.282v-.337l3.242-1.903l-3.242-1.44zm0 .552l2.763 1.238l-2.762 1.616v-.345l2.037-1.217l-2.037-.917v-.38zm0 2.219v-1.592l1.525.674zm4.842-.62l-4.841 2.906v-.842l4.05-2.43z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="t9xvd5bjm"/><path class="vbqr-xxhj"/><path class="f71fpd-gp"/><path class="yn5_v9wmk"/><path class="oiuj92bbc"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="t9xvd5bjm"/><path class="vbqr-xxhj"/><path class="f71fpd-gp"/><path class="yn5_v9wmk"/><path class="oiuj92bbc"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:ete-background",
 	});
 }

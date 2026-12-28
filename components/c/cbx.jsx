@@ -54,7 +54,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--f8d45c, #f8d45c);
   d: path("M7.625 18.817c-.19.092-.556.403-.534.85c.022.448.36.688.534.786c.191-.093.584-.382.557-.84c-.033-.453-.371-.693-.557-.796m-1.08-1.61c-.087-.19-.381-.572-.834-.572c-.447 0-.698.327-.802.49c.087.203.366.612.818.601c.453-.01.71-.333.818-.518");
 }
-</style><g class="ft5dv1b6b"><path class="pgrlxvbac"/><path clip-rule="evenodd" class="gqjqybcof"/><path class="r20eg3isx"/><path class="n0vfdm8mh"/><path class="v3lo__bsc"/><path class="ugs1z9bca"/><path class="hp17x84ub"/><path class="dsn6mmb2e"/></g>`,
+</style><g class="ft5dv1b6b"><path class="pgrlxvbac"/><path class="gqjqybcof"/><path class="r20eg3isx"/><path class="n0vfdm8mh"/><path class="v3lo__bsc"/><path class="ugs1z9bca"/><path class="hp17x84ub"/><path class="dsn6mmb2e"/></g>`,
 		"fallback": "token-branded:cbx",
 	});
 }

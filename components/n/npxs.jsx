@@ -37,7 +37,7 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
   d: path("M12.718 12L21 20.282l-.718.718L12 12.717L3.718 21L3 20.282L11.283 12L3 3.718L3.718 3L12 11.283L20.282 3l.718.718z");
 }
-</style><g class="ft5dv1b6b"><path clip-rule="evenodd" class="vn8wcdc9j"/><path class="mvtmbztmn"/><path fill="url(#SVG31WVZcSm)" clip-rule="evenodd" class="ivfp-kb5y"/><defs><linearGradient id="SVG31WVZcSm" x1="9.675" x2="16.741" y1="9.76" y2="17.892" gradientUnits="userSpaceOnUse"><stop class="iec-__bqf"/><stop offset="1" class="p1we3jffn"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path class="vn8wcdc9j"/><path class="mvtmbztmn"/><path fill="url(#SVG31WVZcSm)" class="ivfp-kb5y"/><defs><linearGradient id="SVG31WVZcSm" x1="9.675" x2="16.741" y1="9.76" y2="17.892" gradientUnits="userSpaceOnUse"><stop class="iec-__bqf"/><stop offset="1" class="p1we3jffn"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:npxs",
 	});
 }

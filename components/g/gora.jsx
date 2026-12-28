@@ -38,7 +38,7 @@ function Component({width, height, ...props}) {
 .syhgycynn {
   stop-color: var(--svg-color--5ccb38, #5ccb38);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGraJvEbNj)" clip-rule="evenodd" class="h7zaeqb1j"/><defs><linearGradient id="SVGraJvEbNj" x1="4.659" x2="18.57" y1="10.364" y2="16.34" gradientUnits="userSpaceOnUse"><stop class="syhgycynn"/><stop offset=".35" class="kp1i5sb1z"/><stop offset=".48" class="q5kcf5nvs"/><stop offset=".79" class="ppcaokpxh"/><stop offset="1" class="bh0wvzbmf"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path fill="url(#SVGraJvEbNj)" class="h7zaeqb1j"/><defs><linearGradient id="SVGraJvEbNj" x1="4.659" x2="18.57" y1="10.364" y2="16.34" gradientUnits="userSpaceOnUse"><stop class="syhgycynn"/><stop offset=".35" class="kp1i5sb1z"/><stop offset=".48" class="q5kcf5nvs"/><stop offset=".79" class="ppcaokpxh"/><stop offset="1" class="bh0wvzbmf"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:gora",
 	});
 }

@@ -24,7 +24,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--04cd58, #04cd58);
   d: path("M21 10.25L15.6 5H8.4L3 10.25L12 19zm-2.5.25s-5.98-9-13 0c7 9 13 0 13 0");
 }
-</style><g clip-rule="evenodd" class="bi12bsetm"><path class="il06fxbjb"/><path class="f6hy16cbx"/></g>`,
+</style><g class="bi12bsetm"><path class="il06fxbjb"/><path class="f6hy16cbx"/></g>`,
 		"fallback": "token-branded:looks",
 	});
 }

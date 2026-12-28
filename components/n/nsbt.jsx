@@ -29,7 +29,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--5428db, #5428db);
   d: path("m12.832 12.183l1.67 2.096V12.73a17 17 0 0 1-1.67-.547");
 }
-</style><g class="ft5dv1b6b"><path clip-rule="evenodd" class="hyeqkubsq"/><path class="vef2dttgl"/><path class="yp505ab4a"/></g>`,
+</style><g class="ft5dv1b6b"><path class="hyeqkubsq"/><path class="vef2dttgl"/><path class="yp505ab4a"/></g>`,
 		"fallback": "token-branded:nsbt",
 	});
 }

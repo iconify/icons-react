@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .vz5pstb1h {
   d: path("M8.618 8.378c-.71 0-.884-.632-.884-.949c.197-.736.928-2.52 2.368-2.52c2.072 0 4.26.23 5.443.546c-2.661.632-6.038 2.923-6.927 2.923");
 }
-</style><g class="mjt6tzbbr"><path class="vz5pstb1h"/><path clip-rule="evenodd" class="j5in4_21g"/></g>`,
+</style><g class="mjt6tzbbr"><path class="vz5pstb1h"/><path class="j5in4_21g"/></g>`,
 		"fallback": "token-branded:tips",
 	});
 }

@@ -45,7 +45,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--ff7e36, #ff7e36);
   d: path("m18.765 11.737l-4.685 1.837c-.46.069-.725-.17-1.054-.424L7.4 8.714a.699.699 0 0 1 .318-1.27l5.092-1.213a.72.72 0 0 1 .488.111L15.36 7.73a4.4 4.4 0 0 0-.847-.174c-2.208-.175-4.182.571-4.262 1.662c-.084 1.09 1.747 2.086 3.934 2.26c2.191.175 2.832-.476 2.917-1.55c0-.043-.842-1.774-.842-1.822l2.663 2.012c.476.317.386 1.424-.159 1.62");
 }
-</style><g class="ft5dv1b6b"><path class="zlbhgg_ay"/><path class="g0pvrsf_v"/><path class="jimagxr3z"/><path clip-rule="evenodd" class="lhzqppbaw"/><path clip-rule="evenodd" class="z54epbb0w"/><path class="ohtwojbbt"/></g>`,
+</style><g class="ft5dv1b6b"><path class="zlbhgg_ay"/><path class="g0pvrsf_v"/><path class="jimagxr3z"/><path class="lhzqppbaw"/><path class="z54epbb0w"/><path class="ohtwojbbt"/></g>`,
 		"fallback": "token-branded:dora",
 	});
 }

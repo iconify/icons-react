@@ -29,16 +29,15 @@ function Component({width, height, ...props}) {
   d: path("M5.647 12.94H4l3.957 6.583l5.925.006l-.832-1.412H8.706zm4.471-8.47l.846 1.412l-2.023 3.765L12 14.823h-1.573L7.294 9.647z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .sowberbqe {
   fill: var(--svg-color--1b7eff, #1b7eff);
   d: path("M24 0H0v24h24z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="sowberbqe"/><path class="d_fm04dnw"/><path class="nzbybkb_y"/><path class="ivmqlobqz"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="sowberbqe"/><path class="d_fm04dnw"/><path class="nzbybkb_y"/><path class="ivmqlobqz"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:pola-background",
 	});
 }

@@ -55,13 +55,12 @@ function Component({width, height, ...props}) {
   d: path("M10.73 7.19c-.63-.3-.748-.666-.798-.811c1.129-.078 3.38-.187 3.356 0s-.514.618-.756.81z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .s2gb6jj-d {
   d: path("M11.566 7.62c-1.34-.041-1.601-1.667-1.564-2.474c.158-.262.68-.54 1.564-.593c.708-.042 1.285.378 1.486.593c.063.842-.146 2.517-1.486 2.475");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .xmndx8bem {
@@ -87,7 +86,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fedeeb, #fedeeb);
   d: path("M12.026 12.001c2.402 0 4.35-.332 4.35-.742s-1.948-.741-4.35-.741s-4.35.332-4.35.741c0 .41 1.948.742 4.35.742");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path clip-rule="evenodd" class="oagyw1b6c"/><path class="ytcrwufqi"/><path class="y9llatvxe"/><path class="zkxsik_7i"/><path class="hidfpstnt"/><path class="xmndx8bem"/><path class="k0wr7cc5s"/><path class="abpa2ltrl"/><path class="pr4qzpb0x"/><path fill="url(#SVGXNYcsdZf)" class="s2gb6jj-d"/><path class="oqxd5ib1r"/></g><defs><linearGradient id="SVGXNYcsdZf" x1="11.999" x2="11.999" y1="5.815" y2="20" gradientUnits="userSpaceOnUse"><stop class="c7yrfvbqh"/><stop offset=".343" class="ysvm5jbzb"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="oagyw1b6c"/><path class="ytcrwufqi"/><path class="y9llatvxe"/><path class="zkxsik_7i"/><path class="hidfpstnt"/><path class="xmndx8bem"/><path class="k0wr7cc5s"/><path class="abpa2ltrl"/><path class="pr4qzpb0x"/><path fill="url(#SVGXNYcsdZf)" class="s2gb6jj-d"/><path class="oqxd5ib1r"/></g><defs><linearGradient id="SVGXNYcsdZf" x1="11.999" x2="11.999" y1="5.815" y2="20" gradientUnits="userSpaceOnUse"><stop class="c7yrfvbqh"/><stop offset=".343" class="ysvm5jbzb"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:slp-background",
 	});
 }

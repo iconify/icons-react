@@ -59,14 +59,13 @@ function Component({width, height, ...props}) {
   d: path("M9.528 12.42c.414-.071.715-.349.663-.617c-.047-.272-.423-.432-.837-.362c-.418.07-.714.348-.667.616c.047.273.423.433.841.362");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r5oo9jz6i {
   fill: var(--svg-color--5050e5, #5050e5);
   d: path("M19.427 13.581q.657 1.96-.499 3.527a.05.05 0 0 1-.028.019a.05.05 0 0 1-.038-.005a3.1 3.1 0 0 0-1.471-.385a4.53 4.53 0 0 0 .86-2.77c.386-.07.776-.203 1.176-.386");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .wsgelshlf {
@@ -98,7 +97,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--000, #000);
   d: path("M12.599 16.709a.87.87 0 0 1-.974.433c-.658-.16-.893-.918-.428-1.402a.094.094 0 0 1 .123-.014l.018.01q.108.067.034.164c-.212.282-.217.555-.015.809a.56.56 0 0 0 .405.202a.597.597 0 0 0 .658-.729a.08.08 0 0 0-.052-.061a1.9 1.9 0 0 1-.729-.484c-.329-.353.043-.993.508-.776a1 1 0 0 1 .221.14a.06.06 0 0 0 .047.015c.005 0 .015 0 .02-.01l.018-.014c.353-.649 1.162-.174.814.428a2.2 2.2 0 0 1-.579.673a.1.1 0 0 0-.005.042c.066.687 1.035.78 1.204.122q.107-.415-.3-.69q-.084-.06-.02-.133l.029-.037q.07-.07.14-.019a.843.843 0 0 1-.13 1.519q-.516.183-.932-.197q-.048-.049-.075.009");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="elu4iwbmy"/><path class="mpmnscban"/><path class="k7lo8obym"/><path class="xv0-fnbip"/><path class="emjs4lbgj"/><path class="x4yvj4qts"/><path class="b7v9j4b7i"/><path class="yrgt7jbgf"/><path class="zb8kkebju"/><path class="p-bynw6no"/><path class="fd_8v9b9p"/><path class="r5oo9jz6i"/><path class="ztfqnxbim"/><path class="g2dp5abaf"/><path class="wsgelshlf"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="elu4iwbmy"/><path class="mpmnscban"/><path class="k7lo8obym"/><path class="xv0-fnbip"/><path class="emjs4lbgj"/><path class="x4yvj4qts"/><path class="b7v9j4b7i"/><path class="yrgt7jbgf"/><path class="zb8kkebju"/><path class="p-bynw6no"/><path class="fd_8v9b9p"/><path class="r5oo9jz6i"/><path class="ztfqnxbim"/><path class="g2dp5abaf"/><path class="wsgelshlf"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:uwu-background",
 	});
 }

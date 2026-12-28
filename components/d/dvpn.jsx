@@ -29,7 +29,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--162c51, #162c51);
   d: path("M3.6 3h16.8v8.718C20.4 16.278 16.638 21 12 21s-8.4-4.722-8.4-9.282z");
 }
-</style><g class="ft5dv1b6b"><path class="vdbitobaf"/><path clip-rule="evenodd" class="a12wmjbea"/><path class="fd-tc4biz"/></g>`,
+</style><g class="ft5dv1b6b"><path class="vdbitobaf"/><path class="a12wmjbea"/><path class="fd-tc4biz"/></g>`,
 		"fallback": "token-branded:dvpn",
 	});
 }

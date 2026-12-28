@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .ppa-drbvn {
   fill: var(--svg-color--004f9e, #004f9e);
 }
-</style><g class="ppa-drbvn"><path clip-rule="evenodd" class="d1vei4bpn"/><path class="dkamf7b5c"/></g>`,
+</style><g class="ppa-drbvn"><path class="d1vei4bpn"/><path class="dkamf7b5c"/></g>`,
 		"fallback": "token-branded:boa",
 	});
 }

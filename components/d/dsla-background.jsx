@@ -39,11 +39,10 @@ function Component({width, height, ...props}) {
   d: path("m5.636 7.536l-.689 1.178a7.07 7.07 0 0 0 2.59 9.66l1.177.679a7.07 7.07 0 0 0 9.66-2.59l.679-1.177a7.07 7.07 0 0 0-.515-7.84a7.1 7.1 0 0 0-2.074-1.82l-1.178-.679a7.07 7.07 0 0 0-9.66 2.59z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="pjf-fpx9p"/><path class="jllerzbmn"/><path class="na41raczh"/><path class="m8efx4bpv"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="pjf-fpx9p"/><path class="jllerzbmn"/><path class="na41raczh"/><path class="m8efx4bpv"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:dsla-background",
 	});
 }

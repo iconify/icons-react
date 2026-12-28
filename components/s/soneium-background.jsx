@@ -24,8 +24,7 @@ function Component({width, height, ...props}) {
   d: path("M24 0H0v24h24z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -33,7 +32,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M13.025 16.327a4.43 4.43 0 0 1-4.169-1.175a4.306 4.306 0 0 1-.697-5.36A7.5 7.5 0 0 1 9.367 8.3c1.475-1.471 4.184-4.148 4.184-4.148a8 8 0 0 0-5.838 1.092a8.01 8.01 0 0 0-2.67 10.71a8 8 0 0 0 4.64 3.711z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="mumfproca"/><path class="z1iik-bpq"/><path class="du_bc-bbb"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="mumfproca"/><path class="z1iik-bpq"/><path class="du_bc-bbb"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:soneium-background",
 	});
 }

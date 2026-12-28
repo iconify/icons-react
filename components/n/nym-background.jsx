@@ -25,16 +25,15 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rxa-1smea {
   fill: var(--svg-color--fff, #fff);
   d: path("M7.765 16.701V7.308a6.4 6.4 0 0 1 1.411-.955l5.647 8.8v-8.8a6.5 6.5 0 0 1 1.412.993v9.36c-.428.373-.902.69-1.412.941L9.176 8.82v8.828a7.5 7.5 0 0 1-1.411-.946");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="acj9wsb7i"/><path clip-rule="evenodd" class="bm03v0n8g"/><path class="rxa-1smea"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="acj9wsb7i"/><path class="bm03v0n8g"/><path class="rxa-1smea"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:nym-background",
 	});
 }

@@ -25,17 +25,16 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .qeetuzbhz {
   fill: var(--svg-color--fff, #fff);
   fill-rule: evenodd;
   d: path("m20 10.444l-4.8-4.667H8.8L4 10.444l8 7.778zm-2.222.222s-5.316-8-11.556 0c6.222 8 11.556 0 11.556 0");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="cst7j0b1b"/><path clip-rule="evenodd" class="qeetuzbhz"/><path clip-rule="evenodd" class="cia-fxytu"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="cst7j0b1b"/><path class="qeetuzbhz"/><path class="cia-fxytu"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:looks-background",
 	});
 }

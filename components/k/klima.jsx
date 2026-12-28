@@ -26,7 +26,7 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
   d: path("m21 3.563l-8.995 13.5l-8.988-13.5zm-2.183 1.125L12 14.813L5.182 4.688z");
 }
-</style><g class="kk3zybgtm"><path clip-rule="evenodd" class="zo-x662ph"/><path class="x5hw77bor"/><path class="nhm13fs8h"/></g>`,
+</style><g class="kk3zybgtm"><path class="zo-x662ph"/><path class="x5hw77bor"/><path class="nhm13fs8h"/></g>`,
 		"fallback": "token-branded:klima",
 	});
 }

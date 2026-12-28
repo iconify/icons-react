@@ -30,7 +30,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--000, #000);
   d: path("M24 0H0v24h24z");
 }
-</style><g class="ft5dv1b6b"><path class="mumfproca"/><path clip-rule="evenodd" class="ja91mhbcv"/><path clip-rule="evenodd" class="gjt-h6x0f"/></g>`,
+</style><g class="ft5dv1b6b"><path class="mumfproca"/><path class="ja91mhbcv"/><path class="gjt-h6x0f"/></g>`,
 		"fallback": "token-branded:qtcon-background",
 	});
 }

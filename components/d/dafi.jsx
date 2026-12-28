@@ -32,7 +32,7 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--131519, #131519);
   stop-opacity: 0;
 }
-</style><g class="ft5dv1b6b"><path clip-rule="evenodd" class="iosn6wdio"/><path fill="url(#SVGMJWoeeJe)" class="l2-injb9l"/><defs><linearGradient id="SVGMJWoeeJe" x1="16.364" x2="7.908" y1="9" y2="9" gradientUnits="userSpaceOnUse"><stop class="j3jm16bcf"/><stop offset="1" class="nd4krubmk"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path class="iosn6wdio"/><path fill="url(#SVGMJWoeeJe)" class="l2-injb9l"/><defs><linearGradient id="SVGMJWoeeJe" x1="16.364" x2="7.908" y1="9" y2="9" gradientUnits="userSpaceOnUse"><stop class="j3jm16bcf"/><stop offset="1" class="nd4krubmk"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:dafi",
 	});
 }

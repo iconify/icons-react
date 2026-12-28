@@ -29,8 +29,7 @@ function Component({width, height, ...props}) {
   d: path("m16.267 9.37l-2.134 1.211v4.901l-9.066-5.317v2.283c0 .565.299 1.082.784 1.37L16.267 20z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -38,7 +37,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--5892cd, #5892cd);
   d: path("M14.133 15.483v-2.661l-4-2.39l8.8-5.317l-1.898-.944a1.6 1.6 0 0 0-1.51.037L5.067 10.166z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="hfmn0jbtl"/><path class="zvb5nua0t"/><path class="c1ui5hbdr"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="hfmn0jbtl"/><path class="zvb5nua0t"/><path class="c1ui5hbdr"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:emaid-background",
 	});
 }

@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .n1mjunbsu {
   fill: var(--svg-color--fff, #fff);
 }
-</style><g class="n1mjunbsu"><path clip-rule="evenodd" class="g-gm1zb7u"/><path class="lcr385b6p"/></g>`,
+</style><g class="n1mjunbsu"><path class="g-gm1zb7u"/><path class="lcr385b6p"/></g>`,
 		"fallback": "token-branded:fwb",
 	});
 }

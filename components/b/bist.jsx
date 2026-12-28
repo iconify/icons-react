@@ -26,7 +26,7 @@ function Component({width, height, ...props}) {
 .o_q23xbak {
   stop-color: var(--svg-color--f68c1e, #f68c1e);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGO7I5vbkq)" clip-rule="evenodd" class="aak9r6b9l"/><defs><linearGradient id="SVGO7I5vbkq" x1="3.219" x2="20.005" y1="12" y2="12.303" gradientUnits="userSpaceOnUse"><stop class="o_q23xbak"/><stop offset="1" class="a8n59lb6r"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path fill="url(#SVGO7I5vbkq)" class="aak9r6b9l"/><defs><linearGradient id="SVGO7I5vbkq" x1="3.219" x2="20.005" y1="12" y2="12.303" gradientUnits="userSpaceOnUse"><stop class="o_q23xbak"/><stop offset="1" class="a8n59lb6r"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:bist",
 	});
 }

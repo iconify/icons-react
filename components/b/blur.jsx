@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .wk1yimy1d {
   fill: var(--svg-color--fd6e26, #fd6e26);
 }
-</style><g class="wk1yimy1d"><path clip-rule="evenodd" class="us9bc-bpp"/><path class="aae175bqz"/></g>`,
+</style><g class="wk1yimy1d"><path class="us9bc-bpp"/><path class="aae175bqz"/></g>`,
 		"fallback": "token-branded:blur",
 	});
 }

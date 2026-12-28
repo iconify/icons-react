@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .x45ajbl1j {
   d: path("m4 8l7.5 4.5V21L9 19.5v-6L6.5 12v6L4 16.5z");
 }
-</style><g class="okr_tya5f"><path class="x45ajbl1j"/><path clip-rule="evenodd" class="u18o4acax"/></g>`,
+</style><g class="okr_tya5f"><path class="x45ajbl1j"/><path class="u18o4acax"/></g>`,
 		"fallback": "token-branded:nabox",
 	});
 }

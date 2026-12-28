@@ -25,16 +25,15 @@ function Component({width, height, ...props}) {
   d: path("M24 0H0v24h24z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q5esctcsr {
   fill: var(--svg-color--fff, #fff);
   d: path("M17.365 6.097H6.635v2.988l8.429 5.833l-.601.51l-7.829-5.275v1.664c0 2.988 2.404 6.084 5.366 6.084c2.94 0 5.328-3.047 5.365-6.015L9.998 6.848h1.417l5.95 4.137z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="m7uycdddf"/><path clip-rule="evenodd" class="bbb6e170n"/><path class="q5esctcsr"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="m7uycdddf"/><path class="bbb6e170n"/><path class="q5esctcsr"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:dvpn-background",
 	});
 }

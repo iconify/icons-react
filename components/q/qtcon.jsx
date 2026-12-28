@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .r0jd0fpwr {
   d: path("M11.487 13.044q-.39.322-.79.615l2.88 2.885q.593-.462 1.153-.97a19 19 0 0 0 1.828-1.9c-.642-.58-1.483-1.164-2.824-1.164c-.984 0-1.712.243-2.247.534");
 }
-</style><g clip-rule="evenodd" class="nx5d-bc1s"><path class="i1sg4lbhw"/><path class="r0jd0fpwr"/></g>`,
+</style><g class="nx5d-bc1s"><path class="i1sg4lbhw"/><path class="r0jd0fpwr"/></g>`,
 		"fallback": "token-branded:qtcon",
 	});
 }

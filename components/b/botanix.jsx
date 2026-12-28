@@ -30,7 +30,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("m13.865 16.253l-.283-1.062a.426.426 0 0 0 .303-.519l-.744-2.778a.426.426 0 0 0-.522-.298l-.284-1.063a1.53 1.53 0 0 1 1.875 1.074l.024.09l.063.2l3.852 1.008c.39.053.744.265.972.583l.003.004L21 16.81l-.905.636l-1.88-3.325a.32.32 0 0 0-.215-.126l-.006-.001l-3.387-.9l.1.37l2.242 2.226c.267.267.417.621.417.998V20.1h-1.107v-3.412a.3.3 0 0 0-.091-.219l-1.238-1.228a1.54 1.54 0 0 1-1.065 1.012");
 }
-</style><g class="ft5dv1b6b"><path clip-rule="evenodd" class="cdi6gmbes"/><path clip-rule="evenodd" class="djqotub2z"/><path class="u5-qzybao"/></g>`,
+</style><g class="ft5dv1b6b"><path class="cdi6gmbes"/><path class="djqotub2z"/><path class="u5-qzybao"/></g>`,
 		"fallback": "token-branded:botanix",
 	});
 }

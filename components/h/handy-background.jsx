@@ -14,14 +14,13 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q9p2lpbjm {
   fill: var(--svg-color--ffaa4d, #ffaa4d);
   d: path("M24 0H0v24h24z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .tel3l4b6p {
@@ -33,7 +32,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M11.01 14.5a2.49 2.49 0 0 0 1.755-4.27A2.5 2.5 0 0 0 11 9.5zM8.5 4C7.12 4 6 5.025 6 6.285v11.43C6 18.975 7.12 20 8.5 20s2.5-1.025 2.5-2.285V6.285C11 5.025 9.88 4 8.5 4M11 9.5l-.01 5a2.49 2.49 0 0 1-1.755-4.27A2.5 2.5 0 0 1 11 9.5");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="q9p2lpbjm"/><path class="tel3l4b6p"/><path class="yb5byr6uh"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="q9p2lpbjm"/><path class="tel3l4b6p"/><path class="yb5byr6uh"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:handy-background",
 	});
 }

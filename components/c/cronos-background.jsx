@@ -24,8 +24,7 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -33,7 +32,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M15.267 13.87L12 15.737L8.728 13.87v-3.736l3.271-1.87l3.268 1.87l-1.36.778l-1.908-1.092l-1.908 1.092v2.177L12 14.182l1.908-1.091z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="bunnh2o0p"/><path class="b-apsi6ej"/><path class="wvy6nbcgq"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="bunnh2o0p"/><path class="b-apsi6ej"/><path class="wvy6nbcgq"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:cronos-background",
 	});
 }

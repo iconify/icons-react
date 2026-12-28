@@ -42,7 +42,7 @@ function Component({width, height, ...props}) {
 .yc30f3bns {
   d: path("M11.964 14.743c.386 0 .699-.058.699-.138c0-.074-.318-.137-.7-.137c-.386 0-.703.063-.703.137s.317.138.704.138");
 }
-</style><g class="n1mjunbsu"><path clip-rule="evenodd" class="dlvc1lj_o"/><path class="wzqldq4ma"/><path class="kx3twz02n"/><path class="rrrgsl_yn"/><path class="tvs46fb-k"/><path class="yc30f3bns"/><path class="l1x28rb3t"/></g>`,
+</style><g class="n1mjunbsu"><path class="dlvc1lj_o"/><path class="wzqldq4ma"/><path class="kx3twz02n"/><path class="rrrgsl_yn"/><path class="tvs46fb-k"/><path class="yc30f3bns"/><path class="l1x28rb3t"/></g>`,
 		"fallback": "token-branded:npm",
 	});
 }

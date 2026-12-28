@@ -26,7 +26,7 @@ function Component({width, height, ...props}) {
 .pguiu0b7m {
   d: path("M12.642 13.757a.28.28 0 0 1 .398.008l1.633 1.699a.28.28 0 0 1-.008.398a.28.28 0 0 1-.398-.008l-1.633-1.7a.28.28 0 0 1-.055-.307a.3.3 0 0 1 .063-.09");
 }
-</style><g class="oihi3-0ya"><path class="bj-1h2r_m"/><path clip-rule="evenodd" class="eeoy6wece"/><path class="pguiu0b7m"/></g>`,
+</style><g class="oihi3-0ya"><path class="bj-1h2r_m"/><path class="eeoy6wece"/><path class="pguiu0b7m"/></g>`,
 		"fallback": "token-branded:qash",
 	});
 }

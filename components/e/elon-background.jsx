@@ -82,11 +82,6 @@ function Component({width, height, ...props}) {
   d: path("M11.847 16.337c-.393-.372-.977-1.176-.16-1.384h.96c.338.087.757.484-.225 1.384c.243.173 1.008.316 1.363.367c.104 0 .307.044.277.217s-.243.173-.346.155l-.545-.086c-.195.056-.675.173-1.047.173a3.8 3.8 0 0 1-.994-.173l-.606.086c-.06-.021-.181-.095-.181-.216c0-.13.12-.155.181-.155c.402-.018 1.051-.251 1.328-.368zm-.328.58c.232-.053.457-.137.666-.252c.16.091.519.273.661.251c-.605.13-1.137.052-1.327 0");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rt8-ifo7b {
   fill: var(--svg-color--72572f, #72572f);
   d: path("M6.221 8.048c-.385.346-.964.355-1.375.29a2 2 0 0 1-.303-.07l.286.234l.086.07h-.311q.201.215.432.397c.152.104.926.091 1.298.074c-.182.26-.54.813-.54.977s.068.437.107.554c.017.238.043.808 0 1.193c-.021.177-.143.433-.29.675a7 7 0 0 1-.488.705c.354-.234.592-.433.67-.498l-.03.048l.082-.087c.043.251.147.783.186.93s.138.095.186.052c.021-.255.07-.865.073-1.297c.005-.303.096-.787.182-1.177c.074-.237.164-.462.281-.648c-.246-.601-.592-2.249-.065-4.082c-.346.389-.45 1.141-.45 1.643l-.012.013H6.22z");
@@ -97,11 +92,15 @@ function Component({width, height, ...props}) {
   d: path("M17.953 8.428a4 4 0 0 1-.822-.043a1.95 1.95 0 0 0-1.167.181c.086.385.618.891.873 1.099c-.173.013-.519.056-.475.138c.051.082.242.165.328.2c-.112.038-.16.094-.168.12c.16.238.722.58.986.718c-.044.138-.334.095-.472.06c.1.368.61.563.852.606c-.022.346-.009 1.496 0 2.032c.203-.263.406-.916.484-1.21c.096.518.268.903.428 1.154a.7.7 0 0 1-.047-.246c.013-.329-.087-1.051-.13-1.375l.528.233c.004-.095-.377-.553-.571-.774l.26-.07l-.407-.124l-.29-.52l.696.226l-.216-.308l.346-.225l-.458-.086l.41-.432l-.73.16l.242-.45c.095-.117.303-.368.333-.446c.035-.077-.087-.103-.147-.103l.108-.242h-.536l.242-.251h-.476v-.022z");
 }
 
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+
 .tla-svvjg {
   fill: var(--svg-color--000, #000);
   d: path("M6.244 7.835q-.007.607.065 1.21l.021-.004l-.017.03c.06.541.156 1.025.238 1.345a.6.6 0 0 0-.104.156a.55.55 0 0 1-.143-.272a1.2 1.2 0 0 1-.034-.39a.104.104 0 0 0-.095-.103a.104.104 0 0 0-.113.09c-.008.113-.004.286.043.455c.04.155.117.324.269.419a3 3 0 0 0-.052.186l-.415-.324l.013.272l.354.273q-.112.643-.173 1.293l-.03-.208l-.614.424q-.157.236-.333.458c.354-.233.592-.432.67-.497l-.047.086l.164-.112l.121.873l.208-.008q.053-1.143.237-2.27l.005-.01a.1.1 0 0 0 .017-.099q.057-.233.143-.458c.034-.07.065-.104.082-.113l.06-.043l-.017-.069a11 11 0 0 1-.285-1.73c-.056-.717-.044-1.487.125-2.119a.1.1 0 0 0-.009-.073a2.8 2.8 0 0 0-.354 1.332");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path fill="url(#SVGo6rFqdpO)" class="i3t1rx59q"/><path class="e18xv1bjx"/><path class="s58bizb0d"/><path class="ei0-f2bhn"/><path class="rt8-ifo7b"/><path class="eyl810bjs"/><path clip-rule="evenodd" class="nbe6jwbnm"/><path class="n3pw3dbgz"/><path class="l0uy0abzw"/><path class="e68khbdsu"/><path class="tla-svvjg"/><path class="i_l387b2v"/><path class="c4374tbcc"/><path class="fkhefdkme"/></g><defs><linearGradient id="SVGo6rFqdpO" x1="11.998" x2="11.998" y1="3.999" y2="19.999" gradientUnits="userSpaceOnUse"><stop offset=".46" class="gf9f92xyu"/><stop offset="1" class="l23sodqhh"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path fill="url(#SVGo6rFqdpO)" class="i3t1rx59q"/><path class="e18xv1bjx"/><path class="s58bizb0d"/><path class="ei0-f2bhn"/><path class="rt8-ifo7b"/><path class="eyl810bjs"/><path class="nbe6jwbnm"/><path class="n3pw3dbgz"/><path class="l0uy0abzw"/><path class="e68khbdsu"/><path class="tla-svvjg"/><path class="i_l387b2v"/><path class="c4374tbcc"/><path class="fkhefdkme"/></g><defs><linearGradient id="SVGo6rFqdpO" x1="11.998" x2="11.998" y1="3.999" y2="19.999" gradientUnits="userSpaceOnUse"><stop offset=".46" class="gf9f92xyu"/><stop offset="1" class="l23sodqhh"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:elon-background",
 	});
 }

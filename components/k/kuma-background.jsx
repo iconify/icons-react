@@ -64,14 +64,13 @@ function Component({width, height, ...props}) {
   d: path("M13.35 7.026c.5.047.749-.07.772-.54c-.451-.236-.847-.086-.771.54");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .rq5zoybpe {
   fill: var(--svg-color--f9ae5f, #f9ae5f);
   d: path("M5.977 15.321c.574.033.117 0 .475.292c1.251 1.063 2.753-2.25.334-2.202c-1.694.047-2.179 2.418-.282 2.875c.654.155.343.047.47-.047c-.593-.377-.842-.142-.997-.918");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .t-gzkeysc {
@@ -103,7 +102,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--0b0906, #0b0906);
   d: path("M16.423 4.588c-.8-.179-1.444.621-1.656 1.059c.343.282.423.094 1.19.588c.763.494.716.659 1.167.682c-.023-.87-.404-1.694-.705-2.329zm-7.66 2.179c-.024.033-.212-.047-.132.635l.776 1.835c.311-.301.344-.823.5-1.223c.201-.518.441-.786.644-1.083c-.419-.32-1.346-.367-1.788-.164");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="tpbtr0gqu"/><path class="t-gzkeysc"/><path class="b18cjpbyh"/><path class="uaguwemvw"/><path class="toq1zcbmy"/><path class="emze8co_n"/><path class="l-4n4jbky"/><path class="rq5zoybpe"/><path class="j2ck-jw1a"/><path class="f-vyrqbbf"/><path class="ub0mjn4ta"/><path class="lcq5pjyhd"/><path class="yjslj4bhn"/><path class="cv4ft3cos"/><path class="lsbkgjbjz"/><path class="o2aworovc"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="tpbtr0gqu"/><path class="t-gzkeysc"/><path class="b18cjpbyh"/><path class="uaguwemvw"/><path class="toq1zcbmy"/><path class="emze8co_n"/><path class="l-4n4jbky"/><path class="rq5zoybpe"/><path class="j2ck-jw1a"/><path class="f-vyrqbbf"/><path class="ub0mjn4ta"/><path class="lcq5pjyhd"/><path class="yjslj4bhn"/><path class="cv4ft3cos"/><path class="lsbkgjbjz"/><path class="o2aworovc"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:kuma-background",
 	});
 }

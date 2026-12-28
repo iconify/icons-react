@@ -48,17 +48,16 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--fa52a0, #fa52a0);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .q24_z7bmd {
   stop-color: var(--svg-color--d563ad, #d563ad);
 }
 
 .r4i437pya {
   d: path("M24 0H0v24h24z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .va0fh467p {
@@ -78,7 +77,7 @@ function Component({width, height, ...props}) {
 .zri6_ybmj {
   stop-color: var(--svg-color--ba6fb6, #ba6fb6);
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVGADZAIcaI)" class="r4i437pya"/><path clip-rule="evenodd" class="hty-8gk8q"/><path clip-rule="evenodd" class="va0fh467p"/></g><defs><linearGradient id="SVGADZAIcaI" x1="9.432" x2="14.509" y1="4.471" y2="19.551" gradientUnits="userSpaceOnUse"><stop class="f_xxmmhtp"/><stop offset=".044" class="e364r6b1f"/><stop offset=".118" class="fgz813b_b"/><stop offset=".216" class="d57466_cm"/><stop offset=".296" class="zri6_ybmj"/><stop offset=".375" class="w8qs_zbbn"/><stop offset=".468" class="q24_z7bmd"/><stop offset=".58" class="yfzgopbwm"/><stop offset=".709" class="ayuwdmbkc"/><stop offset=".823" class="jbv30jb5a"/><stop offset="1" class="o8mdk3m5a"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVGADZAIcaI)" class="r4i437pya"/><path class="hty-8gk8q"/><path class="va0fh467p"/></g><defs><linearGradient id="SVGADZAIcaI" x1="9.432" x2="14.509" y1="4.471" y2="19.551" gradientUnits="userSpaceOnUse"><stop class="f_xxmmhtp"/><stop offset=".044" class="e364r6b1f"/><stop offset=".118" class="fgz813b_b"/><stop offset=".216" class="d57466_cm"/><stop offset=".296" class="zri6_ybmj"/><stop offset=".375" class="w8qs_zbbn"/><stop offset=".468" class="q24_z7bmd"/><stop offset=".58" class="yfzgopbwm"/><stop offset=".709" class="ayuwdmbkc"/><stop offset=".823" class="jbv30jb5a"/><stop offset="1" class="o8mdk3m5a"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:sushiswap-background",
 	});
 }

@@ -25,8 +25,7 @@ function Component({width, height, ...props}) {
   d: path("M24 0H0v24h24z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -34,7 +33,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M13.158 13.633a1.84 1.84 0 0 1-.86.212a1.83 1.83 0 0 1-1.061-.336a1.45 1.45 0 0 1-.603.131a1.426 1.426 0 0 1-1.436-1.418c0-.782.643-1.417 1.436-1.417q.156 0 .302.031a1.84 1.84 0 0 1 1.362-.602c.9 0 1.646.641 1.8 1.485a1.08 1.08 0 0 1 .806 1.044c0 .598-.49 1.082-1.095 1.082a1.1 1.1 0 0 1-.651-.212m4.379-4.583l-.114-.18a.447.447 0 0 1 .428-.583c.248 0 .45.2.45.445a.452.452 0 0 1-.763.319M6.58 8.866l-.12.188a.452.452 0 0 1-.76-.322c0-.246.202-.445.45-.445a.447.447 0 0 1 .43.579m5.418-3.089c.249 0 .45-.198.45-.444a.447.447 0 0 0-.45-.444a.45.45 0 0 0-.45.444a.447.447 0 0 0 .45.444m.45 12.89a.447.447 0 0 1-.45.444c-.248 0-.45-.199-.45-.444s.202-.444.45-.444c.249 0 .45.199.45.444M6.15 15.715c.249 0 .45-.199.45-.444a.447.447 0 0 0-.45-.445a.448.448 0 0 0-.414.616a.45.45 0 0 0 .414.273m12.15-.444a.447.447 0 0 1-.45.444a.45.45 0 0 1-.45-.444c0-.246.202-.445.45-.445s.45.2.45.445");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="gek8nundc"/><path class="yqk5hacxd"/><path clip-rule="evenodd" class="f583znx_c"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="gek8nundc"/><path class="yqk5hacxd"/><path class="f583znx_c"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:storj-background",
 	});
 }

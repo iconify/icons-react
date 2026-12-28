@@ -49,14 +49,13 @@ function Component({width, height, ...props}) {
   d: path("M24 0H0v24h24z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .squuop23o {
   fill: var(--svg-color--fff, #fff);
   d: path("m9.534 16.8l-.226-.756a1.6 1.6 0 0 1-1.511 1.032c-.543.177-.676.79-.676 1.075a1.4 1.4 0 0 1 1.058-.444c.19.013.675 0 1.049-.178c.373-.165.36-.556.31-.729z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .tnaukqbtx {
@@ -79,7 +78,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M6.77 16.836c.062.054.582.165.831.214c-.386.2-.586.746-.635 1c-.685-.285-.418-.93-.196-1.214m6.822-8.968l.506-1.076c-3.555-1-4.035 1.804-3.835 3.329c.178.547.556 1.72.614 2.03c.062.312-.17 1-.29 1.303c1.272-1.347 1.085-2.564 1.098-2.778c.018-.213-.057-.928-.093-1.057a2 2 0 0 1 0-.498c.071-.64.613-1.218.755-1.249c.12-.027.094.053.067.098c-.231.209-.67.79-.591 1.44c.098.817 1.489 1.066 1.724 1.146c.192.067.347.285.4.383a1.337 1.337 0 0 0-.697-1.645c-.143-.009-.436-.15-.485-.644c-.044-.49.534-.725.827-.778zm1.741.084l-.089-.809a1.93 1.93 0 0 1 1.293.347l-.813.622a1 1 0 0 0-.387-.16zm3.005-1.019a1.3 1.3 0 0 1 0-.609L19.4 5.45c.094 0 .089.058.071.089zm-.812-.013l.68-.52a1.8 1.8 0 0 0 0 .711l-.614.747c-.133-.267-.098-.738-.066-.933zM16.83 8.8c-.168-.213-.146-.893-.115-1.208l.649-.525c-.034.32.011.644.133.943zm-1.883.867c.4.036.987.374 1.227.538c.36.28.338.876-.076.716c-.417-.16-1.12-1.25-1.15-1.254");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="my8z44j0b"/><path clip-rule="evenodd" class="uqjtz20rq"/><path class="u8sxybews"/><path class="c9vld0gnr"/><path class="vdpe2fvvn"/><path class="tnaukqbtx"/><path class="a_t2r-qgs"/><path class="brh-p3brr"/><path class="ixp1l0b1r"/><path class="c8cp8e5ar"/><path class="squuop23o"/><path class="ifgy-tk2m"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="my8z44j0b"/><path class="uqjtz20rq"/><path class="u8sxybews"/><path class="c9vld0gnr"/><path class="vdpe2fvvn"/><path class="tnaukqbtx"/><path class="a_t2r-qgs"/><path class="brh-p3brr"/><path class="ixp1l0b1r"/><path class="c8cp8e5ar"/><path class="squuop23o"/><path class="ifgy-tk2m"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:juld-background",
 	});
 }

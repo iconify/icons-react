@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--f24139, #f24139);
   fill-rule: evenodd;
 }
-</style><g clip-rule="evenodd" class="wpdx7obxw"><path class="m9gwogbfs"/><path class="t47ktnq7t"/></g>`,
+</style><g class="wpdx7obxw"><path class="m9gwogbfs"/><path class="t47ktnq7t"/></g>`,
 		"fallback": "token-branded:chrp",
 	});
 }

@@ -25,7 +25,7 @@ function Component({width, height, ...props}) {
   d: path("M20.696 10.673c1.1 4.094-1.786 8.477-6.387 9.707c-4.594 1.23-9.287-1.127-10.382-5.226c2.156 2.613 5.88 3.745 9.462 2.89c3.779-.898 6.708-3.849 7.307-7.371");
   opacity: var(--svg-opacity--0-69, 0.69);
 }
-</style><g class="ft5dv1b6b"><path clip-rule="evenodd" class="bb99zdcxa"/><path class="kjl088ivl"/></g>`,
+</style><g class="ft5dv1b6b"><path class="bb99zdcxa"/><path class="kjl088ivl"/></g>`,
 		"fallback": "token-branded:ooki",
 	});
 }

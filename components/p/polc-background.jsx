@@ -24,8 +24,7 @@ function Component({width, height, ...props}) {
   d: path("M14.376 6.443c0-.145.148-.262.29-.262h.97c.143 0 .314.117.314.261s-.115.225-.258.225h-.055v1.15c0 .164.037.308.2.308h.096c.09-.024.337-.087.34-.289c.005-.28.333-.227.333-.02c0 .31-.131.851-.404.784c-.097-.025-.12-.086-.342-.145h-1.198a.17.17 0 0 1-.168-.17c0-.094.08-.16.173-.16V6.667h-.033c-.143 0-.258-.08-.258-.224m4.525 1.336c-.14-.071-.27.03-.318.089c-.036.045-.085.13-.422.13c-.42 0-.686-.752-.67-.909s.06-.41.369-.423c.308-.014.404.154.54.423c.109.216.273.209.342.178c.11-.056.32-.213.285-.393c-.044-.225-.126-.529-.239-.566c-.09-.03-.254.023-.325.054c-.125-.134-.423-.176-.557-.18c-.73 0-1.3.56-1.3 1.157s.557 1.266 1.3 1.266c.594 0 .911-.255.995-.382c.058-.118.14-.373 0-.444");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -44,7 +43,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--630655, #630655);
   d: path("M16.606 10.546C18.48 10.546 20 9.135 20 7.394c0-1.74-1.52-3.151-3.394-3.151s-3.394 1.41-3.394 3.151s1.52 3.152 3.394 3.152");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="yatw5vb4k"/><path class="yvd-rtbed"/><path clip-rule="evenodd" class="ypbzdnbzt"/><path class="lowbqlbkg"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="yatw5vb4k"/><path class="yvd-rtbed"/><path class="ypbzdnbzt"/><path class="lowbqlbkg"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:polc-background",
 	});
 }

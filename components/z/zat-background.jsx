@@ -44,16 +44,15 @@ function Component({width, height, ...props}) {
   d: path("M8.16 9.111c.028.02.047.029.066.029h7.609l.023-.005l.02-.014c.013 0 .022 0 .032.01l.301.329c.024.023.028.047.014.06H7.793c-.01 0-.01 0-.01-.009zm8.075.409v.424h-8.47v-.423zm-8.47.424h8.47v.39h-8.47zm0 .391h8.47v.494h-8.47z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r5g0djbpp {
   fill: var(--svg-color--000, #000);
   d: path("M7.765 10.828h8.47v.386h-8.47zm0 .386h3.294l-.066.094l-.31.358a.22.22 0 0 1-.16.075H7.765zm5.167 0h3.303v.518H13.61c-.047 0-.089 0-.136-.01a.1.1 0 0 1-.042-.023l-.344-.391a.1.1 0 0 1-.047-.019a.3.3 0 0 1-.042-.047a.1.1 0 0 0-.066-.028m3.579 1.576a8.5 8.5 0 0 1-.019 1.247c-.038.438.188.706.593.753c.165.019.33.09.508.207c.01.01.01.014 0 .024l-1.633 2.004c-.018.02-.028.02-.023-.01a2.4 2.4 0 0 0-.25-1.425a9 9 0 0 0-.466-.777c-.258-.409-.183-.87.057-1.27q.106-.17.424-.438q.405-.331.8-.677l.004.004v.358zm-9.44 1.981c.33-.141.499-.41.504-.79q.002-.353-.038-.767c-.017-.206 0-.413.052-.612l.01-.003l.009.003a5 5 0 0 1 .814.503c.437.334.668.796.508 1.355c-.132.471-.414.848-.668 1.243c-.113.179-.17.405-.174.616a1.6 1.6 0 0 1-.109.518a.02.02 0 0 1-.016.007a.02.02 0 0 1-.017-.007l-1.552-1.892c-.02-.028-.015-.037.018-.037q.34 0 .66-.142zm7.281-1.331v1.34l.433 1.294a.24.24 0 0 1 .037.15v1.422H9.177v-1.341c0-.085.028-.188.075-.264l.376-1.308c.024-.037.02-.085.02-.127v-1.002c0-.042.032-.085.056-.118l.752-.96a.1.1 0 0 1 .066-.042c.07 0 .132-.014.198-.014h2.875c.01 0 .014.014.02.014l.008.014z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="js0zvtb8i"/><path class="bzbd5ubnb"/><path class="ibrjz_bcm"/><path class="fo8hlub2h"/><path class="l02_p6icd"/><path class="r5g0djbpp"/><path class="dulmkuc7f"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="js0zvtb8i"/><path class="bzbd5ubnb"/><path class="ibrjz_bcm"/><path class="fo8hlub2h"/><path class="l02_p6icd"/><path class="r5g0djbpp"/><path class="dulmkuc7f"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:zat-background",
 	});
 }

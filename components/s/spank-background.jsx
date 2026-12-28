@@ -24,21 +24,20 @@ function Component({width, height, ...props}) {
   d: path("m16.04 8.925l-1.339 4.897l-1.106-.077l.834-5.05zm-1.168 5.408l-.348 1.73l-1.47-.428l.336-1.66z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r3gjk4x7j {
   fill: var(--svg-color--ff3b81, #ff3b81);
   d: path("M24 0H0v24h24z");
+}
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
 }
 
 .ysi5rb6hv {
   fill: var(--svg-color--fff, #fff);
   d: path("M6.597 16.466v.103H5.539v-1.94l-.033.107l-1.011-.309l.571-1.869l-.07.105l-.877-.592l1.096-1.624l-.105.084l-.665-.822L6.02 8.432l-.201.078l-.379-.988l1.883-.723l-.22.016l-.074-1.056l1.972-.138l-.178-.04l.238-1.031l1.884.434l-.119-.068l.529-.916l1.643.949l-.064-.069l.773-.721l1.28 1.371l-.027-.056l.95-.463l.82 1.683l-.007-.047l1.045-.166l.308 1.943l.022-.138l1.045.166l-.313 1.972l.077-.158l.95.463l-.88 1.805l.13-.138l.773.722l-1.368 1.466l.166-.095l.53.916l-1.72.992l.173-.04l.238 1.03l-1.9.44l.146.01l-.073 1.055l-1.901-.133l.096.037l-.379.987l-1.82-.698l.115.093l-.665.822l-1.502-1.216l.073.11l-.876.59l-1.074-1.591l.032.104l-1.012.31zm0-1.257l.66-.202l.514 1.68l.571-.386l.977 1.448l.435-.539l1.354 1.096l.242-.63l1.63.625l.048-.682l1.745.122l-.157-.68l1.71-.396l-.354-.613l1.527-.882l-.523-.487l1.206-1.293l-.644-.314l.776-1.59l-.704-.112l.277-1.746l-.673.107l-.276-1.746l-.607.296l-.77-1.58l-.494.462l-1.19-1.278l-.342.59l-1.508-.87l-.156.675l-1.697-.392l.05.704l-1.743.123l.258.67l-1.64.63l.44.545l-1.376 1.115l.581.392l-.992 1.471l.668.205l-.518 1.695h.695z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="r3gjk4x7j"/><path class="o5lrb99wm"/><path class="ysi5rb6hv"/><path class="k_qfrwbwh"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="r3gjk4x7j"/><path class="o5lrb99wm"/><path class="ysi5rb6hv"/><path class="k_qfrwbwh"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:spank-background",
 	});
 }

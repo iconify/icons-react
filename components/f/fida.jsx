@@ -52,7 +52,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--8081ee, #8081ee);
   d: path("M11.768 11.863h.459v9h-.46z");
 }
-</style><g class="ft5dv1b6b"><path class="dklyl40xv"/><path fill="url(#SVGwZIvEejJ)" clip-rule="evenodd" class="frmcr_bou"/><path class="v_vykh7iv"/><path class="g42urvhbk"/><path class="jgdsabc-x"/><path clip-rule="evenodd" class="uzrn6f27t"/><defs><linearGradient id="SVGwZIvEejJ" x1="14.058" x2="5.645" y1="1.254" y2="20.342" gradientUnits="userSpaceOnUse"><stop class="hmfiphj9y"/><stop offset="1" class="ht8zy-hyf"/></linearGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path class="dklyl40xv"/><path fill="url(#SVGwZIvEejJ)" class="frmcr_bou"/><path class="v_vykh7iv"/><path class="g42urvhbk"/><path class="jgdsabc-x"/><path class="uzrn6f27t"/><defs><linearGradient id="SVGwZIvEejJ" x1="14.058" x2="5.645" y1="1.254" y2="20.342" gradientUnits="userSpaceOnUse"><stop class="hmfiphj9y"/><stop offset="1" class="ht8zy-hyf"/></linearGradient></defs></g>`,
 		"fallback": "token-branded:fida",
 	});
 }

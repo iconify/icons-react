@@ -69,8 +69,7 @@ function Component({width, height, ...props}) {
   d: path("M12.002 4a8 8 0 1 1-.004 16a8 8 0 0 1 .004-16");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -87,7 +86,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--2b2a29, #2b2a29);
   d: path("M10.226 11.11c.248 0 .444.302.444.666c0 .373-.196.666-.444.666c-.24 0-.445-.302-.445-.666c.005-.364.205-.667.444-.667m3.554 0c.249 0 .445.302.445.666c0 .373-.196.666-.445.666c-.24 0-.444-.302-.444-.666s.195-.667.444-.667");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="ppnmo1bkc"/><path class="t-sd63bha"/><path class="am_ffacxi"/><path class="la6hlsrxn"/><path fill="url(#SVGtFNeLbXg)" class="cwgj9pb6b"/><path fill="url(#SVGNr5v0dqr)" class="p86n-bb7u"/><path class="e44doqv7u"/><path class="zd_kfdc_g"/><path class="l709q6j2h"/><path class="lqry04bcm"/></g><defs><linearGradient id="SVGtFNeLbXg" x1="6.007" x2="19.029" y1="6.628" y2="16.91" gradientUnits="userSpaceOnUse"><stop class="uiqwzjb_e"/><stop offset=".73" class="ji9ej4bzw"/></linearGradient><linearGradient id="SVGNr5v0dqr" x1="12.001" x2="12.001" y1="4" y2="20" gradientUnits="userSpaceOnUse"><stop class="ggqwzccao"/><stop offset="1" class="hku5g7bmc"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="ppnmo1bkc"/><path class="t-sd63bha"/><path class="am_ffacxi"/><path class="la6hlsrxn"/><path fill="url(#SVGtFNeLbXg)" class="cwgj9pb6b"/><path fill="url(#SVGNr5v0dqr)" class="p86n-bb7u"/><path class="e44doqv7u"/><path class="zd_kfdc_g"/><path class="l709q6j2h"/><path class="lqry04bcm"/></g><defs><linearGradient id="SVGtFNeLbXg" x1="6.007" x2="19.029" y1="6.628" y2="16.91" gradientUnits="userSpaceOnUse"><stop class="uiqwzjb_e"/><stop offset=".73" class="ji9ej4bzw"/></linearGradient><linearGradient id="SVGNr5v0dqr" x1="12.001" x2="12.001" y1="4" y2="20" gradientUnits="userSpaceOnUse"><stop class="ggqwzccao"/><stop offset="1" class="hku5g7bmc"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:mochi-background",
 	});
 }

@@ -29,11 +29,10 @@ function Component({width, height, ...props}) {
   d: path("M13.882 5.882a1.882 1.882 0 1 1-3.764 0a1.882 1.882 0 0 1 3.764 0m0 12.236a1.882 1.882 0 1 1-3.764 0a1.882 1.882 0 0 1 3.764 0M4.94 12.94h14.12v2.353H4.94z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="bta_82cvz"/><path class="pc71ewbwa"/><path class="io3jjc2xi"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="bta_82cvz"/><path class="pc71ewbwa"/><path class="io3jjc2xi"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:jst-background",
 	});
 }

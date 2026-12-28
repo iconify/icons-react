@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
 .wvvun6bpf {
   d: path("M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-.562 0a8.437 8.437 0 1 1-16.875 0a8.438 8.438 0 1 1 16.875 0");
 }
-</style><g clip-rule="evenodd" class="jeq9cibzx"><path class="wvvun6bpf"/><path class="dhhnr_b2i"/></g>`,
+</style><g class="jeq9cibzx"><path class="wvvun6bpf"/><path class="dhhnr_b2i"/></g>`,
 		"fallback": "token-branded:silk",
 	});
 }

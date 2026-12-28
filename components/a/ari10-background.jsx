@@ -30,11 +30,6 @@ function Component({width, height, ...props}) {
   d: path("M24 0H0v24h24z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .qskglsbkl {
   fill: var(--svg-color--fff, #fff);
   d: path("M11.315 18.4a6.4 6.4 0 0 0 5.988-4.128a2.6 2.6 0 0 0 1.079-.38a7.315 7.315 0 0 1-13.133 2.195a.434.434 0 0 1 .229-.645l.009-.005c.206-.073.43.01.553.183a6.39 6.39 0 0 0 5.275 2.78M5.51 8.316a.48.48 0 0 0 .658-.123a6.4 6.4 0 0 1 10.925 1.065c.407.013.781.114 1.115.292A7.314 7.314 0 0 0 5.396 7.703a.434.434 0 0 0 .114.613m-1.097 5.057a.09.09 0 0 0 .086-.046l1.248-2.377a.092.092 0 0 1 .165 0l1.248 2.377a.1.1 0 0 0 .087.046h.32a.094.094 0 0 0 .082-.137l-1.586-3.017a.09.09 0 0 0-.083-.046h-.3a.09.09 0 0 0-.083.046L4.01 13.236a.094.094 0 0 0 .087.136h.32zm5.53-3.2H8.207a.09.09 0 0 0-.092.091v3.017c0 .05.041.091.091.091h.275a.09.09 0 0 0 .091-.09V10.63h1.371c.224 0 .457.265.457.457q-.002.458-.457.457h-.621a.09.09 0 0 0-.092.092v.333q.002.03.023.06l1.079 1.312a.1.1 0 0 0 .068.032h.366c.078 0 .119-.092.073-.147l-.95-1.225c.539 0 .969-.36.969-.914c0-.48-.458-.914-.915-.914m1.92 3.2a.09.09 0 0 1-.091-.092v-3.017c0-.05.04-.091.091-.091h.274c.05 0 .092.04.092.091v3.017a.09.09 0 0 1-.091.091z");
@@ -45,7 +40,11 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
   d: path("M17.028 12.915a1.143 1.143 0 1 0 0-2.286a1.143 1.143 0 0 0 0 2.286m0 .457a1.6 1.6 0 0 0 1.6-1.6a1.6 1.6 0 1 0-1.6 1.6");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="n-g72e1xw"/><path class="qskglsbkl"/><path clip-rule="evenodd" class="s1myv5bms"/><path class="kov3m9mvu"/><path clip-rule="evenodd" class="kr79niftu"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="n-g72e1xw"/><path class="qskglsbkl"/><path class="s1myv5bms"/><path class="kov3m9mvu"/><path class="kr79niftu"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:ari10-background",
 	});
 }

@@ -24,8 +24,7 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -33,7 +32,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--fff, #fff);
   d: path("M4.458 11.69a3.6 3.6 0 0 1-.418-1.704c2.863-1.896 8.722-5.71 9.244-5.781a1.7 1.7 0 0 1 1.066.165c4.463 5.122 5.397 9.403 5.622 12.183c.104.732-.027 2.347-1.363 3.001c-1.67.825-3.1-.198-4.259-.473c-1.154-.28-3.517-1.181-4.61-1.884c-1.089-.71-1.523-1.248-2.117-1.803c-.599-.56-2.715-2.918-3.165-3.704");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="baxatnwkd"/><path class="tpm3z8d_y"/><path class="b28j2_01b"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="baxatnwkd"/><path class="tpm3z8d_y"/><path class="b28j2_01b"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:yam-background",
 	});
 }

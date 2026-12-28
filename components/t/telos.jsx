@@ -50,7 +50,7 @@ function Component({width, height, ...props}) {
 .uhpfn7b0c {
   stop-color: var(--svg-color--70c38d, #70c38d);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGWLkQu2eT)" clip-rule="evenodd" class="lgmx_ezil"/><defs><radialGradient id="SVGWLkQu2eT" cx="0" cy="0" r="1" gradientTransform="matrix(0 9 -9 0 12 12)" gradientUnits="userSpaceOnUse"><stop offset=".152" class="e_2-umb1f"/><stop offset=".247" class="uhpfn7b0c"/><stop offset=".344" class="mg2moo9so"/><stop offset=".488" class="i79ik-y1l"/><stop offset=".66" class="a83se-jqe"/><stop offset=".76" class="miyjgdbpq"/><stop offset=".871" class="fdjww1bxa"/><stop offset="1" class="kjqhrdxca"/></radialGradient></defs></g>`,
+</style><g class="ft5dv1b6b"><path fill="url(#SVGWLkQu2eT)" class="lgmx_ezil"/><defs><radialGradient id="SVGWLkQu2eT" cx="0" cy="0" r="1" gradientTransform="matrix(0 9 -9 0 12 12)" gradientUnits="userSpaceOnUse"><stop offset=".152" class="e_2-umb1f"/><stop offset=".247" class="uhpfn7b0c"/><stop offset=".344" class="mg2moo9so"/><stop offset=".488" class="i79ik-y1l"/><stop offset=".66" class="a83se-jqe"/><stop offset=".76" class="miyjgdbpq"/><stop offset=".871" class="fdjww1bxa"/><stop offset="1" class="kjqhrdxca"/></radialGradient></defs></g>`,
 		"fallback": "token-branded:telos",
 	});
 }

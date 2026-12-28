@@ -29,7 +29,7 @@ function Component({width, height, ...props}) {
   fill: var(--svg-color--f3ba2f, #f3ba2f);
   d: path("M12 21a9 9 0 1 0 0-18a9 9 0 0 0 0 18");
 }
-</style><g class="ft5dv1b6b"><path class="x0_7deb4j"/><path clip-rule="evenodd" class="nzcce5bkw"/><path class="rb_u9tdtf"/></g>`,
+</style><g class="ft5dv1b6b"><path class="x0_7deb4j"/><path class="nzcce5bkw"/><path class="rb_u9tdtf"/></g>`,
 		"fallback": "token-branded:wow",
 	});
 }

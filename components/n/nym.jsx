@@ -22,7 +22,7 @@ function Component({width, height, ...props}) {
   fill-rule: evenodd;
   d: path("M21 12a9 9 0 1 0-18 0a9 9 0 0 0 18 0m-1.059 0a7.941 7.941 0 1 0-15.883 0a7.941 7.941 0 0 0 15.883 0");
 }
-</style><g class="pde511gmx"><path clip-rule="evenodd" class="zlu6ccbna"/><path class="s-4sseo7q"/></g>`,
+</style><g class="pde511gmx"><path class="zlu6ccbna"/><path class="s-4sseo7q"/></g>`,
 		"fallback": "token-branded:nym",
 	});
 }

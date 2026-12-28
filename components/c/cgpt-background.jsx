@@ -52,8 +52,7 @@ function Component({width, height, ...props}) {
   stop-color: var(--svg-color--17dac6, #17dac6);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -77,7 +76,7 @@ function Component({width, height, ...props}) {
 .y81yarbbb {
   stop-color: var(--svg-color--e9be4d, #e9be4d);
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path fill="url(#SVGEJTKRdVM)" class="eluniclwg"/><path class="typepabds"/><path fill="url(#SVGnOvDoeCS)" class="d0ac0xb2t"/><path class="l0zc2cckr"/></g><defs><linearGradient id="SVGEJTKRdVM" x1="19.297" x2="3.221" y1="5.74" y2="16.004" gradientUnits="userSpaceOnUse"><stop class="u7fgqqe3e"/><stop offset=".28" class="doqzoh6-z"/><stop offset=".52" class="x8a6b6t1a"/><stop offset=".84" class="mxoss6b7e"/><stop offset="1" class="c3kbdebxc"/></linearGradient><linearGradient id="SVGnOvDoeCS" x1="19.429" x2="3.536" y1="4.576" y2="8.635" gradientUnits="userSpaceOnUse"><stop class="a5smp0b1q"/><stop offset=".25" class="wm3303biu"/><stop offset=".47" class="y81yarbbb"/><stop offset="1" class="ldsqdum1k"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`,
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path fill="url(#SVGEJTKRdVM)" class="eluniclwg"/><path class="typepabds"/><path fill="url(#SVGnOvDoeCS)" class="d0ac0xb2t"/><path class="l0zc2cckr"/></g><defs><linearGradient id="SVGEJTKRdVM" x1="19.297" x2="3.221" y1="5.74" y2="16.004" gradientUnits="userSpaceOnUse"><stop class="u7fgqqe3e"/><stop offset=".28" class="doqzoh6-z"/><stop offset=".52" class="x8a6b6t1a"/><stop offset=".84" class="mxoss6b7e"/><stop offset="1" class="c3kbdebxc"/></linearGradient><linearGradient id="SVGnOvDoeCS" x1="19.429" x2="3.536" y1="4.576" y2="8.635" gradientUnits="userSpaceOnUse"><stop class="a5smp0b1q"/><stop offset=".25" class="wm3303biu"/><stop offset=".47" class="y81yarbbb"/><stop offset="1" class="ldsqdum1k"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`,
 		"fallback": "token-branded:cgpt-background",
 	});
 }

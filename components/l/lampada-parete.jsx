@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/xm4kj_eim.css';
+import '../../css/o/oflaw9bhj.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="xm4kj_eim"/>`,
+		"content": `<path class="oflaw9bhj"/>`,
 		"fallback": "cbi:lampada-parete",
 	});
 }

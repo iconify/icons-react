@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/cbi",
   "type": "module",
-  "version": "1.0.59",
+  "version": "1.0.60",
   "homepage": "https://icon-sets.iconify.design/cbi/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -3154,6 +3154,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/immich.jsx"
     },
+    "./indigo-o2-roundall": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/indigo-o2-roundall.jsx"
+    },
     "./infimech": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/infimech.jsx"
@@ -4333,6 +4337,18 @@
     "./nzpost": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/nzpost.jsx"
+    },
+    "./o2": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/o2.jsx"
+    },
+    "./o2-arena": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/o2-arena.jsx"
+    },
+    "./o2-arena-roundall": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/o2-arena-roundall.jsx"
     },
     "./oauth": {
       "types": "./types/hqrkovbr.d.ts",

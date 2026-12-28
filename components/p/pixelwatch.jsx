@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/z/z1-wlb8ia.css';
+import '../../css/l/lxb0y8b5v.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="z1-wlb8ia"/>`,
+		"content": `<path class="lxb0y8b5v"/>`,
 		"fallback": "cbi:pixelwatch",
 	});
 }

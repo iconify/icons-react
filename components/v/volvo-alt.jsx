@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/i/iaug_gb9v.css';
+import '../../css/s/sqq207b-f.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="iaug_gb9v"/>`,
+		"content": `<path class="sqq207b-f"/>`,
 		"fallback": "cbi:volvo-alt",
 	});
 }

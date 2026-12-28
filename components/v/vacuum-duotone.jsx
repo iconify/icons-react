@@ -1,0 +1,36 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.au98wn2bd {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M13 20L15.5351 20C16.2267 21.1956 17.5194 22 19 22C21.2092 22 23 20.2092 23 18L23 13C23 12.1775 22.6631 11.4204 22.1213 10.8787C21.5796 10.3369 20.8225 10 20 10L14 10C12.9014 10 11.8943 10.4488 11.1716 11.1716C10.4488 11.8943 10 12.9014 10 14L10 17C10 17.8225 10.3369 18.5796 10.8787 19.1213C11.4204 19.6631 12.1775 20 13 20Z");
+  stroke: none;
+}
+
+.f9uu8q32j {
+  d: path("M2 21L7 21M4.5 21L8.5 6C8.9177 4.4335 9.9551 3 11.5 3C13.433 3 15 4.567 15 6.5C15 8.0139 14.8323 9.5231 14.5 11M22 18C22 19.6569 20.6569 21 19 21C17.3431 21 16 19.6569 16 18C16 16.3431 17.3431 15 19 15C20.6569 15 22 16.3431 22 18Z");
+}
+
+.nrj6p8qat {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+</style><g class="nrj6p8qat"><path class="au98wn2bd"/><path class="f9uu8q32j"/></g>`,
+		"fallback": "keyline-icons:vacuum-duotone",
+	});
+}
+
+export default Component;

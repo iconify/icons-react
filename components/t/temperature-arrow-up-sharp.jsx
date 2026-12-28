@@ -1,0 +1,34 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.gp_8x1bzb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.qj_hjsb6x {
+  fill: currentColor;
+  d: path("M9.5 16C9.5 16.8285 8.8285 17.5 8 17.5C7.1716 17.5 6.5 16.8285 6.5 16C6.5 15.1716 7.1716 14.5 8 14.5C8.8285 14.5 9.5 15.1716 9.5 16Z");
+  stroke: none;
+}
+
+.wsj7mccth {
+  d: path("M4 6C4 3.7909 5.7909 2 8 2C10.2091 2 12 3.7909 12 6L12 11.5279C13.2726 12.6661 14 14.2926 14 16C14 19.3137 11.3137 22 8 22C4.6863 22 2 19.3137 2 16C2 14.2926 2.7274 12.6661 4 11.5279L4 6ZM8 16L8 6.5M19 9L19 2M15.7071 5.2929L19 2L22.2929 5.2929");
+}
+</style><g class="gp_8x1bzb"><path class="wsj7mccth"/><path class="qj_hjsb6x"/></g>`,
+		"fallback": "keyline-icons:temperature-arrow-up-sharp",
+	});
+}
+
+export default Component;

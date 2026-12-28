@@ -1,0 +1,26 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.nq0-p6bkz {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.8 4L5.5 6M19.2 4L18.5 6M2 11.5C2 16.1944 6.4772 20 12 20C17.5228 20 22 16.1944 22 11.5M2 11.5L5.5 6L10 11.5M2 11.5L10 11.5C10.6 13.9 12.1 15.5 14.6 15.5L20.82 15.5M22 11.5L18.5 6L14.5 10.68C14.4252 10.7698 14.3842 10.8831 14.3842 11C14.3842 11.2745 14.6055 11.4977 14.88 11.5L22 11.5");
+}
+</style><path class="nq0-p6bkz"/>`,
+		"fallback": "keyline-icons:hammock",
+	});
+}
+
+export default Component;

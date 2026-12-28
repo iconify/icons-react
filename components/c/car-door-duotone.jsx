@@ -1,0 +1,42 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.nq0akb1el {
+  fill: currentColor;
+  d: path("M3.25 10L4.4244 4.7805C4.5271 4.3242 4.9323 4 5.4 4L10.3361 4C10.7949 4 11.2398 4.1578 11.5962 4.4469L18.4407 10Z");
+  stroke: none;
+}
+
+.nrj6p8qat {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.uxkkgtb3a {
+  d: path("M6 15L9 15");
+}
+
+.x-u_wrbzz {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M11.5 22L4 22C2.3431 22 1 20.6569 1 19L1 11C1 10.9262 1.0082 10.8525 1.0244 10.7805L2.4732 4.3415C2.7811 2.9726 3.9969 2 5.4 2L10.3361 2C11.2539 2 12.1436 2.3156 12.8562 2.8937L22.0751 10.3732C22.6602 10.8479 23 11.5611 23 12.3146L23 18C23 20.2092 21.2092 22 19 22Z");
+  stroke: none;
+}
+</style><g class="nrj6p8qat"><path class="x-u_wrbzz"/><path class="nq0akb1el"/><path class="uxkkgtb3a"/></g>`,
+		"fallback": "keyline-icons:car-door-duotone",
+	});
+}
+
+export default Component;

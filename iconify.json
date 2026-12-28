@@ -2,7 +2,7 @@
 	"prefix": "keyline-icons",
 	"info": {
 		"name": "Keyline Icons",
-		"total": 21616,
+		"total": 22552,
 		"author": {
 			"name": "Keyline Icons",
 			"url": "https://github.com/keyline-icons/keyline-icons"
@@ -29,5 +29,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1797922732
+	"lastModified": 1798444925
 }

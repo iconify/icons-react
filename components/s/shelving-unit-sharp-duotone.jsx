@@ -1,0 +1,35 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.gp_8x1bzb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.huhcnjbrd {
+  d: path("M1 3L23 3M1 11L23 11M1 19L23 19M5 3L5 22M19 3L19 22");
+}
+
+.qw1-88bkr {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M8 7L8 11C8 11.5523 8.4477 12 9 12L14 12C14.5523 12 15 11.5523 15 11L15 7C15 6.4477 14.5523 6 14 6L9 6C8.4477 6 8 6.4477 8 7ZM16 17C16 18.6569 14.6569 20 13 20C11.3431 20 10 18.6569 10 17C10 15.3431 11.3431 14 13 14C14.6569 14 16 15.3431 16 17Z");
+  stroke: none;
+}
+</style><g class="gp_8x1bzb"><path class="qw1-88bkr"/><path class="huhcnjbrd"/></g>`,
+		"fallback": "keyline-icons:shelving-unit-sharp-duotone",
+	});
+}
+
+export default Component;

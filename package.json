@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/vscode-icons",
   "type": "module",
-  "version": "1.0.69",
+  "version": "1.0.70",
   "homepage": "https://icon-sets.iconify.design/vscode-icons/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -914,6 +914,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-design-tokens.jsx"
     },
+    "./file-type-devbox": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-devbox.jsx"
+    },
     "./file-type-devcontainer": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-devcontainer.jsx"
@@ -925,6 +929,10 @@
     "./file-type-devprune": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-devprune.jsx"
+    },
+    "./file-type-devspace": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-devspace.jsx"
     },
     "./file-type-devvit": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1274,6 +1282,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-font.jsx"
     },
+    "./file-type-foreman": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-foreman.jsx"
+    },
     "./file-type-formkit": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-formkit.jsx"
@@ -1413,6 +1425,10 @@
     "./file-type-gitlab": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-gitlab.jsx"
+    },
+    "./file-type-gitleaks": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-gitleaks.jsx"
     },
     "./file-type-gitpod": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1737,6 +1753,10 @@
     "./file-type-imgbot": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-imgbot.jsx"
+    },
+    "./file-type-importsort": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-importsort.jsx"
     },
     "./file-type-inc": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2186,6 +2206,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-light-deno.jsx"
     },
+    "./file-type-light-devbox": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-light-devbox.jsx"
+    },
     "./file-type-light-devenv": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-light-devenv.jsx"
@@ -2257,6 +2281,10 @@
     "./file-type-light-gamemaker2": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-light-gamemaker2.jsx"
+    },
+    "./file-type-light-gitleaks": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-light-gitleaks.jsx"
     },
     "./file-type-light-gradle": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2357,6 +2385,10 @@
     "./file-type-light-mailing": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-light-mailing.jsx"
+    },
+    "./file-type-light-mako": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-light-mako.jsx"
     },
     "./file-type-light-markuplint": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2714,6 +2746,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-light-wesl.jsx"
     },
+    "./file-type-light-wpcli": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-light-wpcli.jsx"
+    },
     "./file-type-light-xfl": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-light-xfl.jsx"
@@ -2737,6 +2773,10 @@
     "./file-type-light-zeit": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-light-zeit.jsx"
+    },
+    "./file-type-light-zenodo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-light-zenodo.jsx"
     },
     "./file-type-lighthouse": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2786,6 +2826,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-lolcode.jsx"
     },
+    "./file-type-lottie": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-lottie.jsx"
+    },
     "./file-type-lsl": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-lsl.jsx"
@@ -2813,6 +2857,10 @@
     "./file-type-mailing": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-mailing.jsx"
+    },
+    "./file-type-mako": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-mako.jsx"
     },
     "./file-type-manifest": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2993,6 +3041,10 @@
     "./file-type-mson": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-mson.jsx"
+    },
+    "./file-type-mssql": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-mssql.jsx"
     },
     "./file-type-msw": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4086,6 +4138,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-red.jsx"
     },
+    "./file-type-redis": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-redis.jsx"
+    },
     "./file-type-registry": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-registry.jsx"
@@ -4454,6 +4510,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-solidity.jsx"
     },
+    "./file-type-sonarqube": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-sonarqube.jsx"
+    },
+    "./file-type-sonarqubecloud": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-sonarqubecloud.jsx"
+    },
+    "./file-type-sonarqubeide": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-sonarqubeide.jsx"
+    },
     "./file-type-source": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-source.jsx"
@@ -4589,6 +4657,10 @@
     "./file-type-swagger": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-swagger.jsx"
+    },
+    "./file-type-swan": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-swan.jsx"
     },
     "./file-type-swc": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4930,6 +5002,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-vbproj.jsx"
     },
+    "./file-type-vcpkg": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-vcpkg.jsx"
+    },
     "./file-type-vcxproj": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-vcxproj.jsx"
@@ -5126,6 +5202,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-word2.jsx"
     },
+    "./file-type-wpcli": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-wpcli.jsx"
+    },
     "./file-type-wpml": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-wpml.jsx"
@@ -5233,6 +5313,14 @@
     "./file-type-zeit": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/file-type-zeit.jsx"
+    },
+    "./file-type-zenodo": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-zenodo.jsx"
+    },
+    "./file-type-zenscript": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/file-type-zenscript.jsx"
     },
     "./file-type-zensical": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5561,6 +5649,22 @@
     "./folder-type-cmake-opened": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-cmake-opened.jsx"
+    },
+    "./folder-type-cnab": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-cnab.jsx"
+    },
+    "./folder-type-cnab-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-cnab-opened.jsx"
+    },
+    "./folder-type-coderabbit": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-coderabbit.jsx"
+    },
+    "./folder-type-coderabbit-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-coderabbit-opened.jsx"
     },
     "./folder-type-common": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6402,6 +6506,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-log-opened.jsx"
     },
+    "./folder-type-lottie": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-lottie.jsx"
+    },
+    "./folder-type-lottie-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-lottie-opened.jsx"
+    },
     "./folder-type-lua": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-lua.jsx"
@@ -6538,6 +6650,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-mongodb-opened.jsx"
     },
+    "./folder-type-mssql": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-mssql.jsx"
+    },
+    "./folder-type-mssql-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-mssql-opened.jsx"
+    },
     "./folder-type-mypy": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-mypy.jsx"
@@ -6666,6 +6786,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-opencode-opened.jsx"
     },
+    "./folder-type-openid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-openid.jsx"
+    },
+    "./folder-type-openid-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-openid-opened.jsx"
+    },
     "./folder-type-package": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-package.jsx"
@@ -6769,6 +6897,14 @@
     "./folder-type-ravendb-opened": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-ravendb-opened.jsx"
+    },
+    "./folder-type-recoil": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-recoil.jsx"
+    },
+    "./folder-type-recoil-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-recoil-opened.jsx"
     },
     "./folder-type-redhat": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6897,6 +7033,22 @@
     "./folder-type-snaplet-opened": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-snaplet-opened.jsx"
+    },
+    "./folder-type-sonarqube": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-sonarqube.jsx"
+    },
+    "./folder-type-sonarqube-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-sonarqube-opened.jsx"
+    },
+    "./folder-type-sonarqubeide": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-sonarqubeide.jsx"
+    },
+    "./folder-type-sonarqubeide-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-sonarqubeide-opened.jsx"
     },
     "./folder-type-spin": {
       "types": "./types/hqrkovbr.d.ts",
@@ -7089,6 +7241,14 @@
     "./folder-type-vagrant-opened": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-type-vagrant-opened.jsx"
+    },
+    "./folder-type-vcpkg": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-vcpkg.jsx"
+    },
+    "./folder-type-vcpkg-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-type-vcpkg-opened.jsx"
     },
     "./folder-type-vercel": {
       "types": "./types/hqrkovbr.d.ts",

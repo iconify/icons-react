@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/material-icon-theme",
   "type": "module",
-  "version": "1.0.28",
+  "version": "1.0.29",
   "homepage": "https://icon-sets.iconify.design/material-icon-theme/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -242,6 +242,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/blitz.jsx"
     },
+    "./blood": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/blood.jsx"
+    },
     "./bower": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bower.jsx"
@@ -377,6 +381,10 @@
     "./clojure": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clojure.jsx"
+    },
+    "./cloudflare": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cloudflare.jsx"
     },
     "./cloudfoundry": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3442,6 +3450,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mdx.jsx"
     },
+    "./mediawiki": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mediawiki.jsx"
+    },
     "./mercurial": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mercurial.jsx"
@@ -4497,6 +4509,10 @@
     "./uml-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/uml-light.jsx"
+    },
+    "./umlet": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/umlet.jsx"
     },
     "./unity": {
       "types": "./types/hqrkovbr.d.ts",

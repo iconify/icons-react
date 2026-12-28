@@ -2,7 +2,7 @@
 	"prefix": "material-icon-theme",
 	"info": {
 		"name": "Material Icon Theme",
-		"total": 911,
+		"total": 915,
 		"author": {
 			"name": "Material Extensions",
 			"url": "https://github.com/material-extensions/vscode-material-icon-theme"
@@ -23,5 +23,5 @@
 		"category": "Programming",
 		"palette": true
 	},
-	"lastModified": 1796022958
+	"lastModified": 1798445027
 }

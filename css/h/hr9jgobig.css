@@ -1,0 +1,8 @@
+.hr9jgobig {
+  stroke: var(--svg-color--ef4a4a, #ef4a4a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--2-75px, 2.75px);
+  d: path("m9.95 8.44l5.2 5.2m0-5.2l-5.2 5.2");
+}

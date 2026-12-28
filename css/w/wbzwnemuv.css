@@ -1,0 +1,8 @@
+.wbzwnemuv {
+  stroke: var(--svg-color--083f3a, #083f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M4.8 6.2h1a.6.6 0 0 1 .6.6v1.4a.6.6 0 0 1-.6.6h-1a.6.6 0 0 1-.6-.6V6.8a.6.6 0 0 1 .6-.6");
+}

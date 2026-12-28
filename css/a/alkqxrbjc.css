@@ -1,0 +1,8 @@
+.alkqxrbjc {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--4-4px, 4.4px);
+  d: path("m4.3 11.4l5.2 5.2L19.7 5.2");
+}

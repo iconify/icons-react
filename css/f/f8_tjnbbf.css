@@ -1,0 +1,7 @@
+.f8_tjnbbf {
+  stroke: var(--svg-color--8d99ab, #8d99ab);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M4.9 11.2c4.5 1.4 9.7 1.4 14.2 0M12 2v10.1");
+}

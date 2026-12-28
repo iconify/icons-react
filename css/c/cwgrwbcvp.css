@@ -1,0 +1,7 @@
+.cwgrwbcvp {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M4.6 20H7m3.8 0h2.4m3.8 0h2.4");
+}

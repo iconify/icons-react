@@ -1,0 +1,7 @@
+.en-o1pbnc {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M15.08 6.69q.52-.29.14-.75l-2.34-2.88q-.38-.46-.46.13l-.64 4.82q-.08.59.44.3Z");
+}

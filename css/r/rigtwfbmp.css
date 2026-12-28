@@ -1,0 +1,8 @@
+.rigtwfbmp {
+  stroke: var(--svg-color--6e2e08, #6e2e08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.15;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M12 8.4za.9.9 0 0 1 .9.9v6.8a.9.9 0 0 1-.9.9a.9.9 0 0 1-.9-.9V9.3a.9.9 0 0 1 .9-.9");
+}

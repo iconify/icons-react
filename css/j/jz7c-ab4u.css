@@ -1,0 +1,7 @@
+.jz7c-ab4u {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-75px, 2.75px);
+  d: path("M9.81 3.03v5.7h-5.7");
+}

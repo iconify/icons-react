@@ -1,0 +1,8 @@
+.d2_xkef-z {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.064;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M7.1 16.62c-1-1.6-1.8-2.8-2.6-3.6");
+}

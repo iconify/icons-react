@@ -1,0 +1,7 @@
+.u3wootblj {
+  stroke: var(--svg-color--f59e2b, #f59e2b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("m14 12.6l-3.6-5.2l-4.2 2");
+}

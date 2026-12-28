@@ -1,0 +1,8 @@
+.dmvs7kbco {
+  stroke: var(--svg-color--3c82f0, #3c82f0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--2-38px, 2.38px);
+  d: path("M11.9 6.74v6.68m-3.34-3.34h6.68");
+}

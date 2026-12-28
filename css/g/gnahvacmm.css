@@ -1,0 +1,8 @@
+.gnahvacmm {
+  stroke: var(--svg-color--8a5200, #8a5200);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M14.06 2.89q.14-.69-.32-.16l-8.55 9.79q-.59.68.31.68h4.7q.5 0 .39.49l-1.53 6.63q-.16.68.3.16l9.24-10.41q.6-.67-.3-.67h-5.1q-.5 0-.4-.49Z");
+}

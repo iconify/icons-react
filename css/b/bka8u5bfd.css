@@ -1,0 +1,7 @@
+.bka8u5bfd {
+  stroke: var(--svg-color--4f7fe8, #4f7fe8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M13.13 4.77h5.2v14.8M13.27 5.03h5.2v14.8M13.4 5.3h5.2v14.8");
+}

@@ -1,0 +1,7 @@
+.ekhdo6bac {
+  stroke: var(--svg-color--3b7fea, #3b7fea);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-4px, 3.4px);
+  d: path("M7.1 7.9L12 3l4.9 4.9m0 6L12 18.8l-4.9-4.9");
+}

@@ -1,0 +1,8 @@
+.fphltb07b {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M9.03 9.13q3.9 2.78 6.55 6.88m-4.23-7.53q3.27 2.02 5.28 5.36");
+}

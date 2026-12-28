@@ -1,0 +1,8 @@
+.m_eltft0j {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M9.79 5.58q1.61-1.18 1.61.82v10.4q0 2-1.61.82l-6.58-4.84q-1.61-1.18 0-2.36Z");
+}

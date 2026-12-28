@@ -1,0 +1,7 @@
+.aw4a-dvbw {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M7.62 11.4h8.36");
+}

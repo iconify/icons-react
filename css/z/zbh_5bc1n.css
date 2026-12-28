@@ -1,0 +1,8 @@
+.zbh_5bc1n {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m9.09 10.95l2.26-2.26m-2.76 1.76l2.26-2.26");
+}

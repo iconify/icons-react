@@ -1,0 +1,7 @@
+.fksyl_owo {
+  stroke: var(--svg-color--71819c, #71819c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("M7.8 15.2h5");
+}

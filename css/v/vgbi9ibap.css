@@ -1,0 +1,7 @@
+.vgbi9ibap {
+  stroke: var(--svg-color--2f6bde, #2f6bde);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M5.1 14.3a5 5 0 0 0 4.6 4.6");
+}

@@ -1,0 +1,5 @@
+.imuc5kbim {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-35, 0.35);
+  d: path("M9.05 9.45h.9a.35.35 0 0 1 .35.35v.25a.35.35 0 0 1-.35.35h-.9a.35.35 0 0 1-.35-.35V9.8a.35.35 0 0 1 .35-.35");
+}

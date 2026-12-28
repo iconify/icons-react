@@ -1,0 +1,6 @@
+.u4fdjob_z {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-75px, 2.75px);
+  d: path("M9.81 3.03v5.7h-5.7");
+}

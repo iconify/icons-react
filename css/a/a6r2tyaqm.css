@@ -1,0 +1,7 @@
+.a6r2tyaqm {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M15.5 17.4h4.2");
+}

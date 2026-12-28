@@ -1,0 +1,8 @@
+.pi3n4hb2k {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M7.84 5.2a8.3 8.3 0 0 1 7.6-1");
+}

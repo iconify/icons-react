@@ -1,0 +1,7 @@
+.c_4xet1da {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M9.6 16.4V12m5.8 3.4V11");
+}

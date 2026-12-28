@@ -1,0 +1,7 @@
+.b23-bbfss {
+  stroke: var(--svg-color--ff8a4c, #ff8a4c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-84px, 1.84px);
+  d: path("m15.43 19.37l3.1-8.2l3.1 8.2m-5.25-2.5h4.3");
+}

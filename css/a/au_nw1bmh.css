@@ -1,0 +1,8 @@
+.au_nw1bmh {
+  stroke: var(--svg-color--26384f, #26384f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M16.3 10.6h5.4a.7.7 0 0 1 .7.7v.4a.7.7 0 0 1-.7.7h-5.4a.7.7 0 0 1-.7-.7v-.4a.7.7 0 0 1 .7-.7");
+}

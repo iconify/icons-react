@@ -1,0 +1,8 @@
+.nnc1h1vrf {
+  stroke: var(--svg-color--2bb566, #2bb566);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("m7.17 12.6l3.29 3.19l6.18-6.9");
+}

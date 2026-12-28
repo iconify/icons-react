@@ -1,0 +1,8 @@
+.m5vfldb_n {
+  stroke: var(--svg-color--6e4a14, #6e4a14);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.22;
+  stroke-width: var(--svg-stroke-width--0-39px, 0.39px);
+  d: path("m20.46 7.97l-.42 5.92m-.94.94H7.64");
+}

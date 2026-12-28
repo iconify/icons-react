@@ -1,0 +1,7 @@
+.e9db-fb8r {
+  stroke: var(--svg-color--f7a51e, #f7a51e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-6px, 3.6px);
+  d: path("M3.9 5.5v7.7h7.7");
+}

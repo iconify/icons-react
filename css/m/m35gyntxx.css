@@ -1,0 +1,8 @@
+.m35gyntxx {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M7.3 8.4h10m-10 4h6.4");
+}

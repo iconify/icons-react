@@ -1,0 +1,7 @@
+.yz_mcmbul {
+  stroke: var(--svg-color--8fa6b5, #8fa6b5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-35px, 1.35px);
+  d: path("m6.65 13.69l-1.81 5.93");
+}

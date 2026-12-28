@@ -1,0 +1,7 @@
+.genxtml0p {
+  stroke: var(--svg-color--e5383b, #e5383b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-7px, 2.7px);
+  d: path("M2.9 12.55h3.7l3.3-7.6l4.8 14.6l3.2-7h3.6");
+}

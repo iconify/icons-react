@@ -1,0 +1,7 @@
+.hvtuxx3oh {
+  stroke: var(--svg-color--cf5f3c, #cf5f3c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-6px, 2.6px);
+  d: path("m3.3 11.7l9-7.1l9 7.1");
+}

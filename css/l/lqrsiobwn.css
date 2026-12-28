@@ -1,0 +1,7 @@
+.lqrsiobwn {
+  stroke: var(--svg-color--8a97ab, #8a97ab);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M7.1 7.55v7.4a2.8 2.8 0 0 0 2.8 2.8h5.4");
+}

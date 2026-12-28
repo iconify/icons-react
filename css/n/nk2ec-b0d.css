@@ -1,0 +1,8 @@
+.nk2ec-b0d {
+  stroke: var(--svg-color--3a2418, #3a2418);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.22;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M7 8h6m-6 8h4.2");
+}

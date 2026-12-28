@@ -1,0 +1,7 @@
+.me5y-hb4g {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-35px, 1.35px);
+  d: path("m16 15.7l3.2 3.2m0-3.2L16 18.9");
+}

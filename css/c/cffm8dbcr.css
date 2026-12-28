@@ -1,0 +1,8 @@
+.cffm8dbcr {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
+  d: path("M3 8h6a2.75 2.75 0 1 0-2.38-4.13M3.13 8.13h6A2.75 2.75 0 1 0 6.75 4m-3.5 4.25h6a2.75 2.75 0 1 0-2.38-4.13M3.38 8.38h6A2.75 2.75 0 1 0 7 4.25M3.5 8.5h6a2.75 2.75 0 1 0-2.38-4.13");
+}

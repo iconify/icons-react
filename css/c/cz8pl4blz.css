@@ -1,0 +1,8 @@
+.cz8pl4blz {
+  stroke: var(--svg-color--5e0f1c, #5e0f1c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("M4.5 12.2a7.7 7.7 0 1 1 15.4 0a7.7 7.7 0 1 1-15.4 0m2.26-5.44l10.88 10.88");
+}

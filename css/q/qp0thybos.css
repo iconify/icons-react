@@ -1,0 +1,7 @@
+.qp0thybos {
+  stroke: var(--svg-color--3b7fea, #3b7fea);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-18px, 3.18px);
+  d: path("M14.93 17.05h-8.8v-8.8");
+}

@@ -1,0 +1,6 @@
+.tqboxqbxy {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M2.2 12a8.7 8.7 0 1 1 17.4 0a8.7 8.7 0 1 1-17.4 0");
+}

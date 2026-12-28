@@ -1,0 +1,6 @@
+.buscaob8k {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("m16.2 8.6l-.6-2.8");
+}

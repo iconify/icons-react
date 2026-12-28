@@ -1,0 +1,7 @@
+.o14lucc-c {
+  stroke: var(--svg-color--39415a, #39415a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M5 1.1V4");
+}

@@ -1,0 +1,7 @@
+.a9eqb_bsd {
+  stroke: var(--svg-color--9aa3c7, #9aa3c7);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  d: path("M5.6 7.6h6.2");
+}

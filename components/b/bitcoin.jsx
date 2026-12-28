@@ -1,30 +1,26 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/r/rprqj6bei.css';
-import '../../css/g/gn0r0xsdd.css';
+import '../../css/p/pnjr8_b7e.css';
+import '../../css/t/t3-4hxmxn.css';
 import '../../css/c/c6o1b5b4q.css';
-import '../../css/f/f-c80ro0i.css';
-import '../../css/z/z7c8ljb6k.css';
-import '../../css/s/stui2mbih.css';
-import '../../css/k/kp69nqbng.css';
-import '../../css/y/yc1ebdbdv.css';
-import '../../css/w/wqhhqjetx.css';
-import '../../css/a/ajwzcpnah.css';
-import '../../css/u/uogcbxbhh.css';
-import '../../css/n/n68843bou.css';
-import '../../css/c/c562dsx2d.css';
-import '../../css/c/c5-ytcbvr.css';
-import '../../css/r/ra6nprbqx.css';
-import '../../css/v/vbyx_zdon.css';
-import '../../css/q/q6utu6bus.css';
-import '../../css/n/n77l6ccjk.css';
-import '../../css/x/xx14cab_n.css';
-import '../../css/x/xgkmz2ciy.css';
-import '../../css/r/r-ryi-b0l.css';
-import '../../css/a/aw53-rapl.css';
-import '../../css/r/rbqdsqbde.css';
-import '../../css/o/op9g2hbqa.css';
+import '../../css/c/ctc4e1c4x.css';
+import '../../css/e/ea-lxf8md.css';
+import '../../css/u/u-9krqbhy.css';
+import '../../css/g/gj7xodyqc.css';
+import '../../css/b/b6pp34b8s.css';
+import '../../css/w/wt5ii-b5l.css';
+import '../../css/t/tu_rckbig.css';
+import '../../css/d/dkojddcoo.css';
+import '../../css/h/hyzz04bli.css';
+import '../../css/z/z7zrfmbeb.css';
+import '../../css/p/pgp08bc-j.css';
+import '../../css/a/actjtabtk.css';
+import '../../css/v/v3vzuebyq.css';
+import '../../css/b/bbie63b1a.css';
+import '../../css/d/dso30nt8c.css';
+import '../../css/z/zcwa2sb5r.css';
+import '../../css/h/hj5w_0bxg.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -35,7 +31,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVG3VhuHeuG" cx=".5" cy=".5" r=".5"><stop offset="0" class="rprqj6bei"/><stop offset=".45" class="gn0r0xsdd"/><stop offset="1" class="c6o1b5b4q"/></radialGradient><radialGradient id="SVG87p0DdiY" cx=".5" cy=".5" r=".5"><stop offset="0" class="f-c80ro0i"/><stop offset=".55" class="z7c8ljb6k"/><stop offset="1" class="stui2mbih"/></radialGradient><radialGradient id="SVGwNm7pbQa" cx=".42" cy=".4" r=".6"><stop offset="0" class="kp69nqbng"/><stop offset=".5" class="yc1ebdbdv"/><stop offset=".82" class="stui2mbih"/></radialGradient><radialGradient id="SVGYwvTGcsJ" cx=".34" cy=".26" r=".92"><stop offset="0" class="wqhhqjetx"/><stop offset=".38" class="ajwzcpnah"/><stop offset=".7" class="c6o1b5b4q"/><stop offset="1" class="uogcbxbhh"/></radialGradient><linearGradient id="SVGirZ4JbXL" x1=".15" x2=".85" y1=".1" y2=".95"><stop offset="0" class="c6o1b5b4q"/><stop offset=".55" class="n68843bou"/><stop offset="1" class="c562dsx2d"/></linearGradient></defs><path fill="url(#SVG3VhuHeuG)" class="c5-ytcbvr wm-shadow"/><path class="ra6nprbqx wm-k"/><path class="vbyx_zdon wm-k"/><path class="q6utu6bus wm-k"/><path class="n77l6ccjk wm-k"/><path class="wm-k xx14cab_n"/><path fill="url(#SVGYwvTGcsJ)" class="wm-k xgkmz2ciy"/><path fill="url(#SVGirZ4JbXL)" class="r-ryi-b0l wm-k"/><path fill="url(#SVGwNm7pbQa)" class="aw53-rapl wm-k"/><path fill="url(#SVG87p0DdiY)" class="rbqdsqbde wm-k"/><path class="op9g2hbqa wm-k"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGCw001dzO" x1="4" x2="20" y1="2" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0" class="pnjr8_b7e"/><stop offset=".42" class="t3-4hxmxn"/><stop offset=".62" class="c6o1b5b4q"/><stop offset="1" class="ctc4e1c4x"/></linearGradient></defs><path class="ea-lxf8md wm-shadow"/><path class="u-9krqbhy wm-shadow"/><path class="gj7xodyqc wm-shadow"/><path class="b6pp34b8s wm-k"/><path class="wm-k wt5ii-b5l"/><path class="tu_rckbig wm-a"/><path class="dkojddcoo wm-a"/><path class="hyzz04bli wm-k"/><path class="wm-k z7zrfmbeb"/><path class="pgp08bc-j wm-a"/><path class="actjtabtk wm-a"/><path class="v3vzuebyq wm-k"/><path stroke="url(#SVGCw001dzO)" class="bbie63b1a wm-k"/><path class="dso30nt8c wm-a"/><path stroke="url(#SVGCw001dzO)" class="wm-a zcwa2sb5r"/><path class="hj5w_0bxg wm-shine"/></g>`,
 		"fallback": "withicons-soft3d:bitcoin",
 	});
 }

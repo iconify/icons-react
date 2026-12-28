@@ -1,0 +1,8 @@
+.krduvtbgc {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.65;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M8.5 10.58c1.11-1.05 2.51-1.88 3.98-2.52");
+}

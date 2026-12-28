@@ -1,0 +1,7 @@
+.ubjarwbri {
+  stroke: var(--svg-color--7a4a30, #7a4a30);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M7.2 16.8c-1-1.6-1.8-2.8-2.6-3.6");
+}

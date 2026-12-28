@@ -1,0 +1,5 @@
+.mif80pblb {
+  fill: var(--svg-color--2b2f3a, #2b2f3a);
+  fill-opacity: var(--svg-fill-opacity--0-85, 0.85);
+  d: path("M10.82 2.55h2.36a.42.42 0 0 1 .42.42v.01a.42.42 0 0 1-.42.42h-2.36a.42.42 0 0 1-.42-.42v-.01a.42.42 0 0 1 .42-.42");
+}

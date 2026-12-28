@@ -1,0 +1,8 @@
+.rvp-zup0g {
+  stroke: var(--svg-color--a6e28e, #a6e28e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-65px, 0.65px);
+  d: path("M17.33 12.18c-1.12.32-2.3.46-3.36.19c.27 1.06.13 2.24-.19 3.36");
+}

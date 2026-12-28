@@ -1,0 +1,7 @@
+.bwricccqd {
+  stroke: var(--svg-color--c9ced6, #c9ced6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M10.4 6.9H6");
+}

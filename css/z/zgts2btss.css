@@ -1,0 +1,5 @@
+.zgts2btss {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  d: path("M5 4.8h14A1.2 1.2 0 0 1 20.2 6v.6A1.2 1.2 0 0 1 19 7.8H5a1.2 1.2 0 0 1-1.2-1.2V6A1.2 1.2 0 0 1 5 4.8");
+}

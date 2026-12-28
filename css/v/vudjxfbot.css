@@ -1,0 +1,5 @@
+.vudjxfbot {
+  fill: var(--svg-color--ffd36b, #ffd36b);
+  fill-opacity: var(--svg-fill-opacity--0-72, 0.72);
+  d: path("m16.5 8.1l1.2-1.05v1.9L16.5 10Zm1.9-1.7l1.2-1.05v1.9L18.4 8.3Zm-1.9 4.8l1.2-1.05v1.9l-1.2 1.05Zm1.9-1.7l1.2-1.05v1.9l-1.2 1.05Zm-1.9 4.8l1.2-1.05v1.9l-1.2 1.05Zm1.9-1.7l1.2-1.05v1.9l-1.2 1.05Z");
+}

@@ -1,0 +1,7 @@
+.d_hpq-b6r {
+  stroke: var(--svg-color--f7f2e8, #f7f2e8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("m8.46 10.75l1.56 1.27m-.57-2.26l1.56 1.27m-.57-2.26L12 10.04m-.57-2.26l1.56 1.27");
+}

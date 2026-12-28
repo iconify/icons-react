@@ -1,0 +1,5 @@
+.x_pxc22rc {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-24, 0.24);
+  d: path("M12.15 10.3a2.75 2.75 0 1 1 5.5 0a2.75 2.75 0 1 1-5.5 0");
+}

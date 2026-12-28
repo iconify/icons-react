@@ -1,0 +1,8 @@
+.b2op8172x {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.34;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M19.5 17.15c0 2.5-1.6 3.7-3.8 3.7h-1.6");
+}

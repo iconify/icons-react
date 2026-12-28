@@ -1,0 +1,7 @@
+.msc8wnatm {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M16.65 18.8h.2a.55.55 0 0 1 .55.55v1.9a.55.55 0 0 1-.55.55h-.2a.55.55 0 0 1-.55-.55v-1.9a.55.55 0 0 1 .55-.55Z");
+}

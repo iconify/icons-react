@@ -1,0 +1,8 @@
+.otdlgpy7n {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.94;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M17.5 21.27c-.86-.52-4.6-2.58-4.6-5.46c0-1.53 1.15-2.63 2.54-2.63c.86 0 1.63.43 2.06 1.15a2.37 2.37 0 0 1 2.06-1.15c1.39 0 2.54 1.1 2.54 2.63c0 2.88-3.74 4.94-4.6 5.46");
+}

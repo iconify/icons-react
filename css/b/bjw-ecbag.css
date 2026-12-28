@@ -1,0 +1,7 @@
+.bjw-ecbag {
+  stroke: var(--svg-color--3e8e4f, #3e8e4f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M12 12v9");
+}

@@ -1,0 +1,8 @@
+.muwi5ac-z {
+  stroke: var(--svg-color--07433f, #07433f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M9.55 8.8v6.8m5-6.8v6.8");
+}

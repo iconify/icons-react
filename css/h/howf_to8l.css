@@ -1,0 +1,8 @@
+.howf_to8l {
+  stroke: var(--svg-color--de9174, #de9174);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-387px, 0.387px);
+  d: path("M8.04 14.81h4.48m-4.65 1.64h4.65m-4.05 1.5h4.05");
+}

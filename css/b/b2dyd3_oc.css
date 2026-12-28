@@ -1,0 +1,7 @@
+.b2dyd3_oc {
+  stroke: var(--svg-color--64748b, #64748b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M3.7 3.95v16.4h17.4");
+}

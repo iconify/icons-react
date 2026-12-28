@@ -1,0 +1,8 @@
+.aou90pbql {
+  stroke: var(--svg-color--3a1e0c, #3a1e0c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M10.7 10.6h2.6a1.2 1.2 0 0 1 1.2 1.2v2.4a1.2 1.2 0 0 1-1.2 1.2h-2.6a1.2 1.2 0 0 1-1.2-1.2v-2.4a1.2 1.2 0 0 1 1.2-1.2");
+}

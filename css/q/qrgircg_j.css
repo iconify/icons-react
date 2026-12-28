@@ -1,0 +1,8 @@
+.qrgircg_j {
+  stroke: var(--svg-color--cdefb0, #cdefb0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M12 13.6V5.4");
+}

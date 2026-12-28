@@ -1,0 +1,8 @@
+.to825ewrq {
+  stroke: var(--svg-color--e85d8a, #e85d8a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M6.6 11.1c1.8.7 3.6.8 5.4.7c2 0 3.8-.2 5.4-.9");
+}

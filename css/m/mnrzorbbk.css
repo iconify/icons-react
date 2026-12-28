@@ -1,0 +1,7 @@
+.mnrzorbbk {
+  stroke: var(--svg-color--4f7fe8, #4f7fe8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-7px, 2.7px);
+  d: path("M9.63 15.97a3.5 3.5 0 1 1-7 0a3.5 3.5 0 1 1 7 0m0-3.5v7m.14-3.24a3.5 3.5 0 1 1-7 0a3.5 3.5 0 1 1 7 0m0-3.5v7m.13-3.23a3.5 3.5 0 1 1-7 0a3.5 3.5 0 1 1 7 0m0-3.5v7");
+}

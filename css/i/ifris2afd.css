@@ -1,0 +1,5 @@
+.ifris2afd {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-18, 0.18);
+  d: path("M2.3 20.25q0-.4.4-.4h18.2q.4 0 .4.4v.1q0 .4-.4.4H2.7q-.4 0-.4-.4Z");
+}

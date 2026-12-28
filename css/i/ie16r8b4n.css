@@ -1,0 +1,5 @@
+.ie16r8b4n {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-08, 0.08);
+  d: path("M4.8 22A5.6.92 0 1 0 16 22a5.6.92 0 1 0-11.2 0");
+}

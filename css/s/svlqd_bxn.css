@@ -1,0 +1,5 @@
+.svlqd_bxn {
+  fill: var(--svg-color--9c5b35, #9c5b35);
+  fill-rule: evenodd;
+  d: path("M4 10h16a1.6 1.6 0 0 1 1.6 1.6V17a2.6 2.6 0 0 1-2.6 2.6H5A2.6 2.6 0 0 1 2.4 17v-5.4A1.6 1.6 0 0 1 4 10");
+}

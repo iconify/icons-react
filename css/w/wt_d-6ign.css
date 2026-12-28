@@ -1,0 +1,6 @@
+.wt_d-6ign {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-3px, 3.3px);
+  d: path("M4.5 9.7V4.5h5.2m9.8 5.2V4.5h-5.2M4.57 9.96v-5.2h5.2m9.8 5.2v-5.2h-5.2m-9.72 5.45v-5.2h5.2m9.8 5.2v-5.2h-5.2m-9.73 5.46v-5.2h5.2m9.8 5.2v-5.2h-5.2m-9.73 5.45v-5.2h5.2m9.8 5.2v-5.2h-5.2m-9.73 5.46v-5.2h5.2m9.8 5.2v-5.2h-5.2");
+}

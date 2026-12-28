@@ -1,0 +1,8 @@
+.tdchyrbll {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M16.1 10.4h2.4M16.1 13H18");
+}

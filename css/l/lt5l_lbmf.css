@@ -1,0 +1,6 @@
+.lt5l_lbmf {
+  stroke: var(--svg-color--775b45, #775b45);
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M16.4 4.1a2.3 2.7 0 1 0 4.6 0a2.3 2.7 0 1 0-4.6 0Z");
+}

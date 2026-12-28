@@ -1,0 +1,6 @@
+.vohx3-num {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("m16.46 1.8l3.3 3.3l-3.3 3.3");
+}

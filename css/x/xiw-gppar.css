@@ -1,0 +1,7 @@
+.xiw-gppar {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-78px, 3.78px);
+  d: path("m15.25 4.88l-6.2 6.2l6.2 6.2");
+}

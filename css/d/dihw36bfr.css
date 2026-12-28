@@ -1,0 +1,8 @@
+.dihw36bfr {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M2.9 18h16.8a.9.9 0 0 1 .9.9v1.4a.9.9 0 0 1-.9.9H2.9a.9.9 0 0 1-.9-.9v-1.4a.9.9 0 0 1 .9-.9");
+}

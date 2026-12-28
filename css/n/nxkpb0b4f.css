@@ -1,0 +1,8 @@
+.nxkpb0b4f {
+  stroke: var(--svg-color--4a1210, #4a1210);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M20.5 8.9V7.7c0-1.4-1.2-2.2-2.8-2.2");
+}

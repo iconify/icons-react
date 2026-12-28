@@ -1,0 +1,8 @@
+.laafsibmo {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.12;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M2.6 5.2a3 3 0 1 0 6 0a3 3 0 1 0-6 0");
+}

@@ -1,0 +1,7 @@
+.m6ydfz-ta {
+  stroke: var(--svg-color--e03a3a, #e03a3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("m10.14 11.4l5.4 4.2m-1.68-4.2l-5.4 4.2");
+}

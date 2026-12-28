@@ -1,0 +1,7 @@
+.ucolm3bug {
+  stroke: var(--svg-color--4f7fe8, #4f7fe8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-5px, 3.5px);
+  d: path("M3.83 4.97h13.6m-6.8 0v14.6M3.97 5.23h13.6m-6.8 0v14.6M4.1 5.5h13.6m-6.8 0v14.6");
+}

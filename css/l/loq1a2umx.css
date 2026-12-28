@@ -1,0 +1,7 @@
+.loq1a2umx {
+  stroke: var(--svg-color--eb4640, #eb4640);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-32px, 1.32px);
+  d: path("m5.55 4.36l12.2 12.2m0-12.2l-12.2 12.2");
+}

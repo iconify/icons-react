@@ -1,0 +1,7 @@
+.hw9c6t_pa {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M3.4 6.9Q3.6 4.4 5.7 3");
+}

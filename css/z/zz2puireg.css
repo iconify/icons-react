@@ -1,0 +1,7 @@
+.zz2puireg {
+  stroke: var(--svg-color--4f7fe8, #4f7fe8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
+  d: path("M16.8 8.2h1.6a3.4 3.4 0 0 1 0 6.8h-1.6a3.4 3.4 0 0 1 0-6.8");
+}

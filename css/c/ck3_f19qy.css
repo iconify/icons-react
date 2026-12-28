@@ -1,0 +1,8 @@
+.ck3_f19qy {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-36px, 0.36px);
+  d: path("m7.71 14.28l4-5l3.8 2.8l4.2-7");
+}

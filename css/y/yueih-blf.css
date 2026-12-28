@@ -1,0 +1,7 @@
+.yueih-blf {
+  stroke: var(--svg-color--c6ceda, #c6ceda);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("m11.3 12.6l3.4-3.4");
+}

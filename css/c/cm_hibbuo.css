@@ -1,0 +1,7 @@
+.cm_hibbuo {
+  stroke: var(--svg-color--c08a52, #c08a52);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("m4.5 18.9l15-15");
+}

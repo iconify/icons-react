@@ -1,0 +1,8 @@
+.e_t_xtbwy {
+  stroke: var(--svg-color--4a4f55, #4a4f55);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M4.9 17.6h14.2a1.1 1.1 0 0 1 1.1 1.1v1a1.1 1.1 0 0 1-1.1 1.1H4.9a1.1 1.1 0 0 1-1.1-1.1v-1a1.1 1.1 0 0 1 1.1-1.1");
+}

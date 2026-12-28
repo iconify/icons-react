@@ -1,0 +1,7 @@
+.rahwkobyk {
+  stroke: var(--svg-color--4f7fe8, #4f7fe8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-3px, 3.3px);
+  d: path("M3.9 4.6v14.8m7.6-14.8v14.8M3.9 12h7.6");
+}

@@ -1,0 +1,7 @@
+.in9shgbxv {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m10 8.58l5.2 5.2m0-5.2l-5.2 5.2");
+}

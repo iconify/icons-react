@@ -1,0 +1,8 @@
+.n2js_mpfq {
+  stroke: var(--svg-color--f2b134, #f2b134);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M8.68 5.52q.72.72 1.56-.24");
+}

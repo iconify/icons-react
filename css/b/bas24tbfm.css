@@ -1,0 +1,8 @@
+.bas24tbfm {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.94;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M16.93 12.82q.32-.62.64 0l.97 1.9q.18.36.57.42l2.11.34q.69.11.2.6l-1.51 1.51q-.28.28-.22.68l.33 2.1q.11.69-.51.38l-1.9-.97q-.36-.18-.72 0l-1.9.97q-.62.31-.51-.38l.33-2.1q.06-.4-.22-.68l-1.51-1.51q-.49-.49.2-.6l2.11-.34q.39-.06.57-.42Z");
+}

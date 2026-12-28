@@ -1,0 +1,7 @@
+.leohkxbtc {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M6.3 18.9h11.4a.9.9 0 0 1 .9.9v.3a.9.9 0 0 1-.9.9H6.3a.9.9 0 0 1-.9-.9v-.3a.9.9 0 0 1 .9-.9Z");
+}

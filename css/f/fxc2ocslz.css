@@ -1,0 +1,7 @@
+.fxc2ocslz {
+  stroke: var(--svg-color--4f7fe8, #4f7fe8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("M15.2 3.8c5.1 4.2 5.1 12 0 16.2");
+}

@@ -1,0 +1,6 @@
+.lkzn2bbms {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M7.2 9.2H16a1.2 1.2 0 0 1 1.2 1.2v7.4A1.2 1.2 0 0 1 16 19H7.2A1.2 1.2 0 0 1 6 17.8v-7.4a1.2 1.2 0 0 1 1.2-1.2Z");
+}

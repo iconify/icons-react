@@ -1,0 +1,6 @@
+.mdqts9bid {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M4.6 5.3h1.2a.8.8 0 0 1 .8.8v.8a.8.8 0 0 1-.8.8H4.6a.8.8 0 0 1-.8-.8v-.8a.8.8 0 0 1 .8-.8Z");
+}

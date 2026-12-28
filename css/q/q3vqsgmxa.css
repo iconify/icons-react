@@ -1,0 +1,7 @@
+.q3vqsgmxa {
+  stroke: var(--svg-color--4a4e5b, #4a4e5b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M10.6 4.6Q10 2.5 8.2 2.2");
+}

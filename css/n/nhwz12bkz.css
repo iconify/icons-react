@@ -1,0 +1,8 @@
+.nhwz12bkz {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M15.8 2.8h1.6A2.2 2.2 0 0 1 19.6 5v13.2a2.2 2.2 0 0 1-2.2 2.2h-1.6a2.2 2.2 0 0 1-2.2-2.2V5a2.2 2.2 0 0 1 2.2-2.2");
+}

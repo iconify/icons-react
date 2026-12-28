@@ -1,0 +1,5 @@
+.ookya_phe {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  d: path("m6.65 5l2.4-.4l.4 4.4l-2.6.6Z");
+}

@@ -1,0 +1,8 @@
+.gr-63-6er {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M4.9 12.2h4.3M4.9 14h4.3");
+}

@@ -1,0 +1,6 @@
+.bx8rr_bon {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--4px, 4px);
+}

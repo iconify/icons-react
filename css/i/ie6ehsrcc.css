@@ -1,0 +1,6 @@
+.ie6ehsrcc {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("M8.8 3.8C3.7 8 3.7 15.8 8.8 20");
+}

@@ -1,0 +1,7 @@
+.k4h4p1byk {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M14 9.6c2-.2 3.6-2.2 4.4-5c2.6.8 4.2 4 4 9.6q-1.8-1.6-3 1.2q-1.8-1.8-3 1.2q-1.4-1-2.8-.6Z");
+}

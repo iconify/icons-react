@@ -1,0 +1,7 @@
+.dpvov12xq {
+  stroke: var(--svg-color--bfc7d2, #bfc7d2);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M4.9 8.6c0-5.2 2.7-6.4 6.1-6.4s6.1 1.2 6.1 6.4");
+}

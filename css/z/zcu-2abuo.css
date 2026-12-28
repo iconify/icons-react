@@ -1,0 +1,7 @@
+.zcu-2abuo {
+  fill: var(--svg-color--ffc928, #ffc928);
+  stroke: var(--svg-color--ffc928, #ffc928);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M6.8 12a5.2 5.2 0 1 0 10.4 0a5.2 5.2 0 1 0-10.4 0Z");
+}

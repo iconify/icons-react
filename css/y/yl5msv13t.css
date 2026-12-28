@@ -1,0 +1,8 @@
+.yl5msv13t {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M12 3.2q2.02 3.66 4.4 5q.6.7-.5 1q-1.5 1-3.9 1t-3.9-1q-1.1-.3-.5-1q2.38-1.34 4.4-5");
+}

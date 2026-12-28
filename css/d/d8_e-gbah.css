@@ -1,0 +1,8 @@
+.d8_e-gbah {
+  stroke: var(--svg-color--0f2c6b, #0f2c6b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--2-56px, 2.56px);
+  d: path("M9.99 16.52V8.28h2.88a2.64 2.64 0 0 1 0 5.27H9.99");
+}

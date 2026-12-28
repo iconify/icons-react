@@ -1,0 +1,6 @@
+.y-worbcne {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.22;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M6.92 2.99q.68-.59 1.36 0l3.64 3.22q.68.59-.22.59H3.5q-.9 0-.22-.59Z");
+}

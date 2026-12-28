@@ -1,0 +1,8 @@
+.x8sz-hbdd {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M13.95 14.8v-2a2.9 2.9 0 0 1 2.85-2.9h4.5");
+}

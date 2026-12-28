@@ -1,0 +1,8 @@
+.lruowsbxj {
+  stroke: var(--svg-color--750f32, #750f32);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M2.8 11.4a9.2 9.2 0 1 0 18.4 0a9.2 9.2 0 1 0-18.4 0");
+}

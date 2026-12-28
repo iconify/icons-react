@@ -1,0 +1,8 @@
+.uku1bdbsx {
+  stroke: var(--svg-color--cdefb0, #cdefb0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M11.4 13.2c-2.6-2.4-4.8-4.6-6.8-6.5m8 6.5c2.6-2.4 4.8-4.6 6.8-6.5");
+}

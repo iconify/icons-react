@@ -1,0 +1,8 @@
+.y1po3101l {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-26px, 0.26px);
+  d: path("m5.57 18.01l9.9-9.9");
+}

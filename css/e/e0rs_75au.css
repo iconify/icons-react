@@ -1,0 +1,6 @@
+.e0rs_75au {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M10.6 12a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0Z");
+}

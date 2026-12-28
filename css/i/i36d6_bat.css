@@ -1,0 +1,6 @@
+.i36d6_bat {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("M9.8 8.7L4.3 3.2m5.57 5.75l-5.5-5.5m5.57 5.76l-5.5-5.5m5.57 5.75l-5.5-5.5m5.57 5.76l-5.5-5.5m5.57 5.75l-5.5-5.5");
+}

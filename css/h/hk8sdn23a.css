@@ -1,0 +1,7 @@
+.hk8sdn23a {
+  stroke: var(--svg-color--e0262f, #e0262f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--4-2px, 4.2px);
+  d: path("M8.1 19.8V9a4.7 4.7 0 0 1 9.4 0v3");
+}

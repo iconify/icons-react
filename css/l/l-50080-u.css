@@ -1,0 +1,7 @@
+.l-50080-u {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M8.4 3.6h1.7a1.9 1.9 0 0 1 3.8 0h1.7a1 1 0 0 1 1 1v1.8a1 1 0 0 1-1 1H8.4a1 1 0 0 1-1-1V4.6a1 1 0 0 1 1-1Z");
+}

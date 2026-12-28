@@ -1,0 +1,8 @@
+.t2_vex48s {
+  stroke: var(--svg-color--e3eaf6, #e3eaf6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("m18.57 4.89l-2.67-.37m2.82 2.21l-3.07-.43m2.42 2.16l-2.37-.34m1.13 6.32l-1.59-.22");
+}

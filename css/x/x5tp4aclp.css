@@ -1,0 +1,8 @@
+.x5tp4aclp {
+  stroke: var(--svg-color--2b3142, #2b3142);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M6.4 12.4H8v-2h2v2h1v-2h2v2h1v-2h2v2h1.6V21H6.4Z");
+}

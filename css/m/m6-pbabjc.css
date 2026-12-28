@@ -1,0 +1,8 @@
+.m6-pbabjc {
+  stroke: var(--svg-color--14264f, #14264f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M9.6 6V4.2a2.4 2.2 0 0 1 4.8 0V6");
+}

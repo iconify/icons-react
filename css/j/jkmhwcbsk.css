@@ -1,0 +1,7 @@
+.jkmhwcbsk {
+  fill: var(--svg-color--d3dfeb, #d3dfeb);
+  stroke: var(--svg-color--d3dfeb, #d3dfeb);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M4.4 14.4H15a1 1 0 0 1 0 2H4.4a1 1 0 0 1 0-2Z");
+}

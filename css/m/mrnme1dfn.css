@@ -1,0 +1,5 @@
+.mrnme1dfn {
+  fill: var(--svg-color--f4f4f2, #f4f4f2);
+  fill-rule: evenodd;
+  d: path("M3.2 2.4H10a.9.9 0 0 1 .9.9a.9.9 0 0 1-.9.9H3.2a.9.9 0 0 1-.9-.9a.9.9 0 0 1 .9-.9");
+}

@@ -1,0 +1,7 @@
+.org-q7bxa {
+  stroke: var(--svg-color--2fae66, #2fae66);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-54px, 2.54px);
+  d: path("M17.04 7.1a4.2 4.2 0 0 0-8.01 1.77v6.1c0 2.1-.9 3.6-2.6 4.4h11.6");
+}

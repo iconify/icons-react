@@ -1,0 +1,7 @@
+.gxsu-3wlq {
+  stroke: var(--svg-color--3a3f50, #3a3f50);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-25px, 1.25px);
+  d: path("M12 12V7.3m0 4.7l3.48 1.5");
+}

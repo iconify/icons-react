@@ -1,0 +1,8 @@
+.amlxu6bkv {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M6.5 2.4h11q1.5 0 1.5 1.5v16.7l-1.75-1.5l-1.75 1.5l-1.75-1.5L12 20.6l-1.75-1.5l-1.75 1.5l-1.75-1.5L5 20.6V3.9q0-1.5 1.5-1.5");
+}

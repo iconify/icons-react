@@ -1,0 +1,7 @@
+.z3d-pf8cy {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M10.84 18.49q.06-.29.36-.29h1.6q.3 0 .36.29l.68 3.22q.06.29-.24.29h-3.2q-.3 0-.24-.29Z");
+}

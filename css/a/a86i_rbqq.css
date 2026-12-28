@@ -1,0 +1,8 @@
+.a86i_rbqq {
+  stroke: var(--svg-color--12304a, #12304a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M5 9.4a7 7 0 1 0 14 0a7 7 0 1 0-14 0");
+}

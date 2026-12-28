@@ -1,0 +1,8 @@
+.pionkac3h {
+  stroke: var(--svg-color--4a1210, #4a1210);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M10.8 11.8v5");
+}

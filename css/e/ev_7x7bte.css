@@ -1,0 +1,5 @@
+.ev_7x7bte {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-75, 0.75);
+  d: path("M16.24 13.18a2.1.75-37.7 1 0 3.32-2.56a2.1.75-37.7 1 0-3.32 2.56");
+}

@@ -1,0 +1,6 @@
+.fq_uzobpn {
+  stroke: var(--svg-color--ff9a2e, #ff9a2e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  d: path("M9.6 18v3.2");
+}

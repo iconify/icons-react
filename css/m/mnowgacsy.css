@@ -1,0 +1,5 @@
+.mnowgacsy {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-11, 0.11);
+  d: path("M8.14 23a4.06.32 0 1 0 8.12 0a4.06.32 0 1 0-8.12 0");
+}

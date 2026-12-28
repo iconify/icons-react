@@ -1,0 +1,5 @@
+.u3p_ti11v {
+  fill: var(--svg-color--2a2120, #2a2120);
+  fill-opacity: var(--svg-fill-opacity--0-85, 0.85);
+  d: path("M12.48 4.6a.32.32 0 1 0 .64 0a.32.32 0 1 0-.64 0");
+}

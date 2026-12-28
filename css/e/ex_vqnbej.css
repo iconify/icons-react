@@ -1,0 +1,7 @@
+.ex_vqnbej {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M9.1 6.4h4.3l2.5 2.5v7.5c0 .7-.6 1.2-1.2 1.2H9.1c-.6 0-1.2-.5-1.2-1.2V7.6c0-.7.6-1.2 1.2-1.2Z");
+}

@@ -1,0 +1,8 @@
+.pi6y43und {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M13 4.5v14.8m0-14.8H9a3.9 3.9 0 0 0 0 7.8h4M7.7 6.9H13M7 8.4h6M7.7 9.9H13");
+}

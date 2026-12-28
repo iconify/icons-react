@@ -1,0 +1,7 @@
+.s4fsarbre {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-93px, 0.93px);
+  d: path("M9.85 7.89h3.3c4.2 0 7.4 3.2 7.4 7.4v2.4");
+}

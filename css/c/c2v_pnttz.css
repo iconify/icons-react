@@ -1,0 +1,5 @@
+.c2v_pnttz {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-1, 0.1);
+  d: path("m8.95 4.83l5.49-1.58l4.88 4.2l-5.49 1.58Z");
+}

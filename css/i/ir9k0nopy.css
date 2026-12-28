@@ -1,0 +1,8 @@
+.ir9k0nopy {
+  stroke: var(--svg-color--8a6a1c, #8a6a1c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-34px, 0.34px);
+  d: path("M11.16 13.1v.72m1.08-.36v.72m1.08-.55v.72m1.08-.67v.72m1.08-.77v.72m1.08-.89v.72m1.08-1.08v.72");
+}

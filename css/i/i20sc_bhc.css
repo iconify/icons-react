@@ -1,0 +1,7 @@
+.i20sc_bhc {
+  stroke: var(--svg-color--4a9e3a, #4a9e3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M6.8 5.2c-.2-1.6.4-2.8 1.8-3.2");
+}

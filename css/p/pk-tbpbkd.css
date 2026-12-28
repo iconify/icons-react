@@ -1,0 +1,7 @@
+.pk-tbpbkd {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M11.4 9.8a5.2 4.5 0 1 1 10.4 0a5.2 4.5 0 1 1-10.4 0Z");
+}

@@ -1,0 +1,7 @@
+.bx8sslbcq {
+  stroke: var(--svg-color--474253, #474253);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("M5.8 13.6c-3.4-1.4-4.1-5.2-2.2-7.2C5 4.9 5 3.6 3.9 2.7");
+}

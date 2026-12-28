@@ -1,0 +1,7 @@
+.i4857uhod {
+  stroke: var(--svg-color--5a2408, #5a2408);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M6.9 13.2q-.5 0-.23-.42l1.76-2.66q.27-.42.54 0l1.66 2.66q.27.42-.23.42Z");
+}

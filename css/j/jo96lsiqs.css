@@ -1,0 +1,8 @@
+.jo96lsiqs {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M16.7 2.1L20 5.4l-3.3 3.3");
+}

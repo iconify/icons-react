@@ -1,0 +1,8 @@
+.ea122jbsn {
+  stroke: var(--svg-color--2e2f33, #2e2f33);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M2.95 9.15Q4 11.2 6.6 11.25h10.8q2.6-.05 3.65-2.1");
+}

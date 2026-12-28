@@ -1,0 +1,7 @@
+.cen4r455l {
+  stroke: var(--svg-color--8e3426, #8e3426);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("m13.85 14.52l.4 2.6l-1.6 3.6");
+}

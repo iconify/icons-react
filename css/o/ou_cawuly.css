@@ -1,0 +1,5 @@
+.ou_cawuly {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-32, 0.32);
+  d: path("M8.6 10.3h6.8c1.5 0 2.5 1.1 2.5 2.6v6.6c0 1.4-1 2.4-2.4 2.4h-7c-1.4 0-2.4-1-2.4-2.4v-6.6c0-1.5 1-2.6 2.5-2.6");
+}

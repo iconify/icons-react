@@ -1,0 +1,6 @@
+.kdktobcok {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("m7.4 5.2l-1-1");
+}

@@ -1,0 +1,7 @@
+.cshfrcctg {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("m19.9 3l-5.6 5.6");
+}

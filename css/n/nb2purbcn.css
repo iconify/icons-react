@@ -1,0 +1,7 @@
+.nb2purbcn {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("m16.39 2.56l3.7 3.7l-3.7 3.7");
+}

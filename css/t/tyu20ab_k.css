@@ -1,0 +1,8 @@
+.tyu20ab_k {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M8.11 3.98a4.8 4.8 0 0 0 0 6.24");
+}

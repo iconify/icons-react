@@ -1,0 +1,7 @@
+.ta28wlbkr {
+  stroke: var(--svg-color--e03a3a, #e03a3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("M11.65 8.9L6.81 21");
+}

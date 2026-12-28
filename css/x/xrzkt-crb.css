@@ -1,0 +1,8 @@
+.xrzkt-crb {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.24;
+  stroke-width: var(--svg-stroke-width--0-43px, 0.43px);
+  d: path("M6.29 12.82h9.77");
+}

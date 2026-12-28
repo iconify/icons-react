@@ -1,0 +1,8 @@
+.izsy326hu {
+  stroke: var(--svg-color--6e1212, #6e1212);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("m16.87 19.03l2.86-2.86");
+}

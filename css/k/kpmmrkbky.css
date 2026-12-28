@@ -1,0 +1,7 @@
+.kpmmrkbky {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-97px, 2.97px);
+  d: path("m6.12 10.34l6-6l6 6");
+}

@@ -1,0 +1,8 @@
+.patoddefx {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m3 5.65l.5-.44l.5-.4l.5-.29l.5-.15h.5l.5.15l.5.29l.5.4l.5.44l.5.44l.5.4l.5.29l.5.15h.5l.5-.15l.5-.29l.5-.4l.5-.44l.5-.44l.5-.4l.5-.29l.5-.15h.5l.5.15l.5.29l.5.4l.5.44l.5.44l.5.4l.5.29l.5.15h.5l.5-.15l.5-.29l.5-.4l.5-.44l.5-.44l.5-.4");
+}

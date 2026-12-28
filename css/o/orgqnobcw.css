@@ -1,0 +1,7 @@
+.orgqnobcw {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-55px, 2.55px);
+  d: path("m8.75 4.5l6.2 6.2l-6.2 6.2");
+}

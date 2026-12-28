@@ -1,0 +1,7 @@
+.fq_kwmb2k {
+  stroke: var(--svg-color--ff8a4c, #ff8a4c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-14px, 2.14px);
+  d: path("m12.93 20.67l4.3-10.6l4.3 10.6m-7.38-3h6.16");
+}

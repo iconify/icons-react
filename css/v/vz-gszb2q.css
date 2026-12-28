@@ -1,0 +1,8 @@
+.vz-gszb2q {
+  stroke: var(--svg-color--5a2a16, #5a2a16);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.34;
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("M10 14.9h4m-2-2v4");
+}

@@ -1,0 +1,6 @@
+.xssubrnfc {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-3px, 2.3px);
+  d: path("M12.43 4.29a13.8 13.8 0 0 1 0 14.22");
+}

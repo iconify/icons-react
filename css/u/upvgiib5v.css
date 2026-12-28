@@ -1,0 +1,8 @@
+.upvgiib5v {
+  stroke: var(--svg-color--07433f, #07433f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--2-6px, 2.6px);
+  d: path("M12.05 7.6v9m-4.2-4l4.2 4.2l4.2-4.2");
+}

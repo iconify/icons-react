@@ -1,0 +1,8 @@
+.jg9bnxbit {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("M9.86 5.9V4.82a1.66 1.66 0 0 1 1.66-1.65h1.72");
+}

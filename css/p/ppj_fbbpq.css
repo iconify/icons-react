@@ -1,0 +1,7 @@
+.ppj_fbbpq {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-35px, 1.35px);
+  d: path("m16.7 15.75l3 3m0-3l-3 3");
+}

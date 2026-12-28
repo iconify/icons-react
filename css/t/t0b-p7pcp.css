@@ -1,0 +1,7 @@
+.t0b-p7pcp {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("m4.07 9.03l4.88-4.2V3.47l5.49-1.58v1.36l4.88 4.2v11.56a.73.63 0 0 1-.49.52l-5 1.47H4.8a.73.63 0 0 1-.73-.63Z");
+}

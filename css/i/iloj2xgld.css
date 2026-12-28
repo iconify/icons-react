@@ -1,0 +1,7 @@
+.iloj2xgld {
+  stroke: var(--svg-color--3b7fea, #3b7fea);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-78px, 3.78px);
+  d: path("M12.15 3.88v14.4m-7.2-7.2h14.4");
+}

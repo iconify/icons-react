@@ -1,0 +1,7 @@
+.h_li_zvhb {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("m15.9 17.7l1.4 1.4l2.4-2.9");
+}

@@ -1,0 +1,8 @@
+.jmlak-r7f {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M6.3 5.15c0 5 12 2.4 12 7.2s-12 2.2-12 7.2");
+}

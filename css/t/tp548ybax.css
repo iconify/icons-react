@@ -1,0 +1,8 @@
+.tp548ybax {
+  stroke: var(--svg-color--a9b4c6, #a9b4c6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M3.55 17.2a3.45 3.45 0 1 0 6.9 0a3.45 3.45 0 1 0-6.9 0");
+}

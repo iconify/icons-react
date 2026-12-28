@@ -1,0 +1,7 @@
+.q2mi-abed {
+  stroke: var(--svg-color--3b7fea, #3b7fea);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-7px, 3.7px);
+  d: path("M14.8 4.9H6v8.8m8.88-8.54h-8.8v8.8m8.88-8.53h-8.8v8.8m8.88-8.54h-8.8v8.8m8.89-8.53h-8.8v8.8m8.88-8.54h-8.8v8.8");
+}

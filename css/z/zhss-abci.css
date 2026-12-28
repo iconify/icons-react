@@ -1,0 +1,7 @@
+.zhss-abci {
+  stroke: var(--svg-color--f6eedd, #f6eedd);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("m7.4 9.2l2 10.2l1.8-10.9L13 19.7l1.8-11.2l1.8 10.9");
+}

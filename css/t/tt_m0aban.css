@@ -1,0 +1,7 @@
+.tt_m0aban {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("m17.26 13l3.3 3.3l-3.3 3.3");
+}

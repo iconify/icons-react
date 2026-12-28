@@ -1,0 +1,8 @@
+.n40mfxbub {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m16.67 14.02l2.41 2.41a1.45 1.45 0 0 1-2.05 2.05l-2.41-2.41a1.45 1.45 0 0 1 2.05-2.05");
+}

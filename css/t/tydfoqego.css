@@ -1,0 +1,8 @@
+.tydfoqego {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--2-7px, 2.7px);
+  d: path("M9.4 11.4H2.9m2.8-2.8l-2.8 2.8l2.8 2.8");
+}

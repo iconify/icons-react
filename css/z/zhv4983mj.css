@@ -1,0 +1,8 @@
+.zhv4983mj {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M1.45 4.32q.15-.6.7-.7");
+}

@@ -1,0 +1,7 @@
+.h4-4attec {
+  stroke: var(--svg-color--7a4a2a, #7a4a2a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-14px, 1.14px);
+  d: path("M16.52 15.88L18.64 18");
+}

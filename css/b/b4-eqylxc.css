@@ -1,0 +1,7 @@
+.b4-eqylxc {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M13 14.6a2.6 2.5 0 1 1 5.2 0a2.6 2.5 0 1 1-5.2 0Z");
+}

@@ -1,0 +1,8 @@
+.iml_jobec {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--3-5px, 3.5px);
+  d: path("M8.7 12.8L3.8 7.9L8.7 3");
+}

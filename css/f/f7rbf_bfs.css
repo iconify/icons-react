@@ -1,0 +1,8 @@
+.f7rbf_bfs {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M5.1 6.45h12.8");
+}

@@ -1,0 +1,8 @@
+.dd91agbkb {
+  stroke: var(--svg-color--1f6fb8, #1f6fb8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M16.3 8.4v.7m0 1.8v.7m0 1.8v.7m0 1.5v.3");
+}

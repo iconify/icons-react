@@ -1,0 +1,8 @@
+.qz996_ncd {
+  stroke: var(--svg-color--1f2738, #1f2738);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.34;
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("m10.55 12.85l2.9 2.9m0-2.9l-2.9 2.9");
+}

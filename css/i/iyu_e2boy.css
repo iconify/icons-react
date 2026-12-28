@@ -1,0 +1,6 @@
+.iyu_e2boy {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M12 2.4v17m-8.5-8.5h17m-8.44-8.25v17m-8.5-8.5h17m-8.44-8.26v17m-8.5-8.5h17m-8.44-8.25v17m-8.5-8.5h17m-8.43-8.26v17m-8.5-8.5h17m-8.44-8.25v17m-8.5-8.5h17");
+}

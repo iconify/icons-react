@@ -1,0 +1,7 @@
+.npsd6gbhs {
+  fill: var(--svg-color--5e9a3e, #5e9a3e);
+  stroke: var(--svg-color--5e9a3e, #5e9a3e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M21.3 21q0-1.4.5-2.3q-1.2.7-1.5 1.5q-.2-1.6-.8-2.3q-.3 1.4 0 2.4q-.7-1-1.6-1.3q.6.9.6 2Z");
+}

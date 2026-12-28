@@ -1,0 +1,7 @@
+.e5phtybuv {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-86px, 1.86px);
+  d: path("m19.79 2.86l-5.6 5.6");
+}

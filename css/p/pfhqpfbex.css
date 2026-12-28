@@ -1,0 +1,8 @@
+.pfhqpfbex {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.34;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M15.7 15.5a2.4 2.4 0 1 1-.4 2.5");
+}

@@ -1,0 +1,7 @@
+.e9shmfbla {
+  fill: var(--svg-color--4c8fe0, #4c8fe0);
+  stroke: var(--svg-color--4c8fe0, #4c8fe0);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M10.7 12.4H19v8.3h-8.3Z");
+}

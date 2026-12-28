@@ -1,0 +1,7 @@
+.jn696c2mf {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.12;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M4 13.8c1-1.1 2.6-2.2 3.8-4s2.4-3.9 4.2-3.9s3 2.1 4.2 3.9s2.8 2.9 3.8 4Z");
+}

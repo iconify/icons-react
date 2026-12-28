@@ -1,0 +1,7 @@
+.ws_c_la0a {
+  stroke: var(--svg-color--4f6185, #4f6185);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("m2.5 10.2l9.8-5l9.8 5");
+}

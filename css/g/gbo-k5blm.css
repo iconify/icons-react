@@ -1,0 +1,8 @@
+.gbo-k5blm {
+  stroke: var(--svg-color--2bb566, #2bb566);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--2-6px, 2.6px);
+  d: path("m6.7 12.28l4 4l9.6-10.4");
+}

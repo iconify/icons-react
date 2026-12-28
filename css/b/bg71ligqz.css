@@ -1,0 +1,8 @@
+.bg71ligqz {
+  stroke: var(--svg-color--4a1210, #4a1210);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M5.1 2.6h7.2a1.9 1.9 0 0 1 1.9 1.9v13.6a1.9 1.9 0 0 1-1.9 1.9H5.1a1.9 1.9 0 0 1-1.9-1.9V4.5a1.9 1.9 0 0 1 1.9-1.9");
+}

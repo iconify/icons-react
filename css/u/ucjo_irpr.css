@@ -1,0 +1,5 @@
+.ucjo_irpr {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-24, 0.24);
+  d: path("M4.76 8.47q-.08-.24.17-.24h12.58q.25 0 .17.24l-.13.37q-.08.24-.34.24H5.23q-.26 0-.34-.24Z");
+}

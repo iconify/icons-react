@@ -1,0 +1,8 @@
+.nu7d_tnpv {
+  stroke: var(--svg-color--0f2c6b, #0f2c6b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--2-38px, 2.38px);
+  d: path("M12.15 7.16v6.68M8.81 10.5h6.68");
+}

@@ -1,0 +1,9 @@
+.nm_uaiipf {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("m12.55 7.55l-4.6 5.65h2.55l-1.15 4.05l4.4-5.85H11.2Z");
+}

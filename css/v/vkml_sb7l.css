@@ -1,0 +1,7 @@
+.vkml_sb7l {
+  stroke: var(--svg-color--f5a93b, #f5a93b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-7px, 2.7px);
+  d: path("M9.76 12.18h-6.5m2.8-2.8l-2.8 2.8l2.8 2.8");
+}

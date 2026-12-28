@@ -1,0 +1,7 @@
+.omo91sboe {
+  stroke: var(--svg-color--3d86e0, #3d86e0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("M8.95 5v6.3c0 2.1 1.5 3.3 3.4 4.7c1.9-1.4 3.4-2.6 3.4-4.7V5");
+}

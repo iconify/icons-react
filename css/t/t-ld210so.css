@@ -1,0 +1,7 @@
+.t-ld210so {
+  stroke: var(--svg-color--34b65a, #34b65a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-9px, 2.9px);
+  d: path("m3 17.6l3.4-3.4l2.4 2.4L20.2 3.9");
+}

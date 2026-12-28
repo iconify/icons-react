@@ -1,0 +1,8 @@
+.tospoub5n {
+  stroke: var(--svg-color--0e121c, #0e121c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M5.3 7.4h13a2 2 0 0 1 2 2v7.2a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V9.4a2 2 0 0 1 2-2");
+}

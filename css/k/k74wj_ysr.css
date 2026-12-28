@@ -1,0 +1,8 @@
+.k74wj_ysr {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--2-7px, 2.7px);
+  d: path("M3.2 9.9h13.7a3.7 3.7 0 0 1 0 7.4H12m2.8-2.8L12 17.3l2.8 2.8");
+}

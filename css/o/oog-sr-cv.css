@@ -1,0 +1,8 @@
+.oog-sr-cv {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M11.03 2.81q.97-.71 1.94 0l7.57 5.49q.97.71.6 1.85l-2.89 8.9q-.37 1.14-1.57 1.14H7.32q-1.2 0-1.57-1.14l-2.89-8.9q-.37-1.14.6-1.85Z");
+}

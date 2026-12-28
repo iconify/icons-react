@@ -1,0 +1,7 @@
+.oc5vcgrnq {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("M17.6 5.2v4.4A8.6 8.6 0 0 1 9 18.2H6.4");
+}

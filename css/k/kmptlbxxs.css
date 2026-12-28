@@ -1,0 +1,7 @@
+.kmptlbxxs {
+  stroke: var(--svg-color--3b7fea, #3b7fea);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-18px, 3.18px);
+  d: path("M4.33 11.05h15.6");
+}

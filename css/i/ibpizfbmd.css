@@ -1,0 +1,7 @@
+.ibpizfbmd {
+  stroke: var(--svg-color--ff8a4c, #ff8a4c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-24px, 2.24px);
+  d: path("M5.13 19.57h14");
+}

@@ -1,0 +1,7 @@
+.p99bgyleh {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  d: path("M12.3 5.4v6");
+}

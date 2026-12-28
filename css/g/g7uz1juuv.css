@@ -1,0 +1,7 @@
+.g7uz1juuv {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M19 18V8.4a2.8 2.8 0 0 0-2.8-2.8h-4m3.2-3.4L12 5.6L15.4 9");
+}

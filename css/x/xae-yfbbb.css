@@ -1,0 +1,7 @@
+.xae-yfbbb {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-8px, 3.8px);
+  d: path("M5.7 4.7v12.4m.08-12.13v12.4m.09-12.14v12.4M5.95 5.5v12.4m.08-12.14v12.4m.09-12.13v12.4");
+}

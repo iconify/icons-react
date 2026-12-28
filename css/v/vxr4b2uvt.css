@@ -1,0 +1,8 @@
+.vxr4b2uvt {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
+  d: path("M3 16.4h10.5a2.75 2.75 0 1 1-2.38 4.13m-7.99-4.01h10.5a2.75 2.75 0 1 1-2.39 4.14m-7.99-4.01h10.5a2.75 2.75 0 1 1-2.38 4.13m-7.99-4.01h10.5a2.75 2.75 0 1 1-2.39 4.14M3.5 16.9H14a2.75 2.75 0 1 1-2.38 4.13");
+}

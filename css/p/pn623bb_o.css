@@ -1,0 +1,8 @@
+.pn623bb_o {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.34;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M10.4 16h3.2a.8.8 0 0 1 .8.8v1.9a.8.8 0 0 1-.8.8h-3.2a.8.8 0 0 1-.8-.8v-1.9a.8.8 0 0 1 .8-.8");
+}

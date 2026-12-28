@@ -1,0 +1,7 @@
+.b3rtneb3z {
+  stroke: var(--svg-color--a9b3c2, #a9b3c2);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M20.2 8.4V7.2C20.2 5.8 19 5 17.4 5");
+}

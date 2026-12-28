@@ -1,0 +1,5 @@
+.cidvoozux {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
+  d: path("M9.7 12.1a1 1 0 1 0 2 0a1 1 0 1 0-2 0");
+}

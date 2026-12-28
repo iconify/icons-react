@@ -1,0 +1,8 @@
+.ks116abby {
+  stroke: var(--svg-color--0f2c6b, #0f2c6b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
+  d: path("M7.59 10.4c1.8.57 3.32.66 4.46.66s2.66-.09 4.47-.66m-4.47.66v2.37m-2.37 4.09l2.37-4.09l2.38 4.09");
+}

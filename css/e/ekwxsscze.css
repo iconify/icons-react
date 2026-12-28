@@ -1,0 +1,8 @@
+.ekwxsscze {
+  stroke: var(--svg-color--6e4a14, #6e4a14);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.22;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M20.04 9.2L20 17m-1.2 1.2H4.2");
+}

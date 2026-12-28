@@ -1,30 +1,22 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/r/rprqj6bei.css';
-import '../../css/g/gn0r0xsdd.css';
-import '../../css/c/c6o1b5b4q.css';
-import '../../css/f/f-c80ro0i.css';
-import '../../css/z/z7c8ljb6k.css';
-import '../../css/s/stui2mbih.css';
-import '../../css/k/kp69nqbng.css';
-import '../../css/y/yc1ebdbdv.css';
-import '../../css/w/wqhhqjetx.css';
-import '../../css/a/ajwzcpnah.css';
-import '../../css/u/uogcbxbhh.css';
-import '../../css/n/n68843bou.css';
-import '../../css/c/c562dsx2d.css';
-import '../../css/c/ck-fgvbfr.css';
-import '../../css/x/x6yrj09db.css';
-import '../../css/i/im0avlz8a.css';
-import '../../css/d/dso-e9bmv.css';
-import '../../css/c/cxylxdlww.css';
-import '../../css/c/cfd7nab5y.css';
-import '../../css/u/uiiujtbvj.css';
-import '../../css/g/grq78ccuy.css';
-import '../../css/o/ojsosccfp.css';
-import '../../css/a/a40mt1b4w.css';
-import '../../css/g/gur5bvb3q.css';
+import '../../css/s/skverrbem.css';
+import '../../css/m/m8-zqdhge.css';
+import '../../css/i/it64ws2wf.css';
+import '../../css/i/il0kbkqol.css';
+import '../../css/s/s0urbhscb.css';
+import '../../css/d/dk8d3t44m.css';
+import '../../css/e/el5nue1ec.css';
+import '../../css/d/d2wbtbc0a.css';
+import '../../css/b/b8j68_1sk.css';
+import '../../css/n/nn72yfb2p.css';
+import '../../css/j/jb8s6zbfv.css';
+import '../../css/g/g5b0wdgwy.css';
+import '../../css/c/c2gnszbao.css';
+import '../../css/e/eg-kqwb-d.css';
+import '../../css/w/wr0tlj5xx.css';
+import '../../css/b/bn6mi9bgf.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -35,7 +27,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVG3VhuHeuG" cx=".5" cy=".5" r=".5"><stop offset="0" class="rprqj6bei"/><stop offset=".45" class="gn0r0xsdd"/><stop offset="1" class="c6o1b5b4q"/></radialGradient><radialGradient id="SVG87p0DdiY" cx=".5" cy=".5" r=".5"><stop offset="0" class="f-c80ro0i"/><stop offset=".55" class="z7c8ljb6k"/><stop offset="1" class="stui2mbih"/></radialGradient><radialGradient id="SVGwNm7pbQa" cx=".42" cy=".4" r=".6"><stop offset="0" class="kp69nqbng"/><stop offset=".5" class="yc1ebdbdv"/><stop offset=".82" class="stui2mbih"/></radialGradient><radialGradient id="SVGYwvTGcsJ" cx=".34" cy=".26" r=".92"><stop offset="0" class="wqhhqjetx"/><stop offset=".38" class="ajwzcpnah"/><stop offset=".7" class="c6o1b5b4q"/><stop offset="1" class="uogcbxbhh"/></radialGradient><linearGradient id="SVGirZ4JbXL" x1=".15" x2=".85" y1=".1" y2=".95"><stop offset="0" class="c6o1b5b4q"/><stop offset=".55" class="n68843bou"/><stop offset="1" class="c562dsx2d"/></linearGradient></defs><path fill="url(#SVG3VhuHeuG)" class="ck-fgvbfr wm-shadow"/><path class="wm-k x6yrj09db"/><path class="im0avlz8a wm-k"/><path class="dso-e9bmv wm-k"/><path class="cxylxdlww wm-k"/><path class="cfd7nab5y wm-k"/><path fill="url(#SVGYwvTGcsJ)" class="uiiujtbvj wm-k"/><path fill="url(#SVGirZ4JbXL)" class="grq78ccuy wm-k"/><path fill="url(#SVGwNm7pbQa)" class="ojsosccfp wm-k"/><path fill="url(#SVG87p0DdiY)" class="a40mt1b4w wm-k"/><path class="gur5bvb3q wm-k"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGeiAkmbkK" cx=".36" cy=".34" r=".9"><stop offset="0" class="skverrbem"/><stop offset=".4" class="m8-zqdhge"/><stop offset=".66" class="it64ws2wf"/><stop offset="1" class="il0kbkqol"/></radialGradient><linearGradient id="SVGDtLsEeBk" x1="0" x2="1" y1="0" y2="1"><stop offset="0" class="s0urbhscb"/><stop offset=".45" class="dk8d3t44m"/><stop offset=".6" class="el5nue1ec"/><stop offset="1" class="il0kbkqol"/></linearGradient></defs><path class="d2wbtbc0a wm-shadow"/><path class="b8j68_1sk wm-shadow"/><path class="nn72yfb2p wm-shadow"/><path class="jb8s6zbfv wm-k"/><path class="g5b0wdgwy wm-k"/><path class="c2gnszbao wm-k"/><path fill="url(#SVGeiAkmbkK)" class="eg-kqwb-d wm-k"/><path stroke="url(#SVGDtLsEeBk)" class="wm-k wr0tlj5xx"/><path class="bn6mi9bgf wm-shine"/></g>`,
 		"fallback": "withicons-soft3d:triangle",
 	});
 }

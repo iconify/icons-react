@@ -1,0 +1,8 @@
+.q7bawmbdn {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M8.8 13.52a3 3 0 0 1 2.12-2.12");
+}

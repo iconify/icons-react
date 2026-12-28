@@ -1,0 +1,9 @@
+.yml_crb0l {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.34;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M3.21 10.82a9.1 9.1 0 0 1 1.62-3.91l1.95 1.41a6.7 6.7 0 0 0-1.2 2.87Zm.2.25a9.1 9.1 0 0 1 1.62-3.91l1.95 1.41a6.7 6.7 0 0 0-1.2 2.87Zm.2.25a9.1 9.1 0 0 1 1.62-3.91l1.95 1.41a6.7 6.7 0 0 0-1.2 2.87Z");
+}

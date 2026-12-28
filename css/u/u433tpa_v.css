@@ -1,0 +1,7 @@
+.u433tpa_v {
+  stroke: var(--svg-color--3d7fe0, #3d7fe0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("m13.8 14.05l2.5 2.5");
+}

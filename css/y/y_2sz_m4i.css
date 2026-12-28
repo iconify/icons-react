@@ -1,0 +1,8 @@
+.y_2sz_m4i {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--2-7px, 2.7px);
+  d: path("M18.78 6.76a7.4 7.4 0 1 0 0 10.82M3.83 10.17h9.9m-9.9 4h9.1m5.99-7.15a7.4 7.4 0 1 0 0 10.82M3.97 10.43h9.9m-9.9 4h9.1m5.98-7.14a7.4 7.4 0 1 0 0 10.82M4.1 10.7H14m-9.9 4h9.1");
+}

@@ -1,0 +1,7 @@
+.dcn_t2byh {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.7 10.08h6.8m-3.4-3.4v6.8");
+}

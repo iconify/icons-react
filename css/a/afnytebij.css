@@ -1,0 +1,7 @@
+.afnytebij {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.6 9.8h6.8M12 6.4v6.8");
+}

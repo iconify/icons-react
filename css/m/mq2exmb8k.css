@@ -1,0 +1,7 @@
+.mq2exmb8k {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("m16.35 15.25l2.7 2.7m0-2.7l-2.7 2.7");
+}

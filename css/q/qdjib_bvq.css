@@ -1,0 +1,6 @@
+.qdjib_bvq {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M9 5.9h6");
+}

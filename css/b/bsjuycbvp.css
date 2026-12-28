@@ -1,0 +1,8 @@
+.bsjuycbvp {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M6.1 11.5a5.9 5.9 0 1 0 11.8 0a5.9 5.9 0 1 0-11.8 0");
+}

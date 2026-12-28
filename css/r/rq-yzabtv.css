@@ -1,0 +1,7 @@
+.rq-yzabtv {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-5px, 3.5px);
+  d: path("m14.6 13.5l5.1-5.1l-5.1-5.1");
+}

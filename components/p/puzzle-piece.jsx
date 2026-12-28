@@ -1,23 +1,21 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/k/khl0jfedg.css';
-import '../../css/s/stui2mbih.css';
-import '../../css/c/c6o1b5b4q.css';
-import '../../css/i/i60-f-3cy.css';
-import '../../css/m/m_gn9spvh.css';
-import '../../css/b/bqkjjcbxu.css';
-import '../../css/v/vrk2kqbre.css';
-import '../../css/l/lxfihhhed.css';
-import '../../css/z/z518uuh4q.css';
-import '../../css/a/aa7a89bsu.css';
-import '../../css/u/uqoa28bzs.css';
-import '../../css/n/ngelfwi-x.css';
-import '../../css/a/alqarqbxz.css';
-import '../../css/c/crq00cc1v.css';
-import '../../css/w/wp52v5mea.css';
-import '../../css/l/l6dg6acri.css';
-import '../../css/f/f0mjc4a4w.css';
+import '../../css/b/bmqf4y-5r.css';
+import '../../css/a/a9nlbnbte.css';
+import '../../css/e/exlcizbgr.css';
+import '../../css/s/sy-klb4ud.css';
+import '../../css/h/hp8x5j_wv.css';
+import '../../css/c/c-irtmbbe.css';
+import '../../css/a/afpnieblr.css';
+import '../../css/w/whythmigp.css';
+import '../../css/a/a_9777kvc.css';
+import '../../css/e/espwz1f_n.css';
+import '../../css/j/j427di4oq.css';
+import '../../css/y/yh65op_cg.css';
+import '../../css/m/mf1xx9b2y.css';
+import '../../css/c/c_l9bbcyy.css';
+import '../../css/h/hppxpk9gp.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -28,7 +26,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGJeq6ccum" x1="0" x2="1" y1="0" y2="1"><stop offset="0" class="khl0jfedg"/><stop offset=".42" class="stui2mbih"/><stop offset=".62" class="c6o1b5b4q"/><stop offset="1" class="i60-f-3cy"/></linearGradient></defs><path class="m_gn9spvh wm-shadow"/><path class="bqkjjcbxu wm-shadow"/><path class="vrk2kqbre wm-shadow"/><path class="lxfihhhed wm-k"/><path class="wm-k z518uuh4q"/><path class="aa7a89bsu wm-k"/><path fill="url(#SVGJeq6ccum)" class="uqoa28bzs wm-k"/><path class="ngelfwi-x wm-shine"/><path class="alqarqbxz wm-shine"/><path class="crq00cc1v wm-shine"/><path class="wm-k wp52v5mea"/><path class="l6dg6acri wm-k"/><path class="f0mjc4a4w wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGyoQIDeoB" x1="0" x2="1" y1="0" y2="1"><stop offset="0" class="bmqf4y-5r"/><stop offset=".42" class="a9nlbnbte"/><stop offset=".62" class="exlcizbgr"/><stop offset="1" class="sy-klb4ud"/></linearGradient></defs><path class="hp8x5j_wv wm-shadow"/><path class="c-irtmbbe wm-shadow"/><path class="afpnieblr wm-shadow"/><path class="whythmigp wm-k"/><path class="a_9777kvc wm-k"/><path class="espwz1f_n wm-k"/><path fill="url(#SVGyoQIDeoB)" class="j427di4oq wm-k"/><path class="wm-k yh65op_cg"/><path class="mf1xx9b2y wm-shine"/><path class="c_l9bbcyy wm-shine"/><path class="hppxpk9gp wm-shine"/></g>`,
 		"fallback": "withicons-soft3d:puzzle-piece",
 	});
 }

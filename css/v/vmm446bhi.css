@@ -1,0 +1,8 @@
+.vmm446bhi {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("M14.4 3.1v12.4M9.03 6.2l10.74 6.2m-10.74 0l10.74-6.2");
+}

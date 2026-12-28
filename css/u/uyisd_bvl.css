@@ -1,0 +1,8 @@
+.uyisd_bvl {
+  stroke: var(--svg-color--3f7fe0, #3f7fe0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M8.9 3.4q3.1-1.1 6.2 0");
+}

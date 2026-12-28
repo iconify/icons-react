@@ -1,0 +1,8 @@
+.q80r4-biv {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("m3.67 15.53l2.12-2.12m7.92-7.92l1.7-1.7");
+}

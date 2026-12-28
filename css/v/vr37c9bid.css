@@ -1,0 +1,8 @@
+.vr37c9bid {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M5.9 12c.5-1.8 1.4-3.1 2.8-3.9");
+}

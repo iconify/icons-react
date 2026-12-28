@@ -1,0 +1,8 @@
+.jeqng-b4h {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.34;
+  stroke-width: var(--svg-stroke-width--1-95px, 1.95px);
+  d: path("m9.8 16.8l1.6 1.6l3-3.4");
+}

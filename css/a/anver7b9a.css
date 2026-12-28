@@ -1,0 +1,7 @@
+.anver7b9a {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M16.67 18.97q-.07-.07.02-.11l2.02-.92q.09-.04.1.06l.18 3.5q.01.1-.06.03Z");
+}

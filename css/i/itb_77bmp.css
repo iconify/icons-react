@@ -1,0 +1,6 @@
+.itb_77bmp {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-99px, 0.99px);
+  d: path("M4.24 9.37v-5.2h5.2m9.8 5.2v-5.2h-5.2");
+}

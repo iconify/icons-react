@@ -1,0 +1,8 @@
+.o5u-hibsv {
+  stroke: var(--svg-color--7a1218, #7a1218);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--2-55px, 2.55px);
+  d: path("M14.35 16.3a2.75 2.75 0 1 0 5.5 0a2.75 2.75 0 1 0-5.5 0");
+}

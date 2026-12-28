@@ -1,0 +1,5 @@
+.h-3labm-n {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-11, 0.11);
+  d: path("M8.37 21.8a3.83.52 0 1 1 7.66 0a3.83.52 0 1 1-7.66 0");
+}

@@ -1,0 +1,7 @@
+.badohvl4o {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-25px, 0.25px);
+  d: path("M18.04 16.7q.16-.34.32 0q1.16 1.89 1.19 2.9a1.35 1.35 0 0 1-2.7 0q.03-1.01 1.19-2.9Z");
+}

@@ -1,0 +1,8 @@
+.u5svfobrp {
+  stroke: var(--svg-color--173f19, #173f19);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M7.55 14.6h8.9a.95.95 0 0 1 .95.95a.95.95 0 0 1-.95.95h-8.9a.95.95 0 0 1-.95-.95a.95.95 0 0 1 .95-.95");
+}

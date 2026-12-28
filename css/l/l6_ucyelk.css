@@ -1,0 +1,8 @@
+.l6_ucyelk {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--1-05px, 1.05px);
+  d: path("M4.75 12.05h3.4");
+}

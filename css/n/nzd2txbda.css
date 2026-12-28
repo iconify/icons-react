@@ -1,0 +1,8 @@
+.nzd2txbda {
+  stroke: var(--svg-color--3a1e0c, #3a1e0c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M4.6 19.6h14.8");
+}

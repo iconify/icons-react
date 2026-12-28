@@ -1,0 +1,7 @@
+.bg5wmybxw {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M11 1.4a4.1 4.1 0 0 1 4.1 4.1v4.7a4.1 4.1 0 0 1-4.1 4.1a4.1 4.1 0 0 1-4.1-4.1V5.5A4.1 4.1 0 0 1 11 1.4Z");
+}

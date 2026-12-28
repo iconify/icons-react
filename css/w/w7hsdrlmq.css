@@ -1,0 +1,8 @@
+.w7hsdrlmq {
+  stroke: var(--svg-color--2b3142, #2b3142);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M2.7 9.4h4.6a.5.5 0 0 1 .5.5v10.6a.5.5 0 0 1-.5.5H2.7a.5.5 0 0 1-.5-.5V9.9a.5.5 0 0 1 .5-.5");
+}

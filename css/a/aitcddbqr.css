@@ -1,0 +1,8 @@
+.aitcddbqr {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--2-3px, 2.3px);
+  d: path("M7.42 3.06c0 4.3 9.8 5 9.8 9.4");
+}

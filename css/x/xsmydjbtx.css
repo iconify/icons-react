@@ -1,0 +1,7 @@
+.xsmydjbtx {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-35px, 1.35px);
+  d: path("m16.55 19.45l3.5-3.5");
+}

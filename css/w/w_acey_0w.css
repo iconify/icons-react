@@ -1,0 +1,7 @@
+.w_acey_0w {
+  stroke: var(--svg-color--a8480a, #a8480a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-25px, 0.25px);
+  d: path("M10.85 3.95v-1.2a1.15 1.15 0 0 1 2.3 0v1.2a1.15 1.15 0 0 1-2.3 0Z");
+}

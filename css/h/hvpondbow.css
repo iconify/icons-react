@@ -1,0 +1,5 @@
+.hvpondbow {
+  fill: var(--svg-color--613541, #613541);
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M2.3 20.2a.75.6 0 1 0 1.5 0a.75.6 0 1 0-1.5 0");
+}

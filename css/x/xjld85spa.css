@@ -1,0 +1,8 @@
+.xjld85spa {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M3.1 2.6h1a1.1 1.1 0 0 1 1.1 1.1v15.2A1.1 1.1 0 0 1 4.1 20h-1A1.1 1.1 0 0 1 2 18.9V3.7a1.1 1.1 0 0 1 1.1-1.1");
+}

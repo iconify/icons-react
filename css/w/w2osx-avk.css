@@ -1,0 +1,8 @@
+.w2osx-avk {
+  stroke: var(--svg-color--8b5cf0, #8b5cf0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--1-85px, 1.85px);
+  d: path("M11.2 7.58L8 10.78l3.2 3.2m-3-3.2H14c2.3 0 3.3 1.5 3.3 4.1");
+}

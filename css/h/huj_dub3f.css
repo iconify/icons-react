@@ -1,0 +1,7 @@
+.huj_dub3f {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-7px, 3.7px);
+  d: path("m6.4 8.2l5.6-5l5.6 5");
+}

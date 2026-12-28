@@ -1,0 +1,7 @@
+.gjod3_b6z {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M10.15 19.08q.15-.58.75-.58h2.2q.6 0 .75.58l.33 1.35q.22.87-.68.87h-3q-.9 0-.68-.87Z");
+}

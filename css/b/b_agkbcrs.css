@@ -1,0 +1,8 @@
+.b_agkbcrs {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M9.6 2h4.8A1.6 1.6 0 0 1 16 3.6v3.2a1.6 1.6 0 0 1-1.6 1.6H9.6A1.6 1.6 0 0 1 8 6.8V3.6A1.6 1.6 0 0 1 9.6 2");
+}

@@ -1,0 +1,6 @@
+.ziiffcc3b {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M9.9 2.6h4.2a1.5 1.5 0 0 1 1.5 1.5v3.2a.2.2 0 0 1-.2.2H8.6a.2.2 0 0 1-.2-.2V4.1a1.5 1.5 0 0 1 1.5-1.5Z");
+}

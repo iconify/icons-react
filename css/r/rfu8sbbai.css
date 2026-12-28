@@ -1,0 +1,8 @@
+.rfu8sbbai {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-48px, 0.48px);
+  d: path("M2.42 17.57h18.4");
+}

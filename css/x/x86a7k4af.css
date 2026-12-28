@@ -1,0 +1,7 @@
+.x86a7k4af {
+  fill: var(--svg-color--2b2100, #2b2100);
+  stroke: var(--svg-color--2b2100, #2b2100);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M10.15 15.6a1.85 2.25 0 1 0 3.7 0a1.85 2.25 0 1 0-3.7 0Z");
+}

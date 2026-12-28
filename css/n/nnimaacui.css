@@ -1,0 +1,7 @@
+.nnimaacui {
+  stroke: var(--svg-color--c9632a, #c9632a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("m3.7 11.8l2 .6m14.6-.6l-2 .6");
+}

@@ -1,0 +1,7 @@
+.tl2d-nbld {
+  stroke: var(--svg-color--2fae66, #2fae66);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("M7.13 12.97h10m-10 3.9h10m-9.86-3.64h10m-10 3.9h10M7.4 13.5h10m-10 3.9h10");
+}

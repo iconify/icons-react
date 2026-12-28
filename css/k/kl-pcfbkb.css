@@ -1,0 +1,8 @@
+.kl-pcfbkb {
+  stroke: var(--svg-color--22b263, #22b263);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.7 10.08h6.8m-3.4-3.4v6.8");
+}

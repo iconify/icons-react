@@ -1,0 +1,7 @@
+.x538elbqk {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m12 4.05l1.29 1.85q-.77.55-1.29-.05q-.52.6-1.29.05Z");
+}

@@ -1,0 +1,8 @@
+.kkgi6rbtv {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.1;
+  stroke-width: var(--svg-stroke-width--0-34px, 0.34px);
+  d: path("M6.29 13.29h9.69");
+}

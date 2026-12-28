@@ -1,0 +1,7 @@
+.ohltxmbre {
+  stroke: var(--svg-color--f2b93b, #f2b93b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M12 4.8V3.6");
+}

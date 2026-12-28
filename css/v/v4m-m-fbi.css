@@ -1,0 +1,5 @@
+.v4m-m-fbi {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M2 20.35q0-.6.6-.6H21q.6 0 .6.6v.75q0 .6-.6.6H2.6q-.6 0-.6-.6Z");
+}

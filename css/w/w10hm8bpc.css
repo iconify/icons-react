@@ -1,0 +1,7 @@
+.w10hm8bpc {
+  stroke: var(--svg-color--d5dce8, #d5dce8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M12.3 7.25v-2.9");
+}

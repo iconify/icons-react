@@ -1,0 +1,7 @@
+.zcw9_wb_v {
+  stroke: var(--svg-color--a9b3c2, #a9b3c2);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("M8.1 11.5V7.7a4.2 4.2 0 0 1 8.4 0v3.8");
+}

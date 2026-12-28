@@ -1,0 +1,7 @@
+.i3ccrdinr {
+  stroke: var(--svg-color--e8392b, #e8392b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M16.5 10.9v1.9");
+}

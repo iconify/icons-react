@@ -1,0 +1,6 @@
+.b26s32m2o {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-05px, 1.05px);
+  d: path("m9.12 7.95l-5.1 5.1l5.1 5.1");
+}

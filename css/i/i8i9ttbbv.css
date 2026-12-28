@@ -1,0 +1,7 @@
+.i8i9ttbbv {
+  stroke: var(--svg-color--22a55a, #22a55a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M5 6.4v13");
+}

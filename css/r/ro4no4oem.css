@@ -1,0 +1,8 @@
+.ro4no4oem {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--1-85px, 1.85px);
+  d: path("M8.78 13.9c-1 2.6-3.7 3.9-3.6 6.2c.1 1.4 1.6 1.6 2.1.6");
+}

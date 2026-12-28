@@ -1,0 +1,6 @@
+.iw_lyuunh {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("m8.8 16.9l3.8 3.3l8.2-7.3");
+}

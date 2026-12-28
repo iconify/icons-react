@@ -1,0 +1,7 @@
+.tbsvuc8lz {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M12 12v8.7c-2.7 0-5-2.3-4.8-5.4Z");
+}

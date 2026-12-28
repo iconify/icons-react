@@ -1,0 +1,8 @@
+.ctmb10bcx {
+  stroke: var(--svg-color--143681, #143681);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M12.15 9.6h4.5a1.55 1.55 0 0 1 1.55 1.55a1.55 1.55 0 0 1-1.55 1.55h-4.5a1.55 1.55 0 0 1-1.55-1.55a1.55 1.55 0 0 1 1.55-1.55");
+}

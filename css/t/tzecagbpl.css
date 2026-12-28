@@ -1,0 +1,7 @@
+.tzecagbpl {
+  stroke: var(--svg-color--4f7fe8, #4f7fe8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("M4.73 7.47v-2.5h14.8v2.5m-7.4-2.5v14.5M4.87 7.73v-2.5h14.8v2.5m-7.4-2.5v14.5M5 8V5.5h14.8V8m-7.4-2.5V20");
+}

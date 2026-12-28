@@ -1,0 +1,7 @@
+.fev-e94ow {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-35px, 1.35px);
+  d: path("m10.9 13.9l1.3-1v4.9");
+}

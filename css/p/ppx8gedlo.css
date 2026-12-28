@@ -1,0 +1,8 @@
+.ppx8gedlo {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M4.22 16.07c1.49-2.48 4.17-5.45 7.5-8.35");
+}

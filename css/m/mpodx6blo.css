@@ -1,0 +1,7 @@
+.mpodx6blo {
+  stroke: var(--svg-color--eb4640, #eb4640);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--4-4px, 4.4px);
+  d: path("M5.9 4.8L18.1 17m0-12.2L5.9 17M6 5.08l12.2 12.2m0-12.2L6 17.28m.09-11.92l12.2 12.2m0-12.2l-12.2 12.2m.1-11.93l12.2 12.2m0-12.2l-12.2 12.2m.1-11.92l12.2 12.2m0-12.2l-12.2 12.2m.09-11.92l12.2 12.2m0-12.2l-12.2 12.2");
+}

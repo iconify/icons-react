@@ -1,0 +1,7 @@
+.br9yrub8d {
+  stroke: var(--svg-color--4f7fe8, #4f7fe8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("M10.8 4.7h8M5.2 19.2h8");
+}

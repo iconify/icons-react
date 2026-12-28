@@ -1,0 +1,7 @@
+.kj4j2-eir {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M3.5 7.15q0-2.4 2.07-1.18l8.11 4.81q2.07 1.22 0 2.44l-8.11 4.81Q3.5 19.25 3.5 16.85Z");
+}

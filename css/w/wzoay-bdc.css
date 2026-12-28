@@ -1,0 +1,8 @@
+.wzoay-bdc {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m1.25 12.05l2.45-1.7h8.85v8.85l-2.3 1.85h-9Z");
+}

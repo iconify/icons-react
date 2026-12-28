@@ -1,0 +1,5 @@
+.bgfipxbtl {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-32, 0.32);
+  d: path("M3.8 20.8q.6.6 1.2 0l7.6-7.6q.6-.6 0-1.2t-1.2 0l-7.6 7.6q-.6.6 0 1.2");
+}

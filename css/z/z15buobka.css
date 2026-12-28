@@ -1,0 +1,8 @@
+.z15buobka {
+  stroke: var(--svg-color--6e2e08, #6e2e08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M9.3 7.3V3.5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3.8");
+}

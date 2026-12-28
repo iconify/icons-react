@@ -1,0 +1,7 @@
+.is9ehdbnb {
+  stroke: var(--svg-color--f7a51e, #f7a51e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("M3.53 16.34c.4-5.2 3.9-9.1 8.4-9.1c3.3 0 5.9 2.2 8.3 6.1");
+}

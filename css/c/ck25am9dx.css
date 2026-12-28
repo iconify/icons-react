@@ -1,0 +1,8 @@
+.ck25am9dx {
+  fill: var(--svg-color--1d2130, #1d2130);
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-25px, 0.25px);
+  d: path("M14.79 18.78q.16-.27.32 0q.92 1.55.94 2.37a1.1 1.1 0 0 1-2.2 0q.02-.82.94-2.37Zm.15.15q.16-.27.32 0q.92 1.55.94 2.37a1.1 1.1 0 0 1-2.2 0q.02-.82.94-2.37Z");
+  opacity: var(--svg-opacity--0-32, 0.32);
+}

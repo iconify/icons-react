@@ -1,0 +1,7 @@
+.sc8nexbyx {
+  stroke: var(--svg-color--5b6680, #5b6680);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m20.2 19.85l2.1 2.1");
+}

@@ -1,0 +1,7 @@
+.hz_qw730f {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M12.6 10.56c3.54.34 5.94-3.81 4.1-7.1c-3.77.05-6.17 4.2-4.1 7.1Z");
+}

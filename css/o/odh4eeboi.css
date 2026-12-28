@@ -1,0 +1,7 @@
+.odh4eeboi {
+  stroke: var(--svg-color--434d66, #434d66);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.9 8.65v-5.4");
+}

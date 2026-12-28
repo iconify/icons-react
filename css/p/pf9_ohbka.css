@@ -1,0 +1,7 @@
+.pf9_ohbka {
+  stroke: var(--svg-color--f2b927, #f2b927);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-72px, 0.72px);
+  d: path("M10.3 10.48h3.2");
+}

@@ -1,0 +1,7 @@
+.asxma402q {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("M15.9 16v3.1h1.7m-1.7-1.7h1.7");
+}

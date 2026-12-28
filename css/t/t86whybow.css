@@ -1,0 +1,7 @@
+.t86whybow {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("m14.2 8.7l5.5-5.5m-5.43 5.75l5.5-5.5m-5.43 5.76l5.5-5.5m-5.43 5.75l5.5-5.5m-5.43 5.76l5.5-5.5m-5.43 5.75l5.5-5.5");
+}

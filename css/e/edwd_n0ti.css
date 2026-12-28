@@ -1,0 +1,7 @@
+.edwd_n0ti {
+  stroke: var(--svg-color--f6be3b, #f6be3b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("m10.9 14.6l4.7-4.7m-.8.8l1.9 1.9m-4 .2l1.5 1.5");
+}

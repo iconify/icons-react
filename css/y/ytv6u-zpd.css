@@ -1,0 +1,6 @@
+.ytv6u-zpd {
+  stroke: var(--svg-color--c3cad6, #c3cad6);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("M12 16.6v3.3");
+}

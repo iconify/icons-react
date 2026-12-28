@@ -1,0 +1,8 @@
+.t5tyt-e1k {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M14.3 14.66v-2.83a2.7 2.7 0 0 1 5.4 0v2.83");
+}

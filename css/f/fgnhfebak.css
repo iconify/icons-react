@@ -1,0 +1,7 @@
+.fgnhfebak {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--4-4px, 4.4px);
+  d: path("m8.9 4.7l6.2 6.2l-6.2 6.2");
+}

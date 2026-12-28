@@ -1,0 +1,8 @@
+.twe4bslii {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("m14.5 9.4l2.8-2.8");
+}

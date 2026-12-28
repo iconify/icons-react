@@ -1,0 +1,6 @@
+.qtmgefbgp {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("m17.2 12.7l2.5-1.8v8.7");
+}

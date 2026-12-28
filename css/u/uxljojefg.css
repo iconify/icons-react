@@ -1,0 +1,7 @@
+.uxljojefg {
+  stroke: var(--svg-color--3b3f4a, #3b3f4a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M12.9 6.7c3.7 0 5.8 1.6 5.8 5.1v1.6");
+}

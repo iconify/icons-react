@@ -1,0 +1,8 @@
+.t8_p2oviq {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("m2.8 12.12l3.3-8.6l3.3 8.6m-5.64-2.5h4.68M2.9 12.33l3.3-8.6l3.3 8.6m-5.64-2.5h4.68M3 12.55l3.3-8.6l3.3 8.6m-5.64-2.5h4.68");
+}

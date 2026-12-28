@@ -1,0 +1,5 @@
+.vyexsbbut {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-08, 0.08);
+  d: path("M6.54 22.2a5.46.62 0 1 0 10.92 0a5.46.62 0 1 0-10.92 0");
+}

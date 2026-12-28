@@ -1,0 +1,8 @@
+.nixtu5wzi {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("m8.9 15.35l3.2-7.2l4.6 6.6l3.2-8.8m-11 9.4l7.8-.6");
+}

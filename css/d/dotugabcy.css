@@ -1,0 +1,7 @@
+.dotugabcy {
+  stroke: var(--svg-color--2f67be, #2f67be);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M19 18V8.4a2.8 2.8 0 0 0-2.8-2.8h-4.4M15 2.2l-3.4 3.4L15 9");
+}

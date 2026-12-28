@@ -1,0 +1,8 @@
+.v7argtbyt {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M11.95 9.7a2.65 2.65 0 1 1 5.3 0a2.65 2.65 0 1 1-5.3 0");
+}

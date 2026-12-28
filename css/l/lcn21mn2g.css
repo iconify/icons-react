@@ -1,0 +1,8 @@
+.lcn21mn2g {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M13.8 14.3h6.6l-6.6 5.9h6.6m-6.5-5.7h6.6l-6.6 5.9h6.6M14 14.7h6.6L14 20.6h6.6");
+}

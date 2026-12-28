@@ -1,0 +1,7 @@
+.a1j5c8blt {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M10.65 17.5a1.35 1.05 0 1 1 2.7 0a1.35 1.05 0 1 1-2.7 0Z");
+}

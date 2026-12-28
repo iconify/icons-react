@@ -1,0 +1,7 @@
+.pn801n4kd {
+  stroke: var(--svg-color--e8553f, #e8553f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M13 14c.2 2.4 1 4.6.4 6.2c-.4.9-1.4.7-1.3-.1");
+}

@@ -1,0 +1,8 @@
+.ekmejkcem {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-286px, 0.286px);
+  d: path("M10.45 16.4c.6-.8 2.2-.8 2.8 0");
+}

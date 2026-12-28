@@ -1,0 +1,8 @@
+.eqoqnbbat {
+  stroke: var(--svg-color--6e4a14, #6e4a14);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--1-05px, 1.05px);
+  d: path("M17.62 15.28v.6m0 3.8v.6m-2.5-2.5h.6m3.8 0h.6m-4.27-1.77l.43.43m2.68 2.68l.43.43m0-3.54l-.43.43m-2.68 2.68l-.43.43");
+}

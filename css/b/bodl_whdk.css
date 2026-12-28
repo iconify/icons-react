@@ -1,0 +1,5 @@
+.bodl_whdk {
+  fill: var(--svg-color--2a1210, #2a1210);
+  fill-rule: evenodd;
+  d: path("M9 10.3a.85.95 0 1 0 1.7 0a.85.95 0 1 0-1.7 0m4.8 0a.85.95 0 1 0 1.7 0a.85.95 0 1 0-1.7 0");
+}

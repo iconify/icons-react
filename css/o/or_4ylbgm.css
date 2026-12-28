@@ -1,0 +1,8 @@
+.or_4ylbgm {
+  stroke: var(--svg-color--6b4a08, #6b4a08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M10.7 12.6h2.6c0 2 .5 3.3 2.1 4.4H8.6c1.6-1.1 2.1-2.4 2.1-4.4");
+}

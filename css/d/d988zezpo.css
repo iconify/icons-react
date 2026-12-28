@@ -1,0 +1,8 @@
+.d988zezpo {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--3-3px, 3.3px);
+  d: path("M6.9 3.7v5.2a5.1 5.1 0 0 0 10.2 0V3.7");
+}

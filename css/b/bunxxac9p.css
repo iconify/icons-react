@@ -1,0 +1,8 @@
+.bunxxac9p {
+  stroke: var(--svg-color--ffdf7a, #ffdf7a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M4.75 16.77q.07-.29.37-.29h3.6q.3 0 .37.29l.36 1.62q.07.29-.23.29h-4.6q-.3 0-.23-.29Z");
+}

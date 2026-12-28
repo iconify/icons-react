@@ -1,0 +1,8 @@
+.xfeklkbbf {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("M8.83 19.47h6.6m-6.46.26h6.6M9.1 20h6.6");
+}

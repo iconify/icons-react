@@ -1,0 +1,6 @@
+.nf0yrgzga {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M3 5a9 2.4 0 1 0 18 0A9 2.4 0 1 0 3 5Z");
+}

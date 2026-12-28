@@ -1,0 +1,8 @@
+.wv5zmblib {
+  stroke: var(--svg-color--55617d, #55617d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("m13.1 6.68l-2 6.8");
+}

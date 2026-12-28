@@ -1,0 +1,8 @@
+.o_a_xn3pl {
+  stroke: var(--svg-color--22b263, #22b263);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--2-75px, 2.75px);
+  d: path("M9.15 11.04h6.8m-3.4-3.4v6.8");
+}

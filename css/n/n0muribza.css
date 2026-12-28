@@ -1,0 +1,7 @@
+.n0muribza {
+  stroke: var(--svg-color--2f67be, #2f67be);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("M5.3 6.15v12.4");
+}

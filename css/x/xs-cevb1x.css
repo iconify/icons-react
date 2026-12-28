@@ -1,0 +1,6 @@
+.xs-cevb1x {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M18.3 5.2H21");
+}

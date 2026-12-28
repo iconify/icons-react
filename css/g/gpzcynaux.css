@@ -1,0 +1,8 @@
+.gpzcynaux {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--3-5px, 3.5px);
+  d: path("M17.87 15.71a7.02 7.02 0 0 1-5.04 3.14a6.96 6.96 0 0 1-5.63-1.86a7.02 7.02 0 0 1-2.19-5.52a7.02 7.02 0 0 1 2.84-5.21a7.03 7.03 0 0 1 5.82-1.16c2.02.5 3.71 1.87 4.62 3.73");
+}

@@ -1,0 +1,7 @@
+.iokfixb0v {
+  stroke: var(--svg-color--a9b3c2, #a9b3c2);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("M7.8 11V7.2a4.2 4.2 0 0 1 8.4 0V11");
+}

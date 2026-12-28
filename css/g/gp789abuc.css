@@ -1,0 +1,8 @@
+.gp789abuc {
+  stroke: var(--svg-color--55200f, #55200f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("m6.7 10.7l5.6-4l5.6 4");
+}

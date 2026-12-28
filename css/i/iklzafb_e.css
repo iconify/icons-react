@@ -1,0 +1,7 @@
+.iklzafb_e {
+  stroke: var(--svg-color--c4d3e2, #c4d3e2);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M6.9 3.2a5.1.95 0 1 0 10.2 0a5.1.95 0 1 0-10.2 0");
+}

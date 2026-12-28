@@ -1,0 +1,7 @@
+.uiqh5cbin {
+  stroke: var(--svg-color--34b65a, #34b65a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-9px, 2.9px);
+  d: path("M15.4 3.9h4.8v4.8");
+}

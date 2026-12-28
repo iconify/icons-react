@@ -1,0 +1,7 @@
+.msz256b6d {
+  stroke: var(--svg-color--b4bccb, #b4bccb);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M7.5 20.35v1.3");
+}

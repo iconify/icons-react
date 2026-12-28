@@ -1,0 +1,8 @@
+.wvy8juvkn {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--4-2px, 4.2px);
+  d: path("M8.1 19.8V9a4.7 4.7 0 0 1 9.4 0v3");
+}

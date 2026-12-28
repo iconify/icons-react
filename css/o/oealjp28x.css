@@ -1,0 +1,5 @@
+.oealjp28x {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-9, 0.9);
+  d: path("M11.05 10.05a.45.45 0 1 0 .9 0a.45.45 0 1 0-.9 0");
+}

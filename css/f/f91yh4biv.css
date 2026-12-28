@@ -1,0 +1,8 @@
+.f91yh4biv {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M3.3 16.8V7.6q0-2 2-2H12");
+}

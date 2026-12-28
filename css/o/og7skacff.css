@@ -1,0 +1,8 @@
+.og7skacff {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("m8.02 9.24l-2.54-.99m3.96-.43l-.99-2.54m5.51 9.9l.99 2.54m.43-3.96l2.54.99");
+}

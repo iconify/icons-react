@@ -1,0 +1,8 @@
+.ar3tlcbom {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-33px, 0.33px);
+  d: path("m14.97 13.51l3 2.2l1.6 4.6");
+}

@@ -1,0 +1,8 @@
+.tdsh-vbwl {
+  stroke: var(--svg-color--26384f, #26384f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--2-3px, 2.3px);
+  d: path("M12 3.6v3.8m-1.9-1.9h3.8");
+}

@@ -1,0 +1,7 @@
+.bxp1bdbla {
+  stroke: var(--svg-color--eb4640, #eb4640);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-9px, 2.9px);
+  d: path("M15.4 17.9h4.8v-4.8m-4.74 5.05h4.8v-4.8m-4.73 5.05h4.8v-4.8m-4.74 5.04h4.8v-4.8m-4.73 5.05h4.8v-4.8m-4.74 5.05h4.8v-4.8");
+}

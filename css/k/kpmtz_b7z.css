@@ -1,0 +1,7 @@
+.kpmtz_b7z {
+  stroke: var(--svg-color--36b5a6, #36b5a6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
+  d: path("M17.2 9.8h4.2");
+}

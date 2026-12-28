@@ -1,0 +1,8 @@
+.at0of5bpj {
+  stroke: var(--svg-color--6b4a1a, #6b4a1a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M3.8 12a8.2 1.9 0 0 0 16.4 0");
+}

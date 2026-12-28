@@ -1,0 +1,8 @@
+.w13ze02tb {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("m5.98 18.67l9.9-9.9");
+}

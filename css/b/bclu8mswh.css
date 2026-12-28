@@ -1,0 +1,7 @@
+.bclu8mswh {
+  stroke: var(--svg-color--ff8a4c, #ff8a4c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-64px, 1.64px);
+  d: path("M20.13 19.77v-8.7l-3.8 6h5.8");
+}

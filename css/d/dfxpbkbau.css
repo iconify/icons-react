@@ -1,0 +1,6 @@
+.dfxpbkbau {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-35px, 1.35px);
+  d: path("m8.2 18.6l-1.9-8");
+}

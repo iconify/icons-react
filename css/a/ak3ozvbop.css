@@ -1,0 +1,8 @@
+.ak3ozvbop {
+  stroke: var(--svg-color--3d7ee0, #3d7ee0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("M8.4 16.2h7.2m-7.2 1.7h4.8m-4.8 1.6H12");
+}

@@ -1,0 +1,7 @@
+.r31ot4wrw {
+  stroke: var(--svg-color--3b7fea, #3b7fea);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-3px, 3.3px);
+  d: path("M12 18.6V12M4.5 4.5L12 12l7.5-7.5");
+}

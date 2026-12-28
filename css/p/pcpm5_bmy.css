@@ -1,0 +1,7 @@
+.pcpm5_bmy {
+  stroke: var(--svg-color--ffc93c, #ffc93c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M12.6 11.8c.8-2 2.8-1.8 3-3.8");
+}

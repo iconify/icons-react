@@ -1,0 +1,7 @@
+.iug405bue {
+  stroke: var(--svg-color--ff8a4c, #ff8a4c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-25px, 2.25px);
+  d: path("M17.07 12.35A2.05 2.05 0 1 1 19 15.1a2.4 2.4 0 1 1-2.18 3.41m.35-5.96a2.05 2.05 0 1 1 1.93 2.75a2.4 2.4 0 1 1-2.18 3.41m.35-5.96a2.05 2.05 0 1 1 1.93 2.75a2.4 2.4 0 1 1-2.18 3.41");
+}

@@ -1,0 +1,7 @@
+.dmuyrbbbb {
+  stroke: var(--svg-color--8e97a8, #8e97a8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M12 16.2c2.2 1.1 2 2.1.2 2.7c-2 .7-2 1.9.2 3");
+}

@@ -1,0 +1,7 @@
+.sl-4opb1q {
+  stroke: var(--svg-color--5d6675, #5d6675);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M5.6 17.6v2m12.8-2v2");
+}

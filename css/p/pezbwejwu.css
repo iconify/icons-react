@@ -1,0 +1,7 @@
+.pezbwejwu {
+  stroke: var(--svg-color--d9b98a, #d9b98a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-45px, 1.45px);
+  d: path("M9.8 8.8C9.3 6.6 7.4 5.4 5.6 4c-.6-.6-.9-1.4-.8-2.2");
+}

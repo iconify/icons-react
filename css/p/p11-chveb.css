@@ -1,0 +1,7 @@
+.p11-chveb {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("m21.76.97l1.27 1.27a.8.8 45 0 1 0 1.13l-1.91 1.91a.8.8 45 0 1-1.13 0l-1.27-1.27a.8.8 45 0 1 0-1.13L20.63.97a.8.8 45 0 1 1.13 0Z");
+}

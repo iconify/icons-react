@@ -1,0 +1,8 @@
+.lwg14o80m {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M7.1 16.42c0-2.26 2.21-3.82 4.9-3.82c2.7 0 4.9 1.56 4.9 3.82c0 .46-.49.78-1.13.78H8.23c-.64 0-1.13-.32-1.13-.78");
+}

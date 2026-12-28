@@ -1,0 +1,7 @@
+.mphcwybbr {
+  stroke: var(--svg-color--1fb8a6, #1fb8a6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-3px, 2.3px);
+  d: path("M3.4 7.8v-3A1.6 1.6 0 0 1 5 3.2h3m12.6 4.6v-3A1.6 1.6 0 0 0 19 3.2h-3M3.4 14.8v3A1.6 1.6 0 0 0 5 19.4h3m12.6-4.6v3a1.6 1.6 0 0 1-1.6 1.6h-3");
+}

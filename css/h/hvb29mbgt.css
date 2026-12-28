@@ -1,0 +1,7 @@
+.hvb29mbgt {
+  stroke: var(--svg-color--2fae66, #2fae66);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M12 2.4v2.5m0 13.4v2.5");
+}

@@ -1,0 +1,7 @@
+.xpju-eb5p {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  d: path("M7.5 13.2c.4-3.6 2.4-7.2 5.8-9.6M17.1 14c-.2-3.8-1.4-7.4-3.8-10.4");
+}

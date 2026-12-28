@@ -1,0 +1,8 @@
+.sicvlcwoh {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M3.4 8V4.8q0-1.4 1.4-1.4H8M20.6 8V4.8q0-1.4-1.4-1.4H16M3.4 15v3.2q0 1.4 1.4 1.4H8M20.6 15v3.2q0 1.4-1.4 1.4H16");
+}

@@ -1,0 +1,5 @@
+.fgg_3brai {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  d: path("M4.5 5.4h15A2.5 2.5 0 0 1 22 7.9v9.8a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 17.7V7.9a2.5 2.5 0 0 1 2.5-2.5");
+}

@@ -1,0 +1,5 @@
+.bv22p64bn {
+  fill: var(--svg-color--e9b43a, #e9b43a);
+  fill-rule: evenodd;
+  d: path("M17.5 11h1a.9.9 0 0 1 .9.9v.6a.9.9 0 0 1-.9.9h-1a.9.9 0 0 1-.9-.9v-.6a.9.9 0 0 1 .9-.9");
+}

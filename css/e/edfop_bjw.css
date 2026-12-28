@@ -1,0 +1,8 @@
+.edfop_bjw {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M6.6 12H12m-5.4 2.1H10");
+}

@@ -1,0 +1,8 @@
+.rl8g_-bag {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.95;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m13.5 12.72l-.91-.92m0 1.84l-.92-.92m0 1.84l-.92-.92");
+}

@@ -1,0 +1,8 @@
+.re7mlzbfd {
+  stroke: var(--svg-color--8a97ab, #8a97ab);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M11.68 4.74q.32-.24.64 0l6.58 4.78q.33.23.2.61l-2.51 7.74q-.12.38-.52.38H7.93q-.4 0-.52-.38L4.9 10.13q-.13-.38.2-.61ZM12 12.1V3.3m0 8.8l8.37-2.72M12 12.1l5.17 7.12M12 12.1l-5.17 7.12M12 12.1L3.63 9.38");
+}

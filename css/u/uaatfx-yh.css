@@ -1,0 +1,8 @@
+.uaatfx-yh {
+  stroke: var(--svg-color--61111b, #61111b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M6.2 11.2c-.82-1.53-2.76-1.66-4.23-.75c1.07 1.36 2.93 1.91 4.23.75");
+}

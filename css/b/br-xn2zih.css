@@ -1,0 +1,7 @@
+.br-xn2zih {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M19.93 15.69q.07-.19.14 0l.39.99q.08.18.26.26l.99.39q.19.07 0 .14l-.99.39q-.18.08-.26.26l-.39.99q-.07.19-.14 0l-.39-.99q-.08-.18-.26-.26l-.99-.39q-.19-.07 0-.14l.99-.39q.18-.08.26-.26Z");
+}

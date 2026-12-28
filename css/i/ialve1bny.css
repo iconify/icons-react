@@ -1,0 +1,8 @@
+.ialve1bny {
+  stroke: var(--svg-color--2e3546, #2e3546);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--2-15px, 2.15px);
+  d: path("m16.67 16.07l2.12 2.12");
+}

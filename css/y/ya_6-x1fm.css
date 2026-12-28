@@ -1,0 +1,8 @@
+.ya_6-x1fm {
+  stroke: var(--svg-color--1f2738, #1f2738);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M9 5.4V4.1a1.3 1.3 0 0 1 1.3-1.3h3.4A1.3 1.3 0 0 1 15 4.1v1.3");
+}

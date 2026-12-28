@@ -1,0 +1,8 @@
+.g9v4accmn {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.18;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M9.4 3.9h5.2A1.4 1.4 0 0 1 16 5.3v.1a1.4 1.4 0 0 1-1.4 1.4H9.4A1.4 1.4 0 0 1 8 5.4v-.1a1.4 1.4 0 0 1 1.4-1.4");
+}

@@ -1,0 +1,7 @@
+.za9ioblun {
+  stroke: var(--svg-color--a9c1f2, #a9c1f2);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M3.75 19.65h17");
+}

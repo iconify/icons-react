@@ -1,0 +1,7 @@
+.mhsrp-5_d {
+  stroke: var(--svg-color--e8553f, #e8553f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-85px, 1.85px);
+  d: path("M16.6 12.4c2 1.2 4.2 2 4.6 3.9c.3 1.4-1 2.3-2 1.5");
+}

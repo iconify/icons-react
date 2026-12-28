@@ -1,0 +1,8 @@
+.tsk30pbhi {
+  stroke: var(--svg-color--0e121c, #0e121c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M6.75 12.2a5.3 5.3 0 1 1 10.6 0a5.3 5.3 0 1 1-10.6 0");
+}

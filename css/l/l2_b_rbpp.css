@@ -1,0 +1,8 @@
+.l2_b_rbpp {
+  stroke: var(--svg-color--fff0be, #fff0be);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M2.3 15.4q.6 1.2 1.8 1.5");
+}

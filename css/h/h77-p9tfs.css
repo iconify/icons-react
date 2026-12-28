@@ -1,0 +1,8 @@
+.h77-p9tfs {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M9.5 8.7h4.6a.4.4 0 0 1 .4.4v4.6a.4.4 0 0 1-.4.4H9.5a.4.4 0 0 1-.4-.4V9.1a.4.4 0 0 1 .4-.4");
+}

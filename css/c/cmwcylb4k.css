@@ -1,0 +1,8 @@
+.cmwcylb4k {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M3.2 7.4V4.8q0-1.6 1.6-1.6h2.6m13.4 4.2V4.8q0-1.6-1.6-1.6h-2.6M3.2 15.6v2.6q0 1.6 1.6 1.6h2.6m13.4-4.2v2.6q0 1.6-1.6 1.6h-2.6");
+}

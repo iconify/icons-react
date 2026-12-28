@@ -2,27 +2,32 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/n/nj2vizlpw.css';
-import '../../css/n/nitpm0b6i.css';
+import '../../css/a/ajwzcpnah.css';
 import '../../css/c/c6o1b5b4q.css';
-import '../../css/o/o_ssffimn.css';
-import '../../css/b/bmqf4y-5r.css';
-import '../../css/s/stui2mbih.css';
 import '../../css/r/rprqj6bei.css';
-import '../../css/w/wac7zxb6b.css';
-import '../../css/e/ex9-qd3kd.css';
-import '../../css/p/p-du999pg.css';
-import '../../css/y/yefu4dbmq.css';
-import '../../css/k/knez-3ixy.css';
-import '../../css/m/mp67r8bln.css';
-import '../../css/f/f9_hfiban.css';
-import '../../css/t/tzt2mzbir.css';
-import '../../css/l/lbw89muey.css';
-import '../../css/u/uia67ytjd.css';
-import '../../css/t/txo4qfbci.css';
-import '../../css/r/ruw4-eb1h.css';
-import '../../css/k/kl0gvr7pi.css';
-import '../../css/w/wxgj2rbfk.css';
-import '../../css/p/pfyz6-rim.css';
+import '../../css/n/n36cxfb3s.css';
+import '../../css/i/i44eqrbyr.css';
+import '../../css/j/j8d3rcqsc.css';
+import '../../css/q/qv3vrdbro.css';
+import '../../css/p/pmuhm23ul.css';
+import '../../css/j/j-sd_w76x.css';
+import '../../css/b/b1182fsoo.css';
+import '../../css/a/a8remhbdj.css';
+import '../../css/m/m7-avbcae.css';
+import '../../css/l/l67-1ybet.css';
+import '../../css/g/gz9a83vzi.css';
+import '../../css/v/vhqicwu2o.css';
+import '../../css/s/s5fr7yamq.css';
+import '../../css/f/f1fhz9-hk.css';
+import '../../css/y/yv906kbys.css';
+import '../../css/b/bk7anabpw.css';
+import '../../css/u/uku1bdbsx.css';
+import '../../css/z/zcc8gtbxf.css';
+import '../../css/u/uo4osr5xp.css';
+import '../../css/i/igkah_m2m.css';
+import '../../css/u/ujriu1pvn.css';
+import '../../css/o/odlwl6h1c.css';
+import '../../css/h/h4epsbbah.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -33,7 +38,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGQ4kTgbcd" cx=".3" cy=".22" r=".95"><stop offset="0" class="nj2vizlpw"/><stop offset=".4" class="nitpm0b6i"/><stop offset=".72" class="c6o1b5b4q"/><stop offset="1" class="o_ssffimn"/></radialGradient><linearGradient id="SVGUppjIeLW" x1="0" x2="0" y1="0" y2="1"><stop offset="0" class="bmqf4y-5r"/><stop offset=".45" class="stui2mbih"/><stop offset="1" class="rprqj6bei"/></linearGradient></defs><path class="wac7zxb6b wm-shadow"/><path class="ex9-qd3kd wm-shadow"/><path class="p-du999pg wm-k"/><path class="wm-k yefu4dbmq"/><path class="knez-3ixy wm-shine"/><path class="mp67r8bln wm-a"/><path fill="url(#SVGQ4kTgbcd)" class="f9_hfiban wm-a"/><path class="tzt2mzbir wm-a"/><path fill="url(#SVGQ4kTgbcd)" class="lbw89muey wm-a"/><path class="uia67ytjd wm-a"/><path class="txo4qfbci wm-shine"/><path class="ruw4-eb1h wm-shine"/><path class="kl0gvr7pi wm-k"/><path fill="url(#SVGUppjIeLW)" class="wm-k wxgj2rbfk"/><path class="pfyz6-rim wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGilRglR9N" cx=".32" cy=".26" r=".9"><stop offset="0" class="nj2vizlpw"/><stop offset=".38" class="ajwzcpnah"/><stop offset=".68" class="c6o1b5b4q"/><stop offset="1" class="rprqj6bei"/></radialGradient></defs><path class="n36cxfb3s wm-shadow"/><path class="i44eqrbyr wm-shadow"/><path class="j8d3rcqsc wm-shadow"/><path class="qv3vrdbro wm-k"/><path class="pmuhm23ul wm-k"/><path class="j-sd_w76x wm-k"/><path class="b1182fsoo wm-k"/><path class="a8remhbdj wm-k"/><path class="m7-avbcae wm-k"/><path class="l67-1ybet wm-k"/><path fill="url(#SVGilRglR9N)" class="gz9a83vzi wm-k"/><path class="vhqicwu2o wm-k"/><path class="s5fr7yamq wm-k"/><path class="f1fhz9-hk wm-k"/><path fill="url(#SVGilRglR9N)" class="wm-k yv906kbys"/><path class="bk7anabpw wm-k"/><path class="uku1bdbsx wm-k"/><path class="wm-shine zcc8gtbxf"/><path class="uo4osr5xp wm-a"/><path class="igkah_m2m wm-a"/><path class="ujriu1pvn wm-a"/><path fill="url(#SVGilRglR9N)" class="odlwl6h1c wm-a"/><path class="h4epsbbah wm-a"/></g>`,
 		"fallback": "withicons-soft3d:sprout",
 	});
 }

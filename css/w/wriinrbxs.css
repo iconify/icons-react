@@ -1,0 +1,8 @@
+.wriinrbxs {
+  stroke: var(--svg-color--6e4a14, #6e4a14);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M16.42 17.28v-.8a1.2 1.2 0 0 1 2.4 0v.8");
+}

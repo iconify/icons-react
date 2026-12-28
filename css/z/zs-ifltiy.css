@@ -1,0 +1,8 @@
+.zs-ifltiy {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M10.6 10.5v7m2.8-7v7M8 14h2.6m2.8 0H16m-5.4-1.4h2.8");
+}

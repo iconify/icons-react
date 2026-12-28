@@ -1,0 +1,8 @@
+.oxhc-z5du {
+  stroke: var(--svg-color--26324a, #26324a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M2.8 9.9q0-.5.45-.72l8.3-3.96q.45-.22.9 0l8.3 3.96q.45.22.45.72v10.3q0 .8-.8.8H3.6q-.8 0-.8-.8Z");
+}

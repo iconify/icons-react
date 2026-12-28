@@ -1,0 +1,6 @@
+.ksnu1mblj {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M20.8 10.6a1.4 1.4 0 0 1 1.4 1.4v5.2a1.4 1.4 0 0 1-1.4 1.4a1.4 1.4 0 0 1-1.4-1.4V12a1.4 1.4 0 0 1 1.4-1.4Z");
+}

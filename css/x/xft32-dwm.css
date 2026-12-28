@@ -1,0 +1,8 @@
+.xft32-dwm {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M14.93 5.07h2.3a3.35 3.35 0 0 1 0 6.7h-2.3m2.3 0h.3a3.85 3.85 0 0 1 0 7.7h-2.6V5.07m.14.26h2.3a3.35 3.35 0 0 1 0 6.7h-2.3m2.3 0h.3a3.85 3.85 0 0 1 0 7.7h-2.6V5.33m.13.27h2.3a3.35 3.35 0 0 1 0 6.7h-2.3m2.3 0h.3a3.85 3.85 0 0 1 0 7.7h-2.6V5.6");
+}

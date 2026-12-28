@@ -1,0 +1,8 @@
+.vs2bo4b3e {
+  fill: var(--svg-color--1d2130, #1d2130);
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M9.13 17.43h10.6a1 1 0 0 1 0 2H9.13a1 1 0 0 1 0-2Zm.14.14h10.6a1 1 0 0 1 0 2H9.27a1 1 0 0 1 0-2Zm.13.13H20a1 1 0 0 1 0 2H9.4a1 1 0 0 1 0-2Z");
+  opacity: var(--svg-opacity--0-26, 0.26);
+}

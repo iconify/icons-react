@@ -1,0 +1,8 @@
+.ciegzutqp {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.94;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M13.59 20.93q-.29.07-.22-.22l.57-2.53q.07-.29.28-.5l5.02-5.02q.85-.85 1.7 0l.7.7q.85.85 0 1.7l-5.02 5.02q-.21.21-.5.28Z");
+}

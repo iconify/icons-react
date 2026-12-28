@@ -1,0 +1,8 @@
+.jeq-qrbvz {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("m18.5 17.48l2.6 2.6m0-2.6l-2.6 2.6");
+}

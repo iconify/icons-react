@@ -1,0 +1,8 @@
+.udj48-v2y {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("m7.1 16.95l1.95-3.37a3.75 3.75 0 0 0 0-3.75a3.95 3.95 0 0 1 1.28-5.5a3.95 3.95 0 0 1 5.39 1.44");
+}

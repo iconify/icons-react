@@ -1,0 +1,8 @@
+.faounovyr {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M7.1 3c.3-.5.8-.85 1.5-.9");
+}

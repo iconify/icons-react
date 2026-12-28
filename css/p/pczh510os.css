@@ -1,0 +1,8 @@
+.pczh510os {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M10.9 12A2.9 2.9 0 1 0 8 14.9h8.2a2.9 2.9 0 1 0-2.9-2.9a2.9 2.9 0 0 0 2.9 2.9m-8.2 0a2.9 2.9 0 0 0 2.9-2.9");
+}

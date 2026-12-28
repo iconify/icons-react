@@ -1,0 +1,7 @@
+.v3ssl_c3r {
+  stroke: var(--svg-color--39425a, #39425a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("m19.04 18.8l2.6 2.6");
+}

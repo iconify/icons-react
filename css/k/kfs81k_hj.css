@@ -1,0 +1,8 @@
+.kfs81k_hj {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M11.35 8.6v6.8q0 .95-.95.95H5.6");
+}

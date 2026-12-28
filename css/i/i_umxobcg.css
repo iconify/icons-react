@@ -1,0 +1,7 @@
+.i_umxobcg {
+  stroke: var(--svg-color--2fb573, #2fb573);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
+  d: path("M2.9 14h9.5m-3.6-3.8l3.8 3.8l-3.8 3.8");
+}

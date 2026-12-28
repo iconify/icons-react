@@ -1,0 +1,5 @@
+.utvlfpchk {
+  fill: var(--svg-color--3fae5a, #3fae5a);
+  fill-rule: evenodd;
+  d: path("M6.92 2.99q.68-.59 1.36 0l3.64 3.22q.68.59-.22.59H3.5q-.9 0-.22-.59Z");
+}

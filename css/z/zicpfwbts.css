@@ -1,0 +1,7 @@
+.zicpfwbts {
+  stroke: var(--svg-color--8d98ab, #8d98ab);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M9.3 7.3V3.5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3.8");
+}

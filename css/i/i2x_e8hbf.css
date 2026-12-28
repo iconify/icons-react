@@ -1,0 +1,7 @@
+.i2x_e8hbf {
+  stroke: var(--svg-color--2ea460, #2ea460);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M9.8 11.6V19m3.7-7.4V19M6 14.1h11.2M6 16.6h11.2");
+}

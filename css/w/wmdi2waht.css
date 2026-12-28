@@ -1,0 +1,7 @@
+.wmdi2waht {
+  fill: var(--svg-color--2f80ed, #2f80ed);
+  stroke: var(--svg-color--2f80ed, #2f80ed);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-25px, 0.25px);
+  d: path("M8.84 16.7q.16-.34.32 0q1.16 1.89 1.19 2.9a1.35 1.35 0 0 1-2.7 0q.03-1.01 1.19-2.9Z");
+}

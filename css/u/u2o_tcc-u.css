@@ -1,0 +1,6 @@
+.u2o_tcc-u {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.18;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M15.7 5.85h3.9a.5.5 0 0 1 .5.5v4.4a.5.5 0 0 1-.5.5h-3.9a.5.5 0 0 1-.5-.5v-4.4a.5.5 0 0 1 .5-.5Z");
+}

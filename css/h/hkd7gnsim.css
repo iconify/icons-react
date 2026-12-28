@@ -1,0 +1,7 @@
+.hkd7gnsim {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M9.99 8.06h3.3c4.2 0 7.4 3.2 7.4 7.4v2.4");
+}

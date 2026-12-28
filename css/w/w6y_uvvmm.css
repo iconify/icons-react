@@ -1,0 +1,8 @@
+.w6y_uvvmm {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("m10.55 13l-6.49 3.75q-.35.2-.54-.15A8.3 8.3 0 0 1 10.5 4.51q.4-.01.4.39v7.5q0 .4-.35.6");
+}

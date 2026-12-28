@@ -1,0 +1,7 @@
+.h777-010i {
+  stroke: var(--svg-color--2a0505, #2a0505);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("m17.2 6.5l-3.5 1.7");
+}

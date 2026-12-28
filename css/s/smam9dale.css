@@ -1,0 +1,8 @@
+.smam9dale {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.82 17.04c.64-1.44 1.79-2.24 3.2-2.56");
+}

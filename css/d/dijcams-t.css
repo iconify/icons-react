@@ -1,0 +1,5 @@
+.dijcams-t {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-06, 0.06);
+  d: path("M6.4 22.2a6 1.25 0 1 0 12 0a6 1.25 0 1 0-12 0");
+}

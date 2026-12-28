@@ -1,0 +1,7 @@
+.hwbf4ibkc {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.12;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M17.4 10.6h1.2a.8.8 0 0 1 .8.8v.2a.8.8 0 0 1-.8.8h-1.2a.8.8 0 0 1-.8-.8v-.2a.8.8 0 0 1 .8-.8Z");
+}

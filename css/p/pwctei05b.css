@@ -1,0 +1,6 @@
+.pwctei05b {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-01px, 3.01px);
+  d: path("m5.57 4.03l.26 4.94l4.94-.26");
+}

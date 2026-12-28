@@ -1,0 +1,7 @@
+.ah7-wfnst {
+  stroke: var(--svg-color--a9b2c2, #a9b2c2);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M15.1 15.2v-1.8c0-1.5 1.1-2.5 2.4-2.5s2.4 1 2.4 2.5v1.8");
+}

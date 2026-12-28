@@ -14,8 +14,11 @@ import '../../css/x/x63u7mbbo.css';
 import '../../css/d/dy65b4nch.css';
 import '../../css/i/idoa24x5h.css';
 import '../../css/g/ghenj6bbu.css';
-import '../../css/u/u2yg9djti.css';
-import '../../css/b/bill5i9_i.css';
+import '../../css/m/m8i6b656g.css';
+import '../../css/f/fdd-p9b7i.css';
+import '../../css/u/upe9s33ck.css';
+import '../../css/g/gxdcmz0jf.css';
+import '../../css/p/pfwt_w0qp.css';
 import '../../css/y/y171xkbuj.css';
 import '../../css/g/grhp6qkrt.css';
 import '../../css/p/ptv3z8b7l.css';
@@ -35,7 +38,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGN8S3WbcQ" x1="0" x2="1" y1="0" y2="1"><stop offset="0" class="uzmog6blg"/><stop offset=".42" class="stui2mbih"/><stop offset=".62" class="c6o1b5b4q"/><stop offset="1" class="i60-f-3cy"/></linearGradient></defs><ellipse class="l-qh07b9a wm-shadow"/><ellipse class="clavfrdbp wm-shadow"/><path class="r78cu0b1m wm-k"/><path class="sm4tdvb5b wm-k"/><path class="si8axlbbr wm-k"/><path fill="url(#SVGN8S3WbcQ)" class="wm-k x63u7mbbo"/><path class="dy65b4nch wm-k"/><path class="idoa24x5h wm-k"/><path fill="url(#SVGN8S3WbcQ)" class="ghenj6bbu wm-k"/><path class="u2yg9djti wm-k"/><path class="bill5i9_i wm-k"/><path class="wm-shine y171xkbuj"/><path class="grhp6qkrt wm-k"/><path class="ptv3z8b7l wm-k"/><path class="wm-k xmyrgu6ad"/><path class="s0tgflbpp wm-k"/><path class="kjz60bc8h wm-k"/><path fill="url(#SVGN8S3WbcQ)" class="nzv98711w wm-k"/><path class="geo_a2tyj wm-k"/><path class="bj2t3_25r wm-shine"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><linearGradient id="SVGN8S3WbcQ" x1="0" x2="1" y1="0" y2="1"><stop offset="0" class="uzmog6blg"/><stop offset=".42" class="stui2mbih"/><stop offset=".62" class="c6o1b5b4q"/><stop offset="1" class="i60-f-3cy"/></linearGradient></defs><ellipse class="l-qh07b9a wm-shadow"/><ellipse class="clavfrdbp wm-shadow"/><path class="r78cu0b1m wm-k"/><path class="sm4tdvb5b wm-k"/><path class="si8axlbbr wm-k"/><path fill="url(#SVGN8S3WbcQ)" class="wm-k x63u7mbbo"/><path class="dy65b4nch wm-k"/><path class="idoa24x5h wm-k"/><path fill="url(#SVGN8S3WbcQ)" class="ghenj6bbu wm-k"/><path class="m8i6b656g wm-k"/><path fill="url(#SVGN8S3WbcQ)" class="fdd-p9b7i wm-k"/><path class="upe9s33ck wm-k"/><path class="gxdcmz0jf wm-k"/><path class="pfwt_w0qp wm-k"/><path class="wm-shine y171xkbuj"/><path class="grhp6qkrt wm-k"/><path class="ptv3z8b7l wm-k"/><path class="wm-k xmyrgu6ad"/><path class="s0tgflbpp wm-k"/><path class="kjz60bc8h wm-k"/><path fill="url(#SVGN8S3WbcQ)" class="nzv98711w wm-k"/><path class="geo_a2tyj wm-k"/><path class="bj2t3_25r wm-shine"/></g>`,
 		"fallback": "withicons-soft3d:pill-bottle",
 	});
 }

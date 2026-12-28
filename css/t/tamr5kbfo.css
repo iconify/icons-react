@@ -1,0 +1,7 @@
+.tamr5kbfo {
+  fill: var(--svg-color--e39a4c, #e39a4c);
+  stroke: var(--svg-color--e39a4c, #e39a4c);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m6.2 3.6l2.3-1.7h8l-2.3 1.7Z");
+}

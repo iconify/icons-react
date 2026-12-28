@@ -1,0 +1,7 @@
+.rk-gz024f {
+  stroke: var(--svg-color--e5483b, #e5483b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("m12 13.5l2.9-2.9");
+}

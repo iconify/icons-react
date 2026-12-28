@@ -1,0 +1,5 @@
+.sqedifbgo {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-32, 0.32);
+  d: path("M5.4 6.7h8a3 3 0 0 1 3 3v5.6a3 3 0 0 1-3 3h-8a3 3 0 0 1-3-3V9.7a3 3 0 0 1 3-3");
+}

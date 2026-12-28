@@ -1,0 +1,8 @@
+.pgi3p2m2r {
+  stroke: var(--svg-color--dc9a4c, #dc9a4c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M6.75 17.07a4.48 4.48 0 0 1-.06-3.04m3.47-.04a4.54 4.54 0 0 1-.05-3.04m3.47-.03a4.57 4.57 0 0 1-.05-3.05M17 7.84c-.37-1.01-.39-2.08-.05-3.05");
+}

@@ -1,0 +1,5 @@
+.vumhn_ela {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-1, 0.1);
+  d: path("M7.13 8.58L4.72 6.17a1.45 1.45 0 0 1 2.05-2.05l2.41 2.41a1.45 1.45 0 0 1-2.05 2.05");
+}

@@ -1,0 +1,7 @@
+.uxw23gbiz {
+  stroke: var(--svg-color--cbd5e1, #cbd5e1);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-35px, 1.35px);
+  d: path("M5.6 2.7c-1.7.1-2.4 1.2-2.3 2.9l.2 1.8m8.7-4.7c1.7.1 2.4 1.2 2.3 2.9l-.2 1.8");
+}

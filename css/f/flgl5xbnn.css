@@ -1,0 +1,8 @@
+.flgl5xbnn {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("m14.2 8.7l5.5-5.5");
+}

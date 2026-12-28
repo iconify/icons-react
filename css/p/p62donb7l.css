@@ -1,0 +1,8 @@
+.p62donb7l {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
+  d: path("M20.1 19.8v-8.7l-3.8 6h5.8M20.2 20v-8.7l-3.8 6h5.8m-1.9 2.9v-8.7l-3.8 6h5.8");
+}

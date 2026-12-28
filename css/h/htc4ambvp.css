@@ -1,0 +1,7 @@
+.htc4ambvp {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M17.95 18.5h3.5m-1.75-1.75v3.5");
+}

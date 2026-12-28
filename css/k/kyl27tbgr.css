@@ -1,0 +1,7 @@
+.kyl27tbgr {
+  fill: var(--svg-color--3e9142, #3e9142);
+  stroke: var(--svg-color--3e9142, #3e9142);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("m12 6.6l1.1.9l1.7-.1l-.9 1.2l.5 1.2l-1.6-.4l-.8.9l-.8-.9l-1.6.4l.5-1.2l-.9-1.2l1.7.1Z");
+}

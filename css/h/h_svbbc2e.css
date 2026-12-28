@@ -1,0 +1,7 @@
+.h_svbbc2e {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-66px, 2.66px);
+  d: path("m8.88 8.56l5.84 5.84m0-5.84L8.88 14.4");
+}

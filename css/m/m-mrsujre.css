@@ -1,0 +1,7 @@
+.m-mrsujre {
+  stroke: var(--svg-color--f2b33d, #f2b33d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
+  d: path("m20.38 8.05l-6.74 7.09");
+}

@@ -1,0 +1,8 @@
+.mas7v6bco {
+  stroke: var(--svg-color--c98b62, #c98b62);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M7.4 12.05h5.2m-5.4 1.9h5.4M7.9 15.7h4.7");
+}

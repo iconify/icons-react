@@ -1,0 +1,8 @@
+.z4zb6nbmm {
+  stroke: var(--svg-color--6b4a08, #6b4a08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M16.24 8.4q-.32-.32 0-.64l.78-.78q.31-.31.63 0l1.91 1.91q.32.32 0 .64l-.78.78q-.31.32-.63 0Z");
+}

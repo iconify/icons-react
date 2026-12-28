@@ -1,0 +1,8 @@
+.wt5ii-b5l {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--2-9px, 2.9px);
+  d: path("M5.43 5.27h7.6a3.3 3.3 0 0 1 0 6.6h-4.9m4.9 0h.9a3.55 3.55 0 0 1 0 7.1h-8.5m2.7-13.7v13.7M5.57 5.53h7.6a3.3 3.3 0 0 1 0 6.6h-4.9m4.9 0h.9a3.55 3.55 0 0 1 0 7.1h-8.5m2.7-13.7v13.7M5.7 5.8h7.6a3.3 3.3 0 0 1 0 6.6H8.4m4.9 0h.9a3.55 3.55 0 0 1 0 7.1H5.7M8.4 5.8v13.7");
+}

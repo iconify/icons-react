@@ -1,0 +1,7 @@
+.s1idynbbq {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M15 10.2h4.6a.9.9 0 0 1 .9.9v7a.9.9 0 0 1-.9.9H15a.9.9 0 0 1-.9-.9v-7a.9.9 0 0 1 .9-.9Z");
+}

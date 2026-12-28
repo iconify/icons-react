@@ -1,0 +1,8 @@
+.vbyesnc5u {
+  stroke: var(--svg-color--fff0e2, #fff0e2);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M5.9 13c-.1-2.2.7-4 2.3-5");
+}

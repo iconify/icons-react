@@ -1,0 +1,8 @@
+.lsim5-qjm {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--1-95px, 1.95px);
+  d: path("M10.2 9.5c0-3.2 5.3-3.2 5.3 0c0 2.1-2.7 2.1-2.7 3.5");
+}

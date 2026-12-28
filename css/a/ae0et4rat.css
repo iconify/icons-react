@@ -1,0 +1,6 @@
+.ae0et4rat {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M5.9 3.2h10.2A1.8 1.8 0 0 1 17.9 5v13.6a1.8 1.8 0 0 1-1.8 1.8H5.9a.6.6 0 0 1-.6-.6v-16a.6.6 0 0 1 .6-.6Z");
+}

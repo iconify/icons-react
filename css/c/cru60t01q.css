@@ -1,0 +1,8 @@
+.cru60t01q {
+  stroke: var(--svg-color--55200f, #55200f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M2.1 11h6a.7.7 0 0 1 .7.7v.4a.7.7 0 0 1-.7.7h-6a.7.7 0 0 1-.7-.7v-.4a.7.7 0 0 1 .7-.7");
+}

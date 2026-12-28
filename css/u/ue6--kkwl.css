@@ -1,0 +1,8 @@
+.ue6--kkwl {
+  stroke: var(--svg-color--182943, #182943);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M10.6 10.4L4.4 7m6.2 3.4L7 4.4");
+}

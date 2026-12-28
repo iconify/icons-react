@@ -1,0 +1,7 @@
+.qwpvpmb3g {
+  stroke: var(--svg-color--d9a93e, #d9a93e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M4.9 10.55v-4.4c0-1.4.8-2.2 2.2-2.2s2.2.8 2.2 2.2v.8");
+}

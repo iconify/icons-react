@@ -1,0 +1,8 @@
+.goxgpobra {
+  stroke: var(--svg-color--524027, #524027);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
+  d: path("M2.6 9.95q1.2 2.5 4.3 2.5h10.8q3.1 0 4.3-2.5");
+}

@@ -1,0 +1,8 @@
+.chg8dljtr {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("m3.03 19.57l4.9-14.7l4.9 14.7m-8.27-4.6h6.74m-8.13 4.86l4.9-14.7l4.9 14.7m-8.27-4.6h6.74M3.3 20.1L8.2 5.4l4.9 14.7m-8.27-4.6h6.74");
+}

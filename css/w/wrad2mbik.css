@@ -1,0 +1,5 @@
+.wrad2mbik {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-32, 0.32);
+  d: path("M12.9 12a3.7 3.7 0 1 0 7.4 0a3.7 3.7 0 1 0-7.4 0");
+}

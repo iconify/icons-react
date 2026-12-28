@@ -1,0 +1,5 @@
+.zijy-acou {
+  fill: var(--svg-color--6e4a14, #6e4a14);
+  fill-opacity: var(--svg-fill-opacity--0-35, 0.35);
+  d: path("M16.02 17.08h3.2a.6.6 0 0 1 .6.6v1.8a.6.6 0 0 1-.6.6h-3.2a.6.6 0 0 1-.6-.6v-1.8a.6.6 0 0 1 .6-.6");
+}

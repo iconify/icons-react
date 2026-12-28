@@ -1,0 +1,7 @@
+.fxgscpbrf {
+  stroke: var(--svg-color--3a2a0c, #3a2a0c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-95px, 0.95px);
+  d: path("M17.7 17.4V19");
+}

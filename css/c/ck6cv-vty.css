@@ -1,0 +1,8 @@
+.ck6cv-vty {
+  stroke: var(--svg-color--524027, #524027);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M5.8 13h2.4l.6 2.3q.1.6-.5.6H5.7q-.6 0-.5-.6Z");
+}

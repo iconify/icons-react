@@ -1,0 +1,8 @@
+.spn_kq-dr {
+  stroke: var(--svg-color--5a6170, #5a6170);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M5.6 16.6a3.3 3.3 0 1 0 6.6 0a3.3 3.3 0 1 0-6.6 0");
+}

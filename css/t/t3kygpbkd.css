@@ -1,0 +1,7 @@
+.t3kygpbkd {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-4px, 3.4px);
+  d: path("M3.6 4.4v13m.07-12.74v13m.08-12.74v13m.07-12.75v13M3.9 5.43v13m.07-12.74v13");
+}

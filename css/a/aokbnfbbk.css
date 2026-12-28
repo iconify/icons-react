@@ -1,0 +1,8 @@
+.aokbnfbbk {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M10.7 13.05h5.7m-5.7 2.6h5.7m-5.7 2.6H14");
+}

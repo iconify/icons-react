@@ -1,0 +1,7 @@
+.txpx_btgb {
+  stroke: var(--svg-color--4fa64a, #4fa64a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M5.8 5c0-1.4.6-2.3 1.8-2.9");
+}

@@ -1,0 +1,4 @@
+.br1d5-brh {
+  fill: var(--svg-color--c9cfd8, #c9cfd8);
+  d: path("M6 2.6h12a1.6 1.6 0 0 1 1.6 1.6v9.6H4.4V4.2A1.6 1.6 0 0 1 6 2.6");
+}

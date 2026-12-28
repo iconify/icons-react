@@ -1,0 +1,7 @@
+.brb4hbchx {
+  stroke: var(--svg-color--4f7fe8, #4f7fe8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("m14.83 4.97l-5.4 14.5m5.54-14.24l-5.4 14.5M15.1 5.5L9.7 20");
+}

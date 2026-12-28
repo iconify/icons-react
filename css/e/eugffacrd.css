@@ -1,0 +1,7 @@
+.eugffacrd {
+  stroke: var(--svg-color--3b7fea, #3b7fea);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-02px, 1.02px);
+  d: path("m6.83 7.56l4.9-4.9l4.9 4.9m0 6l-4.9 4.9l-4.9-4.9");
+}

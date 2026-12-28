@@ -1,0 +1,8 @@
+.waryb7btu {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.34;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("M4.9 14v-2.2a7.4 7.4 0 0 1 14.8 0V14");
+}

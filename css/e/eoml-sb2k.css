@@ -1,0 +1,8 @@
+.eoml-sb2k {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-552px, 0.552px);
+  d: path("m14.02 7.02l-.15 1");
+}

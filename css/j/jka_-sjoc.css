@@ -1,0 +1,8 @@
+.jka_-sjoc {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M6.1 17.85v-5.6h1.2a1.6 1.6 0 0 1 0 3.2H6.1m4.6-3.2v5.6h.5a2.3 2.8 0 0 0 0-5.6Zm4.6 5.6v-5.6h2.1m-2.1 2.8H17");
+}

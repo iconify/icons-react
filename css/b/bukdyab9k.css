@@ -1,0 +1,8 @@
+.bukdyab9k {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--2-7px, 2.7px);
+  d: path("m10.43 4.27l-2.1 15.4m8.1-15.4l-2.1 15.4m-9.5-10.5h15.3m-16 5.7h15.3M10.57 4.53l-2.1 15.4m8.1-15.4l-2.1 15.4m-9.5-10.5h15.3m-16 5.7h15.3M10.7 4.8L8.6 20.2m8.1-15.4l-2.1 15.4M5.1 9.7h15.3m-16 5.7h15.3");
+}

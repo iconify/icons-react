@@ -1,0 +1,9 @@
+.xo_varpnp {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.34;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m14.2 3.6l2.3-1.7v8l-2.3 1.7Z");
+}

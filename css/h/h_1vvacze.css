@@ -1,0 +1,7 @@
+.h_1vvacze {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-72px, 2.72px);
+  d: path("M11.8 9.44v4.67");
+}

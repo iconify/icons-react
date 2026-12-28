@@ -1,0 +1,7 @@
+.censflrwc {
+  stroke: var(--svg-color--e8b53a, #e8b53a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3.33 9.92c1.13-.56 1.98-.56 3.82-.14c2.26.57 3.53 1.27 4.66 2.41c1.14 1.13 1.84 2.4 2.41 4.66c.42 1.84.42 2.69-.14 3.82");
+}

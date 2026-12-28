@@ -1,0 +1,7 @@
+.vtrmddcqp {
+  stroke: var(--svg-color--8e3426, #8e3426);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("m15.25 13.92l3 2.2l1.6 4.6");
+}

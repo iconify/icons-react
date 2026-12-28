@@ -1,0 +1,9 @@
+.gqsc3vbtf {
+  stroke: var(--svg-color--806104, #806104);
+  stroke-dasharray: 0.4 .75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M9.6 10.6a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0-4.8 0");
+}

@@ -1,0 +1,7 @@
+.dcoc7abrt {
+  stroke: var(--svg-color--a9b3c2, #a9b3c2);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-2px, 1.2px);
+  d: path("M20.5 8.9V7.7c0-1.4-1.2-2.2-2.8-2.2");
+}

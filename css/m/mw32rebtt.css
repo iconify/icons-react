@@ -1,0 +1,6 @@
+.mw32rebtt {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-93px, 0.93px);
+  d: path("m5.56 19.7l-.09-5.09l5.09-.09");
+}

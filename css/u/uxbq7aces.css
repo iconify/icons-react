@@ -1,0 +1,7 @@
+.uxbq7aces {
+  stroke: var(--svg-color--5a4420, #5a4420);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M7 9.2h10M7 12.8h6");
+}

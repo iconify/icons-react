@@ -1,0 +1,7 @@
+.et2pmdb1a {
+  stroke: var(--svg-color--f8eedf, #f8eedf);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M12 12.1v2.8m-1.4-1.4h2.8");
+}

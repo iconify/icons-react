@@ -1,0 +1,8 @@
+.f30mdnbwu {
+  stroke: var(--svg-color--806104, #806104);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M1.55 14.9a1.05 1.05 0 1 0 2.1 0a1.05 1.05 0 1 0-2.1 0");
+}

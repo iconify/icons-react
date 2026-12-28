@@ -1,0 +1,7 @@
+.ksdd8sbbg {
+  stroke: var(--svg-color--ff8a4c, #ff8a4c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-9px, 2.9px);
+  d: path("M5.73 4.47v14.8m-3.4-3.4l3.4 3.6l3.4-3.6M5.87 4.73v14.8m-3.4-3.4l3.4 3.6l3.4-3.6M6 5v14.8m-3.4-3.4L6 20l3.4-3.6");
+}

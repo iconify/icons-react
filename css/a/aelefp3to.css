@@ -1,0 +1,7 @@
+.aelefp3to {
+  stroke: var(--svg-color--9aa3c7, #9aa3c7);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  d: path("M12.2 7.6h6.2");
+}

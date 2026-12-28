@@ -1,0 +1,7 @@
+.f_2l4-eqd {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-67px, 2.67px);
+  d: path("m7.61 19.22l-3.7-3.7l3.7-3.7");
+}

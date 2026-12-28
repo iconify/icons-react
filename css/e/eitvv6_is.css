@@ -1,0 +1,5 @@
+.eitvv6_is {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-24, 0.24);
+  d: path("M12 7.25c-1.7-1.6-4.8-2.2-8.1-1.9q-.6.1-.6.7v11.3q0 .6.6.6c3.3-.2 6.4.4 8.1 2Z");
+}

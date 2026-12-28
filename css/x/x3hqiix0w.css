@@ -1,0 +1,8 @@
+.x3hqiix0w {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M12 9.4c1.54 1.63 3.08 3.27 5.72 4.16c1.88.64 3.27.23 3.68-.96s-.45-2.37-2.33-3.01c-2.63-.9-4.85-.54-7.07-.19");
+}

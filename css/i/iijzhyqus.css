@@ -1,0 +1,7 @@
+.iijzhyqus {
+  stroke: var(--svg-color--3e86e0, #3e86e0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-4px, 3.4px);
+  d: path("M2.9 14h9.5m-3.6-3.8l3.8 3.8l-3.8 3.8");
+}

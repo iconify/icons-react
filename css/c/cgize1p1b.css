@@ -1,0 +1,5 @@
+.cgize1p1b {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-36, 0.36);
+  d: path("M9.4 14.28a2.7 2.7 0 1 1 5.4 0a2.7 2.7 0 1 1-5.4 0m.1.17a2.7 2.7 0 1 1 5.4 0a2.7 2.7 0 1 1-5.4 0");
+}

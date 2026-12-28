@@ -1,0 +1,8 @@
+.townp0bym {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M6.9 11h10.2l-.5 5.8H7.4Z");
+}

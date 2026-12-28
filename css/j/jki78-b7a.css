@@ -1,0 +1,8 @@
+.jki78-b7a {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M8.49 7.37L6.51 5.39M7.43 9L4.6 8.72m11.53 6.29l1.98 1.98m-.92-3.61l2.82.29");
+}

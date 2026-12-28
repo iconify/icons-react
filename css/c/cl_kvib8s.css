@@ -1,0 +1,8 @@
+.cl_kvib8s {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M12.6 7.2c-.1-1.6-.4-3-1.2-4.2");
+}

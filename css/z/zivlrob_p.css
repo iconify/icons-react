@@ -1,0 +1,7 @@
+.zivlrob_p {
+  stroke: var(--svg-color--a9b3c2, #a9b3c2);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M15.2 15v-1.9a2.5 2.5 0 0 1 5 0V15");
+}

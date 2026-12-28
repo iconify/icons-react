@@ -1,0 +1,8 @@
+.ipk7brbux {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--1-35px, 1.35px);
+  d: path("m16.12 16l3.2 3.2m0-3.2l-3.2 3.2");
+}

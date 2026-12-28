@@ -1,0 +1,8 @@
+.mihxyfbxk {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-85px, 0.85px);
+  d: path("M5.4 9V7.1q0-.85.8-1.2l2.2-.85");
+}

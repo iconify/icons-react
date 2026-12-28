@@ -1,0 +1,6 @@
+.a3pqv_s1g {
+  stroke: var(--svg-color--ffc02e, #ffc02e);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M4.55 18.6v-4a7.45 7.45 0 0 1 14.9 0v4");
+}

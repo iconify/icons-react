@@ -1,0 +1,8 @@
+.ds915x_iw {
+  stroke: var(--svg-color--2bb566, #2bb566);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--2-49px, 2.49px);
+  d: path("m8.2 10.76l2.56 2.48l4.8-5.36");
+}

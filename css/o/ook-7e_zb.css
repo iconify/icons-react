@@ -1,0 +1,8 @@
+.ook-7e_zb {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M15.52 17.32h4.6m-2.3-2.3v4.6");
+}

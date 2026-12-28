@@ -1,0 +1,8 @@
+.b5_sp8ofp {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.34;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M8.9 8.65v-5.4");
+}

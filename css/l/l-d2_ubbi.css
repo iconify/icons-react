@@ -1,0 +1,8 @@
+.l-d2_ubbi {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M12 4.4c-1.83-.45-3.6 1.63-3.4 4c2.37-.19 4.14-2.27 3.4-4");
+}

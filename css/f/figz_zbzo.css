@@ -1,0 +1,7 @@
+.figz_zbzo {
+  stroke: var(--svg-color--4f586c, #4f586c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M10.9 17.05c.6-.8 2.2-.8 2.8 0");
+}

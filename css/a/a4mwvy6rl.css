@@ -1,0 +1,7 @@
+.a4mwvy6rl {
+  stroke: var(--svg-color--1f8c80, #1f8c80);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M3 12h18");
+}

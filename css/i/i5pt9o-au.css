@@ -1,0 +1,7 @@
+.i5pt9o-au {
+  fill: var(--svg-color--f7c948, #f7c948);
+  stroke: var(--svg-color--f7c948, #f7c948);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m21.1 1.8l.33 1.61l.89-.43l-.43.89l1.61.33l-1.61.33l.43.89l-.89-.43l-.33 1.61l-.33-1.61l-.89.43l.43-.89l-1.61-.33l1.61-.33l-.43-.89l.89.43Z");
+}

@@ -1,0 +1,10 @@
+.lj3f6bczl {
+  fill: var(--svg-color--e8434a, #e8434a);
+  fill-opacity: var(--svg-fill-opacity--0-42, 0.42);
+  stroke: var(--svg-color--e8434a, #e8434a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M9.5 9.08h4.6a.4.4 0 0 1 .4.4v4.6a.4.4 0 0 1-.4.4H9.5a.4.4 0 0 1-.4-.4v-4.6a.4.4 0 0 1 .4-.4");
+}

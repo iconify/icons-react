@@ -1,0 +1,7 @@
+.isc4x2xch {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M4.6 20c0-2.6-.6-4.4-.2-7c.6-4.6 3.2-7 6.4-7c3.8 0 6.6 3 6.8 7c.1 2.4-.1 4.6-.1 7q0 1-1 1h-1.3q-1 0-1-1l-.2-2.8c-1.4-2-4.4-2-5.8 0L8 20q0 1-1 1H5.6q-1 0-1-1Z");
+}

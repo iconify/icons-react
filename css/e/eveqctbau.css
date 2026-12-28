@@ -1,0 +1,9 @@
+.eveqctbau {
+  stroke: var(--svg-color--ffc107, #ffc107);
+  stroke-dasharray: 0.8 1.1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M2.2 12.2q9.8 1.8 19.6 0");
+}

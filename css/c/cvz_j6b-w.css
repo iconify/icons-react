@@ -1,0 +1,7 @@
+.cvz_j6b-w {
+  stroke: var(--svg-color--f4c542, #f4c542);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M12 3.3c-8.78.4-8.78 12.8 0 13.2m0-13.2c8.78.4 8.78 12.8 0 13.2");
+}

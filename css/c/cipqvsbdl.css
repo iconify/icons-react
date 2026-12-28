@@ -1,0 +1,8 @@
+.cipqvsbdl {
+  stroke: var(--svg-color--6b4a08, #6b4a08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("M8.1 11.5V7.7a4.2 4.2 0 0 1 8.4 0v3.8");
+}

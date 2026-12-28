@@ -1,0 +1,8 @@
+.sn_ptlbks {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M4.6 10h2.6m9.6 0h2.6M4.6 12.6h2.6m9.6 0h2.6M5.9 10.3v2m12.2-2v2M4.6 15.2h2.6m9.6 0h2.6M6.6 12.9v2m10.8-2v2M4.6 17.8h2.6m9.6 0h2.6M5.9 15.5v2m12.2-2v2");
+}

@@ -1,0 +1,8 @@
+.zm8gr4-4x {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.15;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M3.54 18.4q-.92-.92 0-1.84L15.56 4.54q.92-.92 1.84 0l2.26 2.26q.92.92 0 1.84L7.64 20.66q-.92.92-1.84 0Z");
+}

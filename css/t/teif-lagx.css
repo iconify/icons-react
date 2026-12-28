@@ -1,0 +1,8 @@
+.teif-lagx {
+  stroke: var(--svg-color--6e2e08, #6e2e08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-81px, 0.81px);
+  d: path("M9.13 6.98v-3.8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3.8");
+}

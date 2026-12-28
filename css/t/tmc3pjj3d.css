@@ -1,0 +1,8 @@
+.tmc3pjj3d {
+  stroke: var(--svg-color--7a1c22, #7a1c22);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M15.6 7.4v1m0 2.9v1m0 2.9v1");
+}

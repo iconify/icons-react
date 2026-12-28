@@ -1,0 +1,8 @@
+.nyg-chrnr {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("m17.09 19.61l3.5-3.5");
+}

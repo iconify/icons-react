@@ -1,0 +1,8 @@
+.v-9gl-b2y {
+  stroke: var(--svg-color--1f2738, #1f2738);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M5.23 7q-.03-.4.37-.4h12.8q.4 0 .37.4l-1.02 12.01q-.15 1.79-1.95 1.79H8.2q-1.8 0-1.95-1.79Z");
+}

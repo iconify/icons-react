@@ -1,0 +1,8 @@
+.v6a4k-qyp {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11.8 18.55v-7.2m-3.5 3.2l3.5-3.5l3.5 3.5");
+}

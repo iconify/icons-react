@@ -1,0 +1,8 @@
+.orrl2pb9q {
+  stroke: var(--svg-color--a5db95, #a5db95);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M11 7.4v11.2m2-11.2v11.2M4.9 10v2.8M19 8v3");
+}

@@ -1,0 +1,7 @@
+.vsot110_q {
+  fill: var(--svg-color--ff9f1c, #ff9f1c);
+  stroke: var(--svg-color--ff9f1c, #ff9f1c);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-25px, 0.25px);
+  d: path("m18.72 17.09l.84.85a1.15 1.15 0 0 1-1.62 1.62l-.85-.84a1.15 1.15 0 0 1 1.63-1.63Zm.21.21l.84.85a1.15 1.15 0 0 1-1.62 1.62l-.85-.84a1.15 1.15 0 0 1 1.63-1.63Z");
+}

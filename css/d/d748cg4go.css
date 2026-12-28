@@ -1,0 +1,8 @@
+.d748cg4go {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.12;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M7.4 6.6h9.2a1.1 1.1 0 0 1 1.1 1.1v10.6a1.1 1.1 0 0 1-1.1 1.1H7.4a1.1 1.1 0 0 1-1.1-1.1V7.7a1.1 1.1 0 0 1 1.1-1.1");
+}

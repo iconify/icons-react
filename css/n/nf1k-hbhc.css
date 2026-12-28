@@ -1,0 +1,8 @@
+.nf1k-hbhc {
+  stroke: var(--svg-color--4a2a20, #4a2a20);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M3.6 15.7q0-.3.27-.44l7.86-4.12q.27-.14.54 0l7.86 4.12q.27.14.27.44v5q0 .3-.3.3H3.9q-.3 0-.3-.3Z");
+}

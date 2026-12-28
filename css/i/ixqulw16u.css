@@ -1,0 +1,6 @@
+.ixqulw16u {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-6px, 2.6px);
+  d: path("M20.4 15.8a3.4 3.4 0 1 1-6.8 0a3.4 3.4 0 1 1 6.8 0m0-3.4v6.8");
+}

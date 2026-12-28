@@ -1,0 +1,8 @@
+.maxob_hld {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-504px, 0.504px);
+  d: path("M3.17 11.24h13.18");
+}

@@ -1,0 +1,8 @@
+.tv-084bwt {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.34;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M18.2 3.65c2 1.6 3.2 4 3.3 7");
+}

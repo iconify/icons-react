@@ -1,0 +1,6 @@
+.onumzsbbq {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-35px, 1.35px);
+  d: path("M3 20.8h15.1a2.2 2.2 0 1 0-2.1-2.9");
+}

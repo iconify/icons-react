@@ -1,0 +1,7 @@
+.etm1skboe {
+  stroke: var(--svg-color--ff8a4c, #ff8a4c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-54px, 2.54px);
+  d: path("m14.73 7.57l3-2.7v14.5m-3.1 0h6.2");
+}

@@ -1,0 +1,8 @@
+.u4-t9ebbn {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-25px, 0.25px);
+  d: path("M6.5 12.2h11m-11 1.3h11");
+}

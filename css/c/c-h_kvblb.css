@@ -1,0 +1,8 @@
+.c-h_kvblb {
+  stroke: var(--svg-color--8a63e8, #8a63e8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M6.78 14.54a2.46 2.46 0 1 1 4.93 0a2.46 2.46 0 1 1-4.93 0m4.26-1.8l5.4-5.4l1.33 1.32m-4.17 1.52l1.52 1.52");
+}

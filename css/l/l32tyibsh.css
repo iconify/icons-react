@@ -1,0 +1,7 @@
+.l32tyibsh {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M5.98 18.4q.02-.1.11-.06l.82.32q.09.04.04.12l-1.7 2.74q-.05.08-.03-.02Z");
+}

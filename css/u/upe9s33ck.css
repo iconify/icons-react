@@ -1,0 +1,7 @@
+.upe9s33ck {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M8.6 12.75v2.2m-1.1-1.1h2.2");
+}

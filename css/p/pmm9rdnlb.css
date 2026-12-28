@@ -1,0 +1,8 @@
+.pmm9rdnlb {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M12.13 2.67v2.5m0 13.4v2.5m.14-18.14v2.5m0 13.4v2.5M12.4 3.2v2.5m0 13.4v2.5");
+}

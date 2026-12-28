@@ -1,0 +1,6 @@
+.nheaitbbf {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-34, 0.34);
+  fill-rule: evenodd;
+  d: path("M5.65 5.8h1.6a.9.9 0 0 1 .9.9V9a.9.9 0 0 1-.9.9h-1.6a.9.9 0 0 1-.9-.9V6.7a.9.9 0 0 1 .9-.9");
+}

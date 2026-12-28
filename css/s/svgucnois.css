@@ -1,0 +1,6 @@
+.svgucnois {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-92px, 2.92px);
+  d: path("M20.52 4.54v13");
+}

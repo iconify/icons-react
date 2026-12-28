@@ -1,30 +1,49 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/r/rprqj6bei.css';
-import '../../css/g/gn0r0xsdd.css';
-import '../../css/c/c6o1b5b4q.css';
-import '../../css/f/f-c80ro0i.css';
-import '../../css/z/z7c8ljb6k.css';
-import '../../css/s/stui2mbih.css';
-import '../../css/k/kp69nqbng.css';
-import '../../css/y/yc1ebdbdv.css';
 import '../../css/w/wqhhqjetx.css';
 import '../../css/a/ajwzcpnah.css';
-import '../../css/u/uogcbxbhh.css';
-import '../../css/n/n68843bou.css';
-import '../../css/c/c562dsx2d.css';
-import '../../css/s/s4_a_pbwb.css';
-import '../../css/c/c9awzccrk.css';
-import '../../css/q/qppg8ocpl.css';
-import '../../css/g/g1p-s1v5a.css';
-import '../../css/b/bor6i3k6f.css';
-import '../../css/y/ydpic8s_k.css';
-import '../../css/x/xs1t10bzg.css';
-import '../../css/v/v7s9e5bay.css';
-import '../../css/s/srp9ujbbk.css';
-import '../../css/p/pvb-xs4kg.css';
-import '../../css/z/zi6dwm_oq.css';
+import '../../css/c/c6o1b5b4q.css';
+import '../../css/o/o_ssffimn.css';
+import '../../css/d/drjp3f1ha.css';
+import '../../css/c/cfn9unzmk.css';
+import '../../css/i/iidfhdb_e.css';
+import '../../css/j/jzd4pf3hq.css';
+import '../../css/v/vrulncjat.css';
+import '../../css/z/z1whtprwz.css';
+import '../../css/t/t3fv6sbcm.css';
+import '../../css/z/z4hxznlgw.css';
+import '../../css/i/iybh9mimv.css';
+import '../../css/f/fpwk9gb4n.css';
+import '../../css/x/xhwotabof.css';
+import '../../css/b/bzi7k_bwu.css';
+import '../../css/r/rx_ksbbgx.css';
+import '../../css/m/m-ob8hx3p.css';
+import '../../css/r/roix6eb_s.css';
+import '../../css/w/w0mxg73_g.css';
+import '../../css/y/yer-clbaz.css';
+import '../../css/r/rvayi2syh.css';
+import '../../css/z/zfr3x3mnb.css';
+import '../../css/c/c--jtfbzt.css';
+import '../../css/c/c1r5m7bmo.css';
+import '../../css/g/gxh7jckja.css';
+import '../../css/w/wp70l6bge.css';
+import '../../css/u/upsv3b32f.css';
+import '../../css/w/w6t2l2uva.css';
+import '../../css/i/iegn50bde.css';
+import '../../css/s/sra_ilb3q.css';
+import '../../css/e/ebizzqbqf.css';
+import '../../css/f/ff4b42b5r.css';
+import '../../css/k/kfs5dn_0h.css';
+import '../../css/q/q5ss9lb5n.css';
+import '../../css/h/h1p-oxu9i.css';
+import '../../css/t/tv7v2_jey.css';
+import '../../css/f/f0yhr8j4t.css';
+import '../../css/g/gla8b433v.css';
+import '../../css/a/a2x5bpbyc.css';
+import '../../css/j/j1_uq64pq.css';
+import '../../css/l/ldcqt8nbe.css';
+import '../../css/z/zyy5beb9w.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -35,7 +54,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVG3VhuHeuG" cx=".5" cy=".5" r=".5"><stop offset="0" class="rprqj6bei"/><stop offset=".45" class="gn0r0xsdd"/><stop offset="1" class="c6o1b5b4q"/></radialGradient><radialGradient id="SVG87p0DdiY" cx=".5" cy=".5" r=".5"><stop offset="0" class="f-c80ro0i"/><stop offset=".55" class="z7c8ljb6k"/><stop offset="1" class="stui2mbih"/></radialGradient><radialGradient id="SVGwNm7pbQa" cx=".42" cy=".4" r=".6"><stop offset="0" class="kp69nqbng"/><stop offset=".5" class="yc1ebdbdv"/><stop offset=".82" class="stui2mbih"/></radialGradient><radialGradient id="SVGYwvTGcsJ" cx=".34" cy=".26" r=".92"><stop offset="0" class="wqhhqjetx"/><stop offset=".38" class="ajwzcpnah"/><stop offset=".7" class="c6o1b5b4q"/><stop offset="1" class="uogcbxbhh"/></radialGradient><linearGradient id="SVGirZ4JbXL" x1=".15" x2=".85" y1=".1" y2=".95"><stop offset="0" class="c6o1b5b4q"/><stop offset=".55" class="n68843bou"/><stop offset="1" class="c562dsx2d"/></linearGradient></defs><path fill="url(#SVG3VhuHeuG)" class="s4_a_pbwb wm-shadow"/><path class="c9awzccrk wm-k"/><path class="qppg8ocpl wm-k"/><path class="g1p-s1v5a wm-k"/><path class="bor6i3k6f wm-k"/><path class="wm-k ydpic8s_k"/><path fill="url(#SVGYwvTGcsJ)" class="wm-k xs1t10bzg"/><path fill="url(#SVGirZ4JbXL)" class="v7s9e5bay wm-k"/><path fill="url(#SVGwNm7pbQa)" class="srp9ujbbk wm-k"/><path fill="url(#SVG87p0DdiY)" class="pvb-xs4kg wm-k"/><path class="wm-k zi6dwm_oq"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGQmH6fdwf" cx=".32" cy=".26" r=".95"><stop offset="0" class="wqhhqjetx"/><stop offset=".4" class="ajwzcpnah"/><stop offset=".7" class="c6o1b5b4q"/><stop offset="1" class="o_ssffimn"/></radialGradient></defs><path class="drjp3f1ha wm-shadow"/><path class="cfn9unzmk wm-shadow"/><path class="iidfhdb_e wm-shadow"/><path class="jzd4pf3hq wm-k"/><path class="vrulncjat wm-k"/><path class="wm-k z1whtprwz"/><path fill="url(#SVGQmH6fdwf)" class="t3fv6sbcm wm-k"/><path class="wm-k z4hxznlgw"/><path class="iybh9mimv wm-shine"/><path class="fpwk9gb4n wm-k"/><path class="wm-k xhwotabof"/><path class="bzi7k_bwu wm-k"/><path fill="url(#SVGQmH6fdwf)" class="rx_ksbbgx wm-k"/><path class="m-ob8hx3p wm-k"/><path class="roix6eb_s wm-shine"/><path class="w0mxg73_g wm-k"/><path class="wm-k yer-clbaz"/><path class="rvayi2syh wm-k"/><path fill="url(#SVGQmH6fdwf)" class="wm-k zfr3x3mnb"/><path class="c--jtfbzt wm-k"/><path class="c1r5m7bmo wm-shine"/><path class="gxh7jckja wm-a"/><path class="wm-a wp70l6bge"/><path class="upsv3b32f wm-a"/><path fill="url(#SVGQmH6fdwf)" class="w6t2l2uva wm-a"/><path class="iegn50bde wm-a"/><path class="sra_ilb3q wm-shine"/><path class="ebizzqbqf wm-a"/><path class="ff4b42b5r wm-a"/><path class="kfs5dn_0h wm-a"/><path fill="url(#SVGQmH6fdwf)" class="q5ss9lb5n wm-a"/><path class="h1p-oxu9i wm-a"/><path class="tv7v2_jey wm-shine"/><path class="f0yhr8j4t wm-a"/><path class="gla8b433v wm-a"/><path class="a2x5bpbyc wm-a"/><path fill="url(#SVGQmH6fdwf)" class="j1_uq64pq wm-a"/><path class="ldcqt8nbe wm-a"/><path class="wm-shine zyy5beb9w"/></g>`,
 		"fallback": "withicons-soft3d:table-of-contents",
 	});
 }

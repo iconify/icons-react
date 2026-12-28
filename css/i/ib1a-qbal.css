@@ -1,0 +1,8 @@
+.ib1a-qbal {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--1-45px, 1.45px);
+  d: path("m17.12 20.4l3.4-3.4");
+}

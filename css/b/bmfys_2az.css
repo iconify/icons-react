@@ -1,0 +1,7 @@
+.bmfys_2az {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("m6.9 20.3l-3.1-3.1l3.1-3.1");
+}

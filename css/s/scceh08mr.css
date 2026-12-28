@@ -1,0 +1,8 @@
+.scceh08mr {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M9.9 12.8v5.4");
+}

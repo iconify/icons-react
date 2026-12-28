@@ -1,0 +1,6 @@
+.gni_lvbtc {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-02px, 1.02px);
+  d: path("M11.73 2.56v9.8m5.2-5.2l-5.2 5.2l-5.2-5.2");
+}

@@ -1,0 +1,7 @@
+.giwib4nhs {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M19.2 4.75a1.8 1.8 0 0 1 1.8 1.8v10.9a1.8 1.8 0 0 1-1.8 1.8a1.8 1.8 0 0 1-1.8-1.8V6.55a1.8 1.8 0 0 1 1.8-1.8Z");
+}

@@ -1,0 +1,6 @@
+.ujoyttzsm {
+  stroke: var(--svg-color--775b45, #775b45);
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M2.4 14.2h1.2a1.1 1.1 0 0 1 1.1 1.1V20a1.1 1.1 0 0 1-1.1 1.1H2.4A1.1 1.1 0 0 1 1.3 20v-4.7a1.1 1.1 0 0 1 1.1-1.1Z");
+}

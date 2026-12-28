@@ -1,0 +1,7 @@
+.ov4n-evgr {
+  stroke: var(--svg-color--3b3f4a, #3b3f4a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M14.4 13.82L12.7 12l-1.2 1.7m2.9.63l-2.2-.63l-1.2 1.9m3.4-.7l-2 .7l-.9 2m2.9-2.28L13.2 17l-.4 2m4-5.18L18.5 12l1.2 1.7m-2.9.63l2.2-.63l1.2 1.9m-3.4-.7l2 .7l.9 2m-2.9-2.28L18 17l.4 2");
+}

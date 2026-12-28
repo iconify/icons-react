@@ -1,0 +1,8 @@
+.k84pnis4p {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--1-188px, 1.188px);
+  d: path("M2.8 11.28h6.5m-2.8-2.8l2.8 2.8l-2.8 2.8");
+}

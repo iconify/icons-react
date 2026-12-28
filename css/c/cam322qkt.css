@@ -1,0 +1,7 @@
+.cam322qkt {
+  stroke: var(--svg-color--ff8a4c, #ff8a4c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-54px, 2.54px);
+  d: path("M18.83 19.47V5.17m-3.4 3.3l3.4-3.6l3.4 3.6");
+}

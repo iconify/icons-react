@@ -1,0 +1,8 @@
+.mf-7iwttl {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M2.9 19.84c0-4.72 1.79-6.64 6.4-6.64s6.4 1.92 6.4 6.64c0 .8-.64 1.36-1.47 1.36H4.37c-.83 0-1.47-.56-1.47-1.36");
+}

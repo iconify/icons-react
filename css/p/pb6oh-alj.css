@@ -1,0 +1,6 @@
+.pb6oh-alj {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M2.35 11.3h2.7a.4.4 0 0 1 .4.4v.2a.4.4 0 0 1-.4.4h-2.7a.4.4 0 0 1-.4-.4v-.2a.4.4 0 0 1 .4-.4Z");
+}

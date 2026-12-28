@@ -1,0 +1,8 @@
+.ehefcpb2g {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M8 13.6Q8.6 16 8 18m7.9-5.6q-.7 3 .3 5.6");
+}

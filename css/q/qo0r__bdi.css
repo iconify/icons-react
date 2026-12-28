@@ -1,0 +1,8 @@
+.qo0r__bdi {
+  stroke: var(--svg-color--6e2e08, #6e2e08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--1-55px, 1.55px);
+  d: path("M9 6.8V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3.8");
+}

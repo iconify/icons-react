@@ -1,0 +1,7 @@
+.ct2lqtble {
+  stroke: var(--svg-color--9fb0c4, #9fb0c4);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-4px, 1.4px);
+  d: path("M13.6 8.6v6.8");
+}

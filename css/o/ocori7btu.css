@@ -1,0 +1,8 @@
+.ocori7btu {
+  stroke: var(--svg-color--6b4a08, #6b4a08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M6.67 17.97q-.32-.32-.64 0l-.78.78q-.32.32 0 .63l1.91 1.91q.32.32.64 0l.78-.78q.31-.31 0-.63Z");
+}

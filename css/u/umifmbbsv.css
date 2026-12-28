@@ -1,0 +1,7 @@
+.umifmbbsv {
+  stroke: var(--svg-color--7b61ff, #7b61ff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M13.3 13.4c2-2.4 3.6 1 5.8-.8c1.2-1 2.4-.6 3 .4");
+}

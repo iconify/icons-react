@@ -1,0 +1,8 @@
+.f-asksbbf {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m4.97 19.59l-.49-.55l-.24-.69l-.79-5.59l.04-.73l.32-.66");
+}

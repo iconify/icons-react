@@ -1,0 +1,7 @@
+.fzwkkbytz {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M3.96 9.3v-.6c0-2 1.6-3.6 3.6-3.6h12.2");
+}

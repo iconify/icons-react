@@ -1,0 +1,8 @@
+.d-fmg1bla {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.65;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M3.2 5.4V18m7.6-12.6v4");
+}

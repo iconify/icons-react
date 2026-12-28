@@ -1,0 +1,8 @@
+.f040xf71u {
+  stroke: var(--svg-color--5a2a16, #5a2a16);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M10.14 15.16h4m-2-2v4");
+}

@@ -1,0 +1,8 @@
+.eyg1m0bem {
+  fill: var(--svg-color--a8480a, #a8480a);
+  stroke: var(--svg-color--a8480a, #a8480a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M4.59 6.79a3.1 3.1 0 1 0 6.2 0a3.1 3.1 0 1 0-6.2 0Zm.09.09a3.1 3.1 0 1 0 6.2 0a3.1 3.1 0 1 0-6.2 0Zm.09.09a3.1 3.1 0 1 0 6.2 0a3.1 3.1 0 1 0-6.2 0Zm.09.09a3.1 3.1 0 1 0 6.2 0a3.1 3.1 0 1 0-6.2 0Zm.09.09a3.1 3.1 0 1 0 6.2 0a3.1 3.1 0 1 0-6.2 0Z");
+  opacity: var(--svg-opacity--0-32, 0.32);
+}

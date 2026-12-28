@@ -1,0 +1,7 @@
+.p6s21sa5d {
+  stroke: var(--svg-color--3b7fea, #3b7fea);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-99px, 0.99px);
+  d: path("M11.74 18.27v-6.6m-7.5-7.5l7.5 7.5l7.5-7.5");
+}

@@ -1,0 +1,8 @@
+.te63pcb7v {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.65;
+  stroke-width: var(--svg-stroke-width--0-644px, 0.644px);
+  d: path("M5.59 7.69a7.4 4.9 0 1 0 14.8 0a7.4 4.9 0 1 0-14.8 0");
+}

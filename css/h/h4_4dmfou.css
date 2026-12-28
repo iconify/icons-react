@@ -1,0 +1,8 @@
+.h4_4dmfou {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M7.2 13.6c1.6.4 3.2.2 4.6-.6");
+}

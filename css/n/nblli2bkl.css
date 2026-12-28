@@ -1,0 +1,8 @@
+.nblli2bkl {
+  stroke: var(--svg-color--6b4a08, #6b4a08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M7 9a5 5 0 1 0 10 0A5 5 0 1 0 7 9");
+}

@@ -1,0 +1,7 @@
+.krxfazbqu {
+  stroke: var(--svg-color--4f7fe8, #4f7fe8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-24px, 2.24px);
+  d: path("m10.43 4.17l-2.1 15.4m8.1-15.4l-2.1 15.4m-9.5-10.5h15.3m-16 5.7h15.3");
+}

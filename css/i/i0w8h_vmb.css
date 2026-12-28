@@ -1,0 +1,7 @@
+.i0w8h_vmb {
+  stroke: var(--svg-color--ffb3bf, #ffb3bf);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M7 15.4q2.4-1.8 4.4-.6q2.8 1.6 6-1.2M9 18.4q2.4-1.8 4-1q1.4.6 3-.7");
+}

@@ -1,0 +1,8 @@
+.aml4rfb6x {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M11.5 10.15h2.1");
+}

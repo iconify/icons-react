@@ -1,0 +1,6 @@
+.oxgiftbyd {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M5.57 4.53v12.4");
+}

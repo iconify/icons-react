@@ -1,0 +1,8 @@
+.okv08r2kg {
+  stroke: var(--svg-color--fff3e0, #fff3e0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M16.7 15.2v.9");
+}

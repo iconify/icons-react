@@ -1,0 +1,7 @@
+.q1o-rbcuc {
+  stroke: var(--svg-color--9aa3c7, #9aa3c7);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  d: path("M12.2 10.2h4.2");
+}

@@ -1,0 +1,8 @@
+.tpbhoacup {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M11.3 12.8h7.5q.4 0 .39.4a8.3 8.3 0 0 1-15.27 4.09q-.21-.34.14-.54L10.55 13q.35-.2.75-.2");
+}

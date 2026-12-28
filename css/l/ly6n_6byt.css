@@ -1,0 +1,8 @@
+.ly6n_6byt {
+  stroke: var(--svg-color--6b4a08, #6b4a08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--2-3px, 2.3px);
+  d: path("m12.45 12.35l-8.06 8.06");
+}

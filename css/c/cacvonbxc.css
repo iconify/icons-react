@@ -1,0 +1,7 @@
+.cacvonbxc {
+  stroke: var(--svg-color--2f8a3e, #2f8a3e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M12 11.8h8.2m-8.2 0l5.8 5.8M12 11.8V20m0-8.2l-5.8 5.8m5.8-5.8H3.8m8.2 0L6.2 6m5.8 5.8V3.6m0 8.2L17.8 6");
+}

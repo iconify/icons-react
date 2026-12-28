@@ -1,0 +1,7 @@
+.f067sejlm {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-97px, 1.97px);
+  d: path("M3.48 4.25v13");
+}

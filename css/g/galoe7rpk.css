@@ -1,0 +1,9 @@
+.galoe7rpk {
+  stroke: var(--svg-color--ef5b4c, #ef5b4c);
+  stroke-dasharray: 2.2 2.2;
+  stroke-dashoffset: 1.1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M5.05 2.75h3.9a2.3 2.3 0 0 1 2.3 2.3v3.9a2.3 2.3 0 0 1-2.3 2.3h-3.9a2.3 2.3 0 0 1-2.3-2.3v-3.9a2.3 2.3 0 0 1 2.3-2.3");
+}

@@ -1,0 +1,8 @@
+.tltgwebcx {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M13.6 5.3c1.6-.5 3.4-1.3 5.2-2.1");
+}

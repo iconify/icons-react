@@ -1,0 +1,7 @@
+.bpgyyebpc {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M2 3.8q0-.6.6-.6h1.8q.6 0 .6-.6v-1q0-.6.46-.22l3.48 2.84q.46.38 0 .76L5.46 7.82Q5 8.2 5 7.6v-1Q5 6 4.4 6H2.6Q2 6 2 5.4Z");
+}

@@ -1,0 +1,8 @@
+.p2_o-k0yz {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M2.81 8.81a13 13 0 0 1 18.38 0");
+}

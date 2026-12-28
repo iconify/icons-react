@@ -1,0 +1,8 @@
+.sc85kbbdx {
+  stroke: var(--svg-color--1fa79b, #1fa79b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--2-4px, 2.4px);
+  d: path("M15.92 6.93c-2.06-.61-3.09.52-3.45 2.37l-1.13 5.36c-.42 1.85-1.5 2.99-3.56 2.37m1.34-5.98h6.08");
+}

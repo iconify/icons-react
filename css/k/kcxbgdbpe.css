@@ -1,0 +1,7 @@
+.kcxbgdbpe {
+  stroke: var(--svg-color--1fb8a6, #1fb8a6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M5.8 12h12.4");
+}

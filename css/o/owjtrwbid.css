@@ -1,0 +1,8 @@
+.owjtrwbid {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.18;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M8.25 3.6a3.75.9 0 0 0 7.5 0");
+}

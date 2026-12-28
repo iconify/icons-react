@@ -1,0 +1,8 @@
+.piazeu9ol {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--1-45px, 1.45px);
+  d: path("m16.8 18.45l1.3 1.3l2.4-2.6");
+}

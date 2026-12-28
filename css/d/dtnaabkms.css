@@ -1,0 +1,6 @@
+.dtnaabkms {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-5px, 3.5px);
+  d: path("m8.8 13.2l-5-5l5-5m.08 10.26l-5-5l5-5m.07 10.26l-5-5l5-5m.08 10.26l-5-5l5-5m.08 10.26l-5-5l5-5m.08 10.26l-5.01-5l5.01-5");
+}

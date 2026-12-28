@@ -1,0 +1,7 @@
+.g7cqzachk {
+  stroke: var(--svg-color--7a4a30, #7a4a30);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("M3 21q3.6-3.3 6-6.6c1.6-2 3.2-3.2 5.4-4.2");
+}

@@ -1,0 +1,8 @@
+.v4dlchb3t {
+  stroke: var(--svg-color--6b4a08, #6b4a08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--2-65px, 2.65px);
+  d: path("M7.8 11V7.2a4.2 4.2 0 0 1 8.4 0V11");
+}

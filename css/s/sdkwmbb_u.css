@@ -1,0 +1,7 @@
+.sdkwmbb_u {
+  stroke: var(--svg-color--26201d, #26201d);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M10 3.7h4m-4 1.4h4");
+}

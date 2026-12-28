@@ -1,0 +1,8 @@
+.uifbe13on {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.1;
+  stroke-width: var(--svg-stroke-width--0-84px, 0.84px);
+  d: path("m14.24 13.06l-3.6-5.2l-4.2 2");
+}

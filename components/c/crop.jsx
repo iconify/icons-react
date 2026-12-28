@@ -1,29 +1,25 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/r/rprqj6bei.css';
-import '../../css/g/gn0r0xsdd.css';
-import '../../css/c/c6o1b5b4q.css';
-import '../../css/f/f-c80ro0i.css';
-import '../../css/z/z7c8ljb6k.css';
-import '../../css/s/stui2mbih.css';
-import '../../css/k/kp69nqbng.css';
+import '../../css/m/m1nj37bjy.css';
 import '../../css/y/yc1ebdbdv.css';
-import '../../css/w/wqhhqjetx.css';
-import '../../css/a/ajwzcpnah.css';
-import '../../css/u/uogcbxbhh.css';
-import '../../css/n/n68843bou.css';
-import '../../css/c/c562dsx2d.css';
-import '../../css/y/yqpn0xb1g.css';
-import '../../css/e/e2jbcrbkm.css';
-import '../../css/o/o5pd1pmfz.css';
-import '../../css/p/p47o-jb5x.css';
-import '../../css/p/pp0rabbts.css';
-import '../../css/y/ycohvp_8c.css';
-import '../../css/g/g3l-o6b2c.css';
-import '../../css/o/orxmk3beu.css';
-import '../../css/c/co7hzo-4r.css';
-import '../../css/s/s8dk14brd.css';
+import '../../css/c/c6o1b5b4q.css';
+import '../../css/o/o_ssffimn.css';
+import '../../css/a/av3uecc0v.css';
+import '../../css/h/hxi0a7jyo.css';
+import '../../css/e/ed-bn7b8q.css';
+import '../../css/a/allv-obzd.css';
+import '../../css/p/p_9hq0bdd.css';
+import '../../css/v/vibyh3bya.css';
+import '../../css/v/v86ou3v-n.css';
+import '../../css/a/aktdfqb6q.css';
+import '../../css/g/g7pq1bomn.css';
+import '../../css/j/j3a74jbsp.css';
+import '../../css/i/ig3hj8bvl.css';
+import '../../css/u/u7sdnjjuw.css';
+import '../../css/r/rg9vg6bzg.css';
+import '../../css/r/rlzsffg7u.css';
+import '../../css/d/d5v5fjbcu.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -34,7 +30,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVG3VhuHeuG" cx=".5" cy=".5" r=".5"><stop offset="0" class="rprqj6bei"/><stop offset=".45" class="gn0r0xsdd"/><stop offset="1" class="c6o1b5b4q"/></radialGradient><radialGradient id="SVG87p0DdiY" cx=".5" cy=".5" r=".5"><stop offset="0" class="f-c80ro0i"/><stop offset=".55" class="z7c8ljb6k"/><stop offset="1" class="stui2mbih"/></radialGradient><radialGradient id="SVGwNm7pbQa" cx=".42" cy=".4" r=".6"><stop offset="0" class="kp69nqbng"/><stop offset=".5" class="yc1ebdbdv"/><stop offset=".82" class="stui2mbih"/></radialGradient><radialGradient id="SVGYwvTGcsJ" cx=".34" cy=".26" r=".92"><stop offset="0" class="wqhhqjetx"/><stop offset=".38" class="ajwzcpnah"/><stop offset=".7" class="c6o1b5b4q"/><stop offset="1" class="uogcbxbhh"/></radialGradient><linearGradient id="SVGirZ4JbXL" x1=".15" x2=".85" y1=".1" y2=".95"><stop offset="0" class="c6o1b5b4q"/><stop offset=".55" class="n68843bou"/><stop offset="1" class="c562dsx2d"/></linearGradient></defs><path fill="url(#SVG3VhuHeuG)" class="wm-shadow yqpn0xb1g"/><path class="e2jbcrbkm wm-k"/><path class="o5pd1pmfz wm-k"/><path class="p47o-jb5x wm-k"/><path class="pp0rabbts wm-k"/><path fill="url(#SVGYwvTGcsJ)" class="wm-k ycohvp_8c"/><path fill="url(#SVGirZ4JbXL)" class="g3l-o6b2c wm-k"/><path fill="url(#SVGwNm7pbQa)" class="orxmk3beu wm-k"/><path fill="url(#SVG87p0DdiY)" class="co7hzo-4r wm-k"/><path class="s8dk14brd wm-k"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGFUXFfedf" cx=".32" cy=".25" r=".95"><stop offset="0" class="m1nj37bjy"/><stop offset=".38" class="yc1ebdbdv"/><stop offset=".68" class="c6o1b5b4q"/><stop offset="1" class="o_ssffimn"/></radialGradient></defs><path class="av3uecc0v wm-shadow"/><path class="hxi0a7jyo wm-shadow"/><path class="ed-bn7b8q wm-shadow"/><path class="allv-obzd wm-k"/><path class="p_9hq0bdd wm-k"/><path class="vibyh3bya wm-k"/><path fill="url(#SVGFUXFfedf)" class="v86ou3v-n wm-k"/><path class="aktdfqb6q wm-k"/><path class="g7pq1bomn wm-k"/><path class="j3a74jbsp wm-k"/><path class="ig3hj8bvl wm-k"/><path fill="url(#SVGFUXFfedf)" class="u7sdnjjuw wm-k"/><path class="rg9vg6bzg wm-k"/><path class="rlzsffg7u wm-shine"/><path class="d5v5fjbcu wm-shine"/></g>`,
 		"fallback": "withicons-soft3d:crop",
 	});
 }

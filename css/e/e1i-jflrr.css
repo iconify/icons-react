@@ -1,0 +1,8 @@
+.e1i-jflrr {
+  stroke: var(--svg-color--6e4a14, #6e4a14);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M17.62 20.08v-4.3m-1.7 1.6l1.7-1.7l1.7 1.7");
+}

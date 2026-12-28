@@ -1,0 +1,8 @@
+.jamu6fcrk {
+  stroke: var(--svg-color--1e2028, #1e2028);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M12 15.6v.8c-.4 1.2-1.8 1.3-2.5.4m2.5-.4c.4 1.2 1.8 1.3 2.5.4");
+}

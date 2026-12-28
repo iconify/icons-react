@@ -1,0 +1,8 @@
+.eh934bbuc {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("m5.8 3.9l6.2 7.7l6.2-7.7M12 11.6v8.2");
+}

@@ -1,0 +1,7 @@
+.vj_vc7b-s {
+  stroke: var(--svg-color--7a4a30, #7a4a30);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M8.6 15c2.4 1.4 4.8 2.2 7.4 2.6");
+}

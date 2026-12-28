@@ -1,0 +1,5 @@
+.iu_trsblh {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  d: path("M17 13.3a1.2.35 0 1 0 2.4 0a1.2.35 0 1 0-2.4 0");
+}

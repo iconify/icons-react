@@ -1,0 +1,7 @@
+.fili7f1cp {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("m5.81 20.01l-.09-5.09l5.09-.09");
+}

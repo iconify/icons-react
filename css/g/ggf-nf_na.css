@@ -1,0 +1,7 @@
+.ggf-nf_na {
+  stroke: var(--svg-color--9aa3b5, #9aa3b5);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M5 3.4v16.8");
+}

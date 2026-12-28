@@ -1,0 +1,6 @@
+.pohas9bes {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-4px, 3.4px);
+  d: path("m3.8 9.4l8.4 9.9m0-9.9l-8.4 9.9");
+}

@@ -1,0 +1,8 @@
+.o2g6wmb-v {
+  stroke: var(--svg-color--cc5a0c, #cc5a0c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M12 8.6c-1.6.6-3.2.8-4.6.6m4.6-.6c1.8.6 3.4.7 5 .3m-5-.1c.2.8.3 1.4.3 2");
+}

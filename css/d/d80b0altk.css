@@ -1,0 +1,8 @@
+.d80b0altk {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
+  d: path("M11.8 10.95v7.6M8 14.75h7.6");
+}

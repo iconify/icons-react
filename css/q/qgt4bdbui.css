@@ -1,0 +1,8 @@
+.qgt4bdbui {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m22.1 9.6l-3.4 1.6M1.9 9.6l3.4 1.6");
+}

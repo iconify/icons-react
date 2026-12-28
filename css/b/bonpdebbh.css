@@ -1,0 +1,7 @@
+.bonpdebbh {
+  fill: var(--svg-color--ffcb3d, #ffcb3d);
+  stroke: var(--svg-color--ffcb3d, #ffcb3d);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M20.48 14.66A9.3 9.3 0 1 1 9.72 2.51a.75.75 0 0 1 .77 1.17a6.9 6.9 0 0 0 8.92 10.07a.75.75 0 0 1 1.07.91Z");
+}

@@ -1,0 +1,8 @@
+.mbek297rm {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-48px, 0.48px);
+  d: path("M17.22 11.97c-6.2 0-10.2-1.8-11.2-7.2");
+}

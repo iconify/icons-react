@@ -1,0 +1,8 @@
+.yle7q2bid {
+  stroke: var(--svg-color--6b5232, #6b5232);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M15.6 6.6c.8 1 1.2 2.2 1.2 3.4m.1 2.2c-.2 1-.5 2-.7 2.8");
+}

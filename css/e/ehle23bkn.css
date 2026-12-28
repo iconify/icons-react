@@ -1,0 +1,7 @@
+.ehle23bkn {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M7 16.4a5 1.5 0 1 1 10 0a5 1.5 0 1 1-10 0Z");
+}

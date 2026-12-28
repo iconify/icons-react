@@ -1,0 +1,7 @@
+.ao7ctfbmc {
+  stroke: var(--svg-color--eb4640, #eb4640);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-9px, 2.9px);
+  d: path("m3 4.2l3.4 3.4l2.4-2.4l11.4 12.7");
+}

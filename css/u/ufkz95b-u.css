@@ -1,0 +1,8 @@
+.ufkz95b-u {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M2.3 17.8q0 2.9 2.9 2.9h2q.9 0 .9-.9v-1.2q0-.9-.9-.9h-.9q-1 0-1-1v-.9q0-.9-.9-.9H3.2q-.9 0-.9.9Z");
+}

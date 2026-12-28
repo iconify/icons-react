@@ -1,0 +1,7 @@
+.c-hep-b8e {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-49px, 2.49px);
+  d: path("m8.2 10.38l2.56 2.48l4.8-5.36");
+}

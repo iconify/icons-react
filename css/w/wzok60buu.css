@@ -1,0 +1,7 @@
+.wzok60buu {
+  stroke: var(--svg-color--3f7fee, #3f7fee);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M11.2 9.6H18m-6.8 3.2H18M11.2 16H13");
+}

@@ -1,0 +1,8 @@
+.pdnl77bne {
+  stroke: var(--svg-color--631414, #631414);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M17.77 3.69a.66.66 0 0 1 .98.41a.66.66 0 0 1 .4.97a.66.66 0 0 1-.4.98a.66.66 0 0 1-.98.4a.66.66 0 0 1-.98-.4a.66.66 0 0 1-.4-.98a.66.66 0 0 1 .4-.97a.66.66 0 0 1 .98-.41");
+}

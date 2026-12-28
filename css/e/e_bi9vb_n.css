@@ -1,0 +1,7 @@
+.e_bi9vb_n {
+  stroke: var(--svg-color--8f99a8, #8f99a8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-36px, 1.36px);
+  d: path("M7.4 14.69v2.38m7.14-2.38v2.38");
+}

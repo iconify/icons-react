@@ -1,0 +1,8 @@
+.f1efuhbar {
+  stroke: var(--svg-color--14264f, #14264f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M4.1 13h1.4A1.5 1.5 0 0 1 7 14.5v3.8a1.5 1.5 0 0 1-1.5 1.5H4.1a1.5 1.5 0 0 1-1.5-1.5v-3.8A1.5 1.5 0 0 1 4.1 13");
+}

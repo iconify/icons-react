@@ -1,0 +1,8 @@
+.vfynw_tpt {
+  stroke: var(--svg-color--c98563, #c98563);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M14 15.9c2.6-.2 4.8-.9 6.8-1.5M14 17.6c2.4-.1 4.6-.5 6.6-1.1");
+}

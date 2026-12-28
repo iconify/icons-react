@@ -1,0 +1,7 @@
+.r8fz_ebcv {
+  fill: var(--svg-color--2a0505, #2a0505);
+  stroke: var(--svg-color--2a0505, #2a0505);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M9 17.5q3-4 6 0q-3-1.9-6 0Z");
+}

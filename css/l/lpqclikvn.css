@@ -1,0 +1,7 @@
+.lpqclikvn {
+  stroke: var(--svg-color--4f6185, #4f6185);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-32px, 1.32px);
+  d: path("m2.02 9.48l9.8-5l9.8 5");
+}

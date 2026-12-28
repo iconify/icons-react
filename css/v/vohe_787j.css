@@ -1,0 +1,8 @@
+.vohe_787j {
+  stroke: var(--svg-color--8fa6bf, #8fa6bf);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.75;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M6.4 13.6V4.9a2.6 2.6 0 0 1 5.2 0v8.7a4.3 4.3 0 1 1-5.2 0");
+}

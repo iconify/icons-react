@@ -1,0 +1,6 @@
+.tjjtskbsb {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-6px, 3.6px);
+  d: path("M6.2 4.6v14.7M17.8 4.6v14.7M6.2 12h11.6");
+}

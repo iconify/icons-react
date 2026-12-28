@@ -1,0 +1,5 @@
+.tf2_mibql {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-36, 0.36);
+  d: path("M11.04 18.59q.06-.29.36-.29H13q.3 0 .36.29l.68 3.22q.06.29-.24.29h-3.2q-.3 0-.24-.29Z");
+}

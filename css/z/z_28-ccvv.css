@@ -1,0 +1,8 @@
+.z_28-ccvv {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M6 14.2h1.7a.7.7 0 0 1 .7.7v4.5a.4.4 0 0 1-.4.4H5.7a.4.4 0 0 1-.4-.4v-4.5a.7.7 0 0 1 .7-.7");
+}

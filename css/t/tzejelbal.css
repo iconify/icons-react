@@ -1,0 +1,5 @@
+.tzejelbal {
+  fill: var(--svg-color--613541, #613541);
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M1.25 21.3a.5.4 0 1 0 1 0a.5.4 0 1 0-1 0");
+}

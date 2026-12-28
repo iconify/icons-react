@@ -1,0 +1,8 @@
+.tc3i09-uk {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-54px, 0.54px);
+  d: path("m17.94 4.09l-12.8 14");
+}

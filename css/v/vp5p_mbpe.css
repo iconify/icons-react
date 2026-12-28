@@ -1,0 +1,6 @@
+.vp5p_mbpe {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M13.6 7.4h1.6a1.4 1.4 0 0 1 1.4 1.4v6.6a1.4 1.4 0 0 1-1.4 1.4h-1.6a1.4 1.4 0 0 1-1.4-1.4V8.8a1.4 1.4 0 0 1 1.4-1.4Z");
+}

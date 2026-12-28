@@ -1,0 +1,8 @@
+.a2fn-7bcp {
+  stroke: var(--svg-color--8a6a1c, #8a6a1c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.55;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M10.4 13.2a4 1.4 0 0 0 8 0");
+}

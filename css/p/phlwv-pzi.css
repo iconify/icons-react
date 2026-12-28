@@ -1,0 +1,6 @@
+.phlwv-pzi {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-7px, 3.7px);
+  d: path("M12 3.5v14.3m.08-14.04v14.3m.08-14.03v14.3m.08-14.04v14.3m.09-14.03v14.3m.08-14.04v14.3");
+}

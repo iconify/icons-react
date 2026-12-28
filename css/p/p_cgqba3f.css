@@ -1,0 +1,8 @@
+.p_cgqba3f {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-39px, 0.39px);
+  d: path("M12.79 12.74c2-2.4 3.6 1 5.8-.8c1.2-1 2.4-.6 3 .4");
+}

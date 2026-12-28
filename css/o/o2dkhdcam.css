@@ -1,0 +1,6 @@
+.o2dkhdcam {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-7px, 2.7px);
+  d: path("m7.4 7.4l9.2 8.4L12 20V3.6l4.6 4.2l-9.2 8.4");
+}

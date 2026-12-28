@@ -1,0 +1,8 @@
+.x5nfblbgc {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--1-55px, 1.55px);
+  d: path("m4.25 3.7l1.7-1v4.9");
+}

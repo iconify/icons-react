@@ -1,0 +1,9 @@
+.v8umumb5r {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("m6.2 3.6l2.3-1.7h8l-2.3 1.7Z");
+}

@@ -1,0 +1,8 @@
+.gpod5420p {
+  stroke: var(--svg-color--6b5232, #6b5232);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("m10.5 3.6l.1-.8");
+}

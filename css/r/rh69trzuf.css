@@ -1,0 +1,8 @@
+.rh69trzuf {
+  stroke: var(--svg-color--474d5c, #474d5c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M9.6 16.2h4.8a.9.9 0 0 1 .9.9v2.1a.9.9 0 0 1-.9.9H9.6a.9.9 0 0 1-.9-.9v-2.1a.9.9 0 0 1 .9-.9");
+}

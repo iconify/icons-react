@@ -1,0 +1,8 @@
+.j1vkymbky {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("m11.3 12.6l3.4-3.4");
+}

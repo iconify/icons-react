@@ -1,0 +1,7 @@
+.kpnzcachr {
+  stroke: var(--svg-color--6e3d1b, #6e3d1b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-08px, 1.08px);
+  d: path("M8.46 7.42v-2.2a1.8 1.8 0 0 1 1.8-1.8h3.2a1.8 1.8 0 0 1 1.8 1.8v2.2");
+}

@@ -1,0 +1,5 @@
+.wiut4_bhk {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-32, 0.32);
+  d: path("M9.2 14.1h1.6l.7 4a1 1 0 0 1-1 1.2h-1a1 1 0 0 1-1-1.2Z");
+}

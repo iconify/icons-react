@@ -1,0 +1,6 @@
+.pslo3ebxo {
+  stroke: var(--svg-color--3b8cf5, #3b8cf5);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M7.55 18.6v-4a4.45 4.45 0 0 1 8.9 0v4");
+}

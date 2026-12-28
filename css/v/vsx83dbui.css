@@ -1,0 +1,8 @@
+.vsx83dbui {
+  stroke: var(--svg-color--4a1210, #4a1210);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M10.4 17.6h3.2");
+}

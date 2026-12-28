@@ -1,0 +1,7 @@
+.ip5r_wb6q {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M10 5.97q.2-.57.75-.33l1.6.72q.55.24.31.79l-5.12 11.7q-.24.55-.79.31l-.7-.32q-.55-.24-.35-.81Z");
+}

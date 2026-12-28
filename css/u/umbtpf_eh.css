@@ -1,0 +1,5 @@
+.umbtpf_eh {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-35, 0.35);
+  d: path("M5.15 3.85h4.2a1.1 1.1 0 0 1 1.1 1.1v12.2a1.1 1.1 0 0 1-1.1 1.1h-4.2a1.1 1.1 0 0 1-1.1-1.1V4.95a1.1 1.1 0 0 1 1.1-1.1");
+}

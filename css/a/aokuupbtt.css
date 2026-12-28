@@ -1,0 +1,5 @@
+.aokuupbtt {
+  fill: var(--svg-color--8a2a08, #8a2a08);
+  fill-opacity: var(--svg-fill-opacity--0-11, 0.11);
+  d: path("M7.94 21.7a4.06.7 0 1 0 8.12 0a4.06.7 0 1 0-8.12 0");
+}

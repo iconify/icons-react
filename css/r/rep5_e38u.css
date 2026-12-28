@@ -1,0 +1,6 @@
+.rep5_e38u {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-96px, 0.96px);
+  d: path("m3.84 2.68l5.6 5.6");
+}

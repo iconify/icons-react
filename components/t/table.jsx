@@ -1,29 +1,30 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/r/rprqj6bei.css';
-import '../../css/g/gn0r0xsdd.css';
-import '../../css/c/c6o1b5b4q.css';
-import '../../css/f/f-c80ro0i.css';
-import '../../css/z/z7c8ljb6k.css';
-import '../../css/s/stui2mbih.css';
-import '../../css/k/kp69nqbng.css';
+import '../../css/n/nj2vizlpw.css';
 import '../../css/y/yc1ebdbdv.css';
-import '../../css/w/wqhhqjetx.css';
-import '../../css/a/ajwzcpnah.css';
-import '../../css/u/uogcbxbhh.css';
-import '../../css/n/n68843bou.css';
-import '../../css/c/c562dsx2d.css';
-import '../../css/z/z-2r1tb6x.css';
-import '../../css/z/zjkgnvt0c.css';
-import '../../css/v/vhgjq-bad.css';
-import '../../css/i/idw0arbmh.css';
-import '../../css/t/t9vdllbup.css';
-import '../../css/o/o-jyu8b5w.css';
-import '../../css/i/ikw9exd1o.css';
-import '../../css/t/t4lvc66sv.css';
-import '../../css/u/uib975bqe.css';
-import '../../css/i/ijo898c4l.css';
+import '../../css/c/c6o1b5b4q.css';
+import '../../css/r/rprqj6bei.css';
+import '../../css/p/p5_fqnb0s.css';
+import '../../css/s/stui2mbih.css';
+import '../../css/i/i60-f-3cy.css';
+import '../../css/o/o6k2gubdu.css';
+import '../../css/y/yx4b0-bsj.css';
+import '../../css/o/oytn9quef.css';
+import '../../css/z/zmufckxdl.css';
+import '../../css/f/fx4oew3ln.css';
+import '../../css/l/l8z0vjb1j.css';
+import '../../css/d/dusfujbhp.css';
+import '../../css/g/g1gbnublm.css';
+import '../../css/f/ff8m3gbfc.css';
+import '../../css/e/e-1xuue1c.css';
+import '../../css/n/nfrisvbgw.css';
+import '../../css/l/l-r0dn36u.css';
+import '../../css/v/vimzt02dg.css';
+import '../../css/m/mku35dbzf.css';
+import '../../css/d/dlot_ntws.css';
+import '../../css/r/rowr1ubtm.css';
+import '../../css/j/j3aaapbaz.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -34,7 +35,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVG3VhuHeuG" cx=".5" cy=".5" r=".5"><stop offset="0" class="rprqj6bei"/><stop offset=".45" class="gn0r0xsdd"/><stop offset="1" class="c6o1b5b4q"/></radialGradient><radialGradient id="SVG87p0DdiY" cx=".5" cy=".5" r=".5"><stop offset="0" class="f-c80ro0i"/><stop offset=".55" class="z7c8ljb6k"/><stop offset="1" class="stui2mbih"/></radialGradient><radialGradient id="SVGwNm7pbQa" cx=".42" cy=".4" r=".6"><stop offset="0" class="kp69nqbng"/><stop offset=".5" class="yc1ebdbdv"/><stop offset=".82" class="stui2mbih"/></radialGradient><radialGradient id="SVGYwvTGcsJ" cx=".34" cy=".26" r=".92"><stop offset="0" class="wqhhqjetx"/><stop offset=".38" class="ajwzcpnah"/><stop offset=".7" class="c6o1b5b4q"/><stop offset="1" class="uogcbxbhh"/></radialGradient><linearGradient id="SVGirZ4JbXL" x1=".15" x2=".85" y1=".1" y2=".95"><stop offset="0" class="c6o1b5b4q"/><stop offset=".55" class="n68843bou"/><stop offset="1" class="c562dsx2d"/></linearGradient></defs><path fill="url(#SVG3VhuHeuG)" class="wm-shadow z-2r1tb6x"/><path class="wm-k zjkgnvt0c"/><path class="vhgjq-bad wm-k"/><path class="idw0arbmh wm-k"/><path class="t9vdllbup wm-k"/><path fill="url(#SVGYwvTGcsJ)" class="o-jyu8b5w wm-k"/><path fill="url(#SVGirZ4JbXL)" class="ikw9exd1o wm-k"/><path fill="url(#SVGwNm7pbQa)" class="t4lvc66sv wm-k"/><path fill="url(#SVG87p0DdiY)" class="uib975bqe wm-k"/><path class="ijo898c4l wm-k"/></g>`,
+		"content": `<g class="ft5dv1b6b"><defs><radialGradient id="SVGfCi0Pbjr" cx=".32" cy=".25" r=".95"><stop offset="0" class="nj2vizlpw"/><stop offset=".38" class="yc1ebdbdv"/><stop offset=".68" class="c6o1b5b4q"/><stop offset="1" class="rprqj6bei"/></radialGradient><linearGradient id="SVGgRelxbld" x1="0" x2="1" y1="0" y2="1"><stop offset="0" class="p5_fqnb0s"/><stop offset=".42" class="stui2mbih"/><stop offset=".62" class="c6o1b5b4q"/><stop offset="1" class="i60-f-3cy"/></linearGradient></defs><path class="o6k2gubdu wm-shadow"/><path class="wm-shadow yx4b0-bsj"/><path class="oytn9quef wm-shadow"/><path class="wm-k zmufckxdl"/><path class="fx4oew3ln wm-k"/><path class="l8z0vjb1j wm-k"/><path fill="url(#SVGgRelxbld)" class="dusfujbhp wm-k"/><path class="g1gbnublm wm-k"/><path class="ff8m3gbfc wm-k"/><path class="e-1xuue1c wm-k"/><path class="nfrisvbgw wm-k"/><path class="l-r0dn36u wm-k"/><path class="vimzt02dg wm-k"/><path fill="url(#SVGfCi0Pbjr)" class="mku35dbzf wm-k"/><path class="dlot_ntws wm-k"/><path class="rowr1ubtm wm-k"/><path class="j3aaapbaz wm-shine"/></g>`,
 		"fallback": "withicons-soft3d:table",
 	});
 }

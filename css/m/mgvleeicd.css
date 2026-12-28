@@ -1,0 +1,8 @@
+.mgvleeicd {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.41;
+  stroke-width: var(--svg-stroke-width--0-57px, 0.57px);
+  d: path("M15.2 2.7A2.3 2.3 0 0 1 17.5 5v12.9a2.3 2.3 0 0 1-2.3 2.6H8.8");
+}

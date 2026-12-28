@@ -1,0 +1,7 @@
+.tntabwb9i {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.12;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M7.1 12a4.9 4.9 0 1 0 9.8 0a4.9 4.9 0 1 0-9.8 0Z");
+}

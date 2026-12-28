@@ -1,0 +1,8 @@
+.osey1ib2b {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--3px, 3px);
+  d: path("M11.83 11.6c1.79-2.63 3.38-4.04 5.45-4.04a4.04 4.04 0 0 1 0 8.08c-2.07 0-3.66-1.41-5.45-4.04S8.45 7.56 6.38 7.56a4.04 4.04 0 0 0 0 8.08c2.07 0 3.66-1.41 5.45-4.04");
+}

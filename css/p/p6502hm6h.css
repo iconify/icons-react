@@ -1,0 +1,5 @@
+.p6502hm6h {
+  fill: var(--svg-color--f5c431, #f5c431);
+  fill-rule: evenodd;
+  d: path("M3.9 9.6h7.6a.9.9 0 0 1 .9.9v.6a.9.9 0 0 1-.9.9H3.9a.9.9 0 0 1-.9-.9v-.6a.9.9 0 0 1 .9-.9");
+}

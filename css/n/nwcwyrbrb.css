@@ -1,0 +1,8 @@
+.nwcwyrbrb {
+  stroke: var(--svg-color--5a6170, #5a6170);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M8.9 13.3v6.6m-3.3-3.3h6.6");
+}

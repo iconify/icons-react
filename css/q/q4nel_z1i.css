@@ -1,0 +1,8 @@
+.q4nel_z1i {
+  stroke: var(--svg-color--fbe9c8, #fbe9c8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.9;
+  stroke-width: var(--svg-stroke-width--0-2px, 0.2px);
+  d: path("M19.39 3.83L5.67 17.55M19.78 4.22L6.06 17.94M20.17 4.61L6.45 18.33");
+}

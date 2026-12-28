@@ -1,0 +1,8 @@
+.jqktmkbgj {
+  fill: var(--svg-color--a8480a, #a8480a);
+  stroke: var(--svg-color--a8480a, #a8480a);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M4.9 9.2a3.9 3.9 0 1 0 7.8 0a3.9 3.9 0 1 0-7.8 0Zm.1.1a3.9 3.9 0 1 0 7.8 0a3.9 3.9 0 1 0-7.8 0Zm.1.1a3.9 3.9 0 1 0 7.8 0a3.9 3.9 0 1 0-7.8 0Zm.1.1a3.9 3.9 0 1 0 7.8 0a3.9 3.9 0 1 0-7.8 0Zm.1.1a3.9 3.9 0 1 0 7.8 0a3.9 3.9 0 1 0-7.8 0Z");
+  opacity: var(--svg-opacity--0-32, 0.32);
+}

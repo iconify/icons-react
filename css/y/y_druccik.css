@@ -1,0 +1,5 @@
+.y_druccik {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-25, 0.25);
+  d: path("M11.02 1.6v3.28c0 .67.59 1.26 1.26 1.26h3.28Z");
+}

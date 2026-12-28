@@ -1,0 +1,8 @@
+.t6f69_blw {
+  stroke: var(--svg-color--1e2028, #1e2028);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-32px, 0.32px);
+  d: path("m6.9 16.2l-5-.9m5.1 2l-4.6.9m14.7-2l5-.9m-5.1 2l4.6.9");
+}

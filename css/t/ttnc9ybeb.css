@@ -1,0 +1,8 @@
+.ttnc9ybeb {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M2.9 18.1h17.6a1.1 1.1 0 0 1 1.1 1.1v.8a1.1 1.1 0 0 1-1.1 1.1H2.9A1.1 1.1 0 0 1 1.8 20v-.8a1.1 1.1 0 0 1 1.1-1.1");
+}

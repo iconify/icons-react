@@ -1,0 +1,8 @@
+.lg2jbdbnr {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("m4.04 9.27l5.23-5.23");
+}

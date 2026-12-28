@@ -1,0 +1,6 @@
+.vx38b0oil {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-1px, 2.1px);
+  d: path("M3 8h6a2.75 2.75 0 1 0-2.38-4.13");
+}

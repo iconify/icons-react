@@ -1,0 +1,8 @@
+.r8hgev-os {
+  stroke: var(--svg-color--4a1e10, #4a1e10);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M12.8 11.2h8.6a.6.6 0 0 1 .6.6v.2a.6.6 0 0 1-.6.6h-8.6a.6.6 0 0 1-.6-.6v-.2a.6.6 0 0 1 .6-.6");
+}

@@ -1,0 +1,6 @@
+.fi6faxbwc {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M14.4 16.4c-.2-5.6 2.2-10.8 7-14.2c.4 5.6-1.8 11-7 14.2Z");
+}

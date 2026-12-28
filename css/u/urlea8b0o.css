@@ -1,0 +1,8 @@
+.urlea8b0o {
+  stroke: var(--svg-color--ec5a58, #ec5a58);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.85;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("M12.4 6.8c3.4 3.8 3.2 9.8.2 13.2");
+}

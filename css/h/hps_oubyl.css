@@ -1,0 +1,7 @@
+.hps_oubyl {
+  stroke: var(--svg-color--3b7bf0, #3b7bf0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-35px, 1.35px);
+  d: path("M16.95 3.43a9.9 3.9 120 1 0-9.9 17.14a9.9 3.9 120 1 0 9.9-17.14");
+}

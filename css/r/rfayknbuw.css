@@ -1,0 +1,8 @@
+.rfayknbuw {
+  stroke: var(--svg-color--4a1210, #4a1210);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M12 13.7h1.2");
+}

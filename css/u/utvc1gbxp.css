@@ -1,0 +1,7 @@
+.utvc1gbxp {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9.1 10.9h6.8m-3.4-3.4v6.8");
+}

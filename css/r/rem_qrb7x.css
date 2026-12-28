@@ -1,0 +1,6 @@
+.rem_qrb7x {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-8px, 2.8px);
+  d: path("M14.8 4.8h2.3a3.35 3.35 0 0 1 0 6.7h-2.3m2.3 0h.3a3.85 3.85 0 0 1 0 7.7h-2.6V4.8");
+}

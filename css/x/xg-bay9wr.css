@@ -1,0 +1,8 @@
+.xg-bay9wr {
+  stroke: var(--svg-color--f2c14e, #f2c14e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M6.6 10.9h10.8");
+}

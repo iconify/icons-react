@@ -1,0 +1,9 @@
+.r1m8usb4t {
+  stroke: var(--svg-color--fff4e2, #fff4e2);
+  stroke-dasharray: 0.9 .7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M3.7 13.6V16a1.4 1.4 0 0 0 1.4 1.4h13.8a1.4 1.4 0 0 0 1.4-1.4v-2.4");
+}

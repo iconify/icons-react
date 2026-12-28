@@ -1,0 +1,8 @@
+.frh9c22gl {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.32;
+  stroke-width: var(--svg-stroke-width--1-45px, 1.45px);
+  d: path("M3.95 10.8c.2-.7.9-1.1 1.7-1.1c1 0 1.7.6 1.7 1.5c0 .7-.4 1.1-1.1 1.7l-2.1 2h3.4");
+}

@@ -1,0 +1,7 @@
+.cc-p-bcqi {
+  stroke: var(--svg-color--f7a51e, #f7a51e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-5px, 3.5px);
+  d: path("M8.7 12.8L3.8 7.9L8.7 3m.08 10.06l-4.9-4.9l4.9-4.9m.07 10.06l-4.9-4.9l4.9-4.9m.08 10.06l-4.9-4.9l4.9-4.9m.08 10.06l-4.9-4.9l4.9-4.9m.07 10.06l-4.9-4.9l4.9-4.9");
+}

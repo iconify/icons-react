@@ -1,0 +1,8 @@
+.gydpgpb_s {
+  stroke: var(--svg-color--f2b134, #f2b134);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M11.22 7.73q.78.78 1.69-.26");
+}

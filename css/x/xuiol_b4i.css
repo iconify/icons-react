@@ -1,0 +1,7 @@
+.xuiol_b4i {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.22;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M9.45 4.32q.4-.57 1.1-.57h2.9q.7 0 1.1.57l2 2.81q.4.57.23 1.25l-2.56 10.29q-.17.68-.87.68h-2.7q-.7 0-.87-.68L7.22 8.38q-.17-.68.23-1.25Z");
+}

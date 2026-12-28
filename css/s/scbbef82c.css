@@ -1,0 +1,8 @@
+.scbbef82c {
+  stroke: var(--svg-color--6e4218, #6e4218);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M8.2 7.4v4.8H11V7.4");
+}

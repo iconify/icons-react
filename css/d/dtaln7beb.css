@@ -1,0 +1,8 @@
+.dtaln7beb {
+  stroke: var(--svg-color--c0ceed, #c0ceed);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.6;
+  stroke-width: var(--svg-stroke-width--0-42px, 0.42px);
+  d: path("M6 9.87c.26 1.6.68 3.14 1.26 4.12");
+}

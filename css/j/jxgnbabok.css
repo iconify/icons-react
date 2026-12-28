@@ -1,0 +1,8 @@
+.jxgnbabok {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M13.19 9.68q-.42-.43 0-.85l3.96-3.96q.43-.43.85 0l.07.07q.43.42 0 .85l-3.96 3.96q-.42.42-.85 0Z");
+}

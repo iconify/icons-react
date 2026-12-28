@@ -1,0 +1,5 @@
+.bx-igabus {
+  fill: var(--svg-color--242b3a, #242b3a);
+  fill-opacity: var(--svg-fill-opacity--0-11, 0.11);
+  d: path("M7.54 21.9a4.56.66 0 1 1 9.12 0a4.56.66 0 1 1-9.12 0");
+}

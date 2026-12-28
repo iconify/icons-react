@@ -1,0 +1,8 @@
+.qy_2m1bno {
+  stroke: var(--svg-color--d2600f, #d2600f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-55px, 0.55px);
+  d: path("M15.4 8c-1.1 2.6-1.1 5.4 0 8");
+}

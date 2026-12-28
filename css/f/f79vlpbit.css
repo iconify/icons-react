@@ -1,0 +1,7 @@
+.f79vlpbit {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-2px, 3.2px);
+  d: path("m9.8 13.1l-5.5 5.5");
+}

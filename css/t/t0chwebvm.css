@@ -1,0 +1,5 @@
+.t0chwebvm {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-18, 0.18);
+  d: path("M13.12 17.8a4.53 4.53 0 1 0 9.06 0a4.53 4.53 0 1 0-9.06 0");
+}

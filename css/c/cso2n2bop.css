@@ -1,0 +1,7 @@
+.cso2n2bop {
+  stroke: var(--svg-color--f7a51e, #f7a51e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-69px, 0.69px);
+  d: path("m10.32 9.97l2-1.3v4.3");
+}

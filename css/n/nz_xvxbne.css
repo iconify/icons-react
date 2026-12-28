@@ -1,0 +1,8 @@
+.nz_xvxbne {
+  stroke: var(--svg-color--6b4a08, #6b4a08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--2-7px, 2.7px);
+  d: path("M4.7 16.5a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0-7.2 0");
+}

@@ -1,0 +1,5 @@
+.f36foohdn {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-36, 0.36);
+  d: path("M8.25 14.75h7.8a.6.6 0 0 1 .6.6v.1a.6.6 0 0 1-.6.6h-7.8a.6.6 0 0 1-.6-.6v-.1a.6.6 0 0 1 .6-.6");
+}

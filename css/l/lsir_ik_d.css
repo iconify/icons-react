@@ -1,0 +1,8 @@
+.lsir_ik_d {
+  stroke: var(--svg-color--2b3142, #2b3142);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M12 15.4v5.4M10.7 16v4.8m2.6-4.8v4.8");
+}

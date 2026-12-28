@@ -1,0 +1,8 @@
+.nsxdo_bye {
+  stroke: var(--svg-color--4a1210, #4a1210);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M2.7 19.4h12a.7.7 0 0 1 .7.7v.4a.7.7 0 0 1-.7.7h-12a.7.7 0 0 1-.7-.7v-.4a.7.7 0 0 1 .7-.7");
+}

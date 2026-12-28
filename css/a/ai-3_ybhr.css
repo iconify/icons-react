@@ -1,0 +1,7 @@
+.ai-3_ybhr {
+  stroke: var(--svg-color--b87333, #b87333);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("M5.6 10.6C5.6 5.6 8 3 12 3s6.4 2.6 6.4 7.6");
+}

@@ -1,0 +1,8 @@
+.t-c41cbrh {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M11.8 3.25v12.79");
+}

@@ -1,0 +1,6 @@
+.y-yui2b9m {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-opacity: 0.18;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M9.4 5.3h4.2a.8.8 0 0 1 .8.8v1.6a.8.8 0 0 1-.8.8H9.4a.8.8 0 0 1-.8-.8V6.1a.8.8 0 0 1 .8-.8Z");
+}

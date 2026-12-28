@@ -1,0 +1,8 @@
+.lupr2jltx {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.4;
+  stroke-width: var(--svg-stroke-width--2-3px, 2.3px);
+  d: path("M6.3 8.6a7.4 4.9 0 1 0 14.8 0a7.4 4.9 0 1 0-14.8 0");
+}

@@ -1,0 +1,7 @@
+.zeujm15er {
+  stroke: var(--svg-color--ff8a4c, #ff8a4c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-6px, 2.6px);
+  d: path("m12.9 20.72l4.3-10.6l4.3 10.6m-7.38-3h6.16M13 20.93l4.3-10.6l4.3 10.6m-7.38-3h6.16m-7.28 3.22l4.3-10.6l4.3 10.6m-7.38-3h6.16");
+}

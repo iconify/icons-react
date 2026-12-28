@@ -1,0 +1,8 @@
+.kdyp5ibbm {
+  stroke: var(--svg-color--1f2738, #1f2738);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-93px, 0.93px);
+  d: path("M9.15 5.61v-1.3a1.3 1.3 0 0 1 1.3-1.3h3.4a1.3 1.3 0 0 1 1.3 1.3v1.3");
+}

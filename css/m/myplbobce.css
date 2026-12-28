@@ -1,0 +1,5 @@
+.myplbobce {
+  fill: var(--svg-color--6e4a14, #6e4a14);
+  fill-opacity: var(--svg-fill-opacity--0-16, 0.16);
+  d: path("M2.01 11.62q-.06-1.18 1.12-1.18h13.52q1.18 0 1.12 1.18l-.31 6.72q-.05 1.18-1.23 1.18H3.55q-1.18 0-1.23-1.18Z");
+}

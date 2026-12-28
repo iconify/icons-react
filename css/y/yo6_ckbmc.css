@@ -1,0 +1,8 @@
+.yo6_ckbmc {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-65px, 0.65px);
+  d: path("M9.4 9.6L7.7 12m.3 3l-2 2.6");
+}

@@ -1,0 +1,6 @@
+.hel6u_oso {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-97px, 2.97px);
+  d: path("m5.12 5.04l6 6l-6 6");
+}

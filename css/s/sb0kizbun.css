@@ -1,0 +1,8 @@
+.sb0kizbun {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--2-3px, 2.3px);
+  d: path("m15.4 19.42l3.1-8.2l3.1 8.2m-5.25-2.5h4.3m-5.15 2.71l3.1-8.2l3.1 8.2m-5.25-2.5h4.3m-5.15 2.72l3.1-8.2l3.1 8.2m-5.25-2.5h4.3");
+}

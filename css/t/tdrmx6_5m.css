@@ -1,0 +1,7 @@
+.tdrmx6_5m {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("M19.04 12.78a7.4 7.4 0 0 1-8.9 5.27a7.43 7.43 0 0 1-4.53-3.27");
+}

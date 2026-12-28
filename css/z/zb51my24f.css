@@ -1,0 +1,10 @@
+.zb51my24f {
+  fill: var(--svg-color--5e0f1c, #5e0f1c);
+  fill-opacity: var(--svg-fill-opacity--0-28, 0.28);
+  stroke: var(--svg-color--5e0f1c, #5e0f1c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("m7.65 10.6l4.4-4.2l4.4 4.2h-1.1v4h-6.6v-4Z");
+}

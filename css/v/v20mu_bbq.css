@@ -1,0 +1,7 @@
+.v20mu_bbq {
+  stroke: var(--svg-color--ff8a4c, #ff8a4c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-14px, 2.14px);
+  d: path("M20.53 15.97a3.4 3.4 0 1 1-6.8 0a3.4 3.4 0 1 1 6.8 0m0-3.4v6.8");
+}

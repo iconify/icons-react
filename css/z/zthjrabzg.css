@@ -1,0 +1,8 @@
+.zthjrabzg {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-45px, 0.45px);
+  d: path("M7.36 7.3c-3-3.4-5.6-1.6-5.6 1.6s2.6 5 5.6 1.6m8.8-3.2c3-3.4 5.6-1.6 5.6 1.6s-2.6 5-5.6 1.6");
+}

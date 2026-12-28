@@ -1,0 +1,8 @@
+.nnfr4gbpu {
+  stroke: var(--svg-color--6b4a08, #6b4a08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--2-95px, 2.95px);
+  d: path("M4.4 16a3.6 3.6 0 1 0 7.2 0a3.6 3.6 0 1 0-7.2 0");
+}

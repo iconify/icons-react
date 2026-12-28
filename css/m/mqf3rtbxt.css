@@ -1,0 +1,7 @@
+.mqf3rtbxt {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.38;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M4.25 18.6v-4a7.75 7.75 0 0 1 15.5 0v4");
+}

@@ -1,0 +1,8 @@
+.vwob_abkn {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M4.9 11.9c-.3-.3-.3-.5 0-.8c2-2.7 4.4-4.3 7.1-4.3s5.1 1.6 7.1 4.3c.3.3.3.5 0 .8c-2 2.7-4.4 4.3-7.1 4.3s-5.1-1.6-7.1-4.3");
+}

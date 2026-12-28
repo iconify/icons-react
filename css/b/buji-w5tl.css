@@ -1,0 +1,8 @@
+.buji-w5tl {
+  stroke: var(--svg-color--6e2e08, #6e2e08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.15;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M8.1 7.8za.9.9 0 0 1 .9.9v3.8a.9.9 0 0 1-.9.9a.9.9 0 0 1-.9-.9V8.7a.9.9 0 0 1 .9-.9");
+}

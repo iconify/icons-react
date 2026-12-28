@@ -1,0 +1,8 @@
+.p47eispbl {
+  stroke: var(--svg-color--4a2a20, #4a2a20);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M12.1 1.5v3.9m-1.5-2.5h3");
+}

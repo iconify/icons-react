@@ -1,0 +1,8 @@
+.jmgot8igp {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--2-7px, 2.7px);
+  d: path("M5 19.4h14");
+}

@@ -1,0 +1,5 @@
+.f_lblubne {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M7.35 10.2a2.75 2.75 0 1 0 5.5 0a2.75 2.75 0 1 0-5.5 0");
+}

@@ -1,0 +1,7 @@
+.fg7rl_bzv {
+  stroke: var(--svg-color--3b7fea, #3b7fea);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-15px, 2.15px);
+  d: path("M9.07 16.73h8.8v-8.8");
+}

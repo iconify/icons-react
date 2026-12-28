@@ -1,0 +1,6 @@
+.wrcb24bio {
+  stroke: var(--svg-color--9fb0c4, #9fb0c4);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-8px, 0.8px);
+  d: path("M4.5 4.6h15A2.5 2.5 0 0 1 22 7.1v9.8a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 16.9V7.1a2.5 2.5 0 0 1 2.5-2.5Z");
+}

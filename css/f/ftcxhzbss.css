@@ -1,0 +1,8 @@
+.ftcxhzbss {
+  stroke: var(--svg-color--f0508c, #f0508c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-75px, 0.75px);
+  d: path("M12.05 13.92c-.34 0-4.21-2.66-4.21-5.16c0-1.46 1.03-2.4 2.15-2.4c.94 0 1.72.51 2.06 1.37c.34-.86 1.12-1.37 2.06-1.37c1.12 0 2.15.94 2.15 2.4c0 2.5-3.87 5.16-4.21 5.16");
+}

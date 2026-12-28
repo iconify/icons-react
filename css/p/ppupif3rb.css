@@ -1,0 +1,8 @@
+.ppupif3rb {
+  stroke: var(--svg-color--8a63e8, #8a63e8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--2-84px, 2.84px);
+  d: path("M11.8 16.31v.02");
+}

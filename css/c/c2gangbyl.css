@@ -1,0 +1,7 @@
+.c2gangbyl {
+  fill: var(--svg-color--58b4ee, #58b4ee);
+  stroke: var(--svg-color--58b4ee, #58b4ee);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M3.2 16.6h17.6a1.2 1.2 0 0 1 0 2.4H3.2a1.2 1.2 0 0 1 0-2.4Zm.1.1h17.6a1.2 1.2 0 0 1 0 2.4H3.3a1.2 1.2 0 0 1 0-2.4Zm.1.1H21a1.2 1.2 0 0 1 0 2.4H3.4a1.2 1.2 0 0 1 0-2.4Zm.1.1h17.6a1.2 1.2 0 0 1 0 2.4H3.5a1.2 1.2 0 0 1 0-2.4Zm.1.1h17.6a1.2 1.2 0 0 1 0 2.4H3.6a1.2 1.2 0 0 1 0-2.4Zm.1.1h17.6a1.2 1.2 0 0 1 0 2.4H3.7a1.2 1.2 0 0 1 0-2.4Z");
+}

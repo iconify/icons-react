@@ -1,0 +1,7 @@
+.eu2l7i5sh {
+  stroke: var(--svg-color--a6adb7, #a6adb7);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M12 12.6v2.8c0 .7.4 1 1.1 1h5.3");
+}

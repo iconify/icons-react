@@ -1,0 +1,7 @@
+.z2-b_5-_q {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M7.7 13.1h.6a.8.8 0 0 1 .8.8v.7a.8.8 0 0 1-.8.8h-.6a.8.8 0 0 1-.8-.8v-.7a.8.8 0 0 1 .8-.8Z");
+}

@@ -1,0 +1,9 @@
+.ruu2dtd-z {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-42, 0.42);
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--1-1px, 1.1px);
+  d: path("M7.4 13.64q4.7 3.6 9.4 0q-4.7 6.8-9.4 0Z");
+}

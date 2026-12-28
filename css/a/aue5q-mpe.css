@@ -1,0 +1,8 @@
+.aue5q-mpe {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.36;
+  stroke-width: var(--svg-stroke-width--2-7px, 2.7px);
+  d: path("M9.76 12.18h-6.5m2.8-2.8l-2.8 2.8l2.8 2.8");
+}

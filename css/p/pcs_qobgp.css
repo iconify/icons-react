@@ -1,0 +1,6 @@
+.pcs_qobgp {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-11px, 1.11px);
+  d: path("m5.8 9.53l5.9-5.9l5.9 5.9");
+}

@@ -1,0 +1,8 @@
+.thdlzqbtd {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.42;
+  stroke-width: var(--svg-stroke-width--0-78px, 0.78px);
+  d: path("M10.09 6.76c6.2-1.2 10 3.2 8 8c-.7 1.8-2 3.2-3.8 4.4");
+}

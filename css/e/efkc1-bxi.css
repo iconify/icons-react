@@ -1,0 +1,8 @@
+.efkc1-bxi {
+  stroke: var(--svg-color--132a52, #132a52);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--2-3px, 2.3px);
+  d: path("m14.3 7.3l-.15 1m.25-.8l-.15 1m.25-.8l-.15 1m.25-.8l-.15 1");
+}

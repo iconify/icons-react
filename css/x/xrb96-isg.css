@@ -1,0 +1,7 @@
+.xrb96-isg {
+  stroke: var(--svg-color--8e3426, #8e3426);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-95px, 0.95px);
+  d: path("m19.53 6.99l1.2-2.8l1.6-.4");
+}

@@ -1,0 +1,7 @@
+.djuakpb-s {
+  stroke: var(--svg-color--5563d6, #5563d6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-95px, 0.95px);
+  d: path("M11.6 15.3v1.5");
+}

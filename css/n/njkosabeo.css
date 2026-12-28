@@ -1,0 +1,7 @@
+.njkosabeo {
+  stroke: var(--svg-color--2ec4b6, #2ec4b6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M11.9 12c-2-2.4 1.6-4-.4-6.2c-1.2-1.4-.4-2.6.6-3");
+}

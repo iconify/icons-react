@@ -1,0 +1,8 @@
+.lsrabjbnn {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M3.8 8.6V6.1c0-.8.5-1.3 1.3-1.3M3.8 18.4v-2.5c0-.8.5-1.3 1.3-1.3");
+}

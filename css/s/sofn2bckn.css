@@ -1,0 +1,6 @@
+.sofn2bckn {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-8px, 1.8px);
+  d: path("m5.7 19.87l-.09-5.09l5.09-.09");
+}

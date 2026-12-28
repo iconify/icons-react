@@ -1,0 +1,7 @@
+.ggapt_dfx {
+  stroke: var(--svg-color--30323c, #30323c);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M12 6.8v14.4");
+}

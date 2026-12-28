@@ -1,0 +1,7 @@
+.jcb7elmop {
+  stroke: var(--svg-color--c8a165, #c8a165);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-3px, 2.3px);
+  d: path("M8.2 12.3C6.3 14 5.9 16 7.3 17.6c1 1.2.7 2.3-.5 3.1");
+}

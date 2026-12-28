@@ -1,0 +1,8 @@
+.cb-n_5v3f {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.7;
+  stroke-width: var(--svg-stroke-width--0-24px, 0.24px);
+  d: path("M10.2 10.37h3.2");
+}

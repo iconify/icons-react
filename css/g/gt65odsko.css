@@ -1,0 +1,8 @@
+.gt65odsko {
+  stroke: var(--svg-color--4e4636, #4e4636);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M12.8 10.4h2.6v7.8h-2.6Z");
+}

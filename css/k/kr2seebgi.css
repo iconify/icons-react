@@ -1,0 +1,8 @@
+.kr2seebgi {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M18.05 18.78h3.5m-1.75-1.75v3.5");
+}

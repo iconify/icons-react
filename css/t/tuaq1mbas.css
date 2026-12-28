@@ -1,0 +1,7 @@
+.tuaq1mbas {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-1px, 3.1px);
+  d: path("M4.85 9.08a7.4 7.4 0 0 1 8.9-5.27c1.88.46 3.5 1.63 4.53 3.27");
+}

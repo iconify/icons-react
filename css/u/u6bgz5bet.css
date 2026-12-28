@@ -1,0 +1,8 @@
+.u6bgz5bet {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.8;
+  stroke-width: var(--svg-stroke-width--0-7px, 0.7px);
+  d: path("M7.4 5.4Q8.6 3.2 11 2.8");
+}

@@ -1,0 +1,7 @@
+.pagidlzpf {
+  stroke: var(--svg-color--3b7fea, #3b7fea);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-97px, 1.97px);
+  d: path("m8.08 15.95l-5.2-5.2l5.2-5.2m7.6 0l5.2 5.2l-5.2 5.2");
+}

@@ -1,0 +1,7 @@
+.tzp26k-1v {
+  stroke: var(--svg-color--e8553f, #e8553f);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-85px, 1.85px);
+  d: path("M15.58 13.9c1 2.6 3.7 3.9 3.6 6.2c-.1 1.4-1.6 1.6-2.1.6");
+}

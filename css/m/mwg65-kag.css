@@ -1,0 +1,7 @@
+.mwg65-kag {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M11.7 3.4c1.8-.7 3.7-.1 4.5 1.4c1.9.2 3.2 1.9 2.9 3.8c1.2 1.1 1.2 3.5-.1 4.5c.2 2-1.4 3.8-3.4 3.8c-.9 1.3-2.9 1.5-3.9.5Z");
+}

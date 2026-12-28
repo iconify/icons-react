@@ -1,0 +1,8 @@
+.mjpgogbau {
+  stroke: var(--svg-color--0f2c6b, #0f2c6b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.28;
+  stroke-width: var(--svg-stroke-width--2-59px, 2.59px);
+  d: path("M9.6 9.14L6.61 12.4l2.99 3.26m4.9-6.52l2.99 3.26l-2.99 3.26");
+}

@@ -1,0 +1,7 @@
+.ue6_e6b3t {
+  stroke: var(--svg-color--a3a8b3, #a3a8b3);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M7.8 19.6V14a4.2 4.2 0 0 1 8.4 0v5.6");
+}

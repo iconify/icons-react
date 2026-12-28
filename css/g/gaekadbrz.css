@@ -1,0 +1,5 @@
+.gaekadbrz {
+  fill: var(--svg-color--2e1a66, #2e1a66);
+  fill-opacity: var(--svg-fill-opacity--0-11, 0.11);
+  d: path("M6.7 21.9a5.4.66 0 1 1 10.8 0a5.4.66 0 1 1-10.8 0");
+}

@@ -1,0 +1,5 @@
+.eze3-bbus {
+  fill: var(--svg-color--1d2130, #1d2130);
+  fill-opacity: var(--svg-fill-opacity--0-3, 0.3);
+  d: path("M7.7 10.57c0-2 1.2-3.2 3-3.2s3 1.2 3 3.2v4h-6Zm.1.16c0-2 1.2-3.2 3-3.2s3 1.2 3 3.2v4h-6Zm.1.17c0-2 1.2-3.2 3-3.2s3 1.2 3 3.2v4h-6Z");
+}

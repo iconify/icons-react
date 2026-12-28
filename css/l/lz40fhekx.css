@@ -1,0 +1,8 @@
+.lz40fhekx {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.5;
+  stroke-width: var(--svg-stroke-width--0-48px, 0.48px);
+  d: path("M5.22 6.57v2.4a2.6 2.6 0 0 0 2.6 2.6h7.6a2.6 2.6 0 0 0 2.6-2.6v-2.4");
+}

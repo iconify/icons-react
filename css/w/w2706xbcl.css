@@ -1,0 +1,7 @@
+.w2706xbcl {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-opacity: 0.3;
+  stroke-width: var(--svg-stroke-width--1-6px, 1.6px);
+  d: path("M8.72 12.51a3.6 3.6 0 0 1 6.8-.36m.12 2.34a3.6 3.6 0 0 1-6.8.36");
+}

@@ -1,0 +1,7 @@
+.hm2apsb7y {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M17.75 5.45q-.25.25.1.2l2.1-.3q.35-.05.6-.3l1.7-1.7q.25-.25-.08-.36l-1.14-.38q-.33-.11-.58.14Z");
+}

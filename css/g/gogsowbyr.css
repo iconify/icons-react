@@ -1,0 +1,7 @@
+.gogsowbyr {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-4px, 3.4px);
+  d: path("M12 2.9v9.8m5.2-5.2L12 12.7L6.8 7.5");
+}

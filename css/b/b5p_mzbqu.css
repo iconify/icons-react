@@ -1,0 +1,8 @@
+.b5p_mzbqu {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.45;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M11 10.8a4 1.4 0 0 0 7.4 0");
+}

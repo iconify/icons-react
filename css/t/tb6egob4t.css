@@ -1,0 +1,8 @@
+.tb6egob4t {
+  stroke: var(--svg-color--6b4a08, #6b4a08);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.35;
+  stroke-width: var(--svg-stroke-width--1-75px, 1.75px);
+  d: path("M17 5.1h2.4c1.2 0 1.7.9 1.5 2.1c-.4 2.2-2.1 3.4-4.9 3.4");
+}

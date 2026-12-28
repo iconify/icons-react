@@ -1,0 +1,7 @@
+.dso30nt8c {
+  stroke: var(--svg-color--f7a021, #f7a021);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-64px, 1.64px);
+  d: path("M10.13 2.67v2.5m3.6-2.5v2.5m-3.6 13.7v2.2m3.6-2.2v2.2");
+}

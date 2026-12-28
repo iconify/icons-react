@@ -1,0 +1,8 @@
+.w2mygbukw {
+  stroke: var(--svg-color--12315e, #12315e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.25;
+  stroke-width: var(--svg-stroke-width--0-35px, 0.35px);
+  d: path("M14.7 14.4h6a1.7 1.7 0 0 1 1.7 1.7v3.4a1.7 1.7 0 0 1-1.7 1.7h-6a1.7 1.7 0 0 1-1.7-1.7v-3.4a1.7 1.7 0 0 1 1.7-1.7");
+}

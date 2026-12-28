@@ -1,0 +1,7 @@
+.g2k9k_bsl {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-96px, 0.96px);
+  d: path("M13.74 2.88h5.7v5.7");
+}

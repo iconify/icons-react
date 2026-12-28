@@ -1,0 +1,5 @@
+.ptccemgbd {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-94, 0.94);
+  d: path("M12.6 16.7a4.9 4.9 0 1 0 9.8 0a4.9 4.9 0 1 0-9.8 0");
+}

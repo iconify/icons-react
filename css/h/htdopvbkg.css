@@ -1,0 +1,7 @@
+.htdopvbkg {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-05px, 1.05px);
+  d: path("M16.45 17.1a1.95 1.95 0 1 1 .05 1.9m-.3-3.3v1.6h1.6");
+}

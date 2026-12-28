@@ -1,0 +1,7 @@
+.toofwf_2b {
+  stroke: var(--svg-color--4a4e5b, #4a4e5b);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("M19.18 14.26h3.1");
+}

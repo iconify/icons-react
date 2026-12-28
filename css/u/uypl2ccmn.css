@@ -1,0 +1,8 @@
+.uypl2ccmn {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.16;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M10.39 2.1q1.61-.8 3.22 0l7.65 3.83q1.34.67 0 1.34l-7.65 3.83q-1.61.8-3.22 0L2.74 7.27q-1.34-.67 0-1.34Z");
+}

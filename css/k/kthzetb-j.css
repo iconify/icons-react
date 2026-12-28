@@ -1,0 +1,8 @@
+.kthzetb-j {
+  stroke: var(--svg-color--5e3410, #5e3410);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--1-18px, 1.18px);
+  d: path("M5.79 10.87c0-5 2.4-7.6 6.4-7.6s6.4 2.6 6.4 7.6");
+}

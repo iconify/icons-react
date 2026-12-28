@@ -1,0 +1,7 @@
+.iqbtisjdf {
+  stroke: var(--svg-color--d3dae4, #d3dae4);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-15px, 1.15px);
+  d: path("M13.6 6V2.8");
+}

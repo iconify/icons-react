@@ -1,0 +1,7 @@
+.hyzz04bli {
+  stroke: var(--svg-color--f7a021, #f7a021);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-9px, 2.9px);
+  d: path("M5.3 5h7.6a3.3 3.3 0 0 1 0 6.6H8m4.9 0h.9a3.55 3.55 0 0 1 0 7.1H5.3M8 5v13.7");
+}

@@ -1,0 +1,7 @@
+.r--lcdcvc {
+  stroke: var(--svg-color--1fae9e, #1fae9e);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-62px, 1.62px);
+  d: path("M19.7 12.27v1.2c0 2-1.6 3.6-3.6 3.6H3.7");
+}

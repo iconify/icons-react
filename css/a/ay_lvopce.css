@@ -1,0 +1,7 @@
+.ay_lvopce {
+  stroke: var(--svg-color--8a66de, #8a66de);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M6 4.6c0 5 12 2.4 12 7.2S6 14 6 19");
+}

@@ -1,0 +1,7 @@
+.ydhakzziu {
+  stroke: var(--svg-color--2b2f3a, #2b2f3a);
+  stroke-linejoin: round;
+  stroke-opacity: 0.14;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M19.6 11.6h.6a1.4 1.4 0 0 1 1.4 1.4v6.2a1.4 1.4 0 0 1-1.4 1.4h-.6a1.4 1.4 0 0 1-1.4-1.4V13a1.4 1.4 0 0 1 1.4-1.4Z");
+}

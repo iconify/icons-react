@@ -1,0 +1,8 @@
+.cn4-lwbnk {
+  stroke: var(--svg-color--1d2130, #1d2130);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-opacity: 0.12;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M6.4 3.9h11.2a1.9 1.9 0 0 1 1.9 1.9v12.4a1.9 1.9 0 0 1-1.9 1.9H6.4a1.9 1.9 0 0 1-1.9-1.9V5.8a1.9 1.9 0 0 1 1.9-1.9");
+}

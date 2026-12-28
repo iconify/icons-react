@@ -1,0 +1,6 @@
+.h0or0wolq {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-9px, 1.9px);
+  d: path("M5 8.6H2.3m3.87-2.83L4.26 3.86M9 4.6V1.9m-2.83 9.53l-1.91 1.91m7.57-7.57l1.91-1.91");
+}

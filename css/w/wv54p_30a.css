@@ -1,0 +1,7 @@
+.wv54p_30a {
+  stroke: var(--svg-color--3b82f6, #3b82f6);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-3px, 2.3px);
+  d: path("M8.91 6.4a9.7 9.7 0 0 1 0 10");
+}

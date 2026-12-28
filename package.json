@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon",
   "type": "module",
-  "version": "1.0.39",
+  "version": "1.0.40",
   "homepage": "https://icon-sets.iconify.design/devicon/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -198,6 +198,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apacheignite-wordmark.jsx"
     },
+    "./apachejmeter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apachejmeter.jsx"
+    },
+    "./apachejmeter-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apachejmeter-wordmark.jsx"
+    },
     "./apachekafka": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apachekafka.jsx"
@@ -205,6 +213,14 @@
     "./apachekafka-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apachekafka-wordmark.jsx"
+    },
+    "./apachesolr": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apachesolr.jsx"
+    },
+    "./apachesolr-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apachesolr-wordmark.jsx"
     },
     "./apachespark": {
       "types": "./types/hqrkovbr.d.ts",
@@ -345,6 +361,10 @@
     "./azurelogicapps": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/azurelogicapps.jsx"
+    },
+    "./azureopenai": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/azureopenai.jsx"
     },
     "./azuresqldatabase": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1062,6 +1082,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/discordjs-wordmark.jsx"
     },
+    "./discordpy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/discordpy.jsx"
+    },
     "./djangorest": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/djangorest.jsx"
@@ -1329,6 +1353,10 @@
     "./feathersjs": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/feathersjs.jsx"
+    },
+    "./fediverse": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fediverse.jsx"
     },
     "./fedora": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1706,6 +1734,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/googlecolab.jsx"
     },
+    "./googleforms": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/googleforms.jsx"
+    },
     "./goravel": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/goravel.jsx"
@@ -1745,6 +1777,14 @@
     "./grails": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/grails.jsx"
+    },
+    "./grav": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/grav.jsx"
+    },
+    "./grav-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/grav-wordmark.jsx"
     },
     "./groovy": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1958,6 +1998,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/illustrator.jsx"
     },
+    "./imba": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/imba.jsx"
+    },
+    "./imba-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/imba-wordmark.jsx"
+    },
     "./inertiajs": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/inertiajs.jsx"
@@ -2157,6 +2205,14 @@
     "./juce-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/juce-wordmark.jsx"
+    },
+    "./judge0": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/judge0.jsx"
+    },
+    "./judge0-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/judge0-wordmark.jsx"
     },
     "./jule": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2665,6 +2721,10 @@
     "./micronaut-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/micronaut-wordmark.jsx"
+    },
+    "./microsoftentraid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/microsoftentraid.jsx"
     },
     "./microsoftgraph": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3786,6 +3846,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/remix-wordmark.jsx"
     },
+    "./remixide": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/remixide.jsx"
+    },
+    "./remixide-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/remixide-wordmark.jsx"
+    },
     "./render": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/render.jsx"
@@ -3950,6 +4018,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/scikitlearn.jsx"
     },
+    "./scrapy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scrapy.jsx"
+    },
+    "./scrapy-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scrapy-wordmark.jsx"
+    },
     "./sdl": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sdl.jsx"
@@ -4102,6 +4178,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sonarqubeforide-wordmark.jsx"
     },
+    "./sonarqubeserver": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sonarqubeserver.jsx"
+    },
+    "./sonarqubeserver-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/sonarqubeserver-wordmark.jsx"
+    },
     "./sourceengine": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sourceengine.jsx"
@@ -4177,6 +4261,14 @@
     "./sqlite-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sqlite-wordmark.jsx"
+    },
+    "./squid": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/squid.jsx"
+    },
+    "./squid-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/squid-wordmark.jsx"
     },
     "./ssh": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4438,6 +4530,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tauri-wordmark.jsx"
     },
+    "./teal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/teal.jsx"
+    },
     "./teamcity": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/teamcity.jsx"
@@ -4445,6 +4541,14 @@
     "./teamcity-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/teamcity-wordmark.jsx"
+    },
+    "./telegraf": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/telegraf.jsx"
+    },
+    "./telegraf-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/telegraf-wordmark.jsx"
     },
     "./teleport": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4493,6 +4597,14 @@
     "./terramate-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/terramate-wordmark.jsx"
+    },
+    "./testcafe": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/testcafe.jsx"
+    },
+    "./testcafe-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/testcafe-wordmark.jsx"
     },
     "./testinglibrary": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4625,6 +4737,14 @@
     "./trello-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trello-wordmark.jsx"
+    },
+    "./trino": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trino.jsx"
+    },
+    "./trino-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trino-wordmark.jsx"
     },
     "./trpc": {
       "types": "./types/hqrkovbr.d.ts",
@@ -4790,6 +4910,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vault-wordmark.jsx"
     },
+    "./vector": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vector.jsx"
+    },
     "./veevalidate": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/veevalidate.jsx"
@@ -4918,6 +5042,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vyper-wordmark.jsx"
     },
+    "./wagtail": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wagtail.jsx"
+    },
+    "./wagtail-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wagtail-wordmark.jsx"
+    },
+    "./wails": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wails.jsx"
+    },
+    "./wails-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/wails-wordmark.jsx"
+    },
     "./wakatime": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/wakatime.jsx"
@@ -4945,6 +5085,14 @@
     "./web3js": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/web3js.jsx"
+    },
+    "./webcomponents": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/webcomponents.jsx"
+    },
+    "./webdriverio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/webdriverio.jsx"
     },
     "./webflow": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5113,6 +5261,14 @@
     "./yunohost": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/y/yunohost.jsx"
+    },
+    "./zabbix": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zabbix.jsx"
+    },
+    "./zabbix-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zabbix-wordmark.jsx"
     },
     "./zed": {
       "types": "./types/hqrkovbr.d.ts",

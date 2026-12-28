@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/z/ze0b-btwc.css';
+import '../../css/k/kglrpbbgs.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ze0b-btwc"/>`,
+		"content": `<path class="kglrpbbgs"/>`,
 		"fallback": "kubai-line:square-dashed",
 	});
 }

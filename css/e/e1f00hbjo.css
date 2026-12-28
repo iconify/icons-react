@@ -1,0 +1,7 @@
+.e1f00hbjo {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 9.5C2 6.462 4.462 4 7.5 4L16.5 4C19.538 4 22 6.462 22 9.5L22 9.5C22 12.538 19.538 15 16.5 15L7.5 15C4.462 15 2 12.538 2 9.5Z");
+}

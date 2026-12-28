@@ -2,7 +2,7 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/c/c8f1rsbff.css';
-import '../../css/u/uizlvbbfb.css';
+import '../../css/z/zotcimbgo.css';
 import '../../css/r/ro4ygg6ih.css';
 import '../../css/b/b0h_csbxz.css';
 
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="c8f1rsbff"/><path class="uizlvbbfb"/><path class="ro4ygg6ih"/><path class="b0h_csbxz"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="c8f1rsbff"/><path class="zotcimbgo"/><path class="ro4ygg6ih"/><path class="b0h_csbxz"/></g>`,
 		"fallback": "kubai-line:git-merge-conflict",
 	});
 }

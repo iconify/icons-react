@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/q/qq35-xbin.css';
+import '../../css/r/rnnh8tooz.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="qq35-xbin"/>`,
+		"content": `<path class="rnnh8tooz"/>`,
 		"fallback": "kubai-line:squares-unite",
 	});
 }

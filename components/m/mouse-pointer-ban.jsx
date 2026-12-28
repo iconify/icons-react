@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/l/l8gdylrlk.css';
+import '../../css/j/jfu3vd55d.css';
 import '../../css/i/ihhutneuq.css';
 import '../../css/y/yh_1dbe4o.css';
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="l8gdylrlk"/><path class="ihhutneuq"/><path class="yh_1dbe4o"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="jfu3vd55d"/><path class="ihhutneuq"/><path class="yh_1dbe4o"/></g>`,
 		"fallback": "kubai-line:mouse-pointer-ban",
 	});
 }

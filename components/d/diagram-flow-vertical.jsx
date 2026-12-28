@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/p/p5gw4-bye.css';
-import '../../css/l/l9km9eb5n.css';
-import '../../css/u/uh-mukb5h.css';
-import '../../css/r/r-5cqhvbu.css';
-import '../../css/c/cen6y_bgg.css';
+import '../../css/n/nibztwb1l.css';
+import '../../css/w/we7mh4bsh.css';
+import '../../css/h/h4g79k8ez.css';
+import '../../css/a/ajvw6i69r.css';
+import '../../css/v/vcdy4yblx.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="p5gw4-bye"/><path class="l9km9eb5n"/><path class="uh-mukb5h"/><path class="r-5cqhvbu"/><path class="cen6y_bgg"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="nibztwb1l"/><path class="we7mh4bsh"/><path class="h4g79k8ez"/><path class="ajvw6i69r"/><path class="vcdy4yblx"/></g>`,
 		"fallback": "kubai-line:diagram-flow-vertical",
 	});
 }

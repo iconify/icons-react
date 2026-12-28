@@ -3,7 +3,7 @@ import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/i/ith87b9fg.css';
 import '../../css/h/hxkeltz4c.css';
-import '../../css/f/fz-ezw1tl.css';
+import '../../css/o/or8uohbhu.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="ith87b9fg"/><path class="hxkeltz4c"/><path class="fz-ezw1tl"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="ith87b9fg"/><path class="hxkeltz4c"/><path class="or8uohbhu"/></g>`,
 		"fallback": "kubai-line:badminton",
 	});
 }

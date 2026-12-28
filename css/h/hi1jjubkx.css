@@ -1,0 +1,8 @@
+.hi1jjubkx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M10 3L19 3M15 3L9 21M5 21L14 21");
+}

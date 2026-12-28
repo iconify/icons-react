@@ -1,0 +1,7 @@
+.movvj-b5g {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11 8.3L13.763 5.537C14.258 5.042 14.93 4.764 15.63 4.764C16.33 4.764 17.002 5.042 17.497 5.537L19.263 7.303C19.758 7.798 20.036 8.47 20.036 9.17C20.036 9.87 19.758 10.542 19.263 11.037L11 19.3");
+}

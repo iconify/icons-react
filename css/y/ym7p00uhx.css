@@ -1,0 +1,8 @@
+.ym7p00uhx {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 12Q6 3 9 12T15 12T21 12");
+}

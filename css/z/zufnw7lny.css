@@ -1,0 +1,7 @@
+.zufnw7lny {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 10L3 4.5C3 4.102 3.158 3.721 3.439 3.439C3.721 3.158 4.102 3 4.5 3L10.5 3L12.5 11M12 13L18 13");
+}

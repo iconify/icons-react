@@ -1,0 +1,7 @@
+.mas6-pbog {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.487 21.713L8.727 17.473");
+}

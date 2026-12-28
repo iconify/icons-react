@@ -1,0 +1,8 @@
+.k4wr4cc1d {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 3L3 9.5C3 10.959 3.579 12.358 4.611 13.389C5.642 14.421 7.041 15 8.5 15L21 15M15.5 9.5L21 15L15.5 20.5");
+}

@@ -1,0 +1,7 @@
+.waqedgb8p {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 8.4C3 6.171 3 4.757 3.879 3.879C4.757 3 6.171 3 8.4 3L15.6 3C17.829 3 19.243 3 20.121 3.879C21 4.757 21 6.171 21 8.4L21 10.6C21 12.829 21 14.243 20.121 15.121C19.243 16 17.829 16 15.6 16L8.4 16C6.171 16 4.757 16 3.879 15.121C3 14.243 3 12.829 3 10.6Z");
+}

@@ -1,0 +1,7 @@
+.p24ve273u {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 8L20.75 8C21.082 8 21.399 8.132 21.634 8.366C21.868 8.601 22 8.918 22 9.25L22 14.75C22 15.082 21.868 15.399 21.634 15.634C21.399 15.868 21.082 16 20.75 16L14 16");
+}

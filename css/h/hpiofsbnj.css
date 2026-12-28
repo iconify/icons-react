@@ -1,0 +1,7 @@
+.hpiofsbnj {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M15 20.842L15 17C15 16.47 15.211 15.961 15.586 15.586C15.961 15.211 16.47 15 17 15L20.842 15");
+}

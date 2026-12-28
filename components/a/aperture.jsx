@@ -2,7 +2,7 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/d/dlkt7j5jj.css';
-import '../../css/z/zdqf7-ahz.css';
+import '../../css/x/xfpt9nbvo.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="dlkt7j5jj"/><path class="zdqf7-ahz"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="dlkt7j5jj"/><path class="xfpt9nbvo"/></g>`,
 		"fallback": "kubai-line:aperture",
 	});
 }

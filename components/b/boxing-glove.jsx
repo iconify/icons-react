@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/x/xfd__fssy.css';
-import '../../css/j/jb01bacjy.css';
-import '../../css/e/eqodcibzz.css';
+import '../../css/u/ujrmkhzmb.css';
+import '../../css/e/epyfcpv9u.css';
+import '../../css/p/ptdm8vbxh.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="xfd__fssy"/><path class="jb01bacjy"/><path class="eqodcibzz"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="ujrmkhzmb"/><path class="epyfcpv9u"/><path class="ptdm8vbxh"/></g>`,
 		"fallback": "kubai-line:boxing-glove",
 	});
 }

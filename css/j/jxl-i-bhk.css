@@ -1,0 +1,7 @@
+.jxl-i-bhk {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.07 18.085A2.465 2.465 0 1 1 19 18.085A2.465 2.465 0 1 1 14.07 18.085Z");
+}

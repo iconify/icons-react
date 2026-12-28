@@ -1,0 +1,7 @@
+.yakie71jp {
+  fill: var(--svg-color--000, #000);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--3-5px, 3.5px);
+  d: path("M17.25 4.25A2.5 2.5 0 1 1 22.25 4.25A2.5 2.5 0 1 1 17.25 4.25Z");
+}

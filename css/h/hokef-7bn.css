@@ -1,0 +1,7 @@
+.hokef-7bn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21 13.5L21 16.5C21 18.357 21 19.536 20.268 20.268C19.536 21 18.357 21 16.5 21L13.5 21C11.643 21 10.464 21 9.732 20.268C9 19.536 9 18.357 9 16.5L9 13.5C9 11.643 9 10.464 9.732 9.732C10.158 9.306 10.736 9.128 11.511 9.053");
+}

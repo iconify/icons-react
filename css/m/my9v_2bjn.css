@@ -1,0 +1,7 @@
+.my9v_2bjn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.45 13.25C8.95 12.05 10.4 12.05 12 13.25S15.05 14.45 16.55 13.25");
+}

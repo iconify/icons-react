@@ -1,0 +1,7 @@
+.imbbtvbjp {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5.2 15.8L5.2 20.16M8.56 15.8L8.56 20.16M11.92 15.8L11.92 20.16M15.28 15.8L15.28 20.16");
+}

@@ -1,0 +1,7 @@
+.sscalxbjt {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2.5 6L5.18 6C5.437 6 5.69 6.056 5.923 6.165C6.155 6.274 6.36 6.433 6.525 6.63L15.475 17.37C15.64 17.567 15.845 17.726 16.077 17.835C16.31 17.944 16.563 18 16.82 18L20.5 18M17.5 15L20.5 18L17.5 21");
+}

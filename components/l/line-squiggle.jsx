@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/c/cs52arb8y.css';
+import '../../css/y/ym7p00uhx.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="cs52arb8y"/>`,
+		"content": `<path class="ym7p00uhx"/>`,
 		"fallback": "kubai-line:line-squiggle",
 	});
 }

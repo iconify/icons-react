@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
-import '../../css/x/xe7bawbvg.css';
+import '../../css/c/cldemobtd.css';
 import '../../css/a/aipoqzsen.css';
 import '../../css/v/vr8dwnb_t.css';
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="xe7bawbvg"/><path class="aipoqzsen"/><path class="vr8dwnb_t"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="cldemobtd"/><path class="aipoqzsen"/><path class="vr8dwnb_t"/></g>`,
 		"fallback": "kubai-line:suitcase-rolling",
 	});
 }

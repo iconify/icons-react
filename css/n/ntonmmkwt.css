@@ -1,0 +1,7 @@
+.ntonmmkwt {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M16 6.135L16 12M16 12L21.892 12");
+}

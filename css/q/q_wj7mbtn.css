@@ -1,0 +1,7 @@
+.q_wj7mbtn {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 21L9 6C9 5.204 9.316 4.441 9.879 3.879C10.441 3.316 11.204 3 12 3L18 3C18.796 3 19.559 3.316 20.121 3.879C20.684 4.441 21 5.204 21 6L21 9");
+}

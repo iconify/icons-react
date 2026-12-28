@@ -1,0 +1,8 @@
+.us771duwu {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 8.5L3 12.75C3 13.347 3.237 13.919 3.659 14.341C4.081 14.763 4.653 15 5.25 15L18.75 15C19.347 15 19.919 14.763 20.341 14.341C20.763 13.919 21 13.347 21 12.75L21 8.5");
+}

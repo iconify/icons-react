@@ -1,0 +1,7 @@
+.x_j283yno {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M21 17L21 18C21 18.796 20.684 19.559 20.121 20.121C19.559 20.684 18.796 21 18 21L17 21");
+}

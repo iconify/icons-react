@@ -1,0 +1,7 @@
+.fh-oiemih {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4.61 7.275A3.14 3.14 0 1 1 10.89 7.275A3.14 3.14 0 1 1 4.61 7.275Z");
+}

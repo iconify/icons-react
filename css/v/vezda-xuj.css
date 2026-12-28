@@ -1,0 +1,7 @@
+.vezda-xuj {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M7.88 5.08L7.88 7.66M7.88 22L7.88 19.42M2 10.96L4.58 10.96M13.04 22L13.04 19.42M2 16.12L4.58 16.12M18.92 16.12L16.34 16.12");
+}

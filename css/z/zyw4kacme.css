@@ -1,0 +1,7 @@
+.zyw4kacme {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14.633 12.109A4.368 4.368 0 0 1 14.828 13.44A4.368 4.368 0 1 1 6.092 13.44A4.368 4.368 0 0 1 11.741 9.223");
+}

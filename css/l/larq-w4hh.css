@@ -1,0 +1,7 @@
+.larq-w4hh {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 6L19 6C19.53 6 20.039 6.211 20.414 6.586C20.789 6.961 21 7.47 21 8L21 12.35");
+}

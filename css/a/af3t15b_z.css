@@ -1,0 +1,7 @@
+.af3t15b_z {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M11 21L21 21");
+}

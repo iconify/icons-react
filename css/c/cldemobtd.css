@@ -1,0 +1,7 @@
+.cldemobtd {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M9 5L9 3.5C9 3.102 9.158 2.721 9.439 2.439C9.721 2.158 10.102 2 10.5 2L13.5 2C13.898 2 14.279 2.158 14.561 2.439C14.842 2.721 15 3.102 15 3.5L15 5");
+}

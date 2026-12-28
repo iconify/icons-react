@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/eq2-eabpj.css';
+import '../../css/u/us771duwu.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="eq2-eabpj"/>`,
+		"content": `<path class="us771duwu"/>`,
 		"fallback": "kubai-line:space",
 	});
 }

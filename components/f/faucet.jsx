@@ -3,7 +3,7 @@ import { createElement } from 'react';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/i/iuhne5bpu.css';
 import '../../css/t/tvc2mtbjo.css';
-import '../../css/p/pqbugjykb.css';
+import '../../css/q/q_wj7mbtn.css';
 import '../../css/f/f2aub5bxt.css';
 
 const viewBox = {"width":24,"height":24};
@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="ft5dv1b6b"><path class="iuhne5bpu"/><path class="tvc2mtbjo"/><path class="pqbugjykb"/><path class="f2aub5bxt"/></g>`,
+		"content": `<g class="ft5dv1b6b"><path class="iuhne5bpu"/><path class="tvc2mtbjo"/><path class="q_wj7mbtn"/><path class="f2aub5bxt"/></g>`,
 		"fallback": "kubai-line:faucet",
 	});
 }

@@ -1,0 +1,7 @@
+.n2c2smmsx {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M14 4L14 11C14 11.796 14.316 12.559 14.879 13.121C15.441 13.684 16.204 14 17 14L22 14");
+}

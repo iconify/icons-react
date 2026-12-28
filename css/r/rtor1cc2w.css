@@ -1,0 +1,8 @@
+.rtor1cc2w {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 21L9.5 21C10.959 21 12.358 20.421 13.389 19.389C14.421 18.358 15 16.959 15 15.5L15 3M9.5 8.5L15 3L20.5 8.5");
+}

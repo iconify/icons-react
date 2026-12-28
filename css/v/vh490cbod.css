@@ -1,0 +1,7 @@
+.vh490cbod {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M3 17L3 18C3 18.796 3.316 19.559 3.879 20.121C4.441 20.684 5.204 21 6 21L7 21");
+}

@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/p/pd2fobbav.css';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/p/pkrd24bzf.css';
+import '../../css/i/iy8vxobwn.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="pd2fobbav"/>`,
+		"content": `<g class="nrj6p8qat"><path class="pkrd24bzf"/><path class="iy8vxobwn"/></g>`,
 		"fallback": "kubai-line:location-arrow",
 	});
 }

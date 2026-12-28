@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/gravity-ui",
   "type": "module",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "homepage": "https://icon-sets.iconify.design/gravity-ui/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -2081,6 +2081,10 @@
     "./layout-split-rows": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/layout-split-rows.jsx"
+    },
+    "./layout-split-rows-mixed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/layout-split-rows-mixed.jsx"
     },
     "./layout-split-side-content-left": {
       "types": "./types/hqrkovbr.d.ts",

@@ -2,8 +2,8 @@
 	"prefix": "gravity-ui",
 	"info": {
 		"name": "Gravity UI Icons",
-		"total": 816,
-		"version": "2.24.0",
+		"total": 817,
+		"version": "2.25.0",
 		"author": {
 			"name": "YANDEX LLC",
 			"url": "https://github.com/gravity-ui/icons/"
@@ -29,5 +29,5 @@
 		],
 		"palette": false
 	},
-	"lastModified": 1795507533
+	"lastModified": 1798444767
 }

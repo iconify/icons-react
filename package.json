@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/selfhst",
   "type": "module",
-  "version": "1.0.44",
+  "version": "1.0.45",
   "homepage": "https://icon-sets.iconify.design/selfhst/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC-BY-4.0",
@@ -1318,6 +1318,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apple.jsx"
     },
+    "./apple-carplay": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apple-carplay.jsx"
+    },
+    "./apple-carplay-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apple-carplay-dark.jsx"
+    },
+    "./apple-carplay-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apple-carplay-light.jsx"
+    },
     "./apple-dark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apple-dark.jsx"
@@ -1785,6 +1797,18 @@
     "./attic-assets-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/attic-assets-light.jsx"
+    },
+    "./attricat": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/attricat.jsx"
+    },
+    "./attricat-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/attricat-dark.jsx"
+    },
+    "./attricat-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/attricat-light.jsx"
     },
     "./atuin": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6282,6 +6306,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/duolingo-light.jsx"
     },
+    "./duplicacy-exporter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/duplicacy-exporter.jsx"
+    },
+    "./duplicacy-exporter-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/duplicacy-exporter-dark.jsx"
+    },
+    "./duplicacy-exporter-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/duplicacy-exporter-light.jsx"
+    },
     "./duplicati": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/duplicati.jsx"
@@ -8354,6 +8390,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/freeipa-light.jsx"
     },
+    "./freellmapi": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/freellmapi.jsx"
+    },
+    "./freellmapi-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/freellmapi-dark.jsx"
+    },
+    "./freellmapi-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/freellmapi-light.jsx"
+    },
     "./freepbx": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/freepbx.jsx"
@@ -8661,6 +8709,18 @@
     "./gentoo": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gentoo.jsx"
+    },
+    "./geometrikks": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/geometrikks.jsx"
+    },
+    "./geometrikks-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/geometrikks-dark.jsx"
+    },
+    "./geometrikks-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/geometrikks-light.jsx"
     },
     "./geopulse": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9789,6 +9849,18 @@
     "./gunkly-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gunkly-light.jsx"
+    },
+    "./haben": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/haben.jsx"
+    },
+    "./haben-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/haben-dark.jsx"
+    },
+    "./haben-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/haben-light.jsx"
     },
     "./habitat-social": {
       "types": "./types/hqrkovbr.d.ts",
@@ -10922,6 +10994,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ideon-light.jsx"
     },
+    "./idno": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/idno.jsx"
+    },
+    "./idno-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/idno-dark.jsx"
+    },
+    "./idno-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/idno-light.jsx"
+    },
     "./ign": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/ign.jsx"
@@ -11454,6 +11538,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/iru.jsx"
     },
+    "./issued": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/issued.jsx"
+    },
+    "./issued-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/issued-dark.jsx"
+    },
+    "./issued-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/issued-light.jsx"
+    },
     "./it-glue": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/it-glue.jsx"
@@ -11489,6 +11585,18 @@
     "./itsm-ng-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/itsm-ng-light.jsx"
+    },
+    "./itunes": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/itunes.jsx"
+    },
+    "./itunes-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/itunes-dark.jsx"
+    },
+    "./itunes-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/itunes-light.jsx"
     },
     "./iventoy": {
       "types": "./types/hqrkovbr.d.ts",
@@ -11837,6 +11945,18 @@
     "./jitsi-meet-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jitsi-meet-light.jsx"
+    },
+    "./jobrat": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jobrat.jsx"
+    },
+    "./jobrat-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jobrat-dark.jsx"
+    },
+    "./jobrat-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jobrat-light.jsx"
     },
     "./joomla": {
       "types": "./types/hqrkovbr.d.ts",
@@ -13966,6 +14086,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/logseq-light.jsx"
     },
+    "./logshed": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/logshed.jsx"
+    },
+    "./logshed-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/logshed-dark.jsx"
+    },
+    "./logshed-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/logshed-light.jsx"
+    },
     "./logtide": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/logtide.jsx"
@@ -14693,6 +14825,18 @@
     "./mattermost-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mattermost-light.jsx"
+    },
+    "./mausbot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mausbot.jsx"
+    },
+    "./mausbot-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mausbot-dark.jsx"
+    },
+    "./mausbot-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mausbot-light.jsx"
     },
     "./mautic": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21626,6 +21770,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/printables-light.jsx"
     },
+    "./printbench": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/printbench.jsx"
+    },
+    "./printbench-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/printbench-dark.jsx"
+    },
+    "./printbench-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/printbench-light.jsx"
+    },
     "./privadovpn": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/privadovpn.jsx"
@@ -24054,6 +24210,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/safebox-light.jsx"
     },
+    "./safebucket": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/safebucket.jsx"
+    },
+    "./safebucket-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/safebucket-dark.jsx"
+    },
+    "./safebucket-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/safebucket-light.jsx"
+    },
     "./safeline": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/safeline.jsx"
@@ -25790,6 +25958,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/sshwifty-light.jsx"
     },
+    "./staaash": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/staaash.jsx"
+    },
+    "./staaash-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/staaash-dark.jsx"
+    },
+    "./staaash-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/staaash-light.jsx"
+    },
     "./stackspin": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/stackspin.jsx"
@@ -26981,6 +27161,18 @@
     "./thingiverse-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/thingiverse-light.jsx"
+    },
+    "./thingport": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thingport.jsx"
+    },
+    "./thingport-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thingport-dark.jsx"
+    },
+    "./thingport-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/thingport-light.jsx"
     },
     "./thingsboard": {
       "types": "./types/hqrkovbr.d.ts",

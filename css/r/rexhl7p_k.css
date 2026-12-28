@@ -1,0 +1,6 @@
+.rexhl7p_k {
+  fill: var(--svg-color--fff, #fff);
+  fill-opacity: var(--svg-fill-opacity--0-75, 0.75);
+  fill-rule: evenodd;
+  d: path("M167.4 284.3H104v34.6h63.4zm17.2 0H248v34.6h-63.4zm144 0h-63.3v34.6h63.3zm17.3 0h63.4v34.6h-63.4zM104 330.4h63.4V365H104zm144 0h-63.4V365H248zm17.3 0h63.3V365h-63.3zm144 0h-63.4V365h63.4zM104 376.5h63.4V411H104zm80.6 0H248V411h-63.4zm144 0h-63.3V411h63.3zm17.3 0h63.4V411h-63.4z");
+}

@@ -1,0 +1,7 @@
+.mycvx4bck {
+  stroke: var(--svg-color--3e5f96, #3e5f96);
+  stroke-linecap: round;
+  stroke-opacity: 0.2;
+  stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
+  d: path("M17.6 5.6v10.07");
+}

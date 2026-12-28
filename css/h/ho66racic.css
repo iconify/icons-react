@@ -1,0 +1,5 @@
+.ho66racic {
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-34px, 0.34px);
+  d: path("M3.52 18.49h16.96c1.2 0 1.2-2 0-2H3.6c-1.36 0-1.28 2-.08 2zm4.96 3.12h7.04c1.04 0 1.2-1.6.24-2c-2.24-.72-4.72 0-7.12 0c-1.36 0-1.36 2-.16 2z");
+}

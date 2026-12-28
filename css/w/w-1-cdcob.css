@@ -1,0 +1,5 @@
+.w-1-cdcob {
+  fill: var(--svg-color--7a3600, #7a3600);
+  fill-opacity: var(--svg-fill-opacity--0-09, 0.09);
+  d: path("M12.6 10.95c-.48.38-.87.77-1.26 1.25l.06.05c.35 0 1.08-1 1.26-1.25z");
+}

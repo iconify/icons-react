@@ -1,0 +1,7 @@
+.g4opkgbot {
+  stroke: var(--svg-color--fff, #fff);
+  stroke-linecap: round;
+  stroke-opacity: 0.11;
+  stroke-width: var(--svg-stroke-width--0-69px, 0.69px);
+  d: path("M16.58 9.95a2.25 2.25 0 0 1-.75-2.33");
+}

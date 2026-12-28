@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/tabler",
   "type": "module",
-  "version": "1.0.28",
+  "version": "1.0.29",
   "homepage": "https://icon-sets.iconify.design/tabler/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -1957,14 +1957,6 @@
     "./backslash": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/backslash.jsx"
-    },
-    "./backspace": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/b/backspace.jsx"
-    },
-    "./backspace-filled": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/b/backspace-filled.jsx"
     },
     "./badge": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6702,6 +6694,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chart-bar.jsx"
     },
+    "./chart-bar-ascending": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-bar-ascending.jsx"
+    },
+    "./chart-bar-descending": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-bar-descending.jsx"
+    },
     "./chart-bar-off": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chart-bar-off.jsx"
@@ -6709,6 +6709,14 @@
     "./chart-bar-popular": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chart-bar-popular.jsx"
+    },
+    "./chart-bar-x-axis": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-bar-x-axis.jsx"
+    },
+    "./chart-bar-y-axis": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-bar-y-axis.jsx"
     },
     "./chart-bubble": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6826,6 +6834,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chart-line.jsx"
     },
+    "./chart-line-dots": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-line-dots.jsx"
+    },
     "./chart-pie": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chart-pie.jsx"
@@ -6889,6 +6901,18 @@
     "./chart-treemap-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/chart-treemap-filled.jsx"
+    },
+    "./chart-trend-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-trend-down.jsx"
+    },
+    "./chart-trend-flat": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-trend-flat.jsx"
+    },
+    "./chart-trend-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/chart-trend-up.jsx"
     },
     "./check": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8342,6 +8366,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clipboard.jsx"
     },
+    "./clipboard-chart-line": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clipboard-chart-line.jsx"
+    },
     "./clipboard-check": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/clipboard-check.jsx"
@@ -9078,14 +9106,6 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/comet.jsx"
     },
-    "./command": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/c/command.jsx"
-    },
-    "./command-off": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/c/command-off.jsx"
-    },
     "./compass": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/compass.jsx"
@@ -9546,6 +9566,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/crosshair.jsx"
     },
+    "./crosshair-circle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/crosshair-circle.jsx"
+    },
     "./crown": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/crown.jsx"
@@ -9585,6 +9609,10 @@
     "./cube-3d-sphere-off": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cube-3d-sphere-off.jsx"
+    },
+    "./cube-glass": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cube-glass.jsx"
     },
     "./cube-off": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9905,6 +9933,10 @@
     "./currency-zloty": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/currency-zloty.jsx"
+    },
+    "./current-direct": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/current-direct.jsx"
     },
     "./current-location": {
       "types": "./types/hqrkovbr.d.ts",
@@ -15758,6 +15790,46 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/keyboard.jsx"
     },
+    "./keyboard-alt": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-alt.jsx"
+    },
+    "./keyboard-backspace": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-backspace.jsx"
+    },
+    "./keyboard-backspace-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-backspace-filled.jsx"
+    },
+    "./keyboard-backspace-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-backspace-right.jsx"
+    },
+    "./keyboard-caps-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-caps-lock.jsx"
+    },
+    "./keyboard-caps-lock-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-caps-lock-filled.jsx"
+    },
+    "./keyboard-command": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-command.jsx"
+    },
+    "./keyboard-command-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-command-off.jsx"
+    },
+    "./keyboard-enter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-enter.jsx"
+    },
+    "./keyboard-escape": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-escape.jsx"
+    },
     "./keyboard-filled": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/keyboard-filled.jsx"
@@ -15766,9 +15838,25 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/keyboard-hide.jsx"
     },
+    "./keyboard-keypad-enter": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-keypad-enter.jsx"
+    },
     "./keyboard-off": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/k/keyboard-off.jsx"
+    },
+    "./keyboard-option": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-option.jsx"
+    },
+    "./keyboard-shift": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-shift.jsx"
+    },
+    "./keyboard-shift-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/k/keyboard-shift-filled.jsx"
     },
     "./keyboard-show": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16765,6 +16853,10 @@
     "./list-numbers": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/list-numbers.jsx"
+    },
+    "./list-numbers-increment": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/list-numbers-increment.jsx"
     },
     "./list-search": {
       "types": "./types/hqrkovbr.d.ts",
@@ -19958,10 +20050,6 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/opposition.jsx"
     },
-    "./option": {
-      "types": "./types/hqrkovbr.d.ts",
-      "default": "./components/o/option.jsx"
-    },
     "./orbit": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/orbit.jsx"
@@ -20537,6 +20625,14 @@
     "./person-mind-body": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/person-mind-body.jsx"
+    },
+    "./person-walk-arrival": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-walk-arrival.jsx"
+    },
+    "./person-walk-departure": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/person-walk-departure.jsx"
     },
     "./perspective": {
       "types": "./types/hqrkovbr.d.ts",
@@ -22709,6 +22805,10 @@
     "./scan-cube": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/scan-cube.jsx"
+    },
+    "./scan-exclamation": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/scan-exclamation.jsx"
     },
     "./scan-eye": {
       "types": "./types/hqrkovbr.d.ts",
@@ -27738,6 +27838,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/waveform.jsx"
     },
+    "./waves-3-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/waves-3-down.jsx"
+    },
+    "./waves-3-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/waves-3-left.jsx"
+    },
+    "./waves-3-right": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/waves-3-right.jsx"
+    },
+    "./waves-3-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/waves-3-up.jsx"
+    },
     "./waves-electricity": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/waves-electricity.jsx"
@@ -28382,6 +28498,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arrow-top-tail.jsx"
     },
+    "./backspace": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/backspace.jsx"
+    },
+    "./backspace-filled": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/backspace-filled.jsx"
+    },
     "./ballon": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/ballon.jsx"
@@ -28674,6 +28798,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/code-asterix.jsx"
     },
+    "./command": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/command.jsx"
+    },
+    "./command-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/command-off.jsx"
+    },
     "./currency-bath": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/currency-bath.jsx"
@@ -28889,6 +29021,10 @@
     "./mood-suprised": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mood-suprised.jsx"
+    },
+    "./option": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/option.jsx"
     },
     "./packge-export": {
       "types": "./types/hqrkovbr.d.ts",

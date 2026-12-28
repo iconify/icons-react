@@ -1,0 +1,8 @@
+.s_nxfbbxw {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 17v-3m4 3v-6m4 6V8m4 9V5M3 21h18");
+}

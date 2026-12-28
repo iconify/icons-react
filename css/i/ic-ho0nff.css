@@ -1,0 +1,8 @@
+.ic-ho0nff {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M6 17V5m4 12V8m4 9v-6m4 6v-3M3 21h18");
+}

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/thesvg-color",
   "type": "module",
-  "version": "1.0.41",
+  "version": "1.0.42",
   "homepage": "https://icon-sets.iconify.design/thesvg-color/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -322,6 +322,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/adroll.jsx"
     },
+    "./advanced-community": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/advanced-community.jsx"
+    },
     "./advent-of-code": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/advent-of-code.jsx"
@@ -613,6 +617,10 @@
     "./alaska-airlines-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/alaska-airlines-light.jsx"
+    },
+    "./alba": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/alba.jsx"
     },
     "./albert-heijn": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1601,6 +1609,14 @@
     "./audition": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/audition.jsx"
+    },
+    "./augment-code-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/augment-code-dark.jsx"
+    },
+    "./augment-code-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/augment-code-light.jsx"
     },
     "./aurelia": {
       "types": "./types/hqrkovbr.d.ts",
@@ -3350,6 +3366,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/civitai.jsx"
     },
+    "./civitaired": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/civitaired.jsx"
+    },
     "./civo": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/civo.jsx"
@@ -4569,6 +4589,10 @@
     "./de-longhi": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/de-longhi.jsx"
+    },
+    "./debezium": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/debezium.jsx"
     },
     "./debian": {
       "types": "./types/hqrkovbr.d.ts",
@@ -6974,6 +6998,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/ghostty.jsx"
     },
+    "./gigabyte": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gigabyte.jsx"
+    },
     "./gimp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gimp.jsx"
@@ -7438,6 +7466,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/google-colaboratory.jsx"
     },
+    "./google-contacts-2026": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/google-contacts-2026.jsx"
+    },
     "./google-container-optimized-os": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/google-container-optimized-os.jsx"
@@ -7849,6 +7881,10 @@
     "./grunt": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/grunt.jsx"
+    },
+    "./grupay": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/grupay.jsx"
     },
     "./grupo-televisa": {
       "types": "./types/hqrkovbr.d.ts",
@@ -9150,6 +9186,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/izzyondroid.jsx"
     },
+    "./j-tools": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/j-tools.jsx"
+    },
     "./jabber": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jabber.jsx"
@@ -10133,6 +10173,10 @@
     "./ladybird": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/ladybird.jsx"
+    },
+    "./ladybird-legacy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/ladybird-legacy.jsx"
     },
     "./lambda": {
       "types": "./types/hqrkovbr.d.ts",
@@ -14094,6 +14138,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/parity-substrate.jsx"
     },
+    "./parola": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/parola.jsx"
+    },
     "./parrot-security": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/parrot-security.jsx"
@@ -15421,6 +15469,10 @@
     "./pyup": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pyup.jsx"
+    },
+    "./pzaz": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pzaz.jsx"
     },
     "./qantas": {
       "types": "./types/hqrkovbr.d.ts",
@@ -16962,6 +17014,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/seonib.jsx"
     },
+    "./seonix": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/seonix.jsx"
+    },
     "./seoul-broadcasting-system": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/seoul-broadcasting-system.jsx"
@@ -17338,6 +17394,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/slint.jsx"
     },
+    "./smarfle": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/smarfle.jsx"
+    },
     "./smart": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/smart.jsx"
@@ -17409,6 +17469,10 @@
     "./snowpack": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/snowpack.jsx"
+    },
+    "./snowplow": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/snowplow.jsx"
     },
     "./snyk": {
       "types": "./types/hqrkovbr.d.ts",
@@ -21681,6 +21745,10 @@
     "./zoho": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zoho.jsx"
+    },
+    "./zoho-desk": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zoho-desk.jsx"
     },
     "./zohomail": {
       "types": "./types/hqrkovbr.d.ts",

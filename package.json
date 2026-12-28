@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/simple-icons",
   "type": "module",
-  "version": "1.0.38",
+  "version": "1.0.39",
   "homepage": "https://icon-sets.iconify.design/simple-icons/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC0-1.0",
@@ -11806,6 +11806,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/simpleiconscdn.jsx"
     },
+    "./simpleiconsstandard": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/simpleiconsstandard.jsx"
+    },
     "./simplelocalize": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/simplelocalize.jsx"
@@ -11829,6 +11833,10 @@
     "./singaporeairlines": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/singaporeairlines.jsx"
+    },
+    "./singlepath": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/singlepath.jsx"
     },
     "./singlestore": {
       "types": "./types/hqrkovbr.d.ts",

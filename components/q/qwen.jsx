@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/h/h2cwerb7p.css';
+import '../../css/h/hro7f_bgc.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="h2cwerb7p"/>`,
+		"content": `<path class="hro7f_bgc"/>`,
 		"fallback": "simple-icons:qwen",
 	});
 }

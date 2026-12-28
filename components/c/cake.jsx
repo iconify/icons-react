@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="lenvu_jmr"/>`,
+		"content": `<path class="lenvu_jmr"/>`,
 		"fallback": "token:cake",
 	});
 }

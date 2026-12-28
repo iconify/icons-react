@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="k7knhzb_t"/>`,
+		"content": `<path class="k7knhzb_t"/>`,
 		"fallback": "token:orare",
 	});
 }

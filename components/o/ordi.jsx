@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="vpwtmbbva"/><path clip-rule="evenodd" class="w3w4p5b0j"/>`,
+		"content": `<path class="vpwtmbbva"/><path class="w3w4p5b0j"/>`,
 		"fallback": "token:ordi",
 	});
 }

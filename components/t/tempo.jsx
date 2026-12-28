@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="cq_jegu-p"/>`,
+		"content": `<path class="cq_jegu-p"/>`,
 		"fallback": "token:tempo",
 	});
 }

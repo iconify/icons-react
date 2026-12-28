@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="g82cs2e2y"/>`,
+		"content": `<path class="g82cs2e2y"/>`,
 		"fallback": "token:ali",
 	});
 }

@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="xvzfdpbjs"/><path class="gicv_hb8e"/>`,
+		"content": `<path class="xvzfdpbjs"/><path class="gicv_hb8e"/>`,
 		"fallback": "token:allin",
 	});
 }

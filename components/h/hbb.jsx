@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="e-64hbpsi"/>`,
+		"content": `<path class="e-64hbpsi"/>`,
 		"fallback": "token:hbb",
 	});
 }

@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="lmci96b0l"/>`,
+		"content": `<path class="lmci96b0l"/>`,
 		"fallback": "token:backpack",
 	});
 }

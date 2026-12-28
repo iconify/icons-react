@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="i4n5wplky"/><path class="ow091_bxo"/>`,
+		"content": `<path class="i4n5wplky"/><path class="ow091_bxo"/>`,
 		"fallback": "token:geni",
 	});
 }

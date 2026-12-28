@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="mnra-dbom"/>`,
+		"content": `<path class="mnra-dbom"/>`,
 		"fallback": "token:fear",
 	});
 }

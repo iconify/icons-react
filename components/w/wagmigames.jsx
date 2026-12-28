@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="l3-5_c46r"/><path class="fgtzzk1mv"/>`,
+		"content": `<path class="l3-5_c46r"/><path class="fgtzzk1mv"/>`,
 		"fallback": "token:wagmigames",
 	});
 }

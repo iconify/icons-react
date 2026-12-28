@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="gv9r89btn"/>`,
+		"content": `<path class="gv9r89btn"/>`,
 		"fallback": "token:portal",
 	});
 }

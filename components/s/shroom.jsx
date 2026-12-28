@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="zeegcrzdm"/>`,
+		"content": `<path class="zeegcrzdm"/>`,
 		"fallback": "token:shroom",
 	});
 }

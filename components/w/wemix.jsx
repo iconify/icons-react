@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="vtbocxb4x"/>`,
+		"content": `<path class="vtbocxb4x"/>`,
 		"fallback": "token:wemix",
 	});
 }

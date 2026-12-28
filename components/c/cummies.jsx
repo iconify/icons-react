@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="hgl_jgbvu"/><path clip-rule="evenodd" class="k_3-ad-xi"/>`,
+		"content": `<path class="hgl_jgbvu"/><path class="k_3-ad-xi"/>`,
 		"fallback": "token:cummies",
 	});
 }

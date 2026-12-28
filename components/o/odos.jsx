@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="ezvi_qpnx"/>`,
+		"content": `<path class="ezvi_qpnx"/>`,
 		"fallback": "token:odos",
 	});
 }

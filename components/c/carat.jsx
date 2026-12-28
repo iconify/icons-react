@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="c5jk9l41j"/>`,
+		"content": `<path class="c5jk9l41j"/>`,
 		"fallback": "token:carat",
 	});
 }

@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="tnhl-5bip"/>`,
+		"content": `<path class="tnhl-5bip"/>`,
 		"fallback": "token:radio",
 	});
 }

@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="hamr9_e6u"/>`,
+		"content": `<path class="hamr9_e6u"/>`,
 		"fallback": "token:vpad",
 	});
 }

@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="kffahnbbr"/><path clip-rule="evenodd" class="mozq0wb3k"/><path clip-rule="evenodd" class="mgux98c7x"/><path class="nltiuzm9b"/>`,
+		"content": `<path class="kffahnbbr"/><path class="mozq0wb3k"/><path class="mgux98c7x"/><path class="nltiuzm9b"/>`,
 		"fallback": "token:vr",
 	});
 }

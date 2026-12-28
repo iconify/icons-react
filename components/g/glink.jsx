@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="mq601vtik"/><path class="om7fi_u-e"/>`,
+		"content": `<path class="mq601vtik"/><path class="om7fi_u-e"/>`,
 		"fallback": "token:glink",
 	});
 }

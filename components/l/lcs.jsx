@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><path id="SVGWCs6ObpT" class="iib_u5vix"/></defs><use href="#SVGWCs6ObpT"/><use href="#SVGWCs6ObpT"/><path clip-rule="evenodd" class="espirmbhi"/><path class="ogrg-o-wi"/><path clip-rule="evenodd" class="s_5ru8bnc"/>`,
+		"content": `<defs><path id="SVGWCs6ObpT" class="iib_u5vix"/></defs><use href="#SVGWCs6ObpT"/><use href="#SVGWCs6ObpT"/><path class="espirmbhi"/><path class="ogrg-o-wi"/><path class="s_5ru8bnc"/>`,
 		"fallback": "token:lcs",
 	});
 }

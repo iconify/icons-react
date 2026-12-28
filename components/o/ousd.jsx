@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="o4-wcftdv"/><path clip-rule="evenodd" class="x4rg6acqw"/>`,
+		"content": `<path class="o4-wcftdv"/><path class="x4rg6acqw"/>`,
 		"fallback": "token:ousd",
 	});
 }

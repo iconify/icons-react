@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="zmaldu_ew"/>`,
+		"content": `<path class="zmaldu_ew"/>`,
 		"fallback": "token:btg",
 	});
 }

@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="kvi_gobnv"/>`,
+		"content": `<path class="kvi_gobnv"/>`,
 		"fallback": "token:lua",
 	});
 }

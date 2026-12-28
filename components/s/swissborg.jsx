@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="m2hovyb_y"/>`,
+		"content": `<path class="m2hovyb_y"/>`,
 		"fallback": "token:swissborg",
 	});
 }

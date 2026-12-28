@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="riomwtb3m"/><path class="xcwrauxib"/><path class="ltwci7nut"/>`,
+		"content": `<path class="riomwtb3m"/><path class="xcwrauxib"/><path class="ltwci7nut"/>`,
 		"fallback": "token:planets",
 	});
 }

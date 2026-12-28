@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="fiugobc0l"/><path class="bc69m5bpz"/>`,
+		"content": `<path class="fiugobc0l"/><path class="bc69m5bpz"/>`,
 		"fallback": "token:blur",
 	});
 }

@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="lvpuvrb8r"/>`,
+		"content": `<path class="lvpuvrb8r"/>`,
 		"fallback": "token:usdt",
 	});
 }

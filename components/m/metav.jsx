@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="ss2xjkb3d"/><path class="n_iamfbpj"/>`,
+		"content": `<path class="ss2xjkb3d"/><path class="n_iamfbpj"/>`,
 		"fallback": "token:metav",
 	});
 }

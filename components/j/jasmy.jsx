@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="pf19libts"/>`,
+		"content": `<path class="pf19libts"/>`,
 		"fallback": "token:jasmy",
 	});
 }

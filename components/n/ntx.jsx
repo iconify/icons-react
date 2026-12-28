@@ -21,7 +21,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="g3nvh49ql"/><path class="n41t1xxpe"/><path clip-rule="evenodd" class="novijkf7a"/><path class="wphp800ob"/><path clip-rule="evenodd" class="kviwpdzkz"/><path class="n3mb9k1qu"/><path clip-rule="evenodd" class="tq75mvvgu"/><path class="qqm6hf3-m"/><path clip-rule="evenodd" class="gqomaqbjc"/><path class="dxwm1x4cs"/><path clip-rule="evenodd" class="a2n_1eb0d"/>`,
+		"content": `<path class="g3nvh49ql"/><path class="n41t1xxpe"/><path class="novijkf7a"/><path class="wphp800ob"/><path class="kviwpdzkz"/><path class="n3mb9k1qu"/><path class="tq75mvvgu"/><path class="qqm6hf3-m"/><path class="gqomaqbjc"/><path class="dxwm1x4cs"/><path class="a2n_1eb0d"/>`,
 		"fallback": "token:ntx",
 	});
 }

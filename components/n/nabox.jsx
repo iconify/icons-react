@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="tgyn-qbco"/><path clip-rule="evenodd" class="i700k7_wg"/>`,
+		"content": `<path class="tgyn-qbco"/><path class="i700k7_wg"/>`,
 		"fallback": "token:nabox",
 	});
 }

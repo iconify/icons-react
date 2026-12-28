@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="m3eb4sd6f"/><path clip-rule="evenodd" class="v-vpnibfp"/>`,
+		"content": `<path class="m3eb4sd6f"/><path class="v-vpnibfp"/>`,
 		"fallback": "token:xno",
 	});
 }

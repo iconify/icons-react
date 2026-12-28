@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="wetsv3agd"/><path clip-rule="evenodd" class="quihcfbar"/><path class="k8agsabod"/>`,
+		"content": `<path class="wetsv3agd"/><path class="quihcfbar"/><path class="k8agsabod"/>`,
 		"fallback": "token:renbtc",
 	});
 }

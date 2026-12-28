@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="q_g2vzb_a"/>`,
+		"content": `<path class="q_g2vzb_a"/>`,
 		"fallback": "token:manta-pacific",
 	});
 }

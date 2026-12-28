@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="qq36llb-i"/>`,
+		"content": `<path class="qq36llb-i"/>`,
 		"fallback": "token:tbtc",
 	});
 }

@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g clip-rule="evenodd" class="n1lsf0bnc"><path class="tzau5etuq"/><path class="ofv9r1bkc"/></g>`,
+		"content": `<g class="n1lsf0bnc"><path class="tzau5etuq"/><path class="ofv9r1bkc"/></g>`,
 		"fallback": "token:juris",
 	});
 }

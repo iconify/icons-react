@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="splgddcpv"/>`,
+		"content": `<path class="splgddcpv"/>`,
 		"fallback": "token:neo-x",
 	});
 }

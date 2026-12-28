@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="qapg4nbep"/><path class="ttfe232er"/>`,
+		"content": `<path class="qapg4nbep"/><path class="ttfe232er"/>`,
 		"fallback": "token:carbon",
 	});
 }

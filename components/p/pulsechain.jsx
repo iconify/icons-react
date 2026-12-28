@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="d86hyrbtt"/>`,
+		"content": `<path class="d86hyrbtt"/>`,
 		"fallback": "token:pulsechain",
 	});
 }

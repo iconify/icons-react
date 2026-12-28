@@ -15,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="zfo7ih4ii"/><path class="uo8ej_iun"/><path class="hbsz9tbuj"/><path clip-rule="evenodd" class="uxr0fqbrg"/><path class="k7hj2lt9d"/>`,
+		"content": `<path class="zfo7ih4ii"/><path class="uo8ej_iun"/><path class="hbsz9tbuj"/><path class="uxr0fqbrg"/><path class="k7hj2lt9d"/>`,
 		"fallback": "token:bbank",
 	});
 }

@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="fi4gflb_o"/><path class="srtt_j7am"/><path class="zv6lc8bha"/>`,
+		"content": `<path class="fi4gflb_o"/><path class="srtt_j7am"/><path class="zv6lc8bha"/>`,
 		"fallback": "token:vsta",
 	});
 }

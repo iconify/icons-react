@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="lvnfzn9zr"/>`,
+		"content": `<path class="lvnfzn9zr"/>`,
 		"fallback": "token:optopia",
 	});
 }

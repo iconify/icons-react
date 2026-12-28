@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g clip-rule="evenodd" class="n1lsf0bnc"><path class="i1sg4lbhw"/><path class="r0jd0fpwr"/></g>`,
+		"content": `<g class="n1lsf0bnc"><path class="i1sg4lbhw"/><path class="r0jd0fpwr"/></g>`,
 		"fallback": "token:qtcon",
 	});
 }

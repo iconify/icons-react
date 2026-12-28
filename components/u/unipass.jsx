@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="h3wda84-i"/>`,
+		"content": `<path class="h3wda84-i"/>`,
 		"fallback": "token:unipass",
 	});
 }

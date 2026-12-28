@@ -24,7 +24,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="ury6c83fr"/><path clip-rule="evenodd" class="x91udfb2n"/><path class="uereeiwkx"/><path class="niku9i3zl"/><path class="wnpw1c4cm"/><path class="scmvo830e"/><path class="vnw2pab7j"/><path class="dax60kygw"/><path class="r5r7n1yui"/><path class="s88b243ne"/><path class="miulme4xg"/><path class="wwq6fqn3u"/><path class="j17hq-b9g"/><path class="ia8f4tbnv"/>`,
+		"content": `<path class="ury6c83fr"/><path class="x91udfb2n"/><path class="uereeiwkx"/><path class="niku9i3zl"/><path class="wnpw1c4cm"/><path class="scmvo830e"/><path class="vnw2pab7j"/><path class="dax60kygw"/><path class="r5r7n1yui"/><path class="s88b243ne"/><path class="miulme4xg"/><path class="wwq6fqn3u"/><path class="j17hq-b9g"/><path class="ia8f4tbnv"/>`,
 		"fallback": "token:mcrt",
 	});
 }

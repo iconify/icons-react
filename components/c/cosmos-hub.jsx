@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="k9p35ebyv"/><path clip-rule="evenodd" class="tn1bqmqhf"/><path class="fle4ekbxc"/><path clip-rule="evenodd" class="m2bcqj2zn"/>`,
+		"content": `<path class="k9p35ebyv"/><path class="tn1bqmqhf"/><path class="fle4ekbxc"/><path class="m2bcqj2zn"/>`,
 		"fallback": "token:cosmos-hub",
 	});
 }

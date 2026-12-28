@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ya01r5b4e"/><path clip-rule="evenodd" class="t_5-mteix"/>`,
+		"content": `<path class="ya01r5b4e"/><path class="t_5-mteix"/>`,
 		"fallback": "token:iris",
 	});
 }

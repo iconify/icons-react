@@ -20,7 +20,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="slqv_dhqf"/><path class="ksgya3_qm"/><path class="dr2-v9bwc"/><path class="ob-_i1-0v"/><path class="f_dca-cey"/><path class="zj47flp1s"/><path clip-rule="evenodd" class="utg5phbpu"/><path class="a14uykieb"/><path clip-rule="evenodd" class="gm7gb9bqb"/><path class="aj7j6xbdr"/>`,
+		"content": `<path class="slqv_dhqf"/><path class="ksgya3_qm"/><path class="dr2-v9bwc"/><path class="ob-_i1-0v"/><path class="f_dca-cey"/><path class="zj47flp1s"/><path class="utg5phbpu"/><path class="a14uykieb"/><path class="gm7gb9bqb"/><path class="aj7j6xbdr"/>`,
 		"fallback": "token:lufc",
 	});
 }

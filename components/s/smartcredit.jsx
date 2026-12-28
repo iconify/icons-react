@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="u83z0jbcn"/>`,
+		"content": `<path class="u83z0jbcn"/>`,
 		"fallback": "token:smartcredit",
 	});
 }

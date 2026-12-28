@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="hpepx755w"/>`,
+		"content": `<path class="hpepx755w"/>`,
 		"fallback": "token:tfuel",
 	});
 }

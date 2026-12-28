@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="u1okqdbgr"/><path clip-rule="evenodd" class="bq-mafblk"/>`,
+		"content": `<path class="u1okqdbgr"/><path class="bq-mafblk"/>`,
 		"fallback": "token:hedera-hashgraph",
 	});
 }

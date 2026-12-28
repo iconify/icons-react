@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="dzcjnpb0f"/>`,
+		"content": `<path class="dzcjnpb0f"/>`,
 		"fallback": "token:gxc",
 	});
 }

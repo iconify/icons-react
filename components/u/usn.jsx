@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="vunaabcms"/><path clip-rule="evenodd" class="om-jm0bjh"/>`,
+		"content": `<path class="vunaabcms"/><path class="om-jm0bjh"/>`,
 		"fallback": "token:usn",
 	});
 }

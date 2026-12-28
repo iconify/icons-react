@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ob6w07hra"/><path clip-rule="evenodd" class="webixmbuy"/>`,
+		"content": `<path class="ob6w07hra"/><path class="webixmbuy"/>`,
 		"fallback": "token:hst",
 	});
 }

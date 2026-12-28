@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="wtlmueb0q"/><path clip-rule="evenodd" class="fckebnbbh"/>`,
+		"content": `<path class="wtlmueb0q"/><path class="fckebnbbh"/>`,
 		"fallback": "token:cws",
 	});
 }

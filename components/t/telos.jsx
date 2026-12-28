@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="hxs0vnbaf"/>`,
+		"content": `<path class="hxs0vnbaf"/>`,
 		"fallback": "token:telos",
 	});
 }

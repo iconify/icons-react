@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="drv6t-b4e"/><path class="jnwm9c43p"/>`,
+		"content": `<path class="drv6t-b4e"/><path class="jnwm9c43p"/>`,
 		"fallback": "token:theta",
 	});
 }

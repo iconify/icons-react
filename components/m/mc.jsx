@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="i5_3hdchp"/><path class="vlf_obbzr"/>`,
+		"content": `<path class="i5_3hdchp"/><path class="vlf_obbzr"/>`,
 		"fallback": "token:mc",
 	});
 }

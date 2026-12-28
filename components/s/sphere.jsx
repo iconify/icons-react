@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="icfnvtb-k"/>`,
+		"content": `<path class="icfnvtb-k"/>`,
 		"fallback": "token:sphere",
 	});
 }

@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="nvskf6bla"/>`,
+		"content": `<path class="nvskf6bla"/>`,
 		"fallback": "token:vext",
 	});
 }

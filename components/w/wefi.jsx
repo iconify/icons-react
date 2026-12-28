@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="p_x3yq_dc"/>`,
+		"content": `<path class="p_x3yq_dc"/>`,
 		"fallback": "token:wefi",
 	});
 }

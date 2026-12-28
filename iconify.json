@@ -2,8 +2,8 @@
 	"prefix": "token",
 	"info": {
 		"name": "Web3 Icons",
-		"total": 1798,
-		"version": "4.0.61",
+		"total": 1799,
+		"version": "4.1.1",
 		"author": {
 			"name": "0xa3k5",
 			"url": "https://github.com/0xa3k5/web3icons"
@@ -25,5 +25,5 @@
 		"category": "Logos",
 		"palette": false
 	},
-	"lastModified": 1796023261
+	"lastModified": 1798445482
 }

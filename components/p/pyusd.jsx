@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path clip-rule="evenodd" class="yp7t3jbtd"/>`,
+		"content": `<path class="yp7t3jbtd"/>`,
 		"fallback": "token:pyusd",
 	});
 }

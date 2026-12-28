@@ -1,0 +1,6 @@
+.w2spfctbz {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M246.8 202.9q0-1 1-1c1-.2 1 .4 1 1s-.4 1-1 1a1 1 0 0 1-1-1m15.3 2q.1-1 1-1t1 1q0 1-1 1a1 1 0 0 1-.9-1");
+}

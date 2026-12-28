@@ -1,0 +1,7 @@
+.wwglrgb7g {
+  fill: var(--svg-color--ccc, #ccc);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--gray, gray);
+  stroke-linejoin: round;
+  d: path("M398.2 306.2c-7.2-6.1-12.1-18.5-14.5-27.3a59 59 0 0 1-15 27.2c7.8 7 13 18.7 15 27.6a62 62 0 0 1 14.5-27.5z");
+}

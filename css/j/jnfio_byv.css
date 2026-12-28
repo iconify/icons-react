@@ -1,0 +1,6 @@
+.jnfio_byv {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-1px, 0.1px);
+  d: path("M263.7 228.2v-6.5m-3 6.7v-7m-2.2 7v-7");
+}

@@ -1,19 +1,19 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/dwuudkbbv.css';
-import '../../css/j/j3w-a3rpo.css';
-import '../../css/i/i1klsnbtp.css';
-import '../../css/c/cu9zodbna.css';
-import '../../css/w/wogcn_b2x.css';
-import '../../css/p/pyc69lyyc.css';
-import '../../css/i/ito59yllh.css';
-import '../../css/d/d0i4kcbuc.css';
-import '../../css/e/etc2wpcfj.css';
-import '../../css/q/qprf2cbtc.css';
-import '../../css/c/cylw6v-iw.css';
-import '../../css/f/fqng5-bsk.css';
-import '../../css/i/i0qihcc6t.css';
-import '../../css/s/sysmy-boy.css';
+import '../../css/s/sfv0vccia.css';
+import '../../css/y/ydto6objr.css';
+import '../../css/q/q4mo79bfe.css';
+import '../../css/u/u7tzk5s2c.css';
+import '../../css/b/b8z8v52qn.css';
+import '../../css/m/mlptdo6fo.css';
+import '../../css/k/k9dljnb-f.css';
+import '../../css/f/f9tzveb5k.css';
+import '../../css/c/cfscgbb9f.css';
+import '../../css/p/p-gyn0tdn.css';
+import '../../css/w/w3uzwnq7i.css';
+import '../../css/f/fokflbuft.css';
+import '../../css/t/tb9dxrb0j.css';
+import '../../css/l/ls85zxlci.css';
 
 const viewBox = {"width":640,"height":480};
 
@@ -24,7 +24,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="dwuudkbbv"/><path class="j3w-a3rpo"/><path class="i1klsnbtp"/><path class="cu9zodbna"/><path class="wogcn_b2x"/><path class="pyc69lyyc"/><path class="ito59yllh"/><path class="d0i4kcbuc"/><path class="etc2wpcfj"/><path class="qprf2cbtc"/><path class="cylw6v-iw"/><path class="fqng5-bsk"/><path class="i0qihcc6t"/><path class="sysmy-boy"/>`,
+		"content": `<path class="sfv0vccia"/><path class="ydto6objr"/><path class="q4mo79bfe"/><path class="u7tzk5s2c"/><path class="b8z8v52qn"/><path class="mlptdo6fo"/><path class="k9dljnb-f"/><path class="f9tzveb5k"/><path class="cfscgbb9f"/><path class="p-gyn0tdn"/><path class="w3uzwnq7i"/><path class="fokflbuft"/><path class="tb9dxrb0j"/><path class="ls85zxlci"/>`,
 		"fallback": "flag:gu-4x3",
 	});
 }

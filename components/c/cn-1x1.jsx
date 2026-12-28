@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/i/iri1-0m3t.css';
 import '../../css/g/gy85065lx.css';
+import '../../css/p/ph2k5lblk.css';
 
 const viewBox = {"width":512,"height":512};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><path id="SVGPVtwAcre" class="iri1-0m3t"/></defs><path class="gy85065lx"/><use width="30" height="20" href="#SVGPVtwAcre" transform="translate(128 128)scale(76.8)"/><use width="30" height="20" href="#SVGPVtwAcre" transform="rotate(239 142.6 -47)scale(25.5827)"/><use width="30" height="20" href="#SVGPVtwAcre" transform="rotate(-98.1 198 -82)scale(25.6)"/><use width="30" height="20" href="#SVGPVtwAcre" transform="rotate(-74 272.4 -114)scale(25.6137)"/><use width="30" height="20" href="#SVGPVtwAcre" transform="rotate(-51.3 368 -151.4)scale(25.588)"/>`,
+		"content": `<path class="gy85065lx"/><path class="ph2k5lblk"/>`,
 		"fallback": "flag:cn-1x1",
 	});
 }

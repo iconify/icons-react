@@ -1,0 +1,6 @@
+.tmmst7x7m {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("m355 262.9l-3 32.4m12-12.6a233 233 0 0 1-4.5 17.2m43.4-32.8c2.3 2 5.3 2.5 8.6 4.2m6.4 10.2l-1.7 12.5m0-12l-3 12.8M362 283.1q-2.3 8-5 15.3");
+}

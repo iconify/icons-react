@@ -1,0 +1,6 @@
+.rw1es_ekv {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M173.7 237h16.6q1 0 1 .6q0 .8-1 .8h-16.6q-1 0-1-.8t1-.7z");
+}

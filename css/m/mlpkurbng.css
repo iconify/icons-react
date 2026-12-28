@@ -1,0 +1,6 @@
+.mlpkurbng {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M330.2 216.1a1 1 0 0 1 .7 1q0 .8-1 .9a1 1 0 0 1-.9-1q0-.7.7-1");
+}

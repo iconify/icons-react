@@ -1,0 +1,6 @@
+.t_ecv0blf {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m315.8 209.6l-.5.5l-1.1-.6v-.4l1.3-.1l.3.6");
+}

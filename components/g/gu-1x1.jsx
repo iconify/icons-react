@@ -1,19 +1,19 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/q/qalyvtxlv.css';
-import '../../css/q/q04ldxbfd.css';
-import '../../css/v/vvgawydmz.css';
-import '../../css/b/be32imbsm.css';
-import '../../css/e/eg8bdnbkf.css';
-import '../../css/l/l7trt5u7g.css';
-import '../../css/e/ee8kl5bvl.css';
-import '../../css/n/nvkg3bbuo.css';
-import '../../css/i/i4s_qabtl.css';
-import '../../css/y/yrhyvnwif.css';
-import '../../css/i/iyp0gnbtu.css';
-import '../../css/w/wa0ukfbmy.css';
-import '../../css/b/b1dvgqbnr.css';
-import '../../css/t/t_77rcbzz.css';
+import '../../css/m/mzr8tczkb.css';
+import '../../css/o/o2iz69bmg.css';
+import '../../css/b/b0vr9jb-v.css';
+import '../../css/w/ww5kjcpvz.css';
+import '../../css/n/npz-8nbbu.css';
+import '../../css/n/n7ir0zbft.css';
+import '../../css/j/j3d6-sbfq.css';
+import '../../css/c/cv-u9m4vx.css';
+import '../../css/t/t7byo7bup.css';
+import '../../css/j/j53dv6brg.css';
+import '../../css/y/yberjbvfn.css';
+import '../../css/j/jj8zfrbap.css';
+import '../../css/n/nic58ttvq.css';
+import '../../css/e/emuoixtwf.css';
 
 const viewBox = {"width":512,"height":512};
 
@@ -24,7 +24,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="qalyvtxlv"/><path class="q04ldxbfd"/><path class="vvgawydmz"/><path class="be32imbsm"/><path class="eg8bdnbkf"/><path class="l7trt5u7g"/><path class="ee8kl5bvl"/><path class="nvkg3bbuo"/><path class="i4s_qabtl"/><path class="yrhyvnwif"/><path class="iyp0gnbtu"/><path class="wa0ukfbmy"/><path class="b1dvgqbnr"/><path class="t_77rcbzz"/>`,
+		"content": `<path class="mzr8tczkb"/><path class="o2iz69bmg"/><path class="b0vr9jb-v"/><path class="ww5kjcpvz"/><path class="npz-8nbbu"/><path class="n7ir0zbft"/><path class="j3d6-sbfq"/><path class="cv-u9m4vx"/><path class="t7byo7bup"/><path class="j53dv6brg"/><path class="yberjbvfn"/><path class="jj8zfrbap"/><path class="nic58ttvq"/><path class="emuoixtwf"/>`,
 		"fallback": "flag:gu-1x1",
 	});
 }

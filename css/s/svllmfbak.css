@@ -1,0 +1,6 @@
+.svllmfbak {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M285.2 235.3v.5l1 .2v-.3l-.5-.7l-.4.3");
+}

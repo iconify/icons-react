@@ -1,0 +1,5 @@
+.h08gfxbkn {
+  fill: var(--svg-color--fff, #fff);
+  fill-rule: evenodd;
+  d: path("M-44 0h960v480H-44z");
+}

@@ -1,0 +1,7 @@
+.hatcl0saw {
+  fill: var(--svg-color--64b4d1, #64b4d1);
+  stroke: var(--svg-color--00247d, #00247d);
+  stroke-miterlimit: 2.6;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M436.1 361s9.1-4.1 6.4-11.3c0 0-.8-2.5-3-2.2c0 0-3.5.1-2.9 5c0 0 1.2 4.6-.6 8.6z");
+}

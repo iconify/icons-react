@@ -1,0 +1,6 @@
+.r3cfdr2bs {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-1px, 0.1px);
+  d: path("m269 224l-.2-.2v-.3l.5.4l.3.2v.2h-.2l-.3-.3");
+}

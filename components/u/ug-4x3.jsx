@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/t/t8i3-uijz.css';
-import '../../css/f/fcgns2b2x.css';
-import '../../css/d/d-dq8ce9i.css';
-import '../../css/j/jfgvwux5d.css';
-import '../../css/m/mxnursugx.css';
+import '../../css/f/f5uuv7mts.css';
+import '../../css/e/enlf8kd1o.css';
+import '../../css/s/snlet4ott.css';
+import '../../css/a/ac_8nj7ab.css';
 import '../../css/x/xo-47yblz.css';
 import '../../css/y/yz7qc3kvh.css';
 import '../../css/f/fg2zr-bfx.css';
@@ -32,7 +32,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><clipPath id="SVG7yqWtbFV"><path class="t8i3-uijz"/></clipPath></defs><g clip-path="url(#SVG7yqWtbFV)" transform="translate(80)scale(.9375)"><path class="fcgns2b2x"/><path class="d-dq8ce9i"/><path class="jfgvwux5d"/><path class="mxnursugx"/><path class="xo-47yblz"/><path class="yz7qc3kvh"/><path class="fg2zr-bfx"/><path class="qozjspccq"/><path class="k3tbzabzf"/><path class="ehl2u5b1m"/><path class="wcc7ojbcd"/><path class="prctj7b0b"/><path class="bdksmzhlg"/><path class="mtkfa-scz"/><path class="fad04wenl"/><path class="ukcev1qps"/><path class="hmtihoukr"/><path class="ltaj491oi"/><path class="l552vkoux"/><path class="v31srzbpf"/><path class="b394i811a"/></g>`,
+		"content": `<defs><clipPath id="SVG7yqWtbFV"><path class="t8i3-uijz"/></clipPath></defs><g clip-path="url(#SVG7yqWtbFV)" transform="translate(80)scale(.9375)"><path class="f5uuv7mts"/><path class="enlf8kd1o"/><path class="snlet4ott"/><path class="ac_8nj7ab"/><path class="xo-47yblz"/><path class="yz7qc3kvh"/><path class="fg2zr-bfx"/><path class="qozjspccq"/><path class="k3tbzabzf"/><path class="ehl2u5b1m"/><path class="wcc7ojbcd"/><path class="prctj7b0b"/><path class="bdksmzhlg"/><path class="mtkfa-scz"/><path class="fad04wenl"/><path class="ukcev1qps"/><path class="hmtihoukr"/><path class="ltaj491oi"/><path class="l552vkoux"/><path class="v31srzbpf"/><path class="b394i811a"/></g>`,
 		"fallback": "flag:ug-4x3",
 	});
 }

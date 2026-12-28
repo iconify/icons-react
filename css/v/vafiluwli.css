@@ -1,0 +1,4 @@
+.vafiluwli {
+  fill: var(--svg-color--fff, #fff);
+  d: path("M113.8 28.4L93.7 93.7l-65.3 20L93.7 134l20 65.2L134 134l65.2-20.1L134 93.7Z");
+}

@@ -1,0 +1,6 @@
+.jc-zuhuvz {
+  fill: var(--svg-color--006ec7, #006ec7);
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M427.2 251v50q-.2 19.1-5.8 33.7l-41.9-76.6l-41.7 76.6Q332.1 320 332 301v-50z");
+}

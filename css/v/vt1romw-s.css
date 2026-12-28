@@ -1,0 +1,4 @@
+.vt1romw-s {
+  fill: var(--svg-color--fff, #fff);
+  d: path("M0 0h153.8l256 170.7H512v170.6H409.8L153.8 512H0V409.4L230.2 256L0 102.6z");
+}

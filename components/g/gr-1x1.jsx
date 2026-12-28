@@ -1,13 +1,13 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/msw5q5y9z.css';
-import '../../css/f/fuevfv20x.css';
-import '../../css/e/eb_gzz0hk.css';
-import '../../css/m/m_3zqrbog.css';
-import '../../css/e/eh767h9hz.css';
-import '../../css/w/wtj3i6ixi.css';
-import '../../css/m/m1mw8ybzv.css';
-import '../../css/i/i5_quhdka.css';
+import '../../css/m/m457rvs2n.css';
+import '../../css/i/i4_2p8bjg.css';
+import '../../css/n/nc-i8uqjn.css';
+import '../../css/t/tp4h_ac6u.css';
+import '../../css/e/ekqmqgbvq.css';
+import '../../css/j/j0b4ajqvc.css';
+import '../../css/p/pj77hwbje.css';
+import '../../css/s/s51l5h0yv.css';
 import '../../css/l/l995ppbxl.css';
 import '../../css/v/v4oj9cbzl.css';
 import '../../css/w/wynmv5_lw.css';
@@ -23,7 +23,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="msw5q5y9z"/><path class="fuevfv20x"/><path class="eb_gzz0hk"/><path class="m_3zqrbog"/><path class="eh767h9hz"/><path class="wtj3i6ixi"/><path class="m1mw8ybzv"/><path class="i5_quhdka"/><path class="l995ppbxl"/><g class="v4oj9cbzl"><path class="wynmv5_lw"/><path class="twszq4c2c"/></g><path class="lsg0qryzj"/>`,
+		"content": `<path class="m457rvs2n"/><path class="i4_2p8bjg"/><path class="nc-i8uqjn"/><path class="tp4h_ac6u"/><path class="ekqmqgbvq"/><path class="j0b4ajqvc"/><path class="pj77hwbje"/><path class="s51l5h0yv"/><path class="l995ppbxl"/><g class="v4oj9cbzl"><path class="wynmv5_lw"/><path class="twszq4c2c"/></g><path class="lsg0qryzj"/>`,
 		"fallback": "flag:gr-1x1",
 	});
 }

@@ -1,0 +1,6 @@
+.t1hwl-buy {
+  fill: var(--svg-color--fff, #fff);
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M263.2 216.4q.2-1 1.1-1.1c1-.2 1 .5 1 1q0 1-1 1.2a1 1 0 0 1-1.1-1m16.4 2q.1-1 1-1.1a1 1 0 0 1 1.2 1q-.1 1-1.1 1.2a1 1 0 0 1-1-1");
+}

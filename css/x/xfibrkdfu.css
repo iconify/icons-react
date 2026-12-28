@@ -1,0 +1,6 @@
+.xfibrkdfu {
+  fill: var(--svg-color--bca76b, #bca76b);
+  stroke: var(--svg-color--472b1f, #472b1f);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m516.5 212l-.4 62.4l4.6-.2l-2-62.5z");
+}

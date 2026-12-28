@@ -1,0 +1,4 @@
+.byr_s012a {
+  fill: var(--svg-color--e8112d, #e8112d);
+  d: path("M260 0h120v480H260z");
+}

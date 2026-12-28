@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/l/lqijlihkr.css';
+import '../../css/y/yxsmbmbhx.css';
 import '../../css/e/e7vpmh2zb.css';
 import '../../css/f/fihao-rss.css';
 import '../../css/i/ir65bhngh.css';
@@ -44,7 +44,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="lqijlihkr"/><path class="e7vpmh2zb"/><g transform="scale(.8)" class="fihao-rss"><g id="SVGIvDRedRx"><path class="ir65bhngh"/><g class="nl157099w"><path class="xc2n-mbtb"/><path class="xkistibgu"/></g><circle class="khd_sob_l"/><circle class="fn0q5_bta"/><circle class="cyzi9hm2u"/><circle class="vazfwru1p"/><circle class="a4fos4xqs"/><circle class="pj_-voy7o"/><circle class="gi0-l9byl"/><circle class="oa2dxacao"/><circle class="i7k-s0f2l"/><circle class="hiol71biz"/><circle class="c8kdu3bjv"/><circle class="zan78vrjn"/><path class="xuigtte1p"/></g><use width="100%" height="100%" href="#SVGIvDRedRx" transform="matrix(-1 0 0 1 444 0)"/><path class="rqm1sbb0z"/><circle class="k4lsuwbdq"/><circle class="ig_jyibtw"/><path class="c651r2bii"/><path class="lu9i9gojx"/><path class="micbrkbfy"/><g class="nl157099w"><path class="n0t8bubcu"/><circle class="sidgzt-fn"/><circle class="x4586mb9r"/><circle class="mj8z0z47c"/><circle class="pti8idsjy"/><circle class="hk8vreipg"/><path class="ayzx7p5-w"/><path class="blcn04bii"/></g></g>`,
+		"content": `<path class="yxsmbmbhx"/><path class="e7vpmh2zb"/><g transform="translate(-17.5)scale(.8)" class="fihao-rss"><g id="SVGIvDRedRx"><path class="ir65bhngh"/><g class="nl157099w"><path class="xc2n-mbtb"/><path class="xkistibgu"/></g><circle class="khd_sob_l"/><circle class="fn0q5_bta"/><circle class="cyzi9hm2u"/><circle class="vazfwru1p"/><circle class="a4fos4xqs"/><circle class="pj_-voy7o"/><circle class="gi0-l9byl"/><circle class="oa2dxacao"/><circle class="i7k-s0f2l"/><circle class="hiol71biz"/><circle class="c8kdu3bjv"/><circle class="zan78vrjn"/><path class="xuigtte1p"/></g><use width="100%" height="100%" href="#SVGIvDRedRx" transform="matrix(-1 0 0 1 444 0)"/><path class="rqm1sbb0z"/><circle class="k4lsuwbdq"/><circle class="ig_jyibtw"/><path class="c651r2bii"/><path class="lu9i9gojx"/><path class="micbrkbfy"/><g class="nl157099w"><path class="n0t8bubcu"/><circle class="sidgzt-fn"/><circle class="x4586mb9r"/><circle class="mj8z0z47c"/><circle class="pti8idsjy"/><circle class="hk8vreipg"/><path class="ayzx7p5-w"/><path class="blcn04bii"/></g></g>`,
 		"fallback": "flag:li-4x3",
 	});
 }

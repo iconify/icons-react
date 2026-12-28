@@ -1,11 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/n/nbk05b36b.css';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/x/xqqfccbvi.css';
-import '../../css/i/idanhrb6r.css';
-import '../../css/b/bv-ylbb0q.css';
-import '../../css/r/rx5_dzb2d.css';
+import '../../css/a/a1td1gdnj.css';
+import '../../css/p/po1qpacrn.css';
+import '../../css/u/ui5q4dbbl.css';
+import '../../css/b/bet-99b_k.css';
 
 const viewBox = {"width":640,"height":480};
 
@@ -16,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><clipPath id="SVGSJkC5dXi"><path class="nbk05b36b"/></clipPath></defs><g clip-path="url(#SVGSJkC5dXi)" transform="scale(.9375)" class="d2kvgvbvc"><path class="xqqfccbvi"/><path class="idanhrb6r"/><path class="bv-ylbb0q"/><path class="rx5_dzb2d"/></g>`,
+		"content": `<path class="a1td1gdnj"/><path class="po1qpacrn"/><path class="ui5q4dbbl"/><path class="bet-99b_k"/>`,
 		"fallback": "flag:tl-4x3",
 	});
 }

@@ -1,12 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/c/chqgezkkc.css';
-import '../../css/d/dloemlh-o.css';
-import '../../css/b/bi18_by6q.css';
+import '../../css/c/csp16ub9m.css';
+import '../../css/b/bmn2jwbgq.css';
 import '../../css/e/e0rkbkhfr.css';
-import '../../css/n/nv9qcacyl.css';
-import '../../css/o/opeta5ycj.css';
-import '../../css/y/y4_ym7evf.css';
+import '../../css/g/gzvk8k5xy.css';
+import '../../css/a/azsk5kbgs.css';
+import '../../css/z/z1gp_hbpk.css';
 
 const viewBox = {"width":640,"height":480};
 
@@ -17,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><clipPath id="SVGp10T1c4h"><path class="chqgezkkc"/></clipPath></defs><path class="dloemlh-o"/><path class="bi18_by6q"/><path class="e0rkbkhfr"/><g clip-path="url(#SVGp10T1c4h)" transform="matrix(.94 0 0 .94 74 -8.5)" class="nv9qcacyl"><circle transform="matrix(.54 0 0 .54 -25.8 74)" class="opeta5ycj"/><path class="y4_ym7evf"/></g>`,
+		"content": `<path class="csp16ub9m"/><path class="bmn2jwbgq"/><path class="e0rkbkhfr"/><g transform="translate(320 240)scale(1.33333)"><circle class="gzvk8k5xy"/><g id="SVGuFjNScNY"><path class="azsk5kbgs"/><path class="z1gp_hbpk"/></g><use width="100%" height="100%" href="#SVGuFjNScNY" transform="rotate(72)"/><use width="100%" height="100%" href="#SVGuFjNScNY" transform="rotate(144)"/><use width="100%" height="100%" href="#SVGuFjNScNY" transform="rotate(-144)"/><use width="100%" height="100%" href="#SVGuFjNScNY" transform="rotate(-72)"/></g>`,
 		"fallback": "flag:et-4x3",
 	});
 }

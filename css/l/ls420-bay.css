@@ -1,0 +1,4 @@
+.ls420-bay {
+  fill: var(--svg-color--c8102e, #c8102e);
+  d: path("M0 0h160v480H0z");
+}

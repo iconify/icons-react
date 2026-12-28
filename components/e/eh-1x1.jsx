@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/b/b60v-hp-d.css';
-import '../../css/b/boovo_bvp.css';
-import '../../css/t/thzp7l4oa.css';
-import '../../css/o/onifibbst.css';
+import '../../css/m/ma8j-bczz.css';
+import '../../css/f/f8yvg6fch.css';
+import '../../css/w/w1a9skbdu.css';
+import '../../css/i/i0fdy0bcp.css';
 import '../../css/t/t1sx-abjs.css';
 import '../../css/g/gz9t6bcgg.css';
 import '../../css/a/a517neb4n.css';
@@ -18,7 +18,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="b60v-hp-d"/><path class="boovo_bvp"/><path class="thzp7l4oa"/><path class="onifibbst"/><g transform="translate(-135 -6.5)scale(1.02539)" class="t1sx-abjs"><circle class="gz9t6bcgg"/><circle class="a517neb4n"/><path class="kbuc3jwtr"/></g>`,
+		"content": `<path class="ma8j-bczz"/><path class="f8yvg6fch"/><path class="w1a9skbdu"/><path class="i0fdy0bcp"/><g transform="translate(-135 -6.5)scale(1.02539)" class="t1sx-abjs"><circle class="gz9t6bcgg"/><circle class="a517neb4n"/><path class="kbuc3jwtr"/></g>`,
 		"fallback": "flag:eh-1x1",
 	});
 }

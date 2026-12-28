@@ -6,10 +6,10 @@ import '../../css/k/k_cydbosl.css';
 import '../../css/u/ug9ja_b7x.css';
 import '../../css/r/rohv827mh.css';
 import '../../css/b/b-4su3blj.css';
-import '../../css/c/c28k2zsdz.css';
+import '../../css/g/g3y7grbno.css';
 import '../../css/a/apkqvdbji.css';
-import '../../css/d/df1jdixjb.css';
-import '../../css/e/eushftmit.css';
+import '../../css/c/copxcoq1f.css';
+import '../../css/r/rh6bn_bis.css';
 
 const viewBox = {"width":640,"height":480};
 
@@ -20,7 +20,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><path id="SVGxha8yeWa" class="dbzzkubzu"/></defs><path class="tk6pn2brg"/><path class="k_cydbosl"/><path class="ug9ja_b7x"/><path class="rohv827mh"/><path class="b-4su3blj"/><path class="c28k2zsdz"/><g transform="matrix(1.96 0 0 2.002 -40.8 62.9)"><use href="#SVGxha8yeWa"/><circle class="apkqvdbji"/></g><g transform="matrix(-.916 -1.77 1.733 -.935 563.4 829)"><use href="#SVGxha8yeWa"/><circle class="apkqvdbji"/></g><g transform="matrix(-1.01 1.716 -1.68 -1.031 925.4 -103.2)"><use href="#SVGxha8yeWa"/><circle class="apkqvdbji"/></g><path class="df1jdixjb"/><path class="eushftmit"/>`,
+		"content": `<defs><path id="SVGxha8yeWa" class="dbzzkubzu"/></defs><path class="tk6pn2brg"/><path class="k_cydbosl"/><path class="ug9ja_b7x"/><path class="rohv827mh"/><path class="b-4su3blj"/><path class="g3y7grbno"/><g transform="matrix(2.74513 0 0 2.6273 -261 -42)"><use href="#SVGxha8yeWa"/><circle class="apkqvdbji"/></g><g transform="matrix(-1.28294 -2.32283 2.4272 -1.22703 585.2 963.5)"><use href="#SVGxha8yeWa"/><circle class="apkqvdbji"/></g><g transform="matrix(-1.4132 2.25284 -2.3543 -1.35077 1092 -260.3)"><use href="#SVGxha8yeWa"/><circle class="apkqvdbji"/></g><path class="copxcoq1f"/><path class="rh6bn_bis"/>`,
 		"fallback": "flag:ai-4x3",
 	});
 }

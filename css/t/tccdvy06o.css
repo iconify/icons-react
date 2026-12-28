@@ -1,0 +1,7 @@
+.tccdvy06o {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m340.3 223.6l.2-1.2a3 3.2 0 0 0-3-3.1l-1.2.4");
+}

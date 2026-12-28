@@ -1,0 +1,7 @@
+.ux_64_b-n {
+  fill: var(--svg-color--c8b100, #c8b100);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M193.3 305a23.2 25.3 0 0 0 5.3 15.8v-50.1h-5.2z");
+}

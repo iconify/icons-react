@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/md-zvdmwf.css';
+import '../../css/e/erzf03bmv.css';
 import '../../css/z/z-q4y7gho.css';
 import '../../css/f/fn20arazz.css';
 
@@ -13,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="md-zvdmwf"/><path class="z-q4y7gho"/><path class="fn20arazz"/>`,
+		"content": `<path class="erzf03bmv"/><path class="z-q4y7gho"/><path class="fn20arazz"/>`,
 		"fallback": "flag:dz-1x1",
 	});
 }

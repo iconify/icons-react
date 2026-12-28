@@ -1,0 +1,7 @@
+.qpah2id-u {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M468.7 260.4s22.1-7 35.2-12.6M458.1 273s27.7-5 47-16.1l7-4.8");
+}

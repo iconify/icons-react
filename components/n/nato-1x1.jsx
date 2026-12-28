@@ -1,7 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/f/fs_wa9tld.css';
-import '../../css/g/g60wc2s7n.css';
+import '../../css/l/lun81e-uv.css';
+import '../../css/f/fxzz04bfq.css';
 
 const viewBox = {"width":512,"height":512};
 
@@ -12,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="fs_wa9tld"/><path class="g60wc2s7n"/>`,
+		"content": `<path class="fs_wa9tld"/><path class="lun81e-uv"/><path class="fxzz04bfq"/>`,
 		"fallback": "flag:nato-1x1",
 	});
 }

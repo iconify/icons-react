@@ -1,0 +1,7 @@
+.y03-jm-kv {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-miterlimit: 10;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M317.7 200.4s-.7 2.4 0 3.7");
+}

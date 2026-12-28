@@ -18,7 +18,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="bh_zu2l2j"/><path class="x7d8rfpeh"/><path class="tjemk4cys"/><g transform="translate(-49)scale(.85333)"><circle class="irufsabzs"/><g class="wgnn0l6mm"><path class="g-yvncbci"/><path class="e2qzznu2d"/><path class="clasmybek"/></g></g>`,
+		"content": `<path class="bh_zu2l2j"/><path class="x7d8rfpeh"/><path class="tjemk4cys"/><g transform="translate(-65.2)scale(.85333)"><circle class="irufsabzs"/><g class="wgnn0l6mm"><path class="g-yvncbci"/><path class="e2qzznu2d"/><path class="clasmybek"/></g></g>`,
 		"fallback": "flag:nc-1x1",
 	});
 }

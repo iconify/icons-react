@@ -1,0 +1,7 @@
+.cus8rlutw {
+  fill: var(--svg-color--c8b100, #c8b100);
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M206.1 325.4a25.2 27.4 0 0 0 5.8 16.8v-53.4h-5.7z");
+}

@@ -1,0 +1,6 @@
+.hgb_tswne {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m189 223.6l-.6.5l-1.2-.7v-.2l.1-.2h1.4l.3.6");
+}

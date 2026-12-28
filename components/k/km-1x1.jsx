@@ -1,14 +1,12 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/x/xcj15zb_z.css';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/z/zlr8xmb2k.css';
-import '../../css/y/yaua_cbab.css';
-import '../../css/i/iv_ra8whi.css';
-import '../../css/f/ffm382bpa.css';
-import '../../css/y/yfdksx-gy.css';
-import '../../css/b/b04h8_m4c.css';
-import '../../css/z/z_ek3mbuq.css';
+import '../../css/w/wvokx1b-u.css';
+import '../../css/p/p_of1ybbz.css';
+import '../../css/s/s_ccdzhad.css';
+import '../../css/n/nbzk510qm.css';
+import '../../css/a/a3ff4h-nl.css';
+import '../../css/e/ez1nx4bfk.css';
+import '../../css/m/m6g59jmhh.css';
 
 const viewBox = {"width":512,"height":512};
 
@@ -19,7 +17,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><clipPath id="SVGWxUxscwq"><path class="xcj15zb_z"/></clipPath></defs><g clip-path="url(#SVGWxUxscwq)" transform="scale(1.23)" class="d2kvgvbvc"><path class="zlr8xmb2k"/><path class="yaua_cbab"/><path class="iv_ra8whi"/><path class="ffm382bpa"/><path class="yfdksx-gy"/><path class="b04h8_m4c"/><path class="z_ek3mbuq"/></g>`,
+		"content": `<path class="wvokx1b-u"/><path class="p_of1ybbz"/><path class="s_ccdzhad"/><path class="nbzk510qm"/><path class="a3ff4h-nl"/><path class="ez1nx4bfk"/><path class="m6g59jmhh"/>`,
 		"fallback": "flag:km-1x1",
 	});
 }

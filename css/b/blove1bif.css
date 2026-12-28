@@ -1,0 +1,6 @@
+.blove1bif {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m352 216.3l3.3.8c3.3.9 10 .9 14.7-2.5s17.2-13.6 31.3-14.7");
+}

@@ -1,0 +1,6 @@
+.lxgeh12xh {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M172 202.2v.7h-2.5v-.7h1V201h-.7v-.7h.7v-.5h.4v.5h.6v.7h-.6v1.2h1");
+}

@@ -1,0 +1,6 @@
+.w18-1xs-h {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M237.6 227.2v-4.5m-2.5 4v-3.4m1.3 3.7v-4");
+}

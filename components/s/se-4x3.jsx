@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/a/aw_qod65h.css';
-import '../../css/h/hyjd_db4w.css';
+import '../../css/s/sqc8azb4c.css';
 
 const viewBox = {"width":640,"height":480};
 
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="aw_qod65h"/><path class="hyjd_db4w"/>`,
+		"content": `<path class="aw_qod65h"/><path class="sqc8azb4c"/>`,
 		"fallback": "flag:se-4x3",
 	});
 }

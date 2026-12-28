@@ -1,0 +1,6 @@
+.kyr6zebel {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-1px, 0.1px);
+  d: path("M289.6 241.2v-.2h-.3v.3h.3z");
+}

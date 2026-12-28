@@ -1,0 +1,6 @@
+.mmm2cksmt {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M206.2 289.8H256v-60.2h-49.8z");
+}

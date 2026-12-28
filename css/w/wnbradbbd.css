@@ -1,0 +1,4 @@
+.wnbradbbd {
+  fill: var(--svg-color--ed0000, #ed0000);
+  d: path("M0 0h512v512H0z");
+}

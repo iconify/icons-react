@@ -1,0 +1,7 @@
+.ngpi_7bte {
+  fill: none;
+  stroke: var(--svg-color--gray, gray);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-9px, 0.9px);
+  d: path("M344.3 306.7c.2 31.5 10.6 43 39.2 50.8c28.1-7.5 39.8-18.7 40-50.8z");
+}

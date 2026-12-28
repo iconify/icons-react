@@ -1,0 +1,7 @@
+.cffearbjh {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M250.8 279.5s-1.4 1.6-1.4 3.1s.6 2.7.6 2.7a2 2.1 0 0 0-1.4-1a1.5 1.6 0 0 0-1.5 1.6l.3.8l.5 1q.3-.6 1-.6q.9.1.9 1.1v.3h-1.2v1h1.1l-.8 1.9l1-.5l1 1.1l.7-1l1 .4l-.7-1.7h1v-1.2h-1.2v-.3q.1-1 1-1q1.2 0 1 .6l.6-1l.2-1q0-1.4-1.5-1.5q-1 0-1.4 1s.5-1.2.5-2.7s-1.3-3.2-1.3-3.2z");
+}

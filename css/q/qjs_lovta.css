@@ -1,0 +1,6 @@
+.qjs_lovta {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M321.8 241.1h16.4q1 0 1 .9q0 .7-.9.8h-16.5q-1-.1-1-.8t1-.9z");
+}

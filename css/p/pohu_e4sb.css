@@ -1,0 +1,6 @@
+.pohu_e4sb {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-1px, 0.1px);
+  d: path("M270 224.7v-.2h-.2v.2z");
+}

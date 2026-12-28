@@ -1,7 +1,7 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/w/wb5-pzbwi.css';
-import '../../css/v/v18c9fbau.css';
+import '../../css/p/prp3hcr0n.css';
+import '../../css/d/dwdj3_b_r.css';
 import '../../css/a/a0oi_9xmb.css';
 import '../../css/w/w7fuundko.css';
 import '../../css/q/q20iwwbwm.css';
@@ -19,7 +19,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="wb5-pzbwi"/><path class="v18c9fbau"/><path class="a0oi_9xmb"/><g transform="matrix(3.2 0 0 3.2 320 240)"><circle class="w7fuundko"/><circle class="q20iwwbwm"/><circle class="wm9-unbgt"/><g id="SVGENdpTcsN"><g id="SVGWPlZ7cPv"><g id="SVGfY3tleqF"><g id="SVGO0nxPkfC" class="tbe3qccdl"><circle transform="rotate(7.5 -8.8 133.5)" class="q18rhpbau"/><path class="e87ayqqgh"/></g><use width="100%" height="100%" href="#SVGO0nxPkfC" transform="rotate(15)"/></g><use width="100%" height="100%" href="#SVGfY3tleqF" transform="rotate(30)"/></g><use width="100%" height="100%" href="#SVGWPlZ7cPv" transform="rotate(60)"/></g><use width="100%" height="100%" href="#SVGENdpTcsN" transform="rotate(120)"/><use width="100%" height="100%" href="#SVGENdpTcsN" transform="rotate(-120)"/></g>`,
+		"content": `<path class="prp3hcr0n"/><path class="dwdj3_b_r"/><path class="a0oi_9xmb"/><g transform="matrix(3.7 0 0 3.7 320 240)"><circle class="w7fuundko"/><circle class="q20iwwbwm"/><circle class="wm9-unbgt"/><g id="SVGENdpTcsN"><g id="SVGWPlZ7cPv"><g id="SVGfY3tleqF"><g id="SVGO0nxPkfC" class="tbe3qccdl"><circle transform="rotate(7.5 -8.8 133.5)" class="q18rhpbau"/><path class="e87ayqqgh"/></g><use width="100%" height="100%" href="#SVGO0nxPkfC" transform="rotate(15)"/></g><use width="100%" height="100%" href="#SVGfY3tleqF" transform="rotate(30)"/></g><use width="100%" height="100%" href="#SVGWPlZ7cPv" transform="rotate(60)"/></g><use width="100%" height="100%" href="#SVGENdpTcsN" transform="rotate(120)"/><use width="100%" height="100%" href="#SVGENdpTcsN" transform="rotate(-120)"/></g>`,
 		"fallback": "flag:in-4x3",
 	});
 }

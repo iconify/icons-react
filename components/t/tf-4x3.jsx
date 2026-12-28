@@ -1,11 +1,13 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/r/r8nwneb6u.css';
 import '../../css/x/xgssbi46o.css';
-import '../../css/c/c_ask8kwh.css';
-import '../../css/n/neue8sjvp.css';
-import '../../css/r/rade5e4sw.css';
-import '../../css/l/l4lhlxmon.css';
+import '../../css/h/h8kei7d6l.css';
+import '../../css/r/rz_m_ab-s.css';
+import '../../css/k/ky8ju76uy.css';
+import '../../css/n/n1mjunbsu.css';
+import '../../css/w/who59ejfm.css';
+import '../../css/m/mqat2nb0o.css';
+import '../../css/q/qw5c_tbax.css';
 
 const viewBox = {"width":640,"height":480};
 
@@ -16,7 +18,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><path id="SVG37eRWdSg" class="r8nwneb6u"/></defs><path class="xgssbi46o"/><path class="c_ask8kwh"/><path class="neue8sjvp"/><path class="rade5e4sw"/><path class="l4lhlxmon"/><use width="100%" height="100%" x="416" y="362" href="#SVG37eRWdSg" transform="scale(1.2)"/><use width="100%" height="100%" x="371" y="328" href="#SVG37eRWdSg" transform="scale(1.2)"/><use width="100%" height="100%" x="461" y="328" href="#SVG37eRWdSg" transform="scale(1.2)"/><use width="100%" height="100%" x="333" y="227" href="#SVG37eRWdSg" transform="scale(1.2)"/><use width="100%" height="100%" x="499" y="227" href="#SVG37eRWdSg" transform="scale(1.2)"/>`,
+		"content": `<path class="xgssbi46o"/><path class="h8kei7d6l"/><path class="rz_m_ab-s"/><path class="ky8ju76uy"/><g class="n1mjunbsu"><path class="who59ejfm"/><path class="mqat2nb0o"/><path class="qw5c_tbax"/></g>`,
 		"fallback": "flag:tf-4x3",
 	});
 }

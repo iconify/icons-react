@@ -1,0 +1,6 @@
+.duey-gb_l {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M286.8 271.6v33.8c0 13.3-10.5 24.2-23.3 24.2S240 318.7 240 305.3v-33.8h46.8");
+}

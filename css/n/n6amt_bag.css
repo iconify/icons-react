@@ -1,0 +1,4 @@
+.n6amt_bag {
+  fill: var(--svg-color--00ab39, #00ab39);
+  d: path("M0 0h512v512H0z");
+}

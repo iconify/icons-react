@@ -1,12 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/n/nv9qcacyl.css';
-import '../../css/n/noow99b6h.css';
+import '../../css/t/tgrq921at.css';
+import '../../css/v/vfq2o8b8e.css';
+import '../../css/w/wev-pb_km.css';
+import '../../css/o/ofl_hln2q.css';
+import '../../css/k/k18yckc5p.css';
 import '../../css/v/vxci-bb6c.css';
-import '../../css/c/c8caqzgai.css';
-import '../../css/n/n6_3g1baq.css';
-import '../../css/v/veb0yhysz.css';
-import '../../css/a/apo48nn-i.css';
 
 const viewBox = {"width":640,"height":480};
 
@@ -17,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nv9qcacyl"><path class="noow99b6h"/><path class="vxci-bb6c"/><path class="c8caqzgai"/><path class="n6_3g1baq"/><path class="veb0yhysz"/><path class="apo48nn-i"/></g>`,
+		"content": `<path class="tgrq921at"/><circle class="vfq2o8b8e"/><path class="wev-pb_km"/><path class="ofl_hln2q"/><path class="k18yckc5p"/><path class="vxci-bb6c"/>`,
 		"fallback": "flag:mw-4x3",
 	});
 }

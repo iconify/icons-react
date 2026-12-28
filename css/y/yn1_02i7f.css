@@ -1,0 +1,8 @@
+.yn1_02i7f {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("m75.1 245l-4.4 19.4");
+}

@@ -1,0 +1,6 @@
+.cjfonobsh {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M171 201.7q.5.2.5.8q0 .9-.7 1q-1 0-1-1q0-.6.7-.8");
+}

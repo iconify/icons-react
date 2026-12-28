@@ -1,0 +1,6 @@
+.x_w3sebrk {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M286.7 277.7s-.8-.2-1.3 0s-.7 1.6-.7 1.6s.6-.6 1.2-.6l1 .3v-.8z");
+}

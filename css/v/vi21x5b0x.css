@@ -1,0 +1,6 @@
+.vi21x5b0x {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-1px, 0.1px);
+  d: path("m270.6 225.4l.2.3h.1v-.3l-.2-.2l-.2-.2v.2l.1.2");
+}

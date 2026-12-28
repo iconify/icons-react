@@ -1,0 +1,6 @@
+.qcv_b-drm {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M163 226h15.4q1 0 1 .8t-1 .9h-15.5q-.9-.1-1-.9q0-1 1-.8z");
+}

@@ -1,0 +1,6 @@
+.vfekg8-ng {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M249.2 243.4s-.5 0-1 .3c-.5.4-.5 1.3-.5 1.3s.4-.5.8-.4l.8.3v-.7q.2-.7 0-.8z");
+}

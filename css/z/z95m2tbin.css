@@ -1,0 +1,6 @@
+.z95m2tbin {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M238.1 280.7h4v-1h-4z");
+}

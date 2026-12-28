@@ -1,0 +1,6 @@
+.dtz6_vbsi {
+  fill: var(--svg-color--c8b100, #c8b100);
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M240 215.8a100 100 0 0 1-29-3.8a1 1 0 0 1-.8-1.2q0-.9.8-1.3a105.5 115 0 0 1 29-3.8a100 100 0 0 1 28.8 3.8a1.3 1.3 0 0 1 0 2.5a99 99 0 0 1-28.8 3.8");
+}

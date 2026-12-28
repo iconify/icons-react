@@ -1,0 +1,4 @@
+.sv1dokbag {
+  fill: var(--svg-color--da121a, #da121a);
+  d: path("M320 0h320v240H320z");
+}

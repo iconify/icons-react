@@ -1,0 +1,7 @@
+.flpt5sbrr {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M305.4 276a51.3 56 0 0 1 24.2-2.3c9.6 1.8 17 6 16.4 9.4v.2s3.6-8.8 3.6-9.1c.6-3.8-7.5-8.5-18.2-10.4a55.2 60.2 0 0 0-9.5-.8a49 49 0 0 0-16.4 2.4V276");
+}

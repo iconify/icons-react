@@ -1,0 +1,5 @@
+.bd1usb3vn {
+  fill: var(--svg-color--0033a1, #0033a1);
+  fill-rule: evenodd;
+  d: path("M-256 0H768.1v512H-256z");
+}

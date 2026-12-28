@@ -1,0 +1,6 @@
+.do4hbzbar {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M403.1 184c-.7-.9-4.3-4.3-5.1-5.5l-3.2-3.1l-3-3.3l-3-3m24.7 12.4l-2.5-1c-.7-.7-3.5-2.9-4.3-3.8l-2.9-2.9l-2.7-2.8l-2.8-2.6");
+}

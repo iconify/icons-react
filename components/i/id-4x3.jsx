@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/m/m-5uilbhv.css';
+import '../../css/r/rt-symbdl.css';
 import '../../css/i/i2ddjlrtk.css';
 
 const viewBox = {"width":640,"height":480};
@@ -12,7 +12,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="m-5uilbhv"/><path class="i2ddjlrtk"/>`,
+		"content": `<path class="rt-symbdl"/><path class="i2ddjlrtk"/>`,
 		"fallback": "flag:id-4x3",
 	});
 }

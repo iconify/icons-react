@@ -1,0 +1,6 @@
+.itenicczt {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M273.4 226.3h.8l.5.3s0-.4-.3-.7c-.3-.4-.8.2-.8.2z");
+}

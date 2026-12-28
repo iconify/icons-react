@@ -1,0 +1,6 @@
+.nrvpokamo {
+  fill: var(--svg-color--005bbf, #005bbf);
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M251.4 166.6c0-2.5 1.9-4.6 4.4-4.6s4.4 2.2 4.4 4.6a4.3 4.6 0 0 1-4.4 4.5a4.3 4.6 0 0 1-4.4-4.5");
+}

@@ -1,0 +1,6 @@
+.pknu_dbys {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--3-4px, 3.4px);
+  d: path("M383.1 115.6v164c0 53.5 96.9 85.3 96.9 85.3s96.8-31.8 96.8-85.4V115.6z");
+}

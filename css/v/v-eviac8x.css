@@ -1,0 +1,6 @@
+.v-eviac8x {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-2px, 0.2px);
+  d: path("M318.3 222.2q0-.5.5-.5t.4.4l-.4.5q-.5 0-.5-.5zm.2-1.8q0-.3.5-.4q.5 0 .3.4t-.3.4zm1-1.2q0-.6.4-.6l.5.6l-.5.4zm1.4-.8l.4-.4q.5 0 .5.4l-.5.5l-.5-.5zm1.3 0q0-.3.5-.4l.4.5q0 .3-.4.4q-.5 0-.5-.4z");
+}

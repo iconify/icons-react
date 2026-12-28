@@ -1,0 +1,6 @@
+.dughwdb_w {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-1px, 0.1px);
+  d: path("M265 224.6v-.4s.6 0 .9.3l.9 1l-.8-.4h-.8v-.4z");
+}

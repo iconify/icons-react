@@ -1,0 +1,8 @@
+.wu-unnwfa {
+  fill: var(--svg-color--1353b4, #1353b4);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--092856, #092856);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M374.5 176.6c-4.2 0-7.5 3.1-11.7 3.1s-13.7-1-18-1l3.4 5.5l11.9 18.6l49 .2l11.3-17.2h.1l1.7-2.8v-.2l3.3-5.3c-4.3 0-11.5 2.2-15.6 2.2c-4.3 0-7.6-3.1-11.9-3.1s-7.5 3.1-11.7 3.1s-7.6-3.1-11.8-3.1z");
+  color: #000;
+}

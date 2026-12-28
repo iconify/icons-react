@@ -1,0 +1,7 @@
+.qmsjawblt {
+  fill: var(--svg-color--64b4d1, #64b4d1);
+  stroke: var(--svg-color--00247d, #00247d);
+  stroke-miterlimit: 2.6;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M412.3 196.7s-1-1.5-.6-5.5c.5-4.3-3.1-4.7-4.4-3.5c0 0-1.5 1.2-.3 3.9a10 10 0 0 0 5.3 5.1z");
+}

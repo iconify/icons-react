@@ -1,0 +1,4 @@
+.rt-symbdl {
+  fill: var(--svg-color--e70011, #e70011);
+  d: path("M0 0h640v480H0z");
+}

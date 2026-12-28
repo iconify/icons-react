@@ -1,0 +1,6 @@
+.cmm-i5x7e {
+  fill: var(--svg-color--ad1519, #ad1519);
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M255.9 217.3h-3.3q-1-.1-1-1.1t1-1.2h6.6a1 1 0 0 1 1 1.1q0 1-1 1.2h-3.3");
+}

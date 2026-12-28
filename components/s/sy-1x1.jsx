@@ -3,7 +3,7 @@ import { createElement } from 'react';
 import '../../css/m/mst3afbdz.css';
 import '../../css/w/wa7hudb5j.css';
 import '../../css/g/gl_1tcc4d.css';
-import '../../css/o/oe1zm1b9v.css';
+import '../../css/j/jbz0e7j1i.css';
 
 const viewBox = {"width":512,"height":512};
 
@@ -14,7 +14,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="mst3afbdz"/><path class="wa7hudb5j"/><path class="gl_1tcc4d"/><path class="oe1zm1b9v"/>`,
+		"content": `<path class="mst3afbdz"/><path class="wa7hudb5j"/><path class="gl_1tcc4d"/><path class="jbz0e7j1i"/>`,
 		"fallback": "flag:sy-1x1",
 	});
 }

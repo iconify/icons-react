@@ -1,0 +1,7 @@
+.oe1d-2bga {
+  fill: var(--svg-color--64b4d1, #64b4d1);
+  stroke: var(--svg-color--00247d, #00247d);
+  stroke-miterlimit: 2.6;
+  stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
+  d: path("M322.6 210.7s.8-1.2 4.5-2.6c3.3-1.2 2.5-4.3 1-5c0 0-1.5-.6-3.2 1.4a10 10 0 0 0-2.3 6.2z");
+}

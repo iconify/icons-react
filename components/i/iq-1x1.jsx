@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/a/aw9rmcz9o.css';
+import '../../css/e/erzf03bmv.css';
 import '../../css/u/u-bp7mb3x.css';
 import '../../css/z/zaosl5byf.css';
 import '../../css/s/sig_pk1ng.css';
@@ -17,7 +17,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="aw9rmcz9o"/><path class="u-bp7mb3x"/><path class="zaosl5byf"/><g transform="translate(-276.6 -99)scale(1.8686)" class="sig_pk1ng"><path class="x3u30gbsb"/><circle class="zgf4lb5wb"/><path class="egd19hbfj"/></g>`,
+		"content": `<path class="erzf03bmv"/><path class="u-bp7mb3x"/><path class="zaosl5byf"/><g transform="translate(-276.6 -99)scale(1.8686)" class="sig_pk1ng"><path class="x3u30gbsb"/><circle class="zgf4lb5wb"/><path class="egd19hbfj"/></g>`,
 		"fallback": "flag:iq-1x1",
 	});
 }

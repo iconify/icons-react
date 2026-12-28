@@ -1,10 +1,11 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/d/d2kvgvbvc.css';
 import '../../css/q/qbpoasb9y.css';
-import '../../css/z/zivxq5eyl.css';
-import '../../css/e/e2drd0eqp.css';
-import '../../css/t/tz3x89bag.css';
+import '../../css/k/kwmrxq9lj.css';
+import '../../css/g/gu3aosblj.css';
+import '../../css/j/jxfyzna0w.css';
+import '../../css/a/alsajlb1z.css';
+import '../../css/r/rht2lxb8i.css';
 
 const viewBox = {"width":640,"height":480};
 
@@ -15,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="d2kvgvbvc"><path class="qbpoasb9y"/><path class="zivxq5eyl"/><path class="e2drd0eqp"/><path class="tz3x89bag"/></g>`,
+		"content": `<path class="qbpoasb9y"/><path class="kwmrxq9lj"/><path class="gu3aosblj"/><g transform="translate(-80)scale(.06667)" class="jxfyzna0w"><path id="SVGlvKftc1g" class="alsajlb1z"/><path class="rht2lxb8i"/><use href="#SVGlvKftc1g" transform="matrix(-1 0 0 1 7200 0)"/></g>`,
 		"fallback": "flag:er-4x3",
 	});
 }

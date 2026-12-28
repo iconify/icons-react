@@ -1,0 +1,6 @@
+.sqdwaab_u {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M180 210.5q0-.4-.4 0q-.3.2-.1.5l.4-.1q.3-.2.1-.5z");
+}

@@ -1,0 +1,7 @@
+.m115zvb_a {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M173.3 241.2h17.5q-1-.4-1-1.5q0-1 1-1.4h-17.6q1 .4 1 1.4t-1 1.4z");
+}

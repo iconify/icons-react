@@ -1,0 +1,5 @@
+.owam13yes {
+  fill: var(--svg-color--000001, #000001);
+  fill-rule: evenodd;
+  d: path("M0 165h720v315H0z");
+}

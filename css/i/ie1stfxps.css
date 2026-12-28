@@ -1,0 +1,4 @@
+.ie1stfxps {
+  fill: var(--svg-color--d1d4da, #d1d4da);
+  d: path("M420.6 285.4a29 29 0 0 1 1.5 12.4v1h-1l-3.3-1.8l1.7.2c0-4 .7-7.9 1-11.8");
+}

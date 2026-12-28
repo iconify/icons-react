@@ -1,0 +1,6 @@
+.itvv3d6-c {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M185.4 243.9v86m2-86v86m-13.4 0h16v-86h-16z");
+}

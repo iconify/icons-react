@@ -1,0 +1,6 @@
+.f-pyjckov {
+  fill: var(--svg-color--69737c, #69737c);
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M487 195.3c0-.4-.5-.1-.7 0q-.8.1-1.6.7l-1 .7l-2.4 1.2l-1 .4q-.4.2 0 .2q.8.2 1.6-.1l1.8-.6l1.3-.5c.2-.2 1-.4 1.3-.4c.4-.4.3-.7.8-.7s.4-.5 0-.6v-.3z");
+}

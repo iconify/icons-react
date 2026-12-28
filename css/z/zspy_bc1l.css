@@ -1,0 +1,5 @@
+.zspy_bc1l {
+  fill: var(--svg-color--d1af48, #d1af48);
+  d: path("M423 181.5q-1.2-.5-2 .5q-.7 1.2.5 2z");
+  stroke: none;
+}

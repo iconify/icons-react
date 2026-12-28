@@ -1,0 +1,7 @@
+.jbeevrble {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-linecap: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m299.6 209.6l-.2-1a2.6 2.8 0 0 1 2.6-3q.8 0 1.3.3");
+}

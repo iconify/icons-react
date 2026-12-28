@@ -1,0 +1,6 @@
+.bzspv6blk {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m304.1 207.3l-.7.7l1 1l.1.2l.2-.1l.2-1.4l-.8-.3");
+}

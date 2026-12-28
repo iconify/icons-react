@@ -1,0 +1,6 @@
+.hxll62bmp {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M301.6 222h15.5q1 .2 1 .8t-1 .6h-15.5q-1 0-1-.6t1-.6z");
+}

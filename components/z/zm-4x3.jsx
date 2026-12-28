@@ -1,12 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/e/e44w-k8ay.css';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/f/fgy5vmmoe.css';
-import '../../css/v/v_1wa4bvz.css';
-import '../../css/b/b49uyxbos.css';
-import '../../css/u/u3ysfvrnw.css';
-import '../../css/q/qutfdi5lg.css';
+import '../../css/r/rpybvjbkt.css';
+import '../../css/p/p21ddfrfy.css';
+import '../../css/j/j_ze07bwq.css';
+import '../../css/j/jn_2pfb8w.css';
+import '../../css/l/lquxynbho.css';
 import '../../css/m/mvicloyvy.css';
 import '../../css/u/uisr_cc7q.css';
 import '../../css/t/tv-pofswc.css';
@@ -29,7 +27,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><clipPath id="SVGmjDCFciX"><path class="e44w-k8ay"/></clipPath></defs><g clip-path="url(#SVGmjDCFciX)" transform="translate(160)scale(.9375)" class="d2kvgvbvc"><path class="fgy5vmmoe"/><path class="v_1wa4bvz"/><path class="b49uyxbos"/><path class="u3ysfvrnw"/><g class="qutfdi5lg"><path class="mvicloyvy"/><path class="uisr_cc7q"/><path class="tv-pofswc"/><path class="ldjm1jb3c"/><path class="i-op3vblr"/><path class="px8zbebzh"/><path class="tijgc4llv"/><path class="hugpdqb7w"/><path class="ut93cdcqc"/><path class="ztvoddakh"/><path class="t2y-k9bfq"/><path class="kdx_-d8wt"/></g></g>`,
+		"content": `<path class="rpybvjbkt"/><path class="p21ddfrfy"/><path class="j_ze07bwq"/><path class="jn_2pfb8w"/><g class="lquxynbho"><path transform="matrix(.87128 0 0 .80158 183.6 4.9)" class="mvicloyvy"/><path transform="matrix(.87128 0 0 .80158 183.6 4.9)" class="uisr_cc7q"/><path transform="matrix(.87128 0 0 .80158 183.6 4.9)" class="tv-pofswc"/><path transform="matrix(.87128 0 0 .80158 183.6 4.9)" class="ldjm1jb3c"/><path transform="matrix(.87128 0 0 .80158 183.6 4.9)" class="i-op3vblr"/><path transform="matrix(.87128 0 0 .80158 183.6 4.9)" class="px8zbebzh"/><path transform="matrix(.87128 0 0 .80158 183.6 4.9)" class="tijgc4llv"/><path transform="matrix(.87128 0 0 .80158 183.6 4.9)" class="hugpdqb7w"/><path transform="matrix(.87128 0 0 .80158 183.6 4.9)" class="ut93cdcqc"/><path transform="matrix(.87128 0 0 .80158 183.6 4.9)" class="ztvoddakh"/><path transform="matrix(.87128 0 0 .80158 183.6 4.9)" class="t2y-k9bfq"/><path transform="matrix(.87128 0 0 .80158 183.6 4.9)" class="kdx_-d8wt"/></g>`,
 		"fallback": "flag:zm-4x3",
 	});
 }

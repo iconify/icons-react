@@ -1,0 +1,6 @@
+.ntcn_pdac {
+  fill: var(--svg-color--c8b100, #c8b100);
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-5px, 0.5px);
+  d: path("M250.6 341.6c2.4-2.3 4.7-7.7 5.5-13.7l.2-39.4h-5.8z");
+}

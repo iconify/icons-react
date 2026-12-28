@@ -1,0 +1,7 @@
+.ehknumbbw {
+  fill: var(--svg-color--ffef00, #ffef00);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--1-7px, 1.7px);
+  d: path("M340.1 361.1c.2-.5.5-5.3.3-5.3s-7.3-8.5-7.2-8.5s9.2 2 9.2 1.7s3.7-9 3.7-9.1l4.4 10.5l9 4l-6.3 5.2l1.4 10.1c0 .2-6.3-6-6.3-6l-7 .8s-.9-3-1.2-3.4z");
+}

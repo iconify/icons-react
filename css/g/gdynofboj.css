@@ -1,0 +1,6 @@
+.gdynofboj {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--1-3px, 1.3px);
+  d: path("m105.6 229.6l-.4 44.3m36.1-43.8l7.6 35.3");
+}

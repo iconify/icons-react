@@ -1,0 +1,7 @@
+.x1h-oduys {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M338.7 241.2h-17.4q1-.4 1-1.5q-.2-1-1-1.4h17.4q-1 .4-1 1.4t1 1.4z");
+}

@@ -1,0 +1,6 @@
+.w-njitbrg {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M299.8 210.5q.3-.4.4 0q.4.2.1.5l-.4-.1q-.2-.2 0-.5z");
+}

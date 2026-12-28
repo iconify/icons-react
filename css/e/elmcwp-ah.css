@@ -1,0 +1,6 @@
+.elmcwp-ah {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-1px, 0.1px);
+  d: path("M247.2 214v-6.2m-2.8 6.4v-6.5m-2 6.6v-6.7");
+}

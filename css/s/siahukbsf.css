@@ -1,0 +1,6 @@
+.siahukbsf {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M226.2 213.4v-5m1 5v-5m1.1 5.2v-5.2m-3.3 5v-4.8");
+}

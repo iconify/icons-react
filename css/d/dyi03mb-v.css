@@ -1,0 +1,8 @@
+.dyi03mb-v {
+  fill: var(--svg-color--217900, #217900);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M65 258.8s-11 14-10.4 25.4c.2 7.5 14.1 39.3 12 45.2c3.7-5 4.7-4.5 4.5-12c-4-19.5-11.3-32-10-39.5s4.2-19.1 4-19.1z");
+}

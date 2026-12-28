@@ -1,0 +1,6 @@
+.vuugldb2x {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m177.2 209.6l-.4.5l-1.2-.6v-.4l1.3-.1l.3.6");
+}

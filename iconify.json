@@ -3,7 +3,7 @@
 	"info": {
 		"name": "Flag Icons",
 		"total": 556,
-		"version": "7.8.0",
+		"version": "7.10.0",
 		"author": {
 			"name": "Panayiotis Lipiridis",
 			"url": "https://github.com/lipis/flag-icons"
@@ -18,10 +18,7 @@
 			"bg-1x1"
 		],
 		"category": "Flags",
-		"tags": [
-			"Uses Stroke"
-		],
 		"palette": true
 	},
-	"lastModified": 1797405644
+	"lastModified": 1798444673
 }

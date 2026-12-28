@@ -1,0 +1,7 @@
+.r32j7cb-e {
+  fill: var(--svg-color--2c5aa0, #2c5aa0);
+  fill-rule: nonzero;
+  stroke: var(--svg-color--2c5aa0, #2c5aa0);
+  stroke-width: var(--svg-stroke-width--0-1px, 0.1px);
+  d: path("M360.2 178.8v.4h-.1v1.3h.2v.3l-.1-.1v-.1l-.1-.2v-.4l-.2-.1v-.8h.1v-.2zm2-1.3v.1l-.1.1l-.1.1h-.3v.2h-.4v.1h-.2v.1h-.2v.1h-.1v.1h-.2v.2h-.2v.2h-.2v-.2l.2-.1h.1v-.2h.2l.3-.2h.3v-.1h.2v-.1h.2v-.1h.3v-.2zm1-1.2l.1.1v.1h-.2v.2h-.1l-.1.1l-.1.1v.1l-.1.1v.1h-.2v.2l-.1.1h-.1v-.2l.1-.1h.1v-.2h.1l.1-.2v-.1h.2v-.2h.1zm2.3-.4h-1.6v.2h-.3v.1h-.1v.1h-.2v.1v-.2h.3v-.1l.2-.1h.1v-.1h.3zm.5 2v-.1h-.1v-.4l-.2-.1v-.6h-.1v-.3h-.1v-.3h-.1v-.2v.2h.2v.7h.1v.2h.1v.4h.1v.2zm-1 .2v-.2h.1l.1-.1h.7h-.7v.2zm-1.2 1v-.2h.2v-.1l.2-.1v-.2h.1l.1-.2h.1l.1-.2l.2-.1h.1v.1h-.1v.1h-.1l-.1.1v.1h-.2v.2l-.1.2h-.1l-.1.1h-.1v.1zm-1.7.5l-.1-.2h.6v-.1h.4v-.1h.3v-.1h.5h-.3l-.1.2h-.8v.1h-.4zm-1.8 1.2v-.2h.1l.1-.2h.2v-.2l.2-.1v-.1h.2v-.1l.1-.1h.2l.2-.2h.3v-.2l.1.2h-.3v.1h-.3v.2h-.2v.2h-.2v.1h-.1v.1h-.1v.3h-.2v.1h-.2v.2zm0 0v.2z");
+}

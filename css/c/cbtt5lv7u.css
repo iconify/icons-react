@@ -1,0 +1,7 @@
+.cbtt5lv7u {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M182 226q-4.6 0-7.6 1l-.3-.1q0-.4.2-.5q3-1 7.7-1c4.8 0 5.8.4 7.8 1l.1.4q0 .3-.2.2q-3-1-7.8-1z");
+}

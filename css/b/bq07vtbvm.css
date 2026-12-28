@@ -1,0 +1,6 @@
+.bq07vtbvm {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M310 203.2v.6h-1.5v-.6h.4v-1.4h-.5v-.5h.5v-.6h.5v.6h.6v.6h-.6v1.3h.4z");
+}

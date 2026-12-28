@@ -1,0 +1,5 @@
+.b4xxocceo {
+  fill: var(--svg-color--e7cd54, #e7cd54);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M393.4 190.2h-16.7v-.7h16.7z");
+}

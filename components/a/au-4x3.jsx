@@ -5,7 +5,7 @@ import '../../css/k/k_cydbosl.css';
 import '../../css/x/xepjmkbux.css';
 import '../../css/r/rohv827mh.css';
 import '../../css/l/lxzzjdbuq.css';
-import '../../css/a/aod_1-bwr.css';
+import '../../css/z/zgqtxmblo.css';
 
 const viewBox = {"width":640,"height":480};
 
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="tk6pn2brg"/><path class="k_cydbosl"/><path class="xepjmkbux"/><path class="rohv827mh"/><path class="lxzzjdbuq"/><path class="aod_1-bwr"/>`,
+		"content": `<path class="tk6pn2brg"/><path class="k_cydbosl"/><path class="xepjmkbux"/><path class="rohv827mh"/><path class="lxzzjdbuq"/><path class="zgqtxmblo"/>`,
 		"fallback": "flag:au-4x3",
 	});
 }

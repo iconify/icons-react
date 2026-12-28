@@ -1,0 +1,6 @@
+.g-pbcabis {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m176.5 221.2l-.7.6l.9 1.3h.2l.2-.1l.3-1.5l-1-.3");
+}

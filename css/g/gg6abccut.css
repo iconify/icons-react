@@ -1,0 +1,6 @@
+.gg6abccut {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M170.8 342.4h22.5V336h-22.5z");
+}

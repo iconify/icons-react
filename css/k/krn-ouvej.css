@@ -1,0 +1,6 @@
+.krn-ouvej {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-6px, 0.6px);
+  d: path("M240 289.6c0-11 7.3-19.9 16.1-19.9s16.2 8.9 16.2 19.8s-7.3 19.8-16.2 19.8s-16-8.9-16-19.7z");
+}

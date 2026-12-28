@@ -1,0 +1,5 @@
+.lplh2plug {
+  fill: var(--svg-color--d50000, #d50000);
+  fill-rule: evenodd;
+  d: path("M-44 200h960v280H-44z");
+}

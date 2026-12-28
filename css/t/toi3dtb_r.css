@@ -1,0 +1,6 @@
+.toi3dtb_r {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M182.7 215.7v.6h-1.5v-.6h.5v-1.4h-.7v-.6h.7v-.7h.6v.7h.6v.6h-.6v1.4h.4");
+}

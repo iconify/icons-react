@@ -1,0 +1,7 @@
+.endvtuiek {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M206.6 276a51.3 56 0 0 0-16.5-3.1a50.4 54.9 0 0 0-7.7.8c-9.6 1.8-17 6-16.4 9.4v.2l-3.6-9.1c-.6-3.8 7.5-8.5 18.3-10.4a55.2 60.2 0 0 1 9.4-.8a49 49 0 0 1 16.4 2.4V276");
+}

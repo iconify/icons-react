@@ -1,0 +1,6 @@
+.d33perbcv {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M163.1 205c1-.6 3 1.1 4.5 3.8m10.6-3.8c-.8-.6-2.7 1.1-4.4 3.8");
+}

@@ -1,0 +1,6 @@
+.mkpotftyc {
+  fill: var(--svg-color--bca76b, #bca76b);
+  stroke: var(--svg-color--472b1f, #472b1f);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("m396.9 219.7l-1.4 82l4.7-.3l-.8-81.7z");
+}

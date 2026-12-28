@@ -1,10 +1,10 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/s/sx269eb7s.css';
-import '../../css/v/v41gutb6n.css';
-import '../../css/o/olx04lb8b.css';
-import '../../css/q/qetwbs_-l.css';
-import '../../css/g/gl1qhccar.css';
+import '../../css/a/ahws-xvmh.css';
+import '../../css/b/bcahg-rxf.css';
+import '../../css/i/icdkiqe1e.css';
+import '../../css/k/keto84bag.css';
 import '../../css/c/cqh1b5bqp.css';
 import '../../css/a/aegwbacnh.css';
 import '../../css/d/d7efzubqi.css';
@@ -32,7 +32,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><clipPath id="SVGsPhdzeTn"><path class="sx269eb7s"/></clipPath></defs><g clip-path="url(#SVGsPhdzeTn)" transform="translate(-128)scale(1.0321)"><path class="v41gutb6n"/><path class="olx04lb8b"/><path class="qetwbs_-l"/><path class="gl1qhccar"/><path class="cqh1b5bqp"/><path class="aegwbacnh"/><path class="d7efzubqi"/><path class="eegqrdreo"/><path class="lzihfcr8i"/><path class="dprbl2b8j"/><path class="yysegnbva"/><path class="j2p0ezboz"/><path class="eikixvnda"/><path class="h-wcwcbas"/><path class="p73gccb2k"/><path class="zkde-bc7k"/><path class="l3rognblw"/><path class="n7sbc_g6e"/><path class="oth93szqg"/><path class="e8z27g7_l"/><path class="yx3ld8btm"/></g>`,
+		"content": `<defs><clipPath id="SVGsPhdzeTn"><path class="sx269eb7s"/></clipPath></defs><g clip-path="url(#SVGsPhdzeTn)" transform="translate(-128)scale(1.0323)"><path class="ahws-xvmh"/><path class="bcahg-rxf"/><path class="icdkiqe1e"/><path class="keto84bag"/><path class="cqh1b5bqp"/><path class="aegwbacnh"/><path class="d7efzubqi"/><path class="eegqrdreo"/><path class="lzihfcr8i"/><path class="dprbl2b8j"/><path class="yysegnbva"/><path class="j2p0ezboz"/><path class="eikixvnda"/><path class="h-wcwcbas"/><path class="p73gccb2k"/><path class="zkde-bc7k"/><path class="l3rognblw"/><path class="n7sbc_g6e"/><path class="oth93szqg"/><path class="e8z27g7_l"/><path class="yx3ld8btm"/></g>`,
 		"fallback": "flag:ug-1x1",
 	});
 }

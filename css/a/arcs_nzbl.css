@@ -1,0 +1,8 @@
+.arcs_nzbl {
+  fill: var(--svg-color--217900, #217900);
+  fill-rule: evenodd;
+  stroke: var(--svg-color--000, #000);
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2-2px, 2.2px);
+  d: path("M245.7 73s19.8-4 20 11.9s-6.3 18.4-6.3 18.4s15.2-3.3 15.2-19.4s-19.5-23.3-28.9-10.8z");
+}

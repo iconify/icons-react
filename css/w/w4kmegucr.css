@@ -1,0 +1,6 @@
+.w4kmegucr {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-3px, 0.3px);
+  d: path("M182.3 215.1a1 1 0 0 1 .6 1q0 .8-.9 1q-1.2 0-1-1.1q.1-.6.8-.9");
+}

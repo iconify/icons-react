@@ -1,0 +1,6 @@
+.c_a4l2ber {
+  fill: none;
+  stroke: var(--svg-color--000, #000);
+  stroke-width: var(--svg-stroke-width--0-4px, 0.4px);
+  d: path("M269.2 263.4s-.6.7-.4 1.2l.6 1s0-.7.2-1l1-.3l-.7-.6z");
+}

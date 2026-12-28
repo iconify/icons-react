@@ -2,7 +2,7 @@ import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/x/xkkc99bna.css';
 import '../../css/n/nv9qcacyl.css';
-import '../../css/u/um4eqgy9b.css';
+import '../../css/t/tb8sivanu.css';
 import '../../css/k/kzyk5qbob.css';
 import '../../css/d/dumk__vyc.css';
 import '../../css/r/rhlws8b4u.css';
@@ -16,7 +16,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<defs><clipPath id="SVGKmUmGbAK"><path class="xkkc99bna"/></clipPath></defs><g clip-path="url(#SVGKmUmGbAK)" transform="scale(1.0321)" class="nv9qcacyl"><path class="um4eqgy9b"/><path class="kzyk5qbob"/><path class="dumk__vyc"/><path class="rhlws8b4u"/></g>`,
+		"content": `<defs><clipPath id="SVGKmUmGbAK"><path class="xkkc99bna"/></clipPath></defs><g clip-path="url(#SVGKmUmGbAK)" transform="scale(1.0323)" class="nv9qcacyl"><path class="tb8sivanu"/><path class="kzyk5qbob"/><path class="dumk__vyc"/><path class="rhlws8b4u"/></g>`,
 		"fallback": "flag:kw-1x1",
 	});
 }

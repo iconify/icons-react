@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide",
   "type": "module",
-  "version": "1.0.76",
+  "version": "1.0.77",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -589,6 +589,10 @@
     "./badge-minus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/badge-minus.jsx"
+    },
+    "./badge-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/badge-off.jsx"
     },
     "./badge-percent": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1326,9 +1330,21 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-cog.jsx"
     },
+    "./calendar-day-first": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-day-first.jsx"
+    },
+    "./calendar-day-last": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-day-last.jsx"
+    },
     "./calendar-days": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/calendar-days.jsx"
+    },
+    "./calendar-dot": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/calendar-dot.jsx"
     },
     "./calendar-fold": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1458,9 +1474,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/car-front.jsx"
     },
+    "./car-plug": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/car-plug.jsx"
+    },
     "./car-taxi-front": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/car-taxi-front.jsx"
+    },
+    "./car-zap": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/car-zap.jsx"
     },
     "./caravan": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8182,6 +8206,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tag.jsx"
     },
+    "./tag-cog": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/tag-cog.jsx"
+    },
     "./tag-plus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/tag-plus.jsx"
@@ -8677,6 +8705,10 @@
     "./user-check": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/user-check.jsx"
+    },
+    "./user-clock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/user-clock.jsx"
     },
     "./user-cog": {
       "types": "./types/hqrkovbr.d.ts",

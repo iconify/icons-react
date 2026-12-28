@@ -1,6 +1,8 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/t/tgv8c0_nu.css';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/g/gf6wvjbuk.css';
+import '../../css/b/bn5v7kbwq.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +13,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="tgv8c0_nu"/>`,
+		"content": `<g class="nrj6p8qat"><path class="gf6wvjbuk"/><rect class="bn5v7kbwq"/></g>`,
 		"fallback": "lucide:regex",
 	});
 }

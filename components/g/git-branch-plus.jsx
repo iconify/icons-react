@@ -1,7 +1,9 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
 import '../../css/n/nrj6p8qat.css';
-import '../../css/t/ta6eyqbdc.css';
+import '../../css/v/v-qredccz.css';
+import '../../css/w/w65t7vpsn.css';
+import '../../css/d/dos_yhbgg.css';
 import '../../css/f/fz0963b-c.css';
 
 const viewBox = {"width":24,"height":24};
@@ -13,7 +15,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<g class="nrj6p8qat"><path class="ta6eyqbdc"/><path class="fz0963b-c"/></g>`,
+		"content": `<g class="nrj6p8qat"><path class="v-qredccz"/><circle class="w65t7vpsn"/><circle class="dos_yhbgg"/><path class="fz0963b-c"/></g>`,
 		"fallback": "lucide:git-branch-plus",
 	});
 }

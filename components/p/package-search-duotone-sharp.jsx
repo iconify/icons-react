@@ -22,12 +22,12 @@ function Component({width, height, ...props}) {
   d: path("m5 6l1-2h12l2 4v12H4V8zM4 8h16M9 13.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 0 0-5 0m4.268 1.768L15 17");
 }
 
-.ypziembin {
+.pvrkq2byu {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M6 4h12l2 4H4Z");
+  d: path("m4 8l2-4h12l2 4Z");
 }
-</style><g class="ft5dv1b6b"><path class="ypziembin"/><path class="j35oh78ap"/></g>`,
+</style><g class="ft5dv1b6b"><path class="pvrkq2byu"/><path class="j35oh78ap"/></g>`,
 		"fallback": "coolicons:package-search-duotone-sharp",
 	});
 }

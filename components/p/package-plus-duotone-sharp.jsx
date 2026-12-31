@@ -22,12 +22,12 @@ function Component({width, height, ...props}) {
   d: path("m5 6l1-2h12l2 4v12H4V8zM4 8h16M9 14h6m-3-3v6");
 }
 
-.ypziembin {
+.pvrkq2byu {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M6 4h12l2 4H4Z");
+  d: path("m4 8l2-4h12l2 4Z");
 }
-</style><g class="ft5dv1b6b"><path class="ypziembin"/><path class="ksn0-muky"/></g>`,
+</style><g class="ft5dv1b6b"><path class="pvrkq2byu"/><path class="ksn0-muky"/></g>`,
 		"fallback": "coolicons:package-plus-duotone-sharp",
 	});
 }

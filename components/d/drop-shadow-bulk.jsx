@@ -14,15 +14,15 @@ function Component({width, height, ...props}) {
   fill: currentColor;
 }
 
-.ge1hs79-x {
-  d: path("M20 19V7a1 1 0 0 1 2 0v12a3 3 0 0 1-3 3H7a1 1 0 0 1 0-2h12a1 1 0 0 0 1-1");
+.mb0rphwfe {
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M17 6h2a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3v-2a1 1 0 0 1 1-1h8a1 1 0 0 0 1-1V7a1 1 0 0 1 1-1");
 }
 
-.zywy-e6ly {
-  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M2 5a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3Z");
+.rbxbze0ua {
+  d: path("M5 2h10a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3");
 }
-</style><g class="cuyn6tgcc"><path class="zywy-e6ly"/><path class="ge1hs79-x"/></g>`,
+</style><g class="cuyn6tgcc"><path class="mb0rphwfe"/><path class="rbxbze0ua"/></g>`,
 		"fallback": "coolicons:drop-shadow-bulk",
 	});
 }

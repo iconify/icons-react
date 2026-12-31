@@ -14,10 +14,10 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.onxvj9b_v {
+.o9yxrojff {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M3 8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z");
+  d: path("M21 8H3a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4");
 }
 
 .qg77x3bou {
@@ -27,7 +27,7 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
   d: path("M3 8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4zm0 0h18m-11 4l-2 2l2 2m4-4l2 2l-2 2");
 }
-</style><g class="ft5dv1b6b"><path class="onxvj9b_v"/><path class="qg77x3bou"/></g>`,
+</style><g class="ft5dv1b6b"><path class="o9yxrojff"/><path class="qg77x3bou"/></g>`,
 		"fallback": "coolicons:window-code-duotone-round",
 	});
 }

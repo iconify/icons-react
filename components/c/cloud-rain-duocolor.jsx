@@ -22,11 +22,11 @@ function Component({width, height, ...props}) {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.tqg9wsb5k {
+.xqh5prtgp {
   stroke-opacity: 0.4;
-  d: path("M8 18v3m4-3v3m4-3v3");
+  d: path("m8.75 18l-1.5 3m5.5-3l-1.5 3m5.5-3l-1.5 3");
 }
-</style><g class="nrj6p8qat"><path class="tqg9wsb5k"/><path class="b1egz1dwh"/></g>`,
+</style><g class="nrj6p8qat"><path class="xqh5prtgp"/><path class="b1egz1dwh"/></g>`,
 		"fallback": "coolicons:cloud-rain-duocolor",
 	});
 }

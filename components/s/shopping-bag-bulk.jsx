@@ -14,15 +14,15 @@ function Component({width, height, ...props}) {
   fill: currentColor;
 }
 
-.dcs_cw7zl {
-  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M4 8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v11a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3Z");
+.k_v93ubdp {
+  d: path("M7.393 5.053A5 5 0 0 1 17 7a1 1 0 0 1-2 0a2.998 2.998 0 0 0-4.962-2.269A3 3 0 0 0 9 7a1 1 0 0 1-2 0c0-.67.132-1.329.393-1.947");
 }
 
-.j2ocj64rv {
-  d: path("M8 6a4 4 0 0 1 8 0a1 1 0 0 1-2 0a2 2 0 1 0-4 0a1 1 0 0 1-2 0");
+.nghw7-bhg {
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M4 9a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3Z");
 }
-</style><g class="cuyn6tgcc"><path class="dcs_cw7zl"/><path class="j2ocj64rv"/></g>`,
+</style><g class="cuyn6tgcc"><path class="nghw7-bhg"/><path class="k_v93ubdp"/></g>`,
 		"fallback": "coolicons:shopping-bag-bulk",
 	});
 }

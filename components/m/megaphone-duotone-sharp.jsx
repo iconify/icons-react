@@ -22,12 +22,12 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.j7nzb9dqz {
+.tcjc-bv4c {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M21 3v16l-10-5V8Z");
+  d: path("m11 8l10-5v16l-10-5Z");
 }
-</style><g class="ft5dv1b6b"><path class="j7nzb9dqz"/><path class="aotm4fb4q"/></g>`,
+</style><g class="ft5dv1b6b"><path class="tcjc-bv4c"/><path class="aotm4fb4q"/></g>`,
 		"fallback": "coolicons:megaphone-duotone-sharp",
 	});
 }

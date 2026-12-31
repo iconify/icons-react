@@ -14,12 +14,12 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.wdwoxce9z {
+.ri4axsh3n {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16m-9 0v-2a2 2 0 1 1 4 0v2M12 6h2.25a.75.75 0 0 1 .75.75v1.875c0 2.063-1.312 3.375-3 4.125c-1.687-.75-3-2.062-3-4.125V6.75A.75.75 0 0 1 9.75 6z");
+  d: path("M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16m-9 0v-2a2 2 0 1 1 4 0v2M12 6q1.313 1.125 2.625 1.125c.207 0 .375.168.375.375v1.125c0 2.063-1.312 3.375-3 4.125c-1.687-.75-3-2.062-3-4.125V7.5c0-.207.168-.375.375-.375Q10.688 7.125 12 6");
 }
 
 .zunbd81nu {
@@ -27,7 +27,7 @@ function Component({width, height, ...props}) {
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
   d: path("M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16Z");
 }
-</style><g class="ft5dv1b6b"><path class="zunbd81nu"/><path class="wdwoxce9z"/></g>`,
+</style><g class="ft5dv1b6b"><path class="zunbd81nu"/><path class="ri4axsh3n"/></g>`,
 		"fallback": "coolicons:police-station-alt-duotone",
 	});
 }

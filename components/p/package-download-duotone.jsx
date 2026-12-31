@@ -22,12 +22,12 @@ function Component({width, height, ...props}) {
   fill: none;
 }
 
-.y5xasbcun {
+.n13b-opow {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M5 6c.326-.651 1.15-1.999 2-2h10c.85.001 1.674 1.349 2 2l1 2H4Z");
+  d: path("m4 8l1-2c.326-.651 1.15-1.999 2-2h10c.85.001 1.674 1.349 2 2l1 2Z");
 }
-</style><g class="ft5dv1b6b"><path class="y5xasbcun"/><path class="b3f1ebbxe"/></g>`,
+</style><g class="ft5dv1b6b"><path class="n13b-opow"/><path class="b3f1ebbxe"/></g>`,
 		"fallback": "coolicons:package-download-duotone",
 	});
 }

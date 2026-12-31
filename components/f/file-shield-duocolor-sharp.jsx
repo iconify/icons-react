@@ -14,11 +14,6 @@ function Component({width, height, ...props}) {
   d: path("M13 3H5v18h14V9m-6-6l6 6m-6-6v6h6");
 }
 
-.flb34pbmw {
-  stroke-opacity: 0.4;
-  d: path("M12 12h3v2c0 2-1 3-3 4c-2-1-3-2-3-4v-2z");
-}
-
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
@@ -26,7 +21,12 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="flb34pbmw"/><path class="cesmxqb_w"/></g>`,
+
+.sil53_bwi {
+  stroke-opacity: 0.4;
+  d: path("M12 12q1.5 1 3 1v1c0 2-1 3-3 4c-2-1-3-2-3-4v-1q1.5 0 3-1");
+}
+</style><g class="nrj6p8qat"><path class="sil53_bwi"/><path class="cesmxqb_w"/></g>`,
 		"fallback": "coolicons:file-shield-duocolor-sharp",
 	});
 }

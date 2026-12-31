@@ -10,11 +10,11 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.ynh0lkb0t {
+		"content": `<style>.bpg46ybmt {
   fill: currentColor;
-  d: path("m2.707 1.293l20 20a.999.999 0 1 1-1.414 1.414l-1.969-1.969A5.02 5.02 0 0 1 16 22H8a5 5 0 0 1-5-5V9a5 5 0 0 1 .839-2.775l.001-.001a5 5 0 0 1 .422-.548L1.293 2.707a.999.999 0 1 1 1.414-1.414M15 3a1 1 0 0 1 2 0v1.099A5.01 5.01 0 0 1 21 9v5a1 1 0 0 1-2 0v-4h-4.757l-6-6H15Zm-6.414 7H5v7a3.004 3.004 0 0 0 3 3h8c.693 0 1.369-.242 1.905-.681Z");
+  d: path("m2.707 1.293l20 20a.999.999 0 1 1-1.414 1.414l-1.97-1.97A4.98 4.98 0 0 1 16 22H8a5 5 0 0 1-5-5v-7h5.586l-2-2H3.099a5 5 0 0 1 1.164-2.323l-2.97-2.97a.999.999 0 1 1 1.414-1.414M17 4.099A5.02 5.02 0 0 1 20.901 8H13c-.206 0-.407.064-.575.182L8.243 4H15V3a1 1 0 0 1 2 0ZM21 10v6.757L14.243 10Z");
 }
-</style><path class="ynh0lkb0t"/>`,
+</style><path class="bpg46ybmt"/>`,
 		"fallback": "coolicons:calendar-off-fill-round",
 	});
 }

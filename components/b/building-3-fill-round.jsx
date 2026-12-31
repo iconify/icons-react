@@ -10,11 +10,11 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.c0npih3ze {
+		"content": `<style>.vp5652bon {
   fill: currentColor;
-  d: path("M6 10.919V4a1 1 0 0 1 1-1h8a5 5 0 0 1 5 5v11h1a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2h1v-4.078c0-1.518.69-2.955 1.877-3.904ZM18 8a3 3 0 0 0-3-3H8v4.539a5 5 0 0 1 5.123.679l1 .8A5 5 0 0 1 16 14.922V19h2Z");
+  d: path("M6 10.919V8a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v11h1a1 1 0 0 1 0 2H3a1 1 0 0 1 0-2h1v-4.078c0-1.518.69-2.955 1.877-3.904ZM18 8a3 3 0 0 0-3-3h-4a3 3 0 0 0-3 3v1.539a5 5 0 0 1 5.123.679l1 .8A5 5 0 0 1 16 14.922V19h2Z");
 }
-</style><path class="c0npih3ze"/>`,
+</style><path class="vp5652bon"/>`,
 		"fallback": "coolicons:building-3-fill-round",
 	});
 }

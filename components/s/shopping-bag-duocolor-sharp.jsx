@@ -10,8 +10,13 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<style>.i7bdhbb4s {
-  d: path("M5 6h14v15H5Z");
+		"content": `<style>.e2nnx_z3t {
+  stroke-opacity: 0.4;
+  d: path("M8 7a4 4 0 1 1 8 0");
+}
+
+.exdx4fgwp {
+  d: path("M5 7h14v14H5Z");
 }
 
 .nrj6p8qat {
@@ -21,12 +26,7 @@ function Component({width, height, ...props}) {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-
-.ooyw8-y8g {
-  stroke-opacity: 0.4;
-  d: path("M9 6a3 3 0 0 1 6 0");
-}
-</style><g class="nrj6p8qat"><path class="ooyw8-y8g"/><path class="i7bdhbb4s"/></g>`,
+</style><g class="nrj6p8qat"><path class="e2nnx_z3t"/><path class="exdx4fgwp"/></g>`,
 		"fallback": "coolicons:shopping-bag-duocolor-sharp",
 	});
 }

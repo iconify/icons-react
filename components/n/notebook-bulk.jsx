@@ -14,15 +14,15 @@ function Component({width, height, ...props}) {
   fill: currentColor;
 }
 
-.ka7qkbcrn {
-  d: path("M9 20a1 1 0 0 1-2 0V4a1 1 0 0 1 2 0Zm3-13h4a1 1 0 0 1 0 2h-4a1 1 0 0 1 0-2m0 4h4a1 1 0 0 1 0 2h-4a1 1 0 0 1 0-2");
+.dcvx-qzrl {
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M3 6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3Z");
 }
 
-.nu45ocbzb {
-  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M18 3a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z");
+.wt7l7wb0r {
+  d: path("M9 4v16a1 1 0 0 1-2 0V4a1 1 0 0 1 2 0m3 3h4a1 1 0 0 1 0 2h-4a1 1 0 0 1 0-2m0 4h4a1 1 0 0 1 0 2h-4a1 1 0 0 1 0-2");
 }
-</style><g class="cuyn6tgcc"><path class="nu45ocbzb"/><path class="ka7qkbcrn"/></g>`,
+</style><g class="cuyn6tgcc"><path class="dcvx-qzrl"/><path class="wt7l7wb0r"/></g>`,
 		"fallback": "coolicons:notebook-bulk",
 	});
 }

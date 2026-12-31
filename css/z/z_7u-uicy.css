@@ -1,0 +1,7 @@
+.z_7u-uicy {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2.707 2.707L21.293 21.293");
+}

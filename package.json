@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/kubai-line",
   "type": "module",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "homepage": "https://icon-sets.iconify.design/kubai-line/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -4853,6 +4853,14 @@
     "./rotate-cw": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rotate-cw.jsx"
+    },
+    "./rotate-to-landscape": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rotate-to-landscape.jsx"
+    },
+    "./rotate-to-portrait": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/rotate-to-portrait.jsx"
     },
     "./route": {
       "types": "./types/hqrkovbr.d.ts",

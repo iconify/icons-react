@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/selfhst",
   "type": "module",
-  "version": "1.0.45",
+  "version": "1.0.46",
   "homepage": "https://icon-sets.iconify.design/selfhst/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "CC-BY-4.0",
@@ -10330,6 +10330,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/here-now-light.jsx"
     },
+    "./heritage-genealogy": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heritage-genealogy.jsx"
+    },
+    "./heritage-genealogy-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heritage-genealogy-dark.jsx"
+    },
+    "./heritage-genealogy-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/heritage-genealogy-light.jsx"
+    },
     "./hermes-agent": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hermes-agent.jsx"
@@ -13273,6 +13285,18 @@
     "./laudspeaker-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/l/laudspeaker-light.jsx"
+    },
+    "./lazybackup": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lazybackup.jsx"
+    },
+    "./lazybackup-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lazybackup-dark.jsx"
+    },
+    "./lazybackup-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/l/lazybackup-light.jsx"
     },
     "./ldap": {
       "types": "./types/hqrkovbr.d.ts",
@@ -17066,6 +17090,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/netlock-rmm-light.jsx"
     },
+    "./netmedic": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/netmedic.jsx"
+    },
+    "./netmedic-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/netmedic-dark.jsx"
+    },
+    "./netmedic-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/netmedic-light.jsx"
+    },
     "./netonnet": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/netonnet.jsx"
@@ -20593,6 +20629,18 @@
     "./photoprism-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/photoprism-light.jsx"
+    },
+    "./php": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/php.jsx"
+    },
+    "./php-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/php-dark.jsx"
+    },
+    "./php-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/php-light.jsx"
     },
     "./phpmyadmin": {
       "types": "./types/hqrkovbr.d.ts",
@@ -30909,6 +30957,18 @@
     "./zerotier-light": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/z/zerotier-light.jsx"
+    },
+    "./zfs-rent": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zfs-rent.jsx"
+    },
+    "./zfs-rent-dark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zfs-rent-dark.jsx"
+    },
+    "./zfs-rent-light": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/z/zfs-rent-light.jsx"
     },
     "./zigbee": {
       "types": "./types/hqrkovbr.d.ts",

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/codex",
   "type": "module",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "homepage": "https://icon-sets.iconify.design/codex/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -362,6 +362,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/flag.jsx"
     },
+    "./flame": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/flame.jsx"
+    },
     "./flask": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/flask.jsx"
@@ -381,6 +385,10 @@
     "./git-branch": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/git-branch.jsx"
+    },
+    "./git-pull-request": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/git-pull-request.jsx"
     },
     "./globe": {
       "types": "./types/hqrkovbr.d.ts",
@@ -457,6 +465,10 @@
     "./inbox": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/i/inbox.jsx"
+    },
+    "./indent": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/i/indent.jsx"
     },
     "./info": {
       "types": "./types/hqrkovbr.d.ts",
@@ -869,6 +881,10 @@
     "./video": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/video.jsx"
+    },
+    "./video-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/video-off.jsx"
     },
     "./volume": {
       "types": "./types/hqrkovbr.d.ts",

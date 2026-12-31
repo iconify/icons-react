@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/lucide",
   "type": "module",
-  "version": "1.0.77",
+  "version": "1.0.78",
   "homepage": "https://icon-sets.iconify.design/lucide/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "ISC",
@@ -462,6 +462,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arrows-from-axis-vertical.jsx"
     },
+    "./arrows-out-vertical-in-horizontal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arrows-out-vertical-in-horizontal.jsx"
+    },
     "./arrows-to-axis-dashed-horizontal": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/arrows-to-axis-dashed-horizontal.jsx"
@@ -661,6 +665,10 @@
     "./banknote": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/banknote.jsx"
+    },
+    "./banknote-arrow-bend-up-left": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/banknote-arrow-bend-up-left.jsx"
     },
     "./banknote-arrow-down": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2370,6 +2378,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/closed-caption.jsx"
     },
+    "./clothes-iron": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/clothes-iron.jsx"
+    },
     "./cloud": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cloud.jsx"
@@ -3669,6 +3681,10 @@
     "./folder-network": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/folder-network.jsx"
+    },
+    "./folder-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/folder-off.jsx"
     },
     "./folder-open": {
       "types": "./types/hqrkovbr.d.ts",
@@ -5273,6 +5289,14 @@
     "./martini": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/martini.jsx"
+    },
+    "./material-roll": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/material-roll.jsx"
+    },
+    "./material-roll-off": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/material-roll-off.jsx"
     },
     "./maximize": {
       "types": "./types/hqrkovbr.d.ts",
@@ -7246,6 +7270,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/smartphone-charging.jsx"
     },
+    "./smartphone-music": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/smartphone-music.jsx"
+    },
     "./smartphone-nfc": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/smartphone-nfc.jsx"
@@ -8326,6 +8354,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-initial.jsx"
     },
+    "./text-margins": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/text-margins.jsx"
+    },
     "./text-pen": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/text-pen.jsx"
@@ -8529,6 +8561,10 @@
     "./trash-off": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/trash-off.jsx"
+    },
+    "./trash-rotate-ccw": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/trash-rotate-ccw.jsx"
     },
     "./tree-deciduous": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8838,6 +8874,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/users-collaboration.jsx"
     },
+    "./users-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/users-plus.jsx"
+    },
     "./users-round": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/users-round.jsx"
@@ -8845,6 +8885,10 @@
     "./users-round-collaboration": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/users-round-collaboration.jsx"
+    },
+    "./users-round-plus": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/users-round-plus.jsx"
     },
     "./utensils": {
       "types": "./types/hqrkovbr.d.ts",
@@ -8993,6 +9037,26 @@
     "./warehouse": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/w/warehouse.jsx"
+    },
+    "./warehouse-arrow-down": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/warehouse-arrow-down.jsx"
+    },
+    "./warehouse-arrow-up": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/warehouse-arrow-up.jsx"
+    },
+    "./warehouse-lock": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/warehouse-lock.jsx"
+    },
+    "./warehouse-opened": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/warehouse-opened.jsx"
+    },
+    "./warehouse-plug": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/w/warehouse-plug.jsx"
     },
     "./warehouse-waves": {
       "types": "./types/hqrkovbr.d.ts",

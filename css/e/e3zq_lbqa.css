@@ -1,0 +1,8 @@
+.e3zq_lbqa {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M2 12h6m14 0h-6m-4-4V2m0 14v6m7-13l-3 3l3 3M5 15l3-3l-3-3m4-4l3-3l3 3m0 14l-3 3l-3-3");
+}

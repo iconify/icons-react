@@ -1,0 +1,8 @@
+.x_rjilotl {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M13 17L3 7m18 15h-3.5a.5.5 0 0 1-.5-.5c0-2.68 4-2.932 4-5.5a2 2 0 0 0-2-2a2.5 2.5 0 0 0-2 1M3 17L13 7");
+}

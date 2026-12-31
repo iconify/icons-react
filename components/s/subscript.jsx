@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/y/y0m05kpwc.css';
+import '../../css/x/x_rjilotl.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="y0m05kpwc"/>`,
+		"content": `<path class="x_rjilotl"/>`,
 		"fallback": "lucide:subscript",
 	});
 }

@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/circle-flags",
   "type": "module",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "homepage": "https://icon-sets.iconify.design/circle-flags/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -38,6 +38,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/afar.jsx"
     },
+    "./african-union": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/african-union.jsx"
+    },
     "./ag": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/ag.jsx"
@@ -62,6 +66,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/an.jsx"
     },
+    "./andean-community": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/andean-community.jsx"
+    },
     "./ao": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/ao.jsx"
@@ -78,6 +86,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/ar.jsx"
     },
+    "./ar-b": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/ar-b.jsx"
+    },
+    "./arab-league": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/arab-league.jsx"
+    },
     "./artsakh": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/artsakh.jsx"
@@ -85,6 +101,10 @@
     "./as": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/as.jsx"
+    },
+    "./asean": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/asean.jsx"
     },
     "./at": {
       "types": "./types/hqrkovbr.d.ts",
@@ -170,6 +190,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/be.jsx"
     },
+    "./be-vlg": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/be-vlg.jsx"
+    },
+    "./be-wal": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/be-wal.jsx"
+    },
     "./bf": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bf.jsx"
@@ -226,6 +254,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/br.jsx"
     },
+    "./br-ba": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/br-ba.jsx"
+    },
+    "./br-mg": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/br-mg.jsx"
+    },
+    "./br-sp": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/b/br-sp.jsx"
+    },
     "./bs": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/b/bs.jsx"
@@ -258,13 +298,33 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/ca.jsx"
     },
+    "./ca-ab": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/ca-ab.jsx"
+    },
     "./ca-bc": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/ca-bc.jsx"
     },
+    "./ca-nl": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/ca-nl.jsx"
+    },
+    "./ca-ns": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/ca-ns.jsx"
+    },
+    "./ca-on": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/ca-on.jsx"
+    },
     "./ca-qc": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/ca-qc.jsx"
+    },
+    "./caribbean-community": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/caribbean-community.jsx"
     },
     "./cc": {
       "types": "./types/hqrkovbr.d.ts",
@@ -281,6 +341,14 @@
     "./ceb": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/ceb.jsx"
+    },
+    "./cefta": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/cefta.jsx"
+    },
+    "./central-american-integration-system": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/central-american-integration-system.jsx"
     },
     "./cf": {
       "types": "./types/hqrkovbr.d.ts",
@@ -350,6 +418,18 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/co.jsx"
     },
+    "./collective-security-treaty-organization": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/collective-security-treaty-organization.jsx"
+    },
+    "./commonwealth-of-independent-states": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/commonwealth-of-independent-states.jsx"
+    },
+    "./commonwealth-of-nations": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/c/commonwealth-of-nations.jsx"
+    },
     "./cp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/c/cp.jsx"
@@ -397,6 +477,10 @@
     "./de": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/d/de.jsx"
+    },
+    "./de-by": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/d/de-by.jsx"
     },
     "./dg": {
       "types": "./types/hqrkovbr.d.ts",
@@ -454,6 +538,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/ee.jsx"
     },
+    "./efta": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/efta.jsx"
+    },
     "./eg": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/eg.jsx"
@@ -478,6 +566,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/es.jsx"
     },
+    "./es-an": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/es-an.jsx"
+    },
     "./es-ar": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/es-ar.jsx"
@@ -498,6 +590,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/es-ct.jsx"
     },
+    "./es-ex": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/es-ex.jsx"
+    },
     "./es-ga": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/es-ga.jsx"
@@ -506,6 +602,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/es-ib.jsx"
     },
+    "./es-md": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/es-md.jsx"
+    },
     "./es-ml": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/es-ml.jsx"
@@ -513,6 +613,10 @@
     "./es-pv": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/e/es-pv.jsx"
+    },
+    "./es-ri": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/e/es-ri.jsx"
     },
     "./es-variant": {
       "types": "./types/hqrkovbr.d.ts",
@@ -626,6 +730,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fr-cp.jsx"
     },
+    "./fr-nor": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/fr-nor.jsx"
+    },
+    "./francophonie": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/f/francophonie.jsx"
+    },
     "./fx": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/f/fx.jsx"
@@ -733,6 +845,10 @@
     "./guarani": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/guarani.jsx"
+    },
+    "./gulf-cooperation-council": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/g/gulf-cooperation-council.jsx"
     },
     "./gv": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1005,6 +1121,22 @@
     "./jp": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/j/jp.jsx"
+    },
+    "./jp-01": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jp-01.jsx"
+    },
+    "./jp-13": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jp-13.jsx"
+    },
+    "./jp-27": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jp-27.jsx"
+    },
+    "./jp-47": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/j/jp-47.jsx"
     },
     "./jv": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1938,6 +2070,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/me.jsx"
     },
+    "./mercosur": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/mercosur.jsx"
+    },
     "./mf": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mf.jsx"
@@ -2034,6 +2170,22 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/my.jsx"
     },
+    "./my-01": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/my-01.jsx"
+    },
+    "./my-10": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/my-10.jsx"
+    },
+    "./my-12": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/my-12.jsx"
+    },
+    "./my-13": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/m/my-13.jsx"
+    },
     "./mz": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/m/mz.jsx"
@@ -2090,6 +2242,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/no.jsx"
     },
+    "./nordic-council": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/n/nordic-council.jsx"
+    },
     "./northern-cyprus": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/n/northern-cyprus.jsx"
@@ -2130,13 +2286,25 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/om.jsx"
     },
+    "./opec": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/opec.jsx"
+    },
     "./or": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/or.jsx"
     },
+    "./organization-of-turkic-states": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/organization-of-turkic-states.jsx"
+    },
     "./os": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/os.jsx"
+    },
+    "./osce": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/osce.jsx"
     },
     "./oto": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2149,6 +2317,10 @@
     "./pa": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pa.jsx"
+    },
+    "./pacific-community": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pacific-community.jsx"
     },
     "./pap": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2178,9 +2350,17 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pk.jsx"
     },
+    "./pk-ba": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pk-ba.jsx"
+    },
     "./pk-jk": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pk-jk.jsx"
+    },
+    "./pk-pb": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/pk-pb.jsx"
     },
     "./pk-sd": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2294,6 +2474,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/ru-lpr.jsx"
     },
+    "./ru-sa": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/ru-sa.jsx"
+    },
     "./ru-ta": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/ru-ta.jsx"
@@ -2385,6 +2569,10 @@
     "./south-ossetia": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/s/south-ossetia.jsx"
+    },
+    "./southern-african-development-community": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/s/southern-african-development-community.jsx"
     },
     "./soviet-union": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2553,6 +2741,10 @@
     "./un": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/un.jsx"
+    },
+    "./unesco": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unesco.jsx"
     },
     "./united-nations": {
       "types": "./types/hqrkovbr.d.ts",

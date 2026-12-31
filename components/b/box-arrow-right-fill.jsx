@@ -1,0 +1,35 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.nrj6p8qat {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.p1h6j3bdk {
+  fill: currentColor;
+  d: path("M21.6916 7.0066C21.8894 7.3203 22 7.6886 22 8.0737L22 13L16 13C14.3431 13 13 14.3431 13 16L13 22L12 22C11.6888 22 11.3776 21.9274 11.0925 21.7822L3.0925 17.7086C2.4221 17.3672 2 16.6786 2 15.9263L2 8.0737C2 7.6886 2.1106 7.3203 2.3084 7.0066L12 12Z");
+  stroke: none;
+}
+
+.vvswtx3ln {
+  d: path("M2.3084 7.0066L12 12M12 12L21.6916 7.0066M12 12L12 22C11.6888 22 11.3776 21.9274 11.0925 21.7822L3.0925 17.7086C2.4221 17.3672 2 16.6786 2 15.9263L2 8.0737C2 7.3214 2.4221 6.6328 3.0925 6.2914L11.0925 2.2178C11.6627 1.9274 12.3373 1.9274 12.9075 2.2178L20.9075 6.2914C21.5779 6.6328 22 7.3214 22 8.0737L22 12M16 19L22 19M19 16L22 19L19 22");
+}
+</style><g class="nrj6p8qat"><path class="p1h6j3bdk"/><path class="vvswtx3ln"/></g>`,
+		"fallback": "keyline-icons:box-arrow-right-fill",
+	});
+}
+
+export default Component;

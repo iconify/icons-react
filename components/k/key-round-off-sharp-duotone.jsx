@@ -1,0 +1,36 @@
+import { Icon } from '@iconify/css-react';
+import { createElement } from 'react';
+
+const viewBox = {"width":24,"height":24};
+
+/** @param {{width?: string; height?: string;}} */
+function Component({width, height, ...props}) {
+	return createElement(Icon, {
+		...props,
+		width,
+		height,
+		viewBox,
+		"content": `<style>.ahhqo1b4s {
+  d: path("M1.7071 1.7071L22.2929 22.2929");
+}
+
+.gp_8x1bzb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.iw_n7rb0e {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  fill-rule: evenodd;
+  d: path("M9.0846 9.0846C9.1244 9.3388 9.1783 9.5909 9.2461 9.8397L1.2929 17.7929C1.1054 17.9804 1 18.2348 1 18.5L1 22C1 22.5523 1.4477 23 2 23L5.5 23C5.7652 23 6.0196 22.8946 6.2071 22.7071L7.4142 21.5L9.5 21.5C10.0523 21.5 10.5 21.0523 10.5 20.5L10.5 19L12 19C12.5523 19 13 18.5523 13 18L13 15.9142L14.1603 14.7539C14.4091 14.8217 14.6612 14.8756 14.9154 14.9154ZM18.2779 14.621C21.0256 13.6759 23 11.0685 23 8C23 4.134 19.866 1 16 1C12.9315 1 10.3241 2.9744 9.379 5.7221ZM14 8.5858L16.5858 6L18 7.4142L15.4142 10Z");
+  stroke: none;
+}
+</style><g class="gp_8x1bzb"><path clip-rule="evenodd" class="iw_n7rb0e"/><path class="ahhqo1b4s"/></g>`,
+		"fallback": "keyline-icons:key-round-off-sharp-duotone",
+	});
+}
+
+export default Component;

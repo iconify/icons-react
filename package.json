@@ -1,7 +1,7 @@
 {
   "name": "@iconify-react/devicon-plain",
   "type": "module",
-  "version": "1.0.36",
+  "version": "1.0.37",
   "homepage": "https://icon-sets.iconify.design/devicon-plain/",
   "bugs": "https://github.com/iconify/icons-react/issues",
   "license": "MIT",
@@ -138,6 +138,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apacheflink-wordmark.jsx"
     },
+    "./apachehive": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apachehive.jsx"
+    },
+    "./apachehive-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/apachehive-wordmark.jsx"
+    },
     "./apacheignite-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/apacheignite-wordmark.jsx"
@@ -233,6 +241,14 @@
     "./astro-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/a/astro-wordmark.jsx"
+    },
+    "./aurelia": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aurelia.jsx"
+    },
+    "./aurelia-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/a/aurelia-wordmark.jsx"
     },
     "./awk-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
@@ -1346,6 +1362,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/g/gulp.jsx"
     },
+    "./hack": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/h/hack.jsx"
+    },
     "./hadoop": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/h/hadoop.jsx"
@@ -2362,6 +2382,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/obsidian.jsx"
     },
+    "./obsstudio": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/o/obsstudio.jsx"
+    },
     "./ocaml": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/o/ocaml.jsx"
@@ -2481,6 +2505,14 @@
     "./pandas-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/p/pandas-wordmark.jsx"
+    },
+    "./paraview": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paraview.jsx"
+    },
+    "./paraview-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/p/paraview-wordmark.jsx"
     },
     "./passport": {
       "types": "./types/hqrkovbr.d.ts",
@@ -2938,6 +2970,14 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rider-wordmark.jsx"
     },
+    "./riscv": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/riscv.jsx"
+    },
+    "./riscv-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/r/riscv-wordmark.jsx"
+    },
     "./rocksdb": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/r/rocksdb.jsx"
@@ -3374,6 +3414,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/teamcity-wordmark.jsx"
     },
+    "./temurin": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/t/temurin.jsx"
+    },
     "./terraform": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/t/terraform.jsx"
@@ -3534,6 +3578,10 @@
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/unifiedmodelinglanguage-wordmark.jsx"
     },
+    "./unison-wordmark": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/u/unison-wordmark.jsx"
+    },
     "./unity": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/u/unity.jsx"
@@ -3665,6 +3713,10 @@
     "./vuejs-wordmark": {
       "types": "./types/hqrkovbr.d.ts",
       "default": "./components/v/vuejs-wordmark.jsx"
+    },
+    "./vuepress": {
+      "types": "./types/hqrkovbr.d.ts",
+      "default": "./components/v/vuepress.jsx"
     },
     "./vuestorefront": {
       "types": "./types/hqrkovbr.d.ts",

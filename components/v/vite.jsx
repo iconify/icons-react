@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/l/ls9wmez3t.css';
+import '../../css/l/l5zitm2qx.css';
 
 const viewBox = {"width":32,"height":32};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="ls9wmez3t"/>`,
+		"content": `<path class="l5zitm2qx"/>`,
 		"fallback": "material-icon-theme:vite",
 	});
 }

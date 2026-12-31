@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/y/y_brz-beg.css';
+import '../../css/e/e96yg2b6r.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="y_brz-beg"/>`,
+		"content": `<path class="e96yg2b6r"/>`,
 		"fallback": "cbi:qbittorrent",
 	});
 }

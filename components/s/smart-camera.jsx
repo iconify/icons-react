@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/l/lzroa_vht.css';
+import '../../css/n/nf_i4btvr.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="lzroa_vht"/>`,
+		"content": `<path class="nf_i4btvr"/>`,
 		"fallback": "cbi:smart-camera",
 	});
 }

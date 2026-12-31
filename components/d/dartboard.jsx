@@ -1,6 +1,6 @@
 import { Icon } from '@iconify/css-react';
 import { createElement } from 'react';
-import '../../css/a/a42845vdr.css';
+import '../../css/a/a8-9enb-o.css';
 
 const viewBox = {"width":24,"height":24};
 
@@ -11,7 +11,7 @@ function Component({width, height, ...props}) {
 		width,
 		height,
 		viewBox,
-		"content": `<path class="a42845vdr"/>`,
+		"content": `<path class="a8-9enb-o"/>`,
 		"fallback": "cbi:dartboard",
 	});
 }
